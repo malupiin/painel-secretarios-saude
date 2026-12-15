@@ -47,16 +47,17 @@ jobs:
     name: DigiSUS (RDQA/RAG) — fatia ${{ matrix.shard }}
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 100
     strategy:
       fail-fast: false
+      max-parallel: 3   # a conta roda até 5 tarefas simultâneas
       matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements-coleta.txt
-      - run: python digisus.py --ufs $UFS --shard ${{ matrix.shard }} --shards 8 --max-minutos 300
+      - run: python digisus.py --ufs $UFS --shard ${{ matrix.shard }} --shards 8 --max-minutos 75
       - name: Separar arquivos alterados
         if: always()
         run: |
@@ -71,16 +72,17 @@ jobs:
     name: Diários oficiais — fatia ${{ matrix.shard }}
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 100
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements-coleta.txt
-      - run: python lote.py --ufs $UFS --shard ${{ matrix.shard }} --shards 8 --max-minutos 300
+      - run: python lote.py --ufs $UFS --shard ${{ matrix.shard }} --shards 8 --max-minutos 75
       - name: Separar arquivos alterados
         if: always()
         run: |
