@@ -54,6 +54,7 @@ def main():
     fila = alvos([u.upper() for u in a.ufs], a.shard, a.shards, a.dias_atualizacao)
     R.log(f"Fatia {a.shard + 1}/{a.shards}: {len(fila)} municípios na fila")
     feitos = 0
+    R.PRAZO = t0 + a.max_minutos * 60
     for m in fila:
         if (time.time() - t0) / 60 > a.max_minutos:
             R.log("Limite de tempo atingido; o restante fica para a próxima execução.")
@@ -68,6 +69,9 @@ def main():
             feitos += 1
             tit = [p["nome"] for p in r["periodos"] if p["tipo"] == "Titular"]
             R.log(f"  ok: {m['municipio']}/{m['uf']} — {len(tit)} titulares ({', '.join(tit[:4])})")
+        except R.TempoEsgotado as e:
+            R.log(f"  pausa em {m['municipio']}/{m['uf']}: {e}")
+            break
         except Exception:  # noqa: BLE001 — um município com problema não derruba a fatia
             R.log(f"  ERRO em {m['municipio']}/{m['uf']}:\n{traceback.format_exc(limit=3)}")
     R.log(f"Fatia {a.shard + 1}: {feitos} municípios processados em {(time.time() - t0) / 60:.0f} min")

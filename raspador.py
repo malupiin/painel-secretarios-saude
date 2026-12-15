@@ -69,8 +69,17 @@ TITULOS = {"DR", "DRA", "DR.", "DRA.", "PROF", "PROFA", "PROF.", "PROFA.", "ENF"
 
 
 # ----------------------------------------------------------------------------- HTTP
+PRAZO: float | None = None  # horário-limite (time.time()) definido pelo lote.py
+
+
+class TempoEsgotado(Exception):
+    """Limite de tempo da execução atingido no meio de um município (o progresso fica salvo)."""
+
+
 def _get(path: str, params: dict, tentativas: int = 8) -> dict:
     for i in range(tentativas):
+        if PRAZO and time.time() > PRAZO:
+            raise TempoEsgotado("limite de tempo atingido aguardando a API do Querido Diário")
         try:
             r = requests.get(f"{API}{path}", params=params, headers=HEADERS, timeout=120)
             if r.status_code == 200:
@@ -230,9 +239,13 @@ def coletar_extratos(territorio: str, cidade: str, inicio: date, fim: date) -> t
         else:
             lote, offset = [], 0
             while True:
-                d = _get("/gazettes", dict(territory_ids=territorio, published_since=ini.isoformat(),
-                                           published_until=(prox - timedelta(days=1)).isoformat(), size=100,
-                                           offset=offset, sort_by="ascending_date"))
+                try:
+                    d = _get("/gazettes", dict(territory_ids=territorio, published_since=ini.isoformat(),
+                                               published_until=(prox - timedelta(days=1)).isoformat(), size=100,
+                                               offset=offset, sort_by="ascending_date"))
+                except TempoEsgotado:
+                    arq.write_bytes(gzip.compress(json.dumps(store, ensure_ascii=False).encode()))
+                    raise
                 pg = d.get("gazettes", [])
                 lote += [{k: g.get(k) for k in ("date", "txt_url", "url")} for g in pg]
                 offset += len(pg)
@@ -251,14 +264,19 @@ def coletar_extratos(territorio: str, cidade: str, inicio: date, fim: date) -> t
             x["trecho"] = x["trecho"][-180:]
         return g, bool(txt), o, a
 
+    salvar = lambda: arq.write_bytes(gzip.compress(json.dumps(store, ensure_ascii=False).encode()))
     with ThreadPoolExecutor(6) as ex:
-        for i, (g, ok, o, a) in enumerate(ex.map(ler, novos), 1):
-            if ok:
-                store["extratos"][g["txt_url"]] = {"d": g["date"], "o": o, "a": a}
-            if i % 200 == 0:
-                arq.write_bytes(gzip.compress(json.dumps(store, ensure_ascii=False).encode()))
-                log(f"    {i}/{len(novos)} lidos")
-    arq.write_bytes(gzip.compress(json.dumps(store, ensure_ascii=False).encode()))
+        for c in range(0, len(novos), 60):
+            if PRAZO and time.time() > PRAZO:
+                salvar()
+                raise TempoEsgotado(f"{c}/{len(novos)} diários lidos; continua na próxima execução")
+            for g, ok, o, a in ex.map(ler, novos[c:c + 60]):
+                if ok:
+                    store["extratos"][g["txt_url"]] = {"d": g["date"], "o": o, "a": a}
+            if (c // 60) % 4 == 3:
+                salvar()
+                log(f"    {min(c + 60, len(novos))}/{len(novos)} lidos")
+    salvar()
     no_periodo = [e for e in store["extratos"].values() if inicio.isoformat() <= e["d"] <= fim.isoformat()]
     datas = sorted(e["d"] for e in no_periodo)
     return datas, [o for e in no_periodo for o in e["o"]], [a for e in no_periodo for a in e["a"]]
