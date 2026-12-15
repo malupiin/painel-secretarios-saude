@@ -13,7 +13,7 @@ on:
         default: "MG ES RJ SP"
   push:
     branches: [main]
-    paths: ["painel_template.html", "consolidar.py", "gerar_painel.py", "dados/secretarios_saude.json"]
+    paths: ["painel_template.html", "consolidar.py", "gerar_painel.py", "dados/secretarios_saude.json", ".github/workflows/atualizar.yml"]
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: raspagem
+  group: ${{ github.event_name == 'push' && 'publicar' || 'raspagem' }}
   cancel-in-progress: false
 
 env:
