@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Coletar SIOPS (Sudeste)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "siops.py",
+      "args": [
+        "--saida",
+        "dados/siops"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "1b. Coletar histórico DigiSUS (um município)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "digisus.py",
+      "args": [
+        "--municipios",
+        "${input:ibge6}"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Raspar diário de um município",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "raspador.py",
+      "args": [
+        "--municipio",
+        "${input:municipio}",
+        "--uf",
+        "${input:uf}"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Raspar lote de diários (fatia 1 de 8)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "lote.py",
+      "args": [
+        "--shard",
+        "0",
+        "--shards",
+        "8",
+        "--max-minutos",
+        "60"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4. Consolidar base e planilha",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "consolidar.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "5. App Streamlit",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app.py"
+      ],
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "municipio",
+      "type": "promptString",
+      "description": "Município",
+      "default": "Campinas"
+    },
+    {
+      "id": "uf",
+      "type": "promptString",
+      "description": "UF",
+      "default": "SP"
+    },
+    {
+      "id": "ibge6",
+      "type": "promptString",
+      "description": "Código IBGE (6 dígitos)",
+      "default": "310620"
+    }
+  ]
+}

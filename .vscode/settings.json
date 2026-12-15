@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "files.encoding": "utf8",
+  "editor.rulers": [120],
+  "files.exclude": { "cache": true, "**/__pycache__": true }
+}

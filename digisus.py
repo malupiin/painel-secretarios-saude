@@ -1,0 +1,173 @@
+"""
+Coletor histórico do DigiSUS Gestor — Módulo Planejamento (Ministério da Saúde).
+
+Fonte oficial e pública: https://digisusgmp.saude.gov.br/v1.5/transparencia/downloads
+Todo município é obrigado a publicar no DigiSUS os Relatórios Detalhados do Quadrimestre
+Anterior (RDQA, 3 por ano) e o Relatório Anual de Gestão (RAG). Cada PDF gerado pelo sistema
+traz a seção "1.3. Informações da Gestão" com o(a) "Secretário(a) de Saúde em Exercício" e a
+"Data da consulta" ao cadastro do SIOPS — um retrato congelado de quem ocupava o cargo
+naquela data. Juntando os relatórios de 2023 em diante, reconstrói-se a linha do tempo.
+
+Guardamos apenas: data da consulta, nome do(a) secretário(a), nome do(a) prefeito(a),
+documento e link. E-mails e telefones NÃO são armazenados.
+
+Uso:
+    python digisus.py --ufs MG ES RJ SP                     # tudo (retoma de onde parou)
+    python digisus.py --ufs SP --shard 0 --shards 8 --max-minutos 300
+    python digisus.py --municipios 330455 350950            # códigos IBGE de 6 dígitos
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import io
+import json
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+from pathlib import Path
+
+import requests
+from pypdf import PdfReader
+
+API = "https://digisusgmp.saude.gov.br/v1.5/transparencia/downloads/list"
+FASES = (2, 9)  # ciclos municipais de gestão 2022–2025 e 2026–2029 (a fase 7 é o ciclo dos estados)
+DESDE = "2023-01-01"
+SAIDA = Path(__file__).with_name("dados") / "digisus"
+HEAD = {"User-Agent": "painel-rotatividade-saude/1.0 (pesquisa)", "Accept": "application/json"}
+SESS = requests.Session()
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+def _get(url: str, params: dict | None = None, tentativas: int = 5, binario: bool = False):
+    for i in range(tentativas):
+        try:
+            r = SESS.get(url, params=params, headers=HEAD, timeout=120)
+            if r.status_code == 200:
+                if binario:
+                    return r.content
+                return r.json() if r.text.strip() else None
+            if r.status_code == 404:
+                return None
+        except (requests.RequestException, ValueError):
+            pass
+        time.sleep(3 * (i + 1))
+    raise RuntimeError(f"DigiSUS não respondeu: {url} {params}")
+
+
+def listar_relatorios(uf: str, ibge6: str) -> list[dict]:
+    docs = {}
+    for fase in FASES:
+        d = _get(API, {"co_fase": fase, "sg_uf": uf, "co_municipio_ibge": ibge6})
+        for p in (d or {}).get("projetos") or []:
+            tipo = p["tipo"]["ds_projeto_tipo"]
+            if "RDQA" not in tipo and tipo != "RAG":
+                continue
+            for doc in p.get("documentos") or []:
+                url = doc.get("ds_url_download_documento") or ""
+                emis = (doc.get("dt_emissao") or "")[:10]
+                if ("/relatorio/rdaq/" in url or "/relatorio/rag/" in url) and emis >= DESDE:
+                    docs[url] = {"documento": f"{tipo} {p['nu_ano_exercicio']}", "emissao": emis, "url": url}
+    return sorted(docs.values(), key=lambda d: d["emissao"])
+
+
+SEC_RE = re.compile(r"Secret[áa]rio\(a\)\s+de\s+Sa[úu]de\s+em\s+Exerc[íi]cio\s+(.+)")
+PREF_RE = re.compile(r"Prefeito\(a\)\s+(.+)")
+DATA_RE = re.compile(r"Data da consulta:\s*(\d{2})/(\d{2})/(\d{4})")
+
+
+def ler_pdf(doc: dict) -> dict | None:
+    pdf = _get(doc["url"], binario=True)
+    if not pdf:
+        return None
+    try:
+        leitor = PdfReader(io.BytesIO(pdf))
+        capa = leitor.pages[0].extract_text() or ""
+        if "MUNICÍPIO:" not in capa.upper():  # relatório estadual: ignora
+            return None
+        for pg in leitor.pages[:8]:
+            t = pg.extract_text() or ""
+            i = t.find("Secretário(a) de Saúde em Exercício")
+            if i < 0:
+                continue
+            bloco = t[max(0, i - 200): i + 600]
+            sec = SEC_RE.search(bloco)
+            pref = PREF_RE.search(bloco)
+            dat = DATA_RE.search(t[i:i + 1500])
+            nome = sec.group(1).strip() if sec else ""
+            if not nome or nome.lower().startswith(("informação indisponível", "e-mail")):
+                nome = ""
+            return {**doc, "secretario": nome, "prefeito": pref.group(1).strip() if pref else "",
+                    "data_consulta": f"{dat.group(3)}-{dat.group(2)}-{dat.group(1)}" if dat else doc["emissao"]}
+    except Exception:  # noqa: BLE001 — PDF corrompido não interrompe a coleta
+        return None
+    return None
+
+
+def coletar_municipio(uf: str, ibge6: str) -> int:
+    SAIDA.mkdir(parents=True, exist_ok=True)
+    arq = SAIDA / f"{ibge6}.json"
+    atual = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {"retratos": [], "lidos": []}
+    lidos = set(atual["lidos"])
+    novos = [d for d in listar_relatorios(uf, ibge6) if d["url"] not in lidos]
+    with ThreadPoolExecutor(4) as ex:
+        for doc, ret in zip(novos, ex.map(ler_pdf, novos)):
+            lidos.add(doc["url"])
+            if ret and ret["secretario"]:
+                atual["retratos"].append(ret)
+    atual["retratos"].sort(key=lambda r: (r["data_consulta"], r["emissao"]))
+    atual["lidos"] = sorted(lidos)
+    atual["atualizado_em"] = datetime.now().isoformat(timespec="minutes")
+    arq.write_text(json.dumps(atual, ensure_ascii=False, indent=1), encoding="utf-8")
+    return len(novos)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--ufs", nargs="+", default=["MG", "ES", "RJ", "SP"])
+    ap.add_argument("--municipios", nargs="*", help="códigos IBGE de 6 dígitos")
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--shards", type=int, default=1)
+    ap.add_argument("--max-minutos", type=float, default=10_000)
+    ap.add_argument("--dias-atualizacao", type=int, default=7)
+    a = ap.parse_args()
+    with (Path(__file__).with_name("dados") / "municipios_sudeste.csv").open(encoding="utf-8") as f:
+        ms = [m for m in csv.DictReader(f) if m["uf"] in [u.upper() for u in a.ufs]]
+    if a.municipios:
+        ms = [m for m in ms if m["ibge6"] in a.municipios]
+    ms = [m for i, m in enumerate(sorted(ms, key=lambda m: m["ibge6"])) if i % a.shards == a.shard]
+
+    def prioridade(m):
+        arq = SAIDA / f"{m['ibge6']}.json"
+        if not arq.exists():
+            return (0, "")
+        return (1, json.loads(arq.read_text(encoding="utf-8")).get("atualizado_em", ""))
+
+    fila = sorted(ms, key=prioridade)
+    t0, feitos = time.time(), 0
+    log(f"DigiSUS: {len(fila)} municípios na fila (fatia {a.shard + 1}/{a.shards})")
+    for m in fila:
+        if (time.time() - t0) / 60 > a.max_minutos:
+            log("Limite de tempo atingido; o restante fica para a próxima execução.")
+            break
+        p = prioridade(m)
+        if p[0] == 1 and (datetime.now() - datetime.fromisoformat(p[1])).days < a.dias_atualizacao:
+            continue
+        try:
+            n = coletar_municipio(m["uf"], m["ibge6"])
+            feitos += 1
+            r = json.loads((SAIDA / f"{m['ibge6']}.json").read_text(encoding="utf-8"))["retratos"]
+            nomes = list(dict.fromkeys(x["secretario"] for x in r))
+            log(f"  {m['municipio']}/{m['uf']}: {n} relatórios novos; secretários: {' → '.join(nomes)}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  ERRO {m['municipio']}/{m['uf']}: {e}")
+    log(f"{feitos} municípios atualizados em {(time.time() - t0) / 60:.0f} min")
+
+
+if __name__ == "__main__":
+    main()

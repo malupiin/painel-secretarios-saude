@@ -1,0 +1,313 @@
+{
+ "municipio": "Florianópolis",
+ "uf": "SC",
+ "ibge": "4205407",
+ "diarios": 961,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-11",
+ "periodos": [
+  {
+   "nome": "Cristina Pires Pauluci",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2024-06-24",
+   "n_publicacoes": 389,
+   "dias_com_assinatura": 140,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2023-01-02/cf77f71a2a5d3581e015abe8b37c40b4e6acc572.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2024-06-24/5fd4f3f63c0e7761d0e4fe9f65d2276bddccfa45.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2024-06-24",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": " com carga horária de 40:00 semanais.Florianópolis, 28 de dezembro de 2022 CRISTINA PIRES PAULUCI Secretária Municipal de Saúde SECRETARIA MUNICIPAL DE INFRAESTRUT",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2023-01-02/cf77f71a2a5d3581e015abe8b37c40b4e6acc572.pdf"
+    },
+    {
+     "data": "2024-06-24",
+     "trecho": " que resultaram em sua inabilitação. Florianópolis, 20 de junho de 2024. CRISTINA PIRES PAULUCI, Secretária Municipal de Saúde. Portaria: CTD 00273/2024 - A Secretá",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2024-06-24/5fd4f3f63c0e7761d0e4fe9f65d2276bddccfa45.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Humberto João dos Santos",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2024-06-25",
+   "ultima_assinatura": "2024-08-06",
+   "n_publicacoes": 170,
+   "dias_com_assinatura": 21,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2024-06-25/a801bd80233613bdcf3cdac71a71b754c64997dd.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2024-08-06/d665c0d6223a83aaf449c36ec95c31047d0f2741.pdf",
+   "data_entrada": "2024-06-24",
+   "data_saida": "2024-07-18",
+   "fonte_entrada": "Ato de designação no Diário Oficial (20/06/2024)",
+   "fonte_saida": "Ato de encerramento da designação no Diário Oficial (18/07/2024)",
+   "observacao": "Designado(a) para responder pela pasta",
+   "ato_nomeacao": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde, a partir de 24/06/2024. Florianópolis, aos 20 de junho de 2024. TOPAZIO SILVEI",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4205407/2024-06-20/17dc735d3fd8a82685e11f79108551c60274d284.pdf",
+   "ato_exoneracao": "rt. 1º Cessar os efeitos do Decreto n. 26.636, de 2024, que designa Humberto João dos Santos para responder pelo Cargo em Comissão de Secretário Municipal de Saúde. Art. 2º Este Decreto entra em vigor na data de sua publicação, produzindo seus",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/4205407/2024-07-18/2640f22c50f6a1e9bcde3977a533f1d65a42b7bc.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-06-25",
+     "trecho": "m vigor na data da sua publicação. Florianópolis, 24 de junho de 2024. Humberto João dos Santos - Secretário Municipal de Saúde Edital de NOTIFICAÇÃO n.046/2024: A",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2024-06-25/a801bd80233613bdcf3cdac71a71b754c64997dd.pdf"
+    },
+    {
+     "data": "2024-08-06",
+     "trecho": "de Saúde. Florianópolis, 02 de agosto de 2024 HUMBERTO JOÃO DOS SANTOS Secretário Municipal de Saúde Red. ASSGP/ES P ar a",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2024-08-06/d665c0d6223a83aaf449c36ec95c31047d0f2741.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Almir Adir Gentil",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-08-07",
+   "ultima_assinatura": "2026-12-11",
+   "n_publicacoes": 506,
+   "dias_com_assinatura": 193,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2024-08-07/1e9124b90cc24418889e9cffa2a3e5ae5b9084b2.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2026-12-11/a851b081896f80be30f9c953923ad954b610d72c.pdf",
+   "data_entrada": "2024-07-22",
+   "data_saida": "2026-12-11",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (18/07/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: NOMEAR ALMIR ADIR GENTIL para exercer o Cargo em Comissão de Secretário Municipal de Saúde, a partir de 22/07/2024. Florianópolis, aos 17 de julho de 2024. TOPAZIO SILVEI",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4205407/2024-07-18/2640f22c50f6a1e9bcde3977a533f1d65a42b7bc.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-08-07",
+     "trecho": "ro Técnico de Saúde Bucal Florianópolis, 07 de agosto de 2024. ALMIR ADIR GENTIL Secretário Municipal de Saúde CYNTHIA CAMARGO DIVANENKO VA",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2024-08-07/1e9124b90cc24418889e9cffa2a3e5ae5b9084b2.pdf"
+    },
+    {
+     "data": "2026-12-11",
+     "trecho": "ra em vigor na data da sua publicação. Florianópolis, 10 de dezembro de 2026. Almir Adir Gentil Secretário Municipal de Saúde P ar a co nf er ên ci a, a ce s",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2026-12-11/a851b081896f80be30f9c953923ad954b610d72c.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Humberto João dos Santos",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-04-10",
+   "ultima_assinatura": "2025-04-15",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2025-04-10/72a9948b704f0b049db69ed0448c0e05a4dc467c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2025-04-15/c8c31020cc4cc66482a3dad91567022602e38d93.pdf",
+   "data_entrada": "2025-04-01",
+   "data_saida": "2025-04-14",
+   "fonte_entrada": "Ato de designação no Diário Oficial (28/03/2025)",
+   "fonte_saida": "Fim do período fixado no ato de designação (28/03/2025)",
+   "observacao": "Substituição temporária (férias/licença) de Almir Adir Gentil",
+   "ato_nomeacao": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde, no período de 01/04/2025 a 14/04/2025, tendo em vista o afastamento do titular",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4205407/2025-03-28/5b2332dfd84ee94dae25f2d6c15983eabcde1e3e.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-04-10",
+     "trecho": "is, 08 de abril de 2025. ___________________________________________ HUMBERTO JOÃO DOS SANTOS Secretário Municipal de Saúde e.e P ar a co nf er ên ci a, a ",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2025-04-10/72a9948b704f0b049db69ed0448c0e05a4dc467c.pdf"
+    },
+    {
+     "data": "2025-04-15",
+     "trecho": "o-lhe validade legal e formal. Florianópolis, 11 de abril de 2025. HUMBERTO JOÃO DOS SANTOS Secretário Municipal de Saúde e.e P ar a co nf er ên ci a, a ",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2025-04-15/c8c31020cc4cc66482a3dad91567022602e38d93.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Humberto João dos Santos",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-10-06",
+   "ultima_assinatura": "2025-10-20",
+   "n_publicacoes": 31,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2025-10-06/846b07bb7a33e3d928ef5b7ad4a5f7af636f3443.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2025-10-20/0abf994917933e6a1f5fa932f48f2647147a4e52.pdf",
+   "data_entrada": "2025-10-03",
+   "data_saida": "2025-10-17",
+   "fonte_entrada": "Ato de designação no Diário Oficial (02/10/2025)",
+   "fonte_saida": "Fim do período fixado no ato de designação (02/10/2025)",
+   "observacao": "Substituição temporária (férias/licença) de Almir Adir Gentil",
+   "ato_nomeacao": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde, no período de 03/10/2025 a 17/10/2025, tendo em vista o afastamento do titular",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4205407/2025-10-02/bc4ceb733bac692973d3d03d4b1cfe2fb6679111.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-10-06",
+     "trecho": " terceiro quadrimestre de 2025. Florianópolis, 03 de outubro de 2025. Humberto João dos Santos Secretário Municipal de Saúde e.e. Decreto N. 28.597/2025 P ar a ",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2025-10-06/846b07bb7a33e3d928ef5b7ad4a5f7af636f3443.pdf"
+    },
+    {
+     "data": "2025-10-20",
+     "trecho": " vigor na data da sua publicação. Florianópolis, 16 de outubro de 2025. Humberto João dos Santos Secretário Municipal de Saúde e.e. Decreto Nº 28.597/2025 P ar a ",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2025-10-20/0abf994917933e6a1f5fa932f48f2647147a4e52.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Humberto João dos Santos",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-04-28",
+   "ultima_assinatura": "2026-05-11",
+   "n_publicacoes": 17,
+   "dias_com_assinatura": 7,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2026-04-28/a22dfb1a88739780cb7a674cc38e8a1f7f9148d4.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2026-05-11/1895feff751b7173f58ca2de556245b7e67cfe7d.pdf",
+   "data_entrada": "2026-04-27",
+   "data_saida": "2026-05-11",
+   "fonte_entrada": "Ato de designação no Diário Oficial (23/04/2026)",
+   "fonte_saida": "Fim do período fixado no ato de designação (23/04/2026)",
+   "observacao": "Substituição temporária (férias/licença) de Almir Adir Gentil",
+   "ato_nomeacao": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde (SEC), no período de 27/04/2026 a 11/05/2026, tendo em vista o afastamento do t",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4205407/2026-04-23/415ad6a4a3dae99dff9ca317f0cd641931e1f6da.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-04-28",
+     "trecho": "MF I 007796/2023. DATA DA ASSINATURA: 27 de abril de 2026. SIGNATÁRIOS: Humberto João dos Santos, Secretário Municipal de Saúde em exercício; Cynthia Camargo D`Ivane",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2026-04-28/a22dfb1a88739780cb7a674cc38e8a1f7f9148d4.pdf"
+    },
+    {
+     "data": "2026-05-11",
+     "trecho": " na data da sua publicação. Florianópolis, 07 de maio de 2026. Humberto João dos Santos Secretário Municipal de Saúde e.e. P ar a co nf er ên ci a, a",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2026-05-11/1895feff751b7173f58ca2de556245b7e67cfe7d.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Humberto João dos Santos",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-10-29",
+   "ultima_assinatura": "2026-11-12",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4205407/2026-10-29/ff89b313d1bf21d043bce8b72d7c69b823895623.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4205407/2026-11-12/1c39735986f7fe4154892b1a11de620e6071c316.pdf",
+   "data_entrada": "2026-10-29",
+   "data_saida": "2026-11-12",
+   "fonte_entrada": "Ato de designação no Diário Oficial (26/10/2026)",
+   "fonte_saida": "Fim do período fixado no ato de designação (26/10/2026)",
+   "observacao": "Substituição temporária (férias/licença) de Almir Adir Gentil",
+   "ato_nomeacao": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para exercer o Cargo em Comissão de Secretário Municipal de Saúde, no período de 29/10/2026 a 12/11/2026, tendo em vista o afastamento do titular",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4205407/2026-10-26/836fbef62df979012b24c1d9232bd2cbe2cfb4ba.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-10-29",
+     "trecho": " 884957 THAIS LOPES PASTANA ENFERMEIRO 14/11/2026 12/05/2027 HUMBERTO JOÃO DOS SANTOS Secretário Municipal de Saúde e.e P ar a co nf er ên ci a, a ",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2026-10-29/ff89b313d1bf21d043bce8b72d7c69b823895623.pdf"
+    },
+    {
+     "data": "2026-11-12",
+     "trecho": "ivaram o presente indeferimento. Florianópolis, 12 de novembro de 2026. Humberto João dos Santos Secretário Municipal de Saúde e.e P ar a co nf er ên ci a, a ",
+     "url": "https://data.queridodiario.ok.org.br/4205407/2026-11-12/1c39735986f7fe4154892b1a11de620e6071c316.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-06-20",
+   "efetivo": "2024-06-24",
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "HUMBERTO JOÃO DOS SANTOS",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde, a partir de 24/06/2024. Florianópolis, aos 20 de junho de 2024. TOPAZIO SILVEI",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2024-06-20/17dc735d3fd8a82685e11f79108551c60274d284.pdf"
+  },
+  {
+   "data": "2024-07-18",
+   "efetivo": "2024-07-22",
+   "efetivo_fim": null,
+   "tipo": "fim_designacao",
+   "nome": "Humberto João dos Santos",
+   "trecho": "rt. 1º Cessar os efeitos do Decreto n. 26.636, de 2024, que designa Humberto João dos Santos para responder pelo Cargo em Comissão de Secretário Municipal de Saúde. Art. 2º Este Decreto entra em vigor na data de sua publicação, produzindo seus",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2024-07-18/2640f22c50f6a1e9bcde3977a533f1d65a42b7bc.pdf"
+  },
+  {
+   "data": "2024-07-18",
+   "efetivo": "2024-07-22",
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ALMIR ADIR GENTIL",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: NOMEAR ALMIR ADIR GENTIL para exercer o Cargo em Comissão de Secretário Municipal de Saúde, a partir de 22/07/2024. Florianópolis, aos 17 de julho de 2024. TOPAZIO SILVEI",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2024-07-18/2640f22c50f6a1e9bcde3977a533f1d65a42b7bc.pdf"
+  },
+  {
+   "data": "2025-03-28",
+   "efetivo": "2025-04-01",
+   "efetivo_fim": "2025-04-14",
+   "tipo": "designacao",
+   "nome": "HUMBERTO JOÃO DOS SANTOS",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde, no período de 01/04/2025 a 14/04/2025, tendo em vista o afastamento do titular",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2025-03-28/5b2332dfd84ee94dae25f2d6c15983eabcde1e3e.pdf"
+  },
+  {
+   "data": "2025-10-02",
+   "efetivo": "2025-10-03",
+   "efetivo_fim": "2025-10-17",
+   "tipo": "designacao",
+   "nome": "HUMBERTO JOÃO DOS SANTOS",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde, no período de 03/10/2025 a 17/10/2025, tendo em vista o afastamento do titular",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2025-10-02/bc4ceb733bac692973d3d03d4b1cfe2fb6679111.pdf"
+  },
+  {
+   "data": "2026-04-23",
+   "efetivo": "2026-04-27",
+   "efetivo_fim": "2026-05-11",
+   "tipo": "designacao",
+   "nome": "HUMBERTO JOÃO DOS SANTOS",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde (SEC), no período de 27/04/2026 a 11/05/2026, tendo em vista o afastamento do t",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2026-04-23/415ad6a4a3dae99dff9ca317f0cd641931e1f6da.pdf"
+  },
+  {
+   "data": "2026-04-24",
+   "efetivo": "2026-04-27",
+   "efetivo_fim": "2026-05-11",
+   "tipo": "designacao",
+   "nome": "HUMBERTO JOÃO DOS SANTOS",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para responder pelo Cargo em Comissão de Secretário Municipal de Saúde (SEC), no período de 27/04/2026 a 11/05/2026, tendo em vista o afastamento do t",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2026-04-24/c9aec4baf996cfb3e136dc2184afb391b4302572.pdf"
+  },
+  {
+   "data": "2026-10-26",
+   "efetivo": "2026-10-29",
+   "efetivo_fim": "2026-11-12",
+   "tipo": "designacao",
+   "nome": "HUMBERTO JOÃO DOS SANTOS",
+   "trecho": "nciso VI do art. 74, da Lei Orgânica do Município, RESOLVE: DESIGNAR HUMBERTO JOÃO DOS SANTOS para exercer o Cargo em Comissão de Secretário Municipal de Saúde, no período de 29/10/2026 a 12/11/2026, tendo em vista o afastamento do titular",
+   "url": "https://data.queridodiario.ok.org.br/4205407/2026-10-26/836fbef62df979012b24c1d9232bd2cbe2cfb4ba.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-15",
+  "gerado_em": "2026-12-15T02:04"
+ }
+}

@@ -1,0 +1,7 @@
+cache/
+logs/
+site/
+.venv/
+__pycache__/
+*.pyc
+dados/secretarios_saude_*.xlsx

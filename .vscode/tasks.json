@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Criar ambiente (.venv)", "type": "shell", "command": "python3 -m venv .venv && .venv/bin/pip install -r requirements.txt" },
+    { "label": "Atualizar tudo (SIOPS + consolidar + painel)", "type": "shell", "command": ".venv/bin/python siops.py --saida dados/siops && .venv/bin/python consolidar.py && .venv/bin/python gerar_painel.py", "group": { "kind": "build", "isDefault": true } },
+    { "label": "Abrir painel local (http://localhost:8000)", "type": "shell", "command": ".venv/bin/python -m http.server 8000 -d site", "isBackground": true }
+  ]
+}
