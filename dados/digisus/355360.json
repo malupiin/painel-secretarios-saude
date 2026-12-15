@@ -1,5 +1,122 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/56f7756424237c8041a0f8070e9a2080.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2023-04-19",
+   "formato": "periodo",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/85dcaeef0c9edfd10fcf00b4a252103a.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2023-04-19",
+   "formato": "periodo",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/87ea2199bffda1c345a67792bcc7e597.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2024-03-25",
+   "formato": "periodo",
+   "data_registro": "2024-03-25"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/0a6918cc128f7d8be4216b29749fc21b.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2024-03-25",
+   "formato": "periodo",
+   "data_registro": "2024-03-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/2601b08fec6c912f0ba5c2b133479da8.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/fe5ce82b5694e6e19be362b26aac3a92.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/63b3e81f2a97e33ed5f23a40bb8a897d.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/426746dfc46cdaee8ee8b997708886d9.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355360/510819f637e3afaffd45108a966a3600.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355360/528a6536fac7f1765b4898b141371ecd.pdf",
+   "secretario": "JOSE RENATO DE ARAUJO",
+   "prefeito": "RAMON JESUS VIEIRA",
+   "data_consulta": "2026-11-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/0a6918cc128f7d8be4216b29749fc21b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355360/2601b08fec6c912f0ba5c2b133479da8.pdf",
@@ -12,5 +129,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355360/510819f637e3afaffd45108a966a3600.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355360/528a6536fac7f1765b4898b141371ecd.pdf"
  ],
- "atualizado_em": "2026-12-15T16:44"
+ "atualizado_em": "2026-12-15T14:51",
+ "versao_leitor": 2
 }

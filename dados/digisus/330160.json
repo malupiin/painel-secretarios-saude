@@ -1,5 +1,502 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/83be583b6f9b5c173811cfe0a8f02861.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/487374033121e52e2b80af9885ab82cc.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/f74d1693f55f1f405aafbfc1b29d5774.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/4368fcac6dd9055af918724efcad122e.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/c521bf54c0112ff9d19dbfe1f011c825.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/03f0c69e147a73bd8b343097c5fea690.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/bfe02946a595d1a2144779038f5270a6.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2023-07-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-17"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/6c216f0db916e5763c1cda476ccf0a98.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-11",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/fd80b6da4a4b3e6865a6e59b341b5cf8.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-11",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/ec3effcd4924b62d54b11751e2a595d4.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/e95e5732f7955d542f34eabc46c50895.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/b393cd8a9de88d90cffc59a5efa91dba.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-06",
+   "formato": "periodo",
+   "data_registro": "2024-08-06"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/9dd47294603c3ef1fe216185d31c0550.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-06",
+   "formato": "periodo",
+   "data_registro": "2024-08-06"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/7dc89c57d3ed409db12df0192e65756e.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/432c77926c8d2b82dee95a0229707516.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/9f1b8ecf474043abe8bdd42840b84cf0.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/49a724748bb85a0172b2265a842b232a.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/0aaff41401d74a30fb24c37087d766ee.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/cb8ce5b1f50f8bfcb326e7c30bbc60b7.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/ab244846086a670a1ff925d0a0348453.pdf",
+   "secretario": "FREDERICO DE CASTRO ALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/7d3f8b1c670c0ca8ee70a7d79ffbc894.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/82fcf2606d05919022c0d7e463501d78.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/fe28255c587119eca61c97e9f35be70f.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/c7190a2f20c7e4ade354125f011e6f89.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/b6ae8780cd2f05c1c095a9d91647fd6e.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/7e844f3f32fb73fb07c0499999f6b756.pdf",
+   "secretario": "RODRIGO ARAUJO GONCALVES",
+   "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
+   "data_consulta": "2025-12-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/1998fd2873a0f6ad5da1c1a40a893883.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/828d4b2632d94681c7faf7128c2025d1.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/5164b51375c88fefc1e74b5884854be7.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/7692515777ff902daafec33d2fbe8fa6.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/15e9a589decd9d991a11e6995cef2b90.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/999090557114099923c17d1a9488e589.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/f69b8552e82b2165ed49a5e777ef9c2c.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/c4b9bee18fa43d6546a11163f356f5c5.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/ccc9464d7fb36b71ac5566dff6fe15ea.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/b10908decedb9ab4683ec802cd14b7b6.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/7cc628e964536e98335cddfd5020acce.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/5f2958a086861b6887aaf0d350747b36.pdf",
+   "secretario": "JUSSARA SILVA DE SOUZA",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/543acd04d4eefc22e6fd6a82c98e31ca.pdf",
+   "secretario": "WEMERSON LUIZ ZAO",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/7142c6bc177a7d9143d69aa557b248c4.pdf",
+   "secretario": "WEMERSON LUIZ ZAO",
+   "prefeito": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/6c216f0db916e5763c1cda476ccf0a98.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330160/7e844f3f32fb73fb07c0499999f6b756.pdf",
@@ -42,5 +539,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/f69b8552e82b2165ed49a5e777ef9c2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/fe28255c587119eca61c97e9f35be70f.pdf"
  ],
- "atualizado_em": "2026-12-15T15:33"
+ "atualizado_em": "2026-12-15T14:30",
+ "versao_leitor": 2
 }

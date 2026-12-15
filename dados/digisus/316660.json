@@ -1,5 +1,580 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/88b1b9f3311269ac5c616dcd778e3d09.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/c3c00925211bd849678a2b4881a349b4.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-09-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/41549f4dc6101bbdfbb9878f0be6ecb2.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/55c83fda4e9e08e270c97d41ce837321.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-09-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/e1b4be279524861638416d556f558804.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/9e2754f5aff983310782c3dd5379544b.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/25d0c81bdeb2b22850053ecf2905de4d.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/6a9f8f39a828e8b39ffb4a450d71b36e.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/bc94f8e26265dc23272259121fc2daa1.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/ca0973dbbe8183074b12cc0fdb11e7cf.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/9123a0969f6dff0d85795b2066bdd9ec.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/7e5719cda61e1a69b5cc4487af1a60c0.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/ce1e97eb7cb0cec7fc6bf59b0a0a6efb.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/5920ed51361b56cb9d9125c65040cd17.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/c7b9f16cc527ee86fe441c10247f44e8.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/7ef874f118d7f53f9afa25a5d74b4112.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/620bffd09fef411d9971e69111e08744.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/9a3c8a182ad580fda73df649a2a9a5fe.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/670fb5670ed14d79745ea157e89327cd.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/6e157a5f47f68f020c1cf1477cee66f7.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/447ea31ad52b639b47ba04c7080df16e.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/cab273126caedaf5a345469ca7986889.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "ALAOR JOSE MACHADO",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/33c4b7d50234bd357037dba594b107ea.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/7129939bfcee738157a80c86aaeb3a36.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/0e318108bd455e9c0f93e2eea7062e31.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/f43f5c38c654c896d6b979ff05202b97.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/de59a9280b92be577367757439668a3a.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/457a1003d4e9faf67cbb8f359f88167c.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/3b81b50c3cbbcca0477be7178b8bdf4a.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/26593e2b0d7ed22defb89fd3ed7c8225.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/986fc0422cb4ca1cddbbbdf6c53428a7.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/ac40ea3e179dd6f80591e2d8605ec2a7.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-09-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/bb4df8602ea92c09f144b4aefbebad44.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-09-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/10dabc1b5b7040160a9ea798d16fa18b.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-09-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/424e1c2105fc3df5882ffcce80160669.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-09-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/40b1447ca7c69bbbf984256c42ff6fe3.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-09-22",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/8c3437738e5ffa8adfa6eeb86b0d593e.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-09-22",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/33109a1205becea6fe6b3dff12242c46.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2026-03-11",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/e66d2aa30a256c431db20ea4dc5d10c6.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2026-03-11",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/763fa867b711af78633ebc5a3191b3fd.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2026-07-01",
+   "formato": "periodo",
+   "data_registro": "2026-07-01",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/a0840f406c4110a6de0a71860d65c07d.pdf",
+   "secretario": "AMARILDO FERNANDES",
+   "prefeito": "NEUSA MARIA RIBEIRO",
+   "data_consulta": "2026-07-01",
+   "formato": "periodo",
+   "data_registro": "2026-07-01",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/40b1447ca7c69bbbf984256c42ff6fe3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316660/55c83fda4e9e08e270c97d41ce837321.pdf",
@@ -43,5 +618,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/e66d2aa30a256c431db20ea4dc5d10c6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316660/f43f5c38c654c896d6b979ff05202b97.pdf"
  ],
- "atualizado_em": "2026-12-15T17:09"
+ "atualizado_em": "2026-12-15T14:47",
+ "versao_leitor": 2
 }

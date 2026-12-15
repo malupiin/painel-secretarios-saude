@@ -1,5 +1,360 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/d06c07abee2e903e7056fa5f5ea28386.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-15",
+   "formato": "periodo",
+   "data_registro": "2023-08-15"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/37921100d6a09a21c808049745d47b0a.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-15",
+   "formato": "periodo",
+   "data_registro": "2023-08-15"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/d8ab097f00f591b26c48da371734ac32.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-15",
+   "formato": "periodo",
+   "data_registro": "2023-08-15"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/669bd5ef9958290904c3962dff1efd12.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-15",
+   "formato": "periodo",
+   "data_registro": "2023-08-15"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/b52415f5e80880e3d6167ec0c419cb69.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-15",
+   "formato": "periodo",
+   "data_registro": "2023-08-15"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/6b9196d7d23833af22b50938263b1447.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-22",
+   "formato": "periodo",
+   "data_registro": "2023-08-22"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/6a624a323bf0525594bf8f9672033530.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2023-08-22",
+   "formato": "periodo",
+   "data_registro": "2023-08-22"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/d4688b13046edb36fbd4cb22c4dac216.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/74ae60ff3e6225989ff99d213aec72f2.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/285f5adb71ea6f711eabd6740c6d4989.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2024-06-06",
+   "formato": "periodo",
+   "data_registro": "2024-06-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/3a577e474f41b9dc36029f15b26b2371.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2024-06-06",
+   "formato": "periodo",
+   "data_registro": "2024-06-06"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/2dbd065fb9be3575c7b4f52f20c13581.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/75410bd46b86732a5a40b6d9376f67a0.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/b0774dfa2e8de4a590951a4e2fdd16bb.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2024-10-08",
+   "formato": "periodo",
+   "data_registro": "2024-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/e87b8c3785e29cb5cc5e180a1d810059.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2024-10-08",
+   "formato": "periodo",
+   "data_registro": "2024-10-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/a4cfcb161a9b0c6f9a69528fe7fc477e.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2024-10-08",
+   "formato": "periodo",
+   "data_registro": "2024-10-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/a4854a2c96b6b413fd6d670b0afee7fd.pdf",
+   "secretario": "RODRIGO GOMES",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2024-10-08",
+   "formato": "periodo",
+   "data_registro": "2024-10-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/f1efdcb9410fd5197599e0fff0e05e57.pdf",
+   "secretario": "ISABELLA MARTINS REIS",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-08-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/093d33798bf3e0f152d114a890c15756.pdf",
+   "secretario": "ISABELLA MARTINS REIS",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/ad4d3877ca9081bc835100fc31f5ef8f.pdf",
+   "secretario": "ISABELLA MARTINS REIS",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/625bf57ecef1e9a88eb31439e6aec116.pdf",
+   "secretario": "ISABELLA MARTINS REIS",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-08-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/8c3d6f5aad1203e5724a089e4029bd8e.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/8186100debc0ec108c157b62e27c54de.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/9ba4499da7205fcf5c040a5646244129.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/299ac87f209dd70bac77384ac6bc6624.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/c4754d5bbac9959fa22dca8290b6d82f.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/6705cf73aa94a51c56c7f9c9fb357e27.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/4c58bf4b47d444d897e7f4b98a8f0b96.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/76b8d277703f4f490dad0af434026c92.pdf",
+   "secretario": "ALINE NACARATT ROQUE",
+   "prefeito": "JOS¿ PAULO DE OLIVEIRA FRANCO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/285f5adb71ea6f711eabd6740c6d4989.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310610/3a577e474f41b9dc36029f15b26b2371.pdf",
@@ -31,5 +386,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/d8ab097f00f591b26c48da371734ac32.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310610/e87b8c3785e29cb5cc5e180a1d810059.pdf"
  ],
- "atualizado_em": "2026-12-15T15:09"
+ "atualizado_em": "2026-12-15T14:46",
+ "versao_leitor": 2
 }

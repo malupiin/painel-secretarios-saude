@@ -1,5 +1,92 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/d0d7ff24264fa35ff79e52e62a49a204.pdf",
+   "secretario": "RICARDO RUI RODRIGUES ROSA",
+   "prefeito": "GUSTAVO HENRIC COSTA",
+   "data_consulta": "2024-02-22",
+   "formato": "periodo",
+   "data_registro": "2024-02-22"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/4629ed12587fc0d66be5bc5dfb9ad8d7.pdf",
+   "secretario": "RICARDO RUI RODRIGUES ROSA",
+   "prefeito": "GUSTAVO HENRIC COSTA",
+   "data_consulta": "2024-02-22",
+   "formato": "periodo",
+   "data_registro": "2024-02-22"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/41dd3f35073971c33f1be40c29ca9080.pdf",
+   "secretario": "SILVIO CARDOSO DO PRADO JUNIOR",
+   "prefeito": "GUSTAVO HENRIC COSTA",
+   "data_consulta": "2025-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-01-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/b45cd60c6c34a2ead4703858697cf8b5.pdf",
+   "secretario": "MARCIO CHAVES PIRES",
+   "prefeito": "LUCAS SANCHES PROMESSIA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/0ae5c904a5b18ce53b5c00b227593ca6.pdf",
+   "secretario": "MARCIO CHAVES PIRES",
+   "prefeito": "LUCAS SANCHES PROMESSIA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351880/3e6ca91245996bd563651acf2e8e0936.pdf",
+   "secretario": "MARCIO CHAVES PIRES",
+   "prefeito": "LUCAS SANCHES PROMESSIA",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351880/b1eec9f2df238d76d3d8de2c8768a937.pdf",
+   "secretario": "MARCIO CHAVES PIRES",
+   "prefeito": "LUCAS SANCHES PROMESSIA",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/0ae5c904a5b18ce53b5c00b227593ca6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351880/41dd3f35073971c33f1be40c29ca9080.pdf",
@@ -9,5 +96,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351880/3e6ca91245996bd563651acf2e8e0936.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351880/b1eec9f2df238d76d3d8de2c8768a937.pdf"
  ],
- "atualizado_em": "2026-12-15T16:33"
+ "atualizado_em": "2026-12-15T14:49",
+ "versao_leitor": 2
 }

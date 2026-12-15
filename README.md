@@ -21,6 +21,13 @@ entrada, data de saída (ou **Em cargo**) e a fonte oficial de cada informação
 Prioridade na consolidação: Diário Oficial (dia exato) → DigiSUS (intervalo) → SIOPS (situação atual).
 Cada linha da planilha informa as fontes usadas e os links dos documentos de origem.
 
+**Regras de leitura do DigiSUS:** os relatórios trazem o nome em dois formatos —
+"Secretário(a) de Saúde **em Exercício**" (vale para a data da consulta) e
+"Secretário(a) de Saúde **cadastrado no período**" (vale para o período de referência do
+relatório). Quando o município corrige o cadastro depois, prevalece a informação mais recente
+sobre aquele período. Acentos perdidos no cadastro ("JOS¿") são restaurados pela tabela
+`dados/correcoes_acentos.json`; palavras ambíguas ficam como no original.
+
 **Limitações:** SIOPS/DigiSUS são preenchidos pelos próprios municípios (pode haver atraso
 na atualização do cadastro); substitutos interinos curtos só aparecem quando há diário oficial.
 

@@ -1,5 +1,478 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/e83ad8ae6680435f6aed9a5bd24898d2.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/c5f487fdab4f6727a42fdecd71c3d88d.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/ba4502119e3337eed6325f182d4c0e19.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/a3daaa56cbc312d9e56ddaca0d894605.pdf",
+   "secretario": "EDILAINE TAIS DE OLIVEIRA LIMA",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/018041be8bd146d9e56956a0539ea85f.pdf",
+   "secretario": "EDILAINE TAIS DE OLIVEIRA LIMA",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/dacdd6711b1f0e42f683277c6979f751.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/f55ed1d9bcc1398c0bc4e588b42d877a.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/79ddc1bbb193410d26dd6da05c38de05.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/7a1de38ad346b276826ac2f4f3e26d05.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/c605c463b6688f646c0b968ec2ecadcf.pdf",
+   "secretario": "EDILAINE TAIS DE OLIVEIRA LIMA",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/39aa4b79fe07e59a882fadb4168bd7d8.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/28e899351080135edb0af4ae0645c595.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/1133850f7aa414e6291cf71ab75870e0.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/c922cdd398655193cd569e55c9016ad6.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/a03c87c248629d9f887bb31c1c2e6090.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/747cdc239644379c6c51765cf3a7900e.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/b5455a56ff0a3df36b172b7aa6d8c3f2.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/468a969b0dee7f1578bf019b04cf952d.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/0ad700c6c6a2a18d016c35e026db13e6.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/c5e61e0ac6434acd8c73e921578105d5.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/a8c72dacd750c9e78dfcce9afd63cf06.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/a672c15671e4e3f7451b90aaba17944e.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/4d30485f719cebf92061c94d68d47775.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/4ed170de8f2121453f19e813881607a7.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/98c229b25f6aa17a8776b631cdd0d363.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/07fe139ba30d28bc2b6ff5f1115d8ac3.pdf",
+   "secretario": "VINICIUS GRANA TONON",
+   "prefeito": "EDSON RODRIGO DE OLIVEIRA CUNHA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/170e02743e20f1f5c772b346157e1c36.pdf",
+   "secretario": "ELISANGELA MARCIELA LOPES",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-01-19",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/9ae57c50fbce990fa026c9de3329143f.pdf",
+   "secretario": "MARLA PATRICIA BRANDAO STRANIERI DE AZEVEDO",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-01-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/c277c4b91ec4b40a6b5bdc1607bb3455.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/d4969c25cdabfd1ff8c5137910c3e6ed.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/22066eb1a568d3281fe716430e3f3801.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/6ef04d3913c333960840a79e5006b516.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/c30f80ae06f3c511131db471ca140b9f.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-12-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/93f10f20cc8e68fe5c20754e329738ff.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-12-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/dc4f836c7bf85ee3d76a9317cb56f552.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/96b2b10c6036b9bf5aff7e8fa6c066e7.pdf",
+   "secretario": "VERA MARCELINO ROSSI",
+   "prefeito": "JOSE RAFAEL VEZZAN",
+   "data_consulta": "2026-12-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/07fe139ba30d28bc2b6ff5f1115d8ac3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353120/468a969b0dee7f1578bf019b04cf952d.pdf",
@@ -38,5 +511,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/dc4f836c7bf85ee3d76a9317cb56f552.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353120/f55ed1d9bcc1398c0bc4e588b42d877a.pdf"
  ],
- "atualizado_em": "2026-12-15T16:36"
+ "atualizado_em": "2026-12-15T14:50",
+ "versao_leitor": 2
 }

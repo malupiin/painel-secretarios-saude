@@ -1,5 +1,496 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/78cd4f1c27cf0ae05fbd241229d6a84c.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/74e159972271cc402f21a5c2c82ab887.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/754dc13a50d137eff4643fb96f6891c4.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/e6e519d66076eef89eaf99d743ed604a.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/cd8af43faaf63cc1b647802df4e415f8.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/42b34cfeebf3531412830ca0c36f1245.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/5f74f7df85d6785fbe76146dd9be286a.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/35edceb665c4ce641cc463738135eee7.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/9935e53e8f860156131c7198037dbe50.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/e005dc78e2628d36d5d5b2c8fe8f781e.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/5b80727919a2fdb1b604aab3b2bcadaf.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/00ecf8a6ce2774e9cd3d774d21dc49c9.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/f3d7318f3d784ca6f2cdcfa173a30a2a.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/1e930c7b42e0c9d10cfce99c5273a455.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/0763ac25890dadad12a136eaa18d1f9d.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/51240bda33d09187cae561503150f741.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/88b363ffc5dbd379e33d4e6972331c91.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/012a138bb3b61bbec02f37a2e246eeb8.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/30b5ff874350b65a9f57cc913ecbcde9.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/d1682ac50580cd199d3396ce344c182f.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/5434a4a82a4e27941a8fbed2647b3a01.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/4058afd186a2d01f5655f70f1e6fbbf7.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/fc30dd37143bdbbc63dbf91f9e7bd679.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/14669aad25200c109a43f12c4f86b61a.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/59b062a5f78666db82bb22f040921a53.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/5dc59c679716f5a954166206a3a74534.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/53b4c178a62a083b3378b0fe11baf064.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/5b7104cb81d7aacf60308888eaceb501.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/e0fb3cef3667ef08330d057ce565ce31.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/772f4b6227984bed4eba64ef4d4730ca.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/fc24f849caee301a76729e5778ee0ba8.pdf",
+   "secretario": "BENEDITO JOSE RAMOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/1a31c474dd7e747975c0a06538ae2e9b.pdf",
+   "secretario": "TALES PEREIRA SANTOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/0d34955237f4ee7ed527020e78e24c0d.pdf",
+   "secretario": "TALES PEREIRA SANTOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/d16483ac00157cd139f59068e0ae82c5.pdf",
+   "secretario": "TALES PEREIRA SANTOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-12-17",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/0a80852611eca09830c9e1e4e07dc1da.pdf",
+   "secretario": "TALES PEREIRA SANTOS",
+   "prefeito": "JUCIMAR FERREIRA DA SILVA",
+   "data_consulta": "2025-10-08",
+   "formato": "periodo",
+   "data_registro": "2025-10-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/012a138bb3b61bbec02f37a2e246eeb8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354230/0a80852611eca09830c9e1e4e07dc1da.pdf",
@@ -37,5 +528,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/fc24f849caee301a76729e5778ee0ba8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354230/fc30dd37143bdbbc63dbf91f9e7bd679.pdf"
  ],
- "atualizado_em": "2026-12-15T15:52"
+ "atualizado_em": "2026-12-15T14:51",
+ "versao_leitor": 2
 }

@@ -1,5 +1,198 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351090/40ff167caae67f0a3d17b7540b30ecbc.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-06-21",
+   "formato": "periodo",
+   "data_registro": "2023-06-21"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/ed9656747f552cff6dfdc9fbdaf6cd1c.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-08-24",
+   "formato": "periodo",
+   "data_registro": "2023-08-24"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/b0f6cd292b59b7ac743ffc4eaecff878.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-08-24",
+   "formato": "periodo",
+   "data_registro": "2023-08-24"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/b26ad9c9f67eeed1b1de95182730e92f.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-12-04",
+   "formato": "periodo",
+   "data_registro": "2023-12-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351090/a46b827b6aa4ed5d5657db31d23f491c.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-12-04",
+   "formato": "periodo",
+   "data_registro": "2023-12-04"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/fb43ba13cb0217a081fc04934b7576b5.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-12-05",
+   "formato": "periodo",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/f8a7ecb3a37a39154581d21324c6cb30.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2023-12-05",
+   "formato": "periodo",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/642e0dababfeec3c99f28481260ec66d.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/fa2c8df1b36fd08d8859f9e9fbe4c94b.pdf",
+   "secretario": "RITA DE CASSIA GONCALVES PERLOTI",
+   "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
+   "data_consulta": "2024-05-08",
+   "formato": "periodo",
+   "data_registro": "2024-05-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/3db86fa5c2f89742fbda62f7edbccfc3.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/ed58815eb8c43b19abbae83860cee7dc.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351090/34eb9bc875ae52e0565f645e57188c4d.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/1d9db33aa78483e42903018422d68daf.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/476fc5c0067a50ce72d1cb64dd8af44b.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/67d717697dc9d64a87ab0ec00263a03e.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351090/0b89654d3b3f5df3b4c51794b47da56e.pdf",
+   "secretario": "JESSIKA BIZAIO DOS SANTOS SOUZA",
+   "prefeito": "SILVIO SANTOS DOS REIS FARIA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351090/0b89654d3b3f5df3b4c51794b47da56e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351090/34eb9bc875ae52e0565f645e57188c4d.pdf",
@@ -18,5 +211,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/fa2c8df1b36fd08d8859f9e9fbe4c94b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/fb43ba13cb0217a081fc04934b7576b5.pdf"
  ],
- "atualizado_em": "2026-12-15T16:30"
+ "atualizado_em": "2026-12-15T14:48",
+ "versao_leitor": 2
 }

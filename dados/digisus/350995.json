@@ -1,5 +1,446 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/e249689c8d70feb7269c96429aeb8b78.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2023-03-31",
+   "formato": "periodo",
+   "data_registro": "2023-03-31"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/4a07cf3cc7fd8fd6eef17ab012410b33.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2023-03-31",
+   "formato": "periodo",
+   "data_registro": "2023-03-31"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/6b75bb207d4791d0d1af882d9b2df7ac.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2023-09-25",
+   "formato": "periodo",
+   "data_registro": "2023-09-25"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/315fba0d3a602c403988bb27c79bb36f.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2023-09-25",
+   "formato": "periodo",
+   "data_registro": "2023-09-25"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/510d3cb8f6c0a0cdd774ab91ad20875b.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2023-09-25",
+   "formato": "periodo",
+   "data_registro": "2023-09-25"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/376bfadb990dbfe2351e615ce2ea157d.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2023-09-25",
+   "formato": "periodo",
+   "data_registro": "2023-09-25"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/9f9da6be62a848fc7dbcea4c1ed7a123.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/fbf2547692db0cf5126cbf3d53b79aa1.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/0b235cfe2badde47548074e6ed4a6366.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2024-06-05",
+   "formato": "periodo",
+   "data_registro": "2024-06-05"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/ced663d9170f9b0985cf6f30048f2a34.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2024-06-05",
+   "formato": "periodo",
+   "data_registro": "2024-06-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/80e5a8102cf6240420340f01d7192276.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/e8463801315e92ea4a57bfdcf3b0fd65.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/74ad4e35aa1e097aa8c0f2e224d8c4b9.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/0c07668a2a98b6840b96151277a03c44.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/be4d613d63aab055c7e39a8ed3919a0b.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/31f1b813391a25c51394278402be21a7.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/473e6c05a6f7d6a1ce3d9a83e90209de.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/58648ac427360cdb61caecfb7e25bea5.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/edf8ac71bb8542756f2b3134bc9bbb13.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/449d75e43031f8f8a3b92cf5286eefee.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/611b007399ef0a435a9c532bf96eb170.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2025-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-01-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/aa4034539c721615884f114dbdd760b5.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2025-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-01-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/023977ff2dd88ca7b0fa0b0efad62e2c.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/e7b90ba21a3768ad091cbcec0e357d8a.pdf",
+   "secretario": "VANESSA AMORIM MEDEIROS",
+   "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/94688d31a6b83fc36991e188378b64ba.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/b30fa5af0bcc4b17a5ab1ae0d55d633c.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/0af03e7597c17efe87487c867f1e7b54.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/07e87532c3958d9b9c7da21e89b7ad36.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/dea50f5cc6653eb2611ac20471e25132.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/99d6531a77628280f946d21dd2e22924.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/ebbf5bcba245b3c01ddc35d22f054d55.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/f8aab3c8c373f08566ee86240c4540ec.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/4887fe33fdfbf64b9daedc4cc803145b.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/1548b32d2ceca15b31020d4069944baf.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-05-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/d94106e53fd9a7710f30a078e6626b27.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-09-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/8b8435cdbd45a057ea7e94f3d439b53c.pdf",
+   "secretario": "CARMEN LUCIA RODRIGUES CONTI",
+   "prefeito": "GUSTAVO ZANIN LUCENA FAMADAS",
+   "data_consulta": "2026-09-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/023977ff2dd88ca7b0fa0b0efad62e2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350995/315fba0d3a602c403988bb27c79bb36f.pdf",
@@ -38,5 +479,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/f8aab3c8c373f08566ee86240c4540ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/fbf2547692db0cf5126cbf3d53b79aa1.pdf"
  ],
- "atualizado_em": "2026-12-15T15:41"
+ "atualizado_em": "2026-12-15T14:30",
+ "versao_leitor": 2
 }

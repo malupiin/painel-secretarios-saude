@@ -76,7 +76,12 @@ def listar_relatorios(uf: str, ibge6: str) -> list[dict]:
     return sorted(docs.values(), key=lambda d: d["emissao"])
 
 
-SEC_RE = re.compile(r"Secret[áa]rio\(a\)\s+de\s+Sa[úu]de\s+em\s+Exerc[íi]cio\s+(.+)")
+# Dois formatos do quadro "1.3 Informações da Gestão":
+#   "Secretário(a) de Saúde em Exercício NOME"          → quem estava no cargo na data da consulta
+#   "Secretário(a) de Saúde cadastrado no período NOME" → quem estava cadastrado no período de referência
+SEC_RE = re.compile(r"Secret[áa]rio\(a\)\s+de\s+Sa[úu]de\s+(em\s+Exerc[íi]cio|cadastrad[oa]\s+no\s+per[íi]odo)\s+([^\n]+)")
+REF_RE = re.compile(r"Per[íi]odo de refer[êe]ncia:\s*(\d{2})/(\d{2})/(\d{4})\s*-\s*(\d{2})/(\d{2})/(\d{4})")
+VERSAO_LEITOR = 2
 PREF_RE = re.compile(r"Prefeito\(a\)\s+(.+)")
 DATA_RE = re.compile(r"Data da consulta:\s*(\d{2})/(\d{2})/(\d{4})")
 
@@ -92,18 +97,25 @@ def ler_pdf(doc: dict) -> dict | None:
             return None
         for pg in leitor.pages[:8]:
             t = pg.extract_text() or ""
-            i = t.find("Secretário(a) de Saúde em Exercício")
-            if i < 0:
+            sec = SEC_RE.search(t)
+            if not sec:
                 continue
-            bloco = t[max(0, i - 200): i + 600]
-            sec = SEC_RE.search(bloco)
+            bloco = t[max(0, sec.start() - 300): sec.end() + 900]
             pref = PREF_RE.search(bloco)
-            dat = DATA_RE.search(t[i:i + 1500])
-            nome = sec.group(1).strip() if sec else ""
+            dat = DATA_RE.search(t, sec.end())
+            ref = REF_RE.search(t[sec.end(): sec.end() + 900])
+            nome = sec.group(2).strip()
             if not nome or nome.lower().startswith(("informação indisponível", "e-mail")):
                 nome = ""
-            return {**doc, "secretario": nome, "prefeito": pref.group(1).strip() if pref else "",
-                    "data_consulta": f"{dat.group(3)}-{dat.group(2)}-{dat.group(1)}" if dat else doc["emissao"]}
+            consulta = f"{dat.group(3)}-{dat.group(2)}-{dat.group(1)}" if dat else doc["emissao"]
+            r = {**doc, "secretario": nome, "prefeito": pref.group(1).strip() if pref else "",
+                 "data_consulta": consulta, "formato": "exercicio" if "xerc" in sec.group(1) else "periodo",
+                 "data_registro": consulta}
+            if ref:
+                r["periodo_ref"] = [f"{ref.group(3)}-{ref.group(2)}-{ref.group(1)}", f"{ref.group(6)}-{ref.group(5)}-{ref.group(4)}"]
+                if r["formato"] == "periodo":  # nome vale para o período, não para a data (tardia) da consulta
+                    r["data_registro"] = min(r["periodo_ref"][1], consulta)
+            return r
     except Exception:  # noqa: BLE001 — PDF corrompido não interrompe a coleta
         return None
     return None
@@ -114,13 +126,16 @@ def coletar_municipio(uf: str, ibge6: str) -> int:
     arq = SAIDA / f"{ibge6}.json"
     atual = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {"retratos": [], "lidos": []}
     lidos = set(atual["lidos"])
+    if atual.get("versao_leitor", 1) < VERSAO_LEITOR:  # relê PDFs que a versão anterior não entendeu
+        lidos &= {r["url"] for r in atual["retratos"]}
+        atual["versao_leitor"] = VERSAO_LEITOR
     novos = [d for d in listar_relatorios(uf, ibge6) if d["url"] not in lidos]
     with ThreadPoolExecutor(4) as ex:
         for doc, ret in zip(novos, ex.map(ler_pdf, novos)):
             lidos.add(doc["url"])
             if ret and ret["secretario"]:
                 atual["retratos"].append(ret)
-    atual["retratos"].sort(key=lambda r: (r["data_consulta"], r["emissao"]))
+    atual["retratos"].sort(key=lambda r: (r.get("data_registro", r["data_consulta"]), r["emissao"]))
     atual["lidos"] = sorted(lidos)
     atual["atualizado_em"] = datetime.now().isoformat(timespec="minutes")
     arq.write_text(json.dumps(atual, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -146,7 +161,10 @@ def main():
         arq = SAIDA / f"{m['ibge6']}.json"
         if not arq.exists():
             return (0, "")
-        return (1, json.loads(arq.read_text(encoding="utf-8")).get("atualizado_em", ""))
+        d = json.loads(arq.read_text(encoding="utf-8"))
+        if d.get("versao_leitor", 1) < VERSAO_LEITOR:  # lido por versão antiga do leitor: refazer
+            return (0, "")
+        return (1, d.get("atualizado_em", ""))
 
     fila = sorted(ms, key=prioridade)
     t0, feitos = time.time(), 0

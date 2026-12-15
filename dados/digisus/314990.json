@@ -1,5 +1,440 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/fc20792558f7a2eaafe0b602f3b0a446.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/341b628c2472dcd51abf84812df7bed1.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/dbbecd5cfbe50ab66cd65f004f950aa5.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/3580da44e70ff8695cb0ff72fab3203c.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/e1992f1e288a7e747f82fc94e9069c56.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "periodo",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/95334632475d527b63c46a21f49e49a1.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "periodo",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/75dda53194e006cbea08d81d735eae07.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "periodo",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/b9f346e695fd9784a089953343242401.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "periodo",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/2d003f27123e0bc65af9f8e619b16246.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "periodo",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/d9d513a8c29db39312223378f07baec9.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "periodo",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/d0be82d15d66fde51451b8aa80e4c82b.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/147b31562de3d94bcbedec9bdcab64f8.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/a1c8697d65fd94b8e5433acb4f945a81.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/91601f419b51c9c9079fd88a6a40f067.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/94f7b82ad8043dfc31c6fee3bb3de664.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/6ec7244334dbad78e6de9d7afdfd55c6.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/e6b446cf8fc9f06597fea71b047edd9d.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-25"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/1028f924d45da8785fa14ab1c9a0af0e.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2024-12-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/b90d4e93091a70b16009b75bb0124f64.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/6b917ef54c2ae78634dbd819513e9bcd.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/67078e85aa8f4196ba77e08a639b6cb8.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/8de6838aeb449f07c036817a21b4e29b.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/df378b6b614358bb5894df4f257d54ca.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/6ee2580de70deb780fda030eb6454f28.pdf",
+   "secretario": "JEFERSON DE ALMEIDA",
+   "prefeito": "HAMILTON RESENDE FILHO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/3b8dea1371d99c1548439b8f179f537e.pdf",
+   "secretario": "FABIO CAMARA DO AMARAL",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/10ca8e1796bfdaf5abfef0a98c750bf1.pdf",
+   "secretario": "FABIO CAMARA DO AMARAL",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/5da926cf98e2878d4a37e81921aa3bf6.pdf",
+   "secretario": "FABIO CAMARA DO AMARAL",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/aabce4d599b8e548a252a93608dee51f.pdf",
+   "secretario": "FABIO CAMARA DO AMARAL",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/923b37695759b745a9d77e4ba652252c.pdf",
+   "secretario": "ENERIBIS CRISTINA DE MOURA PINTO ALVARENGA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/adce8d32221d45f27087ec8e6487647b.pdf",
+   "secretario": "ENERIBIS CRISTINA DE MOURA PINTO ALVARENGA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/042fbe3ba7fc6dbf2fa0a9e1b8c046ec.pdf",
+   "secretario": "ENERIBIS CRISTINA DE MOURA PINTO ALVARENGA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/c0d3d1de404ad0355e1c1b5595b86929.pdf",
+   "secretario": "ENERIBIS CRISTINA DE MOURA PINTO ALVARENGA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/568a63effb58405e5ef2b5df8a5df565.pdf",
+   "secretario": "ENERIBIS CRISTINA DE MOURA PINTO ALVARENGA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-08-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/b577fd68fb4ed17e4dba4fb4243a9f89.pdf",
+   "secretario": "ENERIBIS CRISTINA DE MOURA PINTO ALVARENGA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-08-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/ff2aebc5edfe8367de52d9eb4fa7e162.pdf",
+   "secretario": "MARIA MADALENA DE OLIVEIRA",
+   "prefeito": "GUILHERME PEREIRA FREITAS",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/6b917ef54c2ae78634dbd819513e9bcd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314990/6ee2580de70deb780fda030eb6454f28.pdf",
@@ -37,5 +472,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/fc20792558f7a2eaafe0b602f3b0a446.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314990/ff2aebc5edfe8367de52d9eb4fa7e162.pdf"
  ],
- "atualizado_em": "2026-12-15T16:15"
+ "atualizado_em": "2026-12-15T14:46",
+ "versao_leitor": 2
 }

@@ -1,5 +1,524 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/d2482f029ca69466b6d7400766126861.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/1ab0d99ca232a866348d43fb524c294c.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/60796736936946e6657215a61762f75b.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/d87962f65057d42b4f4dbba766a4de81.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/9ec79a1a714532aa685d478a7f1c2e26.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/faccfc77c60dd41d67d557e644424f56.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/95b016086c39eebdf78c1634f1456b17.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/d880f4b404722416d38445a5060a4a65.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/b8b7ed60bbbf9bca75cf19d7a04e6ffa.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/ee2a18b3f2bbaf5b80f7a1ea7ea54e10.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/4edacd4869ae865142d92406dae92c8f.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/32dc1b504a464201f965ec174baeb054.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/f0448b078c4043ab447605161264f1a0.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/8fa6da5f1d7619f3548b82b2ccc83228.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/19bd2134b094bd0b339ed3814552ac65.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/d5cd4ad263ecfc8de151071ea9bbd6d4.pdf",
+   "secretario": "FABIO LUIZ ALVES",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/9ac2a0714f24e59365187fcc485b3517.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/6f02b4c0429ac048a428b0a4ab46d9ed.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/e3e5bfd78768b167fa9b821f0aca586b.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/6ca597ca4715f525cf01e32cfcd8e422.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/bedb41b9a1f919dd10b8b940a49c722f.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-26",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/990cc66ea22da1b3f13eedc2c30192b2.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-26",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/95432bfea92e98c8a6da3c6765ba3659.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/3867ea8396d6bc6fd8ac2a79226dbfbc.pdf",
+   "secretario": "ALEXANDRE CAMARGO BRANDT",
+   "prefeito": "EDNILSON CAZELLATO",
+   "data_consulta": "2025-11-28",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/9ba7ce8075973813668ed3886696b9c3.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/84d4c4fd516bc731b5f3f97d13224432.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/d4a117c0e80576946665f947ea2b808a.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/b0df5b10147df6a41552fc1fba295ee0.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/680e3ab96ee888ce6fd9ee146fb2eb63.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/6714b8d08e2d36cb67516bffb14dd045.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/cf2799c94fc13b1e31ea1dc4e1b17be9.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/d364ada3a9156c46d0cc393fc5ec281d.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/dfcdaf7e0b373e8a407ad95d9d66a40b.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/1ff849ffdff050719cefd089a057bdc2.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-04-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/82feb7247727aea5bb5aef559d909cf9.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-04-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/177981f2d4b2753c96e69215c8ff2d4d.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-05-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/40967bb8c1f69cc2455f57c0174781a8.pdf",
+   "secretario": "ANTONIO CARLOS GUIMARAES DE SOUSA PINTO",
+   "prefeito": "DANILO HENRIQUE MACEDO DE BARROS",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-05-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/32dc1b504a464201f965ec174baeb054.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353650/3867ea8396d6bc6fd8ac2a79226dbfbc.pdf",
@@ -39,5 +558,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/f0448b078c4043ab447605161264f1a0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353650/faccfc77c60dd41d67d557e644424f56.pdf"
  ],
- "atualizado_em": "2026-12-15T15:50"
+ "atualizado_em": "2026-12-15T14:50",
+ "versao_leitor": 2
 }

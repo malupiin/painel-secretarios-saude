@@ -1,5 +1,292 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/9fc19652969aace98d8b44387bedba76.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/50f5ea38b592c7fcef79489d30955fb5.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2023-05-31",
+   "formato": "periodo",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/28f6f00babcd8ee0987be2ea6a71eb95.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2023-05-31",
+   "formato": "periodo",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/fbd908300ec9c65da1838238f0971fee.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/e3b4f3011e9aaf0727bd75447af3647b.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/f58bcf4dd1ab59b4bc88ad77c3d8b951.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/4d4e8f925677097811c9afc973732e73.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-03-28",
+   "formato": "periodo",
+   "data_registro": "2024-03-28"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/e0c2dd11ca5a5382cfcf8e7d4a406596.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-03-28",
+   "formato": "periodo",
+   "data_registro": "2024-03-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/f26e3ae9649e7443efd4a5bc0d46a091.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/6853957904e7e4aa807c557ab868d18a.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-06-24",
+   "formato": "periodo",
+   "data_registro": "2024-06-24"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/397360640801d1a338dccf07d4f59ec8.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-06-24",
+   "formato": "periodo",
+   "data_registro": "2024-06-24"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/3357563d732ed9a42bfd200f209ff8c7.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-06-24",
+   "formato": "periodo",
+   "data_registro": "2024-06-24"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/0d684e341a3d02a1df0dd587413d4689.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-06-24",
+   "formato": "periodo",
+   "data_registro": "2024-06-24"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/40b7c620fd0b9eed11cbf0eb3f6c9128.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2024-06-24",
+   "formato": "periodo",
+   "data_registro": "2024-06-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/cc74d29fa56f5aaed30d00c979083c7e.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/d42d2e0e40bb35d21ef02f954d88dedb.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/0e99cb6eba208929785451f31dc98a4c.pdf",
+   "secretario": "VANESSA CRISTINA GIMENES DE MELO",
+   "prefeito": "GERALDINO BARBOSA DE OLIVEIRA JÚNIOR",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/a67b93d1ced860f9688efefcbecb1f84.pdf",
+   "secretario": "CAMILA NUNES LOPES",
+   "prefeito": "MARISTELA OSORIO DE MARQUES CARDONA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/487de8977f058358ca4f3840c2bf4c27.pdf",
+   "secretario": "CAMILA NUNES LOPES",
+   "prefeito": "MARISTELA OSORIO DE MARQUES CARDONA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/5bdb7387b652d7878c3457fa4f814872.pdf",
+   "secretario": "CAMILA NUNES LOPES",
+   "prefeito": "MARISTELA OSORIO DE MARQUES CARDONA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/1c169b27ae485686e2d4c2f4f94ff92c.pdf",
+   "secretario": "CAMILA NUNES LOPES",
+   "prefeito": "MARISTELA OSORIO DE MARQUES CARDONA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/f5ffe9161cd23d8ed891fd83f7a21d47.pdf",
+   "secretario": "CAMILA NUNES LOPES",
+   "prefeito": "MARISTELA OSORIO DE MARQUES CARDONA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/25a47ea00ba4e417f39f7299070e666f.pdf",
+   "secretario": "CAMILA NUNES LOPES",
+   "prefeito": "MARISTELA OSORIO DE MARQUES CARDONA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/0e99cb6eba208929785451f31dc98a4c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352042/25a47ea00ba4e417f39f7299070e666f.pdf",
@@ -25,5 +312,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/f5ffe9161cd23d8ed891fd83f7a21d47.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352042/fbd908300ec9c65da1838238f0971fee.pdf"
  ],
- "atualizado_em": "2026-12-15T15:44"
+ "atualizado_em": "2026-12-15T14:49",
+ "versao_leitor": 2
 }

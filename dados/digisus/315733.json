@@ -1,5 +1,90 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/1c515ce347a839b9f3c39abc1e9bf819.pdf",
+   "secretario": "SANDRA ELIZABETH CIPRIANI DE ANDRADE",
+   "prefeito": "SINARA RAFAELA CAMPOS",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/fb7428e98a893ce0d1ba5a878ef26a73.pdf",
+   "secretario": "SANDRA ELIZABETH CIPRIANI DE ANDRADE",
+   "prefeito": "WAGNER DE ALMEIDA",
+   "data_consulta": "2025-11-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/061bd1705f0b41ebb3bc217dada2f232.pdf",
+   "secretario": "SANDRA ELIZABETH CIPRIANI DE ANDRADE",
+   "prefeito": "WAGNER DE ALMEIDA",
+   "data_consulta": "2025-11-26",
+   "formato": "periodo",
+   "data_registro": "2025-11-26",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315733/4b5eae825c46465ed538ce2637ca4cda.pdf",
+   "secretario": "SANDRA ELIZABETH CIPRIANI DE ANDRADE",
+   "prefeito": "WAGNER DE ALMEIDA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/3f270eb047b417130e965b70b41208e5.pdf",
+   "secretario": "SANDRA ELIZABETH CIPRIANI DE ANDRADE",
+   "prefeito": "WAGNER DE ALMEIDA",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/13f790a88b65f76a450f9acdcfc61e55.pdf",
+   "secretario": "SANDRA ELIZABETH CIPRIANI DE ANDRADE",
+   "prefeito": "WAGNER DE ALMEIDA",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315733/4b5eae825c46465ed538ce2637ca4cda.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/061bd1705f0b41ebb3bc217dada2f232.pdf",
@@ -8,5 +93,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/3f270eb047b417130e965b70b41208e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315733/fb7428e98a893ce0d1ba5a878ef26a73.pdf"
  ],
- "atualizado_em": "2026-12-15T16:13"
+ "atualizado_em": "2026-12-15T14:47",
+ "versao_leitor": 2
 }

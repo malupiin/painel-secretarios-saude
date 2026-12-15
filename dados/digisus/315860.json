@@ -1,5 +1,82 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/408b1bc3e98ffa63be0e0cef9eb9285e.pdf",
+   "secretario": "ROBERTA DE MEDEIROS VASCONCELOS LEITE",
+   "prefeito": "WALLACE SEBASTIAO VASCONCELOS LEITE",
+   "data_consulta": "2024-06-20",
+   "formato": "periodo",
+   "data_registro": "2024-06-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/13b82f3be6fa3d1e757748e722f8a7f4.pdf",
+   "secretario": "ROBERTA DE MEDEIROS VASCONCELOS LEITE",
+   "prefeito": "WALLACE SEBASTIAO VASCONCELOS LEITE",
+   "data_consulta": "2024-06-25",
+   "formato": "periodo",
+   "data_registro": "2024-06-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/c9abea4fa2afb4064640f263dfbb430d.pdf",
+   "secretario": "ROBERTA DE MEDEIROS VASCONCELOS LEITE",
+   "prefeito": "WALLACE SEBASTIAO VASCONCELOS LEITE",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/777aab18cb71e094e189229483859c75.pdf",
+   "secretario": "ROBERTA DE MEDEIROS VASCONCELOS LEITE",
+   "prefeito": "WALLACE SEBASTIAO VASCONCELOS LEITE",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/d6f4b8cee40cc61f9451e571d4a75f81.pdf",
+   "secretario": "ANDREA CARLA DOURADO MENEZES VIANNA",
+   "prefeito": "RICARDO VIANA DE LIMA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/caf8f586f6b43b20f7698cd627178cc1.pdf",
+   "secretario": "ANDREA CARLA DOURADO MENEZES VIANNA",
+   "prefeito": "RICARDO VIANA DE LIMA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/13b82f3be6fa3d1e757748e722f8a7f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/408b1bc3e98ffa63be0e0cef9eb9285e.pdf",
@@ -8,5 +85,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/caf8f586f6b43b20f7698cd627178cc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/d6f4b8cee40cc61f9451e571d4a75f81.pdf"
  ],
- "atualizado_em": "2026-12-15T15:26"
+ "atualizado_em": "2026-12-15T14:47",
+ "versao_leitor": 2
 }

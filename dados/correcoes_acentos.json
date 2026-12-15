@@ -1,0 +1,22 @@
+{
+ "_sobre": "O cadastro do SIOPS/DigiSUS troca letras acentuadas por '¿'. Tabela de correção por palavra; palavras ambíguas ficam como estão.",
+ "ABRA¿O": "ABRAÃO", "AD¿LCIO": "ADÉLCIO", "ALC¿NTARA": "ALCÂNTARA", "ALU¿SIO": "ALUÍSIO", "AM¿NCIO": "AMÂNCIO",
+ "AM¿RICO": "AMÉRICO", "ANAST¿CIO": "ANASTÁCIO", "ANDR¿": "ANDRÉ", "ANT¿NIO": "ANTÔNIO", "ARA¿JO": "ARAÚJO",
+ "ASSUM¿¿O": "ASSUMPÇÃO", "ASSUN¿¿O": "ASSUNÇÃO", "AUR¿LIO": "AURÉLIO", "BONIF¿CIO": "BONIFÁCIO", "BRAND¿O": "BRANDÃO",
+ "BREIJ¿O": "BREIJÃO", "BR¿ULIO": "BRÁULIO", "CALEG¿O": "CALEGÃO", "CL¿UDIO": "CLÁUDIO", "CONCEI¿¿O": "CONCEIÇÃO",
+ "CORR¿A": "CORRÊA", "CO¿LHO": "COÊLHO", "C¿NDIDO": "CÂNDIDO", "C¿SAR": "CÉSAR", "C¿SSIO": "CÁSSIO", "C¿ZAR": "CÉZAR",
+ "DILC¿LIO": "DILCÉLIO", "DI¿GENIS": "DIÓGENIS", "DI¿GO": "DIÓGO", "DUR¿ES": "DURÃES", "D¿CIO": "DÉCIO",
+ "EUR¿PEDES": "EURÍPEDES", "EUZ¿BIO": "EUZÉBIO", "FABR¿CIO": "FABRÍCIO", "FALC¿O": "FALCÃO", "FRAN¿A": "FRANÇA",
+ "F¿BIO": "FÁBIO", "F¿TIMA": "FÁTIMA", "F¿VERO": "FÁVERO", "GALV¿O": "GALVÃO", "GL¿UCIA": "GLÁUCIA", "GON¿ALO": "GONÇALO",
+ "GON¿ALVES": "GONÇALVES", "GOUV¿A": "GOUVÊA", "GRA¿A": "GRAÇA", "GUIMAR¿ES": "GUIMARÃES", "HELV¿CIO": "HELVÉCIO",
+ "H¿LIO": "HÉLIO", "H¿RCULES": "HÉRCULES", "IN¿CIO": "INÁCIO", "ITIBER¿": "ITIBERÊ", "JORD¿O": "JORDÃO", "JOSU¿": "JOSUÉ",
+ "JOS¿": "JOSÉ", "JO¿O": "JOÃO", "J¿NIOR": "JÚNIOR", "LA¿RCIO": "LAÉRCIO", "LE¿O": "LEÃO", "LOUREN¿O": "LOURENÇO",
+ "LU¿S": "LUÍS", "L¿CIA": "LÚCIA", "L¿CIO": "LÚCIO", "L¿ZARO": "LÁZARO", "MAGALH¿ES": "MAGALHÃES", "MARC¿LIA": "MARCÍLIA",
+ "MARC¿LIO": "MARCÍLIO", "MAR¿AL": "MARÇAL", "MAR¿LIA": "MARÍLIA", "MAUR¿LIO": "MAURÍLIO", "MELGA¿O": "MELGAÇO",
+ "MENDON¿A": "MENDONÇA", "MOIS¿S": "MOISÉS", "M¿NACO": "MÔNACO", "M¿RCIO": "MÁRCIO", "OS¿RIO": "OSÓRIO",
+ "PATR¿CIO": "PATRÍCIO", "PRA¿A": "PRAÇA", "PROC¿PIO": "PROCÓPIO", "P¿TALA": "PÉTALA", "QUEIR¿Z": "QUEIRÓZ", "REN¿": "RENÊ",
+ "ROG¿LIO": "ROGÉLIO", "ROG¿RIO": "ROGÉRIO", "ROM¿RIO": "ROMÁRIO", "ROS¿NGELA": "ROSÂNGELA", "RUVI¿RI": "RUVIÉRI",
+ "R¿MULO": "RÔMULO", "SALOM¿O": "SALOMÃO", "SEBASTI¿O": "SEBASTIÃO", "SIM¿O": "SIMÃO", "S¿": "SÁ", "S¿RGIO": "SÉRGIO",
+ "T¿CIO": "TÁCIO", "VALAD¿O": "VALADÃO", "VAL¿RIO": "VALÉRIO", "VEN¿NCIO": "VENÂNCIO", "VIN¿CIUS": "VINÍCIUS",
+ "Z¿LIA": "ZÉLIA", "¿DER": "ÉDER", "¿LISSON": "ÉLISSON", "¿LTIMO": "ÚLTIMO", "¿VILA": "ÁVILA"
+}

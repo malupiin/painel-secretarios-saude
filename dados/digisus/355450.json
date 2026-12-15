@@ -1,5 +1,90 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355450/df88bdd3b388bd02859dc8561d52444b.pdf",
+   "secretario": "VINICIUS BRANDOLISE HERNANDES",
+   "prefeito": "VLAMIR DE JESUS SANDEI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355450/34a1e387dd5783791b218a730485dc17.pdf",
+   "secretario": "VINICIUS BRANDOLISE HERNANDES",
+   "prefeito": "VLAMIR DE JESUS SANDEI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355450/164906a5d96e3393d3b211d9ceb1be02.pdf",
+   "secretario": "STELLA BIANCA GONCALVES BRASIL PISSATTO",
+   "prefeito": "JOSE CARLOS REGONHA JUNIOR",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355450/2a7c3c02e2c365bec423e97f67c5c266.pdf",
+   "secretario": "STELLA BIANCA GONCALVES BRASIL PISSATTO",
+   "prefeito": "JOSE CARLOS REGONHA JUNIOR",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355450/90945067200a3dc2a5d0095f1aa2b116.pdf",
+   "secretario": "STELLA BIANCA GONCALVES BRASIL PISSATTO",
+   "prefeito": "JOSE CARLOS REGONHA JUNIOR",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2026-03-12",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355450/35d03634b1196ad6fa506c1e91aaa650.pdf",
+   "secretario": "STELLA BIANCA GONCALVES BRASIL PISSATTO",
+   "prefeito": "JOSE CARLOS REGONHA JUNIOR",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2026-03-12",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355450/164906a5d96e3393d3b211d9ceb1be02.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355450/2a7c3c02e2c365bec423e97f67c5c266.pdf",
@@ -8,5 +93,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355450/35d03634b1196ad6fa506c1e91aaa650.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355450/90945067200a3dc2a5d0095f1aa2b116.pdf"
  ],
- "atualizado_em": "2026-12-15T17:40"
+ "atualizado_em": "2026-12-15T14:50",
+ "versao_leitor": 2
 }

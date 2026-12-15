@@ -1,5 +1,118 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/776f93fd8569f266e7cacff61a51d42a.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/ff26ac6df17f18008102897b59ecfdd5.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/4a086de48d25e37f5d623ba077417601.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/8cd08d1ed7f93158122cf2468a7ab91a.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/2f6ec1a1e70541458eae5501ebcef00a.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/fef8883a109794f2998966910010ae28.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351760/04b322c45f7a3bc33d1c074939f99b29.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351760/f91e27028a19e956410937232f104a49.pdf",
+   "secretario": "JORDANA MARIA MENK RODRIGUES",
+   "prefeito": "JOS¿ MATHEUS RODOLFO DE FREITAS",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351760/04b322c45f7a3bc33d1c074939f99b29.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351760/f91e27028a19e956410937232f104a49.pdf",
@@ -10,5 +123,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/fef8883a109794f2998966910010ae28.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351760/ff26ac6df17f18008102897b59ecfdd5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:26"
+ "atualizado_em": "2026-12-15T14:49",
+ "versao_leitor": 2
 }

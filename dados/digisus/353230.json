@@ -1,5 +1,218 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/83929acbdaa60abf4f25f3c8b476afde.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2023-12-11",
+   "formato": "periodo",
+   "data_registro": "2023-12-11"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/cabf8ea46138a5d3e98c601be74ece0e.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2023-12-11",
+   "formato": "periodo",
+   "data_registro": "2023-12-11"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/97b1db0081d52e3ff8868ce10adf9a5d.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2023-12-11",
+   "formato": "periodo",
+   "data_registro": "2023-12-11"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/2ce7df7bb285de9b589e83c72dfbba3c.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/454ddb69b902842181c658d47d20b684.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/31ed58c526b65833d114aa14fb039040.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/bde9b55c0b7e0e563e451dc1445efd03.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/12f9cbd1b4ae951cc4eadd70ece1c4da.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/b4c7aaa577f818b3e93bfc9c1137d361.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/a9e786d0a6517844b8b8e8c3b615a1ba.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/85c50a24a6f7cf1b6bc0a86ef211bfa8.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/c09e8955211d413c7b2393b47f00200b.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/b07338a515da3ebcc3be5d0358706ba9.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/1153ca18ed8197fb65a5e22c104c47a4.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/43629dd8b3799ce3a497d4269d55dcea.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/b58c8fa75536943f187a6ca4558fe80c.pdf",
+   "secretario": "MARCIA CRISTINA FAUSTINO LAZARIN",
+   "prefeito": "EVAIL AUGUSTO DOS SANTOS",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/1153ca18ed8197fb65a5e22c104c47a4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353230/2ce7df7bb285de9b589e83c72dfbba3c.pdf",
@@ -18,5 +231,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/b4c7aaa577f818b3e93bfc9c1137d361.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353230/c09e8955211d413c7b2393b47f00200b.pdf"
  ],
- "atualizado_em": "2026-12-15T15:49"
+ "atualizado_em": "2026-12-15T14:50",
+ "versao_leitor": 2
 }

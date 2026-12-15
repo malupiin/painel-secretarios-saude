@@ -1,5 +1,524 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/3950c1a224f16a3e270ac9be867ed7f9.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/c558330d0e7ea7c75a856d1224f9d689.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/fb07e6f94bf3183d378f84224a36830b.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/fc77aa94f30c80fa40f820e226dcc9e5.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-11-19",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/1a674f64ad859eef7abc6af72aa2556f.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/79c808d00e8b92f8e2a379dfcb9a74e7.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/d843ee582e16a7c26191872cf43fb265.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/ee8b7d37af16b20e8fb4dbf95057bac4.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/f7d3d428405addb59d1b30333507084b.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/5b328ada76be819ca7e385ba66dc8add.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/5f876c7542ec4fb78ec2aeeb3f9f7c41.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/ff4539d5cabc057f60a2f4b2af113493.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/32fd03f86435aab7d1068a0df96c6ab2.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/f13243b8e82eb510cecfbff6c9887e82.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/a7fd00ed0799a84d14651136f1558e55.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/c53c3c80b14ee3151b1687b6b13fe077.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/7d96dbed94a24b6eb309f936e60da284.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/26ca40f37cb9ecec2eef728561b27625.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/fea893f7786ba927c371b2a3e98eb8d8.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/2c1229a27f83e3535543792fd395d487.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/190642d40514a9991e45901167a51965.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/81950074dfcf9e1bcc6cc9c684de7229.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/53746205aa3e026b01b48f4e65cf18db.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/3f4f8e81b186918b03324f2c603804e0.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/5034a8dcc870866a37b6a5b16e6b8210.pdf",
+   "secretario": "ANA MARIA PESSOA MASSARENTI",
+   "prefeito": "IGOR SOARES EBERT",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/deeaa42c1c710f6d002349a59e0f6709.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2025-07-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/3cdc3d14beb1943850d3deb0a8843113.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2025-07-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/373387cf43022b970639c63abdc1df52.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2025-09-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/23f3f240693248faed9581af31890b78.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2025-09-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/5280725a953fa603d6a822b8b46939fc.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/555dd5fc826ee7d63013685b22f038dd.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/ba5b73a62377091ec8ae0f9cb865b8fd.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/c41b13f091fd85d237d82beb7998441c.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/a9271939f22239ff0c426f8a021c9322.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/e5dad63af4c855c82b93a6c77c0d3453.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/ccf51666ab28d3191d998579679a52b4.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2026-07-31",
+   "formato": "periodo",
+   "data_registro": "2026-07-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/966bf7183680a1f19961c2abedb4a3b3.pdf",
+   "secretario": "APARECIDA LUIZA NASI FERNANDES",
+   "prefeito": "MARCOS FERREIRA GODOY",
+   "data_consulta": "2026-07-31",
+   "formato": "periodo",
+   "data_registro": "2026-07-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/3f4f8e81b186918b03324f2c603804e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352250/5034a8dcc870866a37b6a5b16e6b8210.pdf",
@@ -39,5 +558,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/fb07e6f94bf3183d378f84224a36830b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352250/ff4539d5cabc057f60a2f4b2af113493.pdf"
  ],
- "atualizado_em": "2026-12-15T15:45"
+ "atualizado_em": "2026-12-15T14:49",
+ "versao_leitor": 2
 }

@@ -1,5 +1,132 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/a83b30694ae58704b73d06ad76ecbbd9.pdf",
+   "secretario": "EDUARDO SERGIO GUIMARAES",
+   "prefeito": "HELIO MARCIO CAMPOS",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/fcb3f44262339d3d17584c005390dfd1.pdf",
+   "secretario": "EDUARDO SERGIO GUIMARAES",
+   "prefeito": "HELIO MARCIO CAMPOS",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/484697a7da54b1802ca41d0d4c104158.pdf",
+   "secretario": "WESLEY BROCHADO DOS SANTOS",
+   "prefeito": "HELIO MARCIO CAMPOS",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314590/d1b90fd48d7ab76f1e11fd9a212446b8.pdf",
+   "secretario": "WESLEY BROCHADO DOS SANTOS",
+   "prefeito": "HELIO MARCIO CAMPOS",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314590/6a9d8350bdb7c7e1048cb7ef5d7c10a1.pdf",
+   "secretario": "WESLEY BROCHADO DOS SANTOS",
+   "prefeito": "HELIO MARCIO CAMPOS",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/fde5b2863aae6f261e12f97c614ec971.pdf",
+   "secretario": "CAROLINA RIBEIRO CAMPOS",
+   "prefeito": "SAVIO RODRIGUES FONTES",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/9d2dc47dd4b8048c93a3981c320c9679.pdf",
+   "secretario": "WELLINGTON DOS REIS COELHO",
+   "prefeito": "SAVIO RODRIGUES FONTES",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/74e663b4d3617b4ce6d4db0ed0f6936c.pdf",
+   "secretario": "WELLINGTON DOS REIS COELHO",
+   "prefeito": "SAVIO RODRIGUES FONTES",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314590/e29e378210d24e008f9fb7977240e284.pdf",
+   "secretario": "WELLINGTON DOS REIS COELHO",
+   "prefeito": "SAVIO RODRIGUES FONTES",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314590/6a9d8350bdb7c7e1048cb7ef5d7c10a1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314590/d1b90fd48d7ab76f1e11fd9a212446b8.pdf",
@@ -11,5 +138,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/fcb3f44262339d3d17584c005390dfd1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314590/fde5b2863aae6f261e12f97c614ec971.pdf"
  ],
- "atualizado_em": "2026-12-15T15:23"
+ "atualizado_em": "2026-12-15T14:46",
+ "versao_leitor": 2
 }

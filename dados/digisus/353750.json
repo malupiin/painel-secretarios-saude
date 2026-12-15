@@ -1,9 +1,53 @@
 {
- "retratos": [],
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353750/76ef38db5370b93b6fd2241d6e1bab1b.pdf",
+   "secretario": "ARGEMIRO DA SILVA MARQUES NETTO",
+   "prefeito": "MIGUEL TOMAZELA",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353750/7f8b69db4f64eb559324cffbccfca404.pdf",
+   "secretario": "ARGEMIRO DA SILVA MARQUES NETTO",
+   "prefeito": "MIGUEL TOMAZELA",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353750/4d3b00355902ce8e2c212dbbe75e6558.pdf",
+   "secretario": "ARGEMIRO DA SILVA MARQUES NETTO",
+   "prefeito": "OSMAR PASQUALINO RODRIGUES RAMOS JUNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353750/4d3b00355902ce8e2c212dbbe75e6558.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353750/76ef38db5370b93b6fd2241d6e1bab1b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353750/7f8b69db4f64eb559324cffbccfca404.pdf"
  ],
- "atualizado_em": "2026-12-15T16:41"
+ "atualizado_em": "2026-12-15T14:49",
+ "versao_leitor": 2
 }

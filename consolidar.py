@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import shutil
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
@@ -54,21 +55,46 @@ FONTES = [
 ]
 
 
+_ACENTOS = json.loads((Path(__file__).with_name("dados") / "correcoes_acentos.json").read_text(encoding="utf-8"))
+
+
 def corrigir(nome: str) -> str:
-    return (nome or "").replace("¿", "Ã").strip()
+    """Restaura acentos que o cadastro do SIOPS perdeu ('JOS¿' → 'JOSÉ'), palavra a palavra."""
+    return re.sub(r"[^\s]*¿[^\s]*", lambda m: _ACENTOS.get(m.group(0).upper(), m.group(0)), (nome or "").strip())
 
 
 # ----------------------------------------------------------------------------- DigiSUS + SIOPS
+def depurar_retratos(rs: list[dict]) -> list[dict]:
+    """O município pode corrigir o cadastro do SIOPS depois. Para cada data, vale a informação
+    mais recente sobre ela: um relatório com período de referência consultado depois
+    prevalece sobre retratos (do mesmo período) consultados antes, e vice-versa."""
+    refs = [r for r in rs if r.get("periodo_ref") and r.get("formato") == "periodo"]
+
+    def cobertura(d):
+        return [x for x in refs if x["periodo_ref"][0] <= d <= x["periodo_ref"][1]]
+
+    saida = []
+    for r in rs:
+        d = r.get("data_registro", r["data_consulta"])
+        if any(x["data_consulta"] > r["data_consulta"] and chave_nome(x["secretario"]) != chave_nome(r["secretario"])
+               for x in cobertura(d)):
+            continue  # superado por informação posterior sobre o mesmo período
+        saida.append(r)
+    return saida
+
+
 def carregar_retratos() -> dict[str, list[dict]]:
     """Retratos datados de quem era o(a) secretário(a): relatórios do DigiSUS (histórico)
     + histórico de coletas do cadastro do SIOPS (monitoramento a partir da 1ª coleta)."""
     por_mun = defaultdict(list)
     for arq in (DADOS / "digisus").glob("*.json"):
-        for r in json.loads(arq.read_text(encoding="utf-8"))["retratos"]:
-            por_mun[arq.stem].append({"data": r["data_consulta"], "nome": corrigir(r["secretario"]),
-                                      "prefeito": corrigir(r["prefeito"]), "fonte": "digisus",
-                                      "doc": f"{r['documento']} (consulta ao cadastro em {br(r['data_consulta'])})",
-                                      "url": r["url"]})
+        for r in depurar_retratos(json.loads(arq.read_text(encoding="utf-8"))["retratos"]):
+            ref = r.get("periodo_ref")
+            doc = (f"{r['documento']} (cadastro do período {br(ref[0])} a {br(ref[1])}, consultado em {br(r['data_consulta'])})"
+                   if ref and r.get("formato") == "periodo" else
+                   f"{r['documento']} (consulta ao cadastro em {br(r['data_consulta'])})")
+            por_mun[arq.stem].append({"data": r.get("data_registro", r["data_consulta"]), "nome": corrigir(r["secretario"]),
+                                      "prefeito": corrigir(r["prefeito"]), "fonte": "digisus", "doc": doc, "url": r["url"]})
     hist = DADOS / "siops" / "historico.csv"
     if hist.exists():
         with hist.open(encoding="utf-8") as f:
