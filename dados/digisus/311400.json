@@ -113,12 +113,32 @@
    "data_consulta": "2024-05-16"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/94ecaae56fd14b7a623eb7e34e15219a.pdf",
+   "secretario": "SUZANETE DOS SANTOS",
+   "prefeito": "JOSE CARLOS LOBATO",
+   "data_consulta": "2024-05-16",
+   "formato": "exercicio",
+   "data_registro": "2024-05-16"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/b41340a484d6148a3c411a43fbaafec9.pdf",
    "secretario": "SUZANETE DOS SANTOS",
    "prefeito": "JOSE CARLOS LOBATO",
    "data_consulta": "2024-08-13"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/2e0947bd861aae635db6d1978f2b1d63.pdf",
+   "secretario": "SUZANETE DOS SANTOS",
+   "prefeito": "JOSE CARLOS LOBATO",
+   "data_consulta": "2024-08-13",
+   "formato": "exercicio",
+   "data_registro": "2024-08-13"
   },
   {
    "documento": "3º RDQA 2024",
@@ -159,6 +179,180 @@
    "secretario": "SUZANETE DOS SANTOS",
    "prefeito": "JOSE CARLOS LOBATO",
    "data_consulta": "2025-02-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/f6706eb15658bb7502ade5799bb11d3f.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2025-05-14",
+   "formato": "exercicio",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/823d6ace122a9dcdc6ac7c26daae3b10.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/c16900ec43a2215f0198e38abd625e24.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/4c73bdbf540702eacf321c7e7784a307.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/a53d63ef24caf5106e254cc861ad6396.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-02-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/b5649b3ff6e2c6007a9f08e09f283fc4.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-02-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/3f91c0a510bf59baf066703190f71a73.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-02-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311400/c56410af9b52ed23baefb5c4a56b2fb1.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311400/55e7c7115c815ffa0018d8a141d31130.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/231cdb2e2d8fc76588bd34382de6bb3e.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/86d5e20aba2c73df473bdb364502d118.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/db37984ba960a40283abc651e747fa3a.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/d6caf4195066b0d6aa62f6913d95c7de.pdf",
+   "secretario": "CAROLINA ZERINGOTA AMADOR DE OLIVEIRA",
+   "prefeito": "MONICA BORGES DE SOUSA",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -198,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/ec739762572e98bf0531fc47ecbb429b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/f6706eb15658bb7502ade5799bb11d3f.pdf"
  ],
- "atualizado_em": "2026-12-15T16:53"
+ "atualizado_em": "2026-12-15T19:00",
+ "versao_leitor": 2
 }

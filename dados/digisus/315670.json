@@ -25,6 +25,16 @@
    "data_consulta": "2023-04-04"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315670/839068ace0e3139e827b5811dbc23ee1.pdf",
+   "secretario": "MARIANA DA CONCEICAO NUNES",
+   "prefeito": "WANDER JOSÉ GODDARD BORGES",
+   "data_consulta": "2023-04-04",
+   "formato": "periodo",
+   "data_registro": "2023-04-04"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2023-09-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/18e5931da376d04951f81280d82e9d52.pdf",
@@ -79,6 +89,16 @@
    "secretario": "MARIANA DA CONCEICAO NUNES",
    "prefeito": "WANDER JOSÉ GODDARD BORGES",
    "data_consulta": "2023-04-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/83f0490c482cbcf4492111232938635c.pdf",
+   "secretario": "MARIANA DA CONCEICAO NUNES",
+   "prefeito": "WANDER JOSÉ GODDARD BORGES",
+   "data_consulta": "2023-04-10",
+   "formato": "periodo",
+   "data_registro": "2023-04-10"
   },
   {
    "documento": "1º RDQA 2023",
@@ -175,6 +195,146 @@
    "secretario": "MARIANA DA CONCEICAO NUNES",
    "prefeito": "WANDER JOSÉ GODDARD BORGES",
    "data_consulta": "2024-12-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/d662fddfe17ef317ce297e54d5dbf944.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/b7084d912b820ebbad3791e33be614a3.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/7405f8dd08ca1822d947469baf2ae9fb.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/c97b37ede361da6a8364f18a538370d2.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/a98d98a8ff65575f068d64423feba460.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/dd78a91077b6382a9c7810bf0d7e97cf.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315670/f86314557f040fa371c34ad26141c2cd.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315670/d821b511673705a23f70a4b24b42f8ca.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/ece9f17c1a347ef739d875105502f8ae.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/534426008c2b8388b5abcbb98d6d9ced.pdf",
+   "secretario": "WAGNER FULGENCIO ELIAS",
+   "prefeito": "RODOLFO TADEU DA SILVA",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -213,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/ece9f17c1a347ef739d875105502f8ae.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/f351b48a628746b0ae428a296e822066.pdf"
  ],
- "atualizado_em": "2026-12-15T15:26"
+ "atualizado_em": "2026-12-15T18:09",
+ "versao_leitor": 2
 }

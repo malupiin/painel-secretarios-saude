@@ -129,12 +129,32 @@
    "data_consulta": "2024-07-25"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/6b3ea792b079e24a637da8ab1895b7c9.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2024-07-25",
+   "formato": "exercicio",
+   "data_registro": "2024-07-25"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/35e68ddcf844a897511d64b958278ceb.pdf",
    "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
    "prefeito": "PAULO SERGIO DE NARDI",
    "data_consulta": "2024-09-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/f4e252373191309536309e1be62af1d9.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2024-09-30",
+   "formato": "exercicio",
+   "data_registro": "2024-09-30"
   },
   {
    "documento": "3º RDQA 2024",
@@ -175,6 +195,142 @@
    "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
    "prefeito": "PAULO SERGIO DE NARDI",
    "data_consulta": "2025-05-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/8a751d348542fc588fc90181109d00d2.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2025-05-27",
+   "formato": "exercicio",
+   "data_registro": "2025-05-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/e58eea8dc842e52aaa96d815e72afae2.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2025-09-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/979d4b0448532ad2399f329ebdccfe2b.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2025-09-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/403850c51d29ca1d65f43902651c476d.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320313/e04b40f2fecbb876a17bfdaffc704d48.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/c2a231329bb17d9210458767160e0597.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320313/de332f6ff14c5fff18961e0b49eaedd4.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/28cb31bea2fd7279305890d41fd5ef54.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/5ab1eb6beb6bc62b0093fc1b3c3d6ff1.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/006eb18e268c3d303bbbee799f9b101c.pdf",
+   "secretario": "AMANDA MORELLATO CARLESSO CAMPOSTRINI",
+   "prefeito": "PAULO SERGIO DE NARDI",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -213,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/fb777d4232c00cc63938baafb1e63d41.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320313/fe1af4cf6dec466b221260d5647975d2.pdf"
  ],
- "atualizado_em": "2026-12-15T16:25"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

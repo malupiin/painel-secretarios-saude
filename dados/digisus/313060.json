@@ -65,6 +65,16 @@
    "data_consulta": "2024-06-24"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/a2c2ca76e868dd706c695ecc944e22f0.pdf",
+   "secretario": "ANDRE DE GODOY",
+   "prefeito": "ROS¿NGELA MARIA DANTAS",
+   "data_consulta": "2024-06-24",
+   "formato": "periodo",
+   "data_registro": "2024-06-24"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2024-11-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/312f42f76a1fe424e2bdb5e82ed7805b.pdf",
@@ -89,6 +99,16 @@
    "data_consulta": "2024-10-22"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/d2555a9b1de3a7f4a7fb018e3ca2ea9f.pdf",
+   "secretario": "ANDRE DE GODOY",
+   "prefeito": "ROS¿NGELA MARIA DANTAS",
+   "data_consulta": "2024-12-27",
+   "formato": "periodo",
+   "data_registro": "2024-12-27"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313060/c98e7fbeb3992d4d16cdcd06866bf83f.pdf",
@@ -103,6 +123,68 @@
    "secretario": "PEDRO PAULO MOREIRA",
    "prefeito": "ROS¿NGELA MARIA DANTAS",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313060/8b8bb1c2d8a9064d889a6d811a75077f.pdf",
+   "secretario": "RICHARD GUIDI DONA",
+   "prefeito": "CLAUDINEI TUNES PEREIRA",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313060/17542352f97fafdbb9bf2d59f2a23e97.pdf",
+   "secretario": "RICHARD GUIDI DONA",
+   "prefeito": "CLAUDINEI TUNES PEREIRA",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/d2040b0beed3600223ccd9f435e46078.pdf",
+   "secretario": "RICHARD GUIDI DONA",
+   "prefeito": "CLAUDINEI TUNES PEREIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/c7c1f34e0ca1ef5d6400bb718ce059e8.pdf",
+   "secretario": "RICHARD GUIDI DONA",
+   "prefeito": "CLAUDINEI TUNES PEREIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/6835ac3b5b11e67b370342d4291cc0d3.pdf",
+   "secretario": "RICHARD GUIDI DONA",
+   "prefeito": "CLAUDINEI TUNES PEREIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-29",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -127,5 +209,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/d2040b0beed3600223ccd9f435e46078.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/d2555a9b1de3a7f4a7fb018e3ca2ea9f.pdf"
  ],
- "atualizado_em": "2026-12-15T16:01"
+ "atualizado_em": "2026-12-15T18:30",
+ "versao_leitor": 2
 }

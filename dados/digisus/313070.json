@@ -73,6 +73,16 @@
    "data_consulta": "2024-02-15"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/2b9632d3915178cf2246da6a34589243.pdf",
+   "secretario": "MARIVANIA MARCIA BORGES AMARO",
+   "prefeito": "LINDOMAR AMARO BORGES",
+   "data_consulta": "2024-02-15",
+   "formato": "exercicio",
+   "data_registro": "2024-02-15"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313070/03dd660436afabf486c2274e50f6e104.pdf",
@@ -105,6 +115,16 @@
    "data_consulta": "2024-09-23"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/5397603d4a5d6926b651d1c39a4b8bcc.pdf",
+   "secretario": "MARIVANIA MARCIA BORGES AMARO",
+   "prefeito": "LINDOMAR AMARO BORGES",
+   "data_consulta": "2025-02-01",
+   "formato": "exercicio",
+   "data_registro": "2025-02-01"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/bf83df521eec8a249946ed4353db3145.pdf",
@@ -119,6 +139,138 @@
    "secretario": "MARIVANIA MARCIA BORGES AMARO",
    "prefeito": "SELMO ALVES DE SOUZA",
    "data_consulta": "2025-05-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313070/18ea1573efe2de0d41d045420db6329a.pdf",
+   "secretario": "MARIVANIA MARCIA BORGES AMARO",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313070/58d63fdf3cee25b873dedae31b737dc4.pdf",
+   "secretario": "MARIVANIA MARCIA BORGES AMARO",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/24a0ba71789d65d11973ac6e4e0c0649.pdf",
+   "secretario": "MARIVANIA MARCIA BORGES AMARO",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/ed1fc2c4616053bf832de0051f9767e7.pdf",
+   "secretario": "MARIVANIA MARCIA BORGES AMARO",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/6aaefab339cbf0864bd585a0d411d2e7.pdf",
+   "secretario": "VANESSA NATALIA MORAES",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/526cdc9a6c150ab5dbe80f1021739ffa.pdf",
+   "secretario": "VANESSA NATALIA MORAES",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/dc5b268e7665090bca8a2eae6094dc98.pdf",
+   "secretario": "VANESSA NATALIA MORAES",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/97e2ac84338b79f27f883501c7dc781d.pdf",
+   "secretario": "VANESSA NATALIA MORAES",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/b55875feafa5d9d6fd6e59cfae71907a.pdf",
+   "secretario": "VANESSA NATALIA MORAES",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/1ebd7b98bd3df291a8b19c8878643c99.pdf",
+   "secretario": "VANESSA NATALIA MORAES",
+   "prefeito": "SELMO ALVES DE SOUZA",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -150,5 +302,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/ed1fc2c4616053bf832de0051f9767e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313070/ed3de659fde74229d328acb18d9fb13b.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:35",
+ "versao_leitor": 2
 }

@@ -175,6 +175,90 @@
    "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
    "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
    "data_consulta": "2025-05-20"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352480/5d721ca437ba5e749d164eabe0c0980b.pdf",
+   "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
+   "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352480/d3372288d8a91a66ae1a8a801d0f1918.pdf",
+   "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
+   "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352480/49ceebafdbcba039a04fed5c44c0f7c1.pdf",
+   "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
+   "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
+   "data_consulta": "2026-10-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352480/2d57ad41033e9d9049dabf37fab71016.pdf",
+   "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
+   "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
+   "data_consulta": "2026-10-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352480/9910468e638a71d38422e724f4d18c54.pdf",
+   "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
+   "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-05-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352480/8da61e9fd7a81088dd89a7eda3fae9ba.pdf",
+   "secretario": "NILVA GOMES RODRIGUES DE SOUZA",
+   "prefeito": "LU¿S HENRIQUE DOS SANTOS MOREIRA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-05-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -207,5 +291,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352480/f644cc1cfed8f401dfb03d83d584a781.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352480/f69ea7e6356ab14febe6ed7caacfa3ad.pdf"
  ],
- "atualizado_em": "2026-12-15T15:45"
+ "atualizado_em": "2026-12-15T18:21",
+ "versao_leitor": 2
 }

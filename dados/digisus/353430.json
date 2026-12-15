@@ -79,6 +79,102 @@
    "secretario": "FABIO POLIMENO BENEDICTO",
    "prefeito": "SERGIO AUGUSTO BORDIN JUNIOR",
    "data_consulta": "2024-01-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/c9dbbc87d44ea2d010d8e233ac246aa2.pdf",
+   "secretario": "FABIO POLIMENO BENEDICTO",
+   "prefeito": "SERGIO AUGUSTO BORDIN JUNIOR",
+   "data_consulta": "2024-11-29",
+   "formato": "periodo",
+   "data_registro": "2024-11-29"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/e207bb3bc7057ba90c829c7fc2888a14.pdf",
+   "secretario": "FABIO POLIMENO BENEDICTO",
+   "prefeito": "SERGIO AUGUSTO BORDIN JUNIOR",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/4d4c464d9a9a792f7d1bd4972b106666.pdf",
+   "secretario": "FABIO POLIMENO BENEDICTO",
+   "prefeito": "SERGIO AUGUSTO BORDIN JUNIOR",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353430/ec4cd9c22c6844c3c4b7c183851c85b7.pdf",
+   "secretario": "FABIO POLIMENO BENEDICTO",
+   "prefeito": "SERGIO AUGUSTO BORDIN JUNIOR",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/81968db16ebb5ef7d1b064b4c6164003.pdf",
+   "secretario": "DIEGO ROBERTO MELONI",
+   "prefeito": "JORGE GABRIEL GRASI",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/1c4120729d1f577f2cb5fb93760117ff.pdf",
+   "secretario": "DIEGO ROBERTO MELONI",
+   "prefeito": "JORGE GABRIEL GRASI",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/97e58b7257624f1c62b6200bde0f846c.pdf",
+   "secretario": "DIEGO ROBERTO MELONI",
+   "prefeito": "JORGE GABRIEL GRASI",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353430/31642f7d514cdaa09fa8cd4bff34ef89.pdf",
+   "secretario": "DIEGO ROBERTO MELONI",
+   "prefeito": "JORGE GABRIEL GRASI",
+   "data_consulta": "2026-06-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -101,5 +197,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/c9dbbc87d44ea2d010d8e233ac246aa2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/e207bb3bc7057ba90c829c7fc2888a14.pdf"
  ],
- "atualizado_em": "2026-12-15T15:50"
+ "atualizado_em": "2026-12-15T18:19",
+ "versao_leitor": 2
 }

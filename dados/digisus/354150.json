@@ -153,6 +153,34 @@
    "data_consulta": "2025-03-22"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/0e70b29511d2d9642ca155b4682e150c.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/cf2ce9b36994c3d3eccee1e6ba7eb3c4.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-05-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/047e4a84086662c4260968d2cbd82108.pdf",
@@ -199,6 +227,90 @@
    "secretario": "LIANIR AGUILLAR RIBEIRO",
    "prefeito": "BARBARA MEDEIROS VILCHES",
    "data_consulta": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/e8db494d32ac5185a6edd7e36129087a.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/55ddd83b25edc1ad138745d3915efc47.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/cfda3f89cdadce4426a11e303bc85561.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/468c5bc52b098fb740d522dccbf9fecb.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354150/43bd2fff4b2b0e0fe3aeb6e4d8f63225.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354150/9d5a5c6ec749d9760bc77acc6e62308f.pdf",
+   "secretario": "LIANIR AGUILLAR RIBEIRO",
+   "prefeito": "BARBARA MEDEIROS VILCHES",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -236,5 +348,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/f3dee570d353ebb2c852a727e6f2c895.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354150/f606ecb7ffc24d663137b0e89b6dc868.pdf"
  ],
- "atualizado_em": "2026-12-15T15:51"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

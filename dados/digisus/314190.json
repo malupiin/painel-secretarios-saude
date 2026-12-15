@@ -57,12 +57,240 @@
    "data_consulta": "2024-01-10"
   },
   {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/d241e85741b7291b7535ac06b0bd1475.pdf",
+   "secretario": "ANA CLAUDIA SILVA RUFINO",
+   "prefeito": "EDMIR GERALDO SILVA",
+   "data_consulta": "2024-01-10",
+   "formato": "periodo",
+   "data_registro": "2024-01-10"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314190/b0b274e7cbc128800c7c9801d0f91635.pdf",
    "secretario": "ANA CLAUDIA SILVA RUFINO",
    "prefeito": "EDMIR GERALDO SILVA",
    "data_consulta": "2024-03-19"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314190/cee725b90e37fc96d75609be36aa1078.pdf",
+   "secretario": "ANA CLAUDIA SILVA RUFINO",
+   "prefeito": "EDMIR GERALDO SILVA",
+   "data_consulta": "2024-03-19",
+   "formato": "periodo",
+   "data_registro": "2024-03-19"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/f0f831edebf2c338a99d39b418970eab.pdf",
+   "secretario": "ANA CLAUDIA SILVA RUFINO",
+   "prefeito": "EDMIR GERALDO SILVA",
+   "data_consulta": "2024-07-18",
+   "formato": "periodo",
+   "data_registro": "2024-07-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/30fc0b20d80c215b366a3d8fd2d71742.pdf",
+   "secretario": "ANA CLAUDIA SILVA RUFINO",
+   "prefeito": "EDMIR GERALDO SILVA",
+   "data_consulta": "2024-08-29",
+   "formato": "periodo",
+   "data_registro": "2024-08-29"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/9858a9c3235b28aecbb7de976d154e99.pdf",
+   "secretario": "ANA CLAUDIA SILVA RUFINO",
+   "prefeito": "EDMIR GERALDO SILVA",
+   "data_consulta": "2025-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-03-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314190/112d0d7ef43f2baa5e507e1251601a9d.pdf",
+   "secretario": "ANA CLAUDIA SILVA RUFINO",
+   "prefeito": "EDMIR GERALDO SILVA",
+   "data_consulta": "2025-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/42de08eb6eb99baa46ffaaee570cb182.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/b6058a990ff8f204a26c9af3ea8acf25.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/e2c41e2b88669a6dc04283653cc522a0.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/479fd20af83fd791c9331e76c7c249d5.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/d149ff61ba2b28672340b0e4d198f898.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314190/8bc21849ffd1f9d79947a26d27e301bc.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/494ac0485eb9f85394c00bb09fe72925.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314190/77b15706775ef0bebd889e79b576310f.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/95280987c94e9b21ea0fed6f3cb807ad.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/ca612e245c6c93ac99386fa634401884.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/77c8f11f0593accef1cfda98209a827a.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/9fd59ab9ce4eb994f2f809dc1ea2ec26.pdf",
+   "secretario": "NADIA AMELIA SILVA OLIVEIRA",
+   "prefeito": "JOSE BENTO JUNQUEIRA DE ANDRADE NETO",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -93,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/e2c41e2b88669a6dc04283653cc522a0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/f0f831edebf2c338a99d39b418970eab.pdf"
  ],
- "atualizado_em": "2026-12-15T16:06"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

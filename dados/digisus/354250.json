@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/71ccaca5b81c28cd27e7f2832ff2f7a9.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "RONALDO DA SILVA CORREA",
+   "data_consulta": "2022-05-23",
+   "formato": "exercicio",
+   "data_registro": "2022-05-23"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/c38df40567da90e960d893b015385200.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "RONALDO DA SILVA CORREA",
+   "data_consulta": "2022-05-23",
+   "formato": "exercicio",
+   "data_registro": "2022-05-23"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354250/f2323e2d778d5c2c02a9d8ed8b76505e.pdf",
@@ -47,6 +67,16 @@
    "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
    "prefeito": "RONALDO DA SILVA CORREA",
    "data_consulta": "2023-01-10"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/5bba0a5753b764fb2b255e100d9f63e3.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "RONALDO DA SILVA CORREA",
+   "data_consulta": "2023-01-10",
+   "formato": "periodo",
+   "data_registro": "2023-01-10"
   },
   {
    "documento": "1º RDQA 2023",
@@ -122,6 +152,16 @@
   },
   {
    "documento": "3º RDQA 2024",
+   "emissao": "2025-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/d3ce4095ccb669419a3b9540943d247e.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "RONALDO DA SILVA CORREA",
+   "data_consulta": "2024-09-27",
+   "formato": "exercicio",
+   "data_registro": "2024-09-27"
+  },
+  {
+   "documento": "3º RDQA 2024",
    "emissao": "2025-03-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/4542735c0c93cf53c29bdedf263104ad.pdf",
    "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
@@ -135,6 +175,232 @@
    "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
    "prefeito": "RONALDO DA SILVA CORREA",
    "data_consulta": "2024-09-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/293e91228d5c173b59a6a4f785b8a1ab.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/4b2780d8ba3d50dbc07f076e15c8c736.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/0aa55d09015d125c7ed2117350a74243.pdf",
+   "secretario": "GIOVANNA STEPHANE BENSO SILVA LAZARI",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/201dd19043ff8c3ba7e61deaed276f69.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/1c855376e6f1a6d30475ac3398e803da.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/6661a109b924c7f765210848c5f9856b.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/c13e5296b4e8a429ed517a5f9c5a36ad.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/37dfd14ebebb8392b9cc31442265d78b.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354250/294fac02a687627e36df366d06c42259.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354250/a526b2cd84b55887020e6b206bb21996.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354250/6e4e8c0e6a43a20dd8050095434ee624.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/cbedf0922004ecb10722c5ba001cd212.pdf",
+   "secretario": "JAMILLE MICHELE ROMERO",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/6d5659f816894e7cdfe29282273640c9.pdf",
+   "secretario": "LUCIANA VELOZO FONTES",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/0096e0b3c42aece3c0ac841a871e1b52.pdf",
+   "secretario": "LUCIANA VELOZO FONTES",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/6aae0b8a51b8dc2d278874fadd925cb6.pdf",
+   "secretario": "LUCIANA VELOZO FONTES",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/f90794447791894531172950f0ef51c8.pdf",
+   "secretario": "LUCIANA VELOZO FONTES",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-05-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/7f89497b0ff3528ef25bd77baa23bb08.pdf",
+   "secretario": "LUCIANA VELOZO FONTES",
+   "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-05-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/ec647d7022a7dba0e4803ad11110d07d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/f90794447791894531172950f0ef51c8.pdf"
  ],
- "atualizado_em": "2026-12-15T16:41"
+ "atualizado_em": "2026-12-15T18:53",
+ "versao_leitor": 2
 }

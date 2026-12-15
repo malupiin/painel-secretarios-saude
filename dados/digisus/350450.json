@@ -49,6 +49,16 @@
    "data_consulta": "2023-02-23"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350450/dce868eb7007dd96b4264f466a96b746.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
+   "data_consulta": "2023-02-23",
+   "formato": "periodo",
+   "data_registro": "2023-02-23"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2024-11-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/5dbfec75b7f2f1d24d16bc1a211643f7.pdf",
@@ -63,6 +73,16 @@
    "secretario": "ROSLINDO WILSON MACHADO",
    "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
    "data_consulta": "2023-02-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/543e27d864cc0e9713a1aefc927c3e86.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
+   "data_consulta": "2023-02-28",
+   "formato": "periodo",
+   "data_registro": "2023-02-28"
   },
   {
    "documento": "1º RDQA 2023",
@@ -161,6 +181,46 @@
    "data_consulta": "2024-04-04"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/60aeba1e1275e63908174d492fcb7861.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
+   "data_consulta": "2024-04-04",
+   "formato": "periodo",
+   "data_registro": "2024-04-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/1c44cb7166847b3609cbed67ddbea769.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
+   "data_consulta": "2024-04-04",
+   "formato": "periodo",
+   "data_registro": "2024-04-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/04194818bb3a0645244659e59d7fc20a.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
+   "data_consulta": "2024-04-04",
+   "formato": "periodo",
+   "data_registro": "2024-04-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/41091c2492186674a9d022adeb9a9c8b.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
+   "data_consulta": "2024-04-04",
+   "formato": "periodo",
+   "data_registro": "2024-04-04"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-04-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/c5b735a3f2efc7e48ea8fd2a4bd36f38.pdf",
@@ -183,6 +243,96 @@
    "secretario": "ROSLINDO WILSON MACHADO",
    "prefeito": "JOSELYR BENEDITO COSTA SILVESTRE",
    "data_consulta": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350450/1ed1e041f7919734dafb23ba8873b255.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2025-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-03-28"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350450/6fa6952c3c041427d01a27f6ae69bb06.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2025-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-03-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/a6f7b4d8e06339ae8733d4e025f58967.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2026-02-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/2de4ae564c7f95471b5c143b9b6bbc34.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2026-04-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/30794473b412a7a9934fb323b8302b9b.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2026-04-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/f6432d455e1d8ceb5066a7e36740959c.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/74553d8578d97399054898a34244ae62.pdf",
+   "secretario": "ROSLINDO WILSON MACHADO",
+   "prefeito": "ROBERTO DE ARAUJO",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -223,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/f247ca416274299426c8f2635610c769.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350450/f6432d455e1d8ceb5066a7e36740959c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:37"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

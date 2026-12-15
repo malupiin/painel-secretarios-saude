@@ -154,11 +154,41 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/c0d9820d6ea36c1394650fd910303a59.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2024-04-10",
+   "formato": "exercicio",
+   "data_registro": "2024-04-10"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-08-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/8467463e1c63a8bd72a86c02e96b4eaa.pdf",
    "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
    "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
    "data_consulta": "2024-04-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/7fffc9a82b3193d1cbe50df017cb927a.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2024-04-10",
+   "formato": "periodo",
+   "data_registro": "2024-04-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/1bc39ee26bed72520c156e27d71f4c82.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2024-04-10",
+   "formato": "periodo",
+   "data_registro": "2024-04-10"
   },
   {
    "documento": "2º RDQA 2024",
@@ -199,6 +229,156 @@
    "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
    "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
    "data_consulta": "2025-02-11"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310990/bb9b10a527ed11cff7a4375cff65ed9e.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/242490a2d7f947dccb6d56b85a620f38.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-09-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/1180c2fb62676db16464dbe229b97906.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-09-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/3b5400e2134f01c814bf4517de47e52c.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-11-19",
+   "formato": "periodo",
+   "data_registro": "2025-11-19",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/4d80f4978db1c9bc1d907dc683f516c6.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-11-19",
+   "formato": "periodo",
+   "data_registro": "2025-11-19",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310990/464e2fe64c5652730ae37db007e7ce9b.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310990/1d5c682b1d70ecdb2562dccbb5d5868a.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/562806155a30dd50a6d4507b12ff50fe.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2026-06-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/b5d7aa55922c2eef25232d2cfb913343.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2026-06-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/4e8d0f11c56fea9f6770a0c7ffc35037.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/1ab6b184c547209a4dd86978d0f310bd.pdf",
+   "secretario": "ANA FLAVIA GONZAGA RIBEIRO",
+   "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -242,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/d9cb3a6e882fd666bf3024e3d91abd56.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/ffb10eb2b6704491de4b4c77af1c9ae3.pdf"
  ],
- "atualizado_em": "2026-12-15T15:54"
+ "atualizado_em": "2026-12-15T18:25",
+ "versao_leitor": 2
 }

@@ -113,12 +113,32 @@
    "data_consulta": "2024-03-27"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310620/d4b2e957b46a5a1d027049fbdd8cd5e6.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "FUAD JORGE NOMAN FILHO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-05-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/bf688dd6419412fa345c86663d44e973.pdf",
    "secretario": "DANILO BORGES MATIAS",
    "prefeito": "FUAD JORGE NOMAN FILHO",
    "data_consulta": "2024-05-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/9d7e09a876d2ea7635c1210d71e386dd.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "FUAD JORGE NOMAN FILHO",
+   "data_consulta": "2024-05-07",
+   "formato": "periodo",
+   "data_registro": "2024-05-07"
   },
   {
    "documento": "2º RDQA 2024",
@@ -137,12 +157,146 @@
    "data_consulta": "2024-08-19"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/49a497c52d87c644bf43993f706e50a5.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "FUAD JORGE NOMAN FILHO",
+   "data_consulta": "2024-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-08-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/9522727f5ea57c4aaad817a49f32dcfe.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "FUAD JORGE NOMAN FILHO",
+   "data_consulta": "2024-08-19",
+   "formato": "periodo",
+   "data_registro": "2024-08-19"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/c12be8f3506ee1a403fc530d9abb83a9.pdf",
    "secretario": "DANILO BORGES MATIAS",
    "prefeito": "FUAD JORGE NOMAN FILHO",
    "data_consulta": "2025-04-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/9fa26577f64bc197d446f58df5fad5d8.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "FUAD JORGE NOMAN FILHO",
+   "data_consulta": "2025-04-09",
+   "formato": "periodo",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/97c1f26460a4a13b5329588d691e4167.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/f0a7b52f9829b6945ad16de9cb587278.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/9113dbfe2963939d62f5ecea8b1fce2f.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310620/85f716e6dc0680d1e2b01cdc48fc73d9.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/91df3acad077db5b61b2e71ee789aaff.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310620/4c3779d2b6f3572a9e67dea4cc575740.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/e41c56b37b88755d539652541e20053b.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/a7e4224b719ad227e29ffe422c1fad86.pdf",
+   "secretario": "DANILO BORGES MATIAS",
+   "prefeito": "ALVARO DAMIAO VIEIRA DA PAZ",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -178,5 +332,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/ebc89367783ffee36010f3259752ecc9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/f0a7b52f9829b6945ad16de9cb587278.pdf"
  ],
- "atualizado_em": "2026-12-15T11:49"
+ "atualizado_em": "2026-12-15T17:56",
+ "versao_leitor": 2
 }

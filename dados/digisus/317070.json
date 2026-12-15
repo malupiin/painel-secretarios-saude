@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/1394fcc7fac935032f5e263c7c9eee63.pdf",
+   "secretario": "ARMANDO FORTUNATO FILHO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2023-12-08",
+   "formato": "periodo",
+   "data_registro": "2023-12-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/894c178040754b2eb0aab48e440c583d.pdf",
+   "secretario": "ARMANDO FORTUNATO FILHO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2023-12-08",
+   "formato": "periodo",
+   "data_registro": "2023-12-08"
+  },
+  {
    "documento": "3º RDQA 2023",
    "emissao": "2025-06-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/8fb778c38da728bf061295ed7063fa89.pdf",
@@ -17,6 +37,16 @@
    "data_consulta": "2024-03-12"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317070/972c6f36017dbffa0dba910e40b560b1.pdf",
+   "secretario": "ARMANDO FORTUNATO FILHO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2024-03-13",
+   "formato": "periodo",
+   "data_registro": "2024-03-13"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2025-06-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/cdf79b202090e4bff3d4e111cabf903c.pdf",
@@ -31,6 +61,46 @@
    "secretario": "ADRIAN NOGUEIRA BUENO",
    "prefeito": "VERDI LUCIO MELO",
    "data_consulta": "2024-03-30"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/f6f4ae4c03e5a88be04e58a49a8b7af6.pdf",
+   "secretario": "ADRIAN NOGUEIRA BUENO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2024-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-03-30"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/67d80a143b9faa227e07d6c8a3df66ac.pdf",
+   "secretario": "ADRIAN NOGUEIRA BUENO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2024-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-03-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/a3ff0a409318d7a6e680a216093988df.pdf",
+   "secretario": "ADRIAN NOGUEIRA BUENO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2024-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-03-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/ff9c5056d817e938300e18ef42d48f88.pdf",
+   "secretario": "ADRIAN NOGUEIRA BUENO",
+   "prefeito": "VERDI LUCIO MELO",
+   "data_consulta": "2024-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-03-30"
   },
   {
    "documento": "1º RDQA 2024",
@@ -63,6 +133,48 @@
    "secretario": "ADRIAN NOGUEIRA BUENO",
    "prefeito": "VERDI LUCIO MELO",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317070/8154895550ba8bc4d8fc75af94e37586.pdf",
+   "secretario": "ANTONIO SILVA",
+   "prefeito": "LEONARDO VINHAS CIACCI",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/a82603142a5664b643f461c4abfc79fd.pdf",
+   "secretario": "HERON ATAIDE MARTINS",
+   "prefeito": "LEONARDO VINHAS CIACCI",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/2330cb243e3ccb237850a813a534aa87.pdf",
+   "secretario": "HERON ATAIDE MARTINS",
+   "prefeito": "LEONARDO VINHAS CIACCI",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -85,5 +197,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/f6f4ae4c03e5a88be04e58a49a8b7af6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/ff9c5056d817e938300e18ef42d48f88.pdf"
  ],
- "atualizado_em": "2026-12-15T15:33"
+ "atualizado_em": "2026-12-15T18:09",
+ "versao_leitor": 2
 }

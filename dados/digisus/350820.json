@@ -97,12 +97,50 @@
    "data_consulta": "2024-03-27"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/aa4743d42c2e568856384a5dce9276f9.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2024-05-23",
+   "formato": "exercicio",
+   "data_registro": "2024-05-23"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/666446511b418601c52f756bd1d24c82.pdf",
    "secretario": "CLAUDIO CESAR BENTO PEREIRA",
    "prefeito": "DANIEL SARRETA",
    "data_consulta": "2024-07-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350820/367d5f86fb62c92e4e0446a3092b6816.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2026-02-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350820/ef0093c2f8e0441812dec7ccc244fc9c.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2026-02-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
   },
   {
    "documento": "3º RDQA 2024",
@@ -119,6 +157,146 @@
    "secretario": "CLAUDIO CESAR BENTO PEREIRA",
    "prefeito": "DANIEL SARRETA",
    "data_consulta": "2025-03-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/4f95e25112d92333f63c5eb1d66b17a9.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "AGLIBERTO GONÇALVES",
+   "data_consulta": "2025-07-09",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/70ff69301c23321001847738afb8f7d4.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "AGLIBERTO GONÇALVES",
+   "data_consulta": "2025-07-09",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/c0e1bb49a81368affddb8a621cb6db5c.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/65453af53d680bb0ad6062b0d5ed86b0.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/d9b7bbc7840c482cef841d3d1f4a4b61.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "AGLIBERTO GONÇALVES",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/6c6477107c1e2a87783c83dd3b4aa6d6.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "AGLIBERTO GONÇALVES",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/caaf200d87a6a232e3f03b369ebaabc6.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/41d9d46407d2a086c84a1e57742ff96c.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/826db574793d545f432a340fa038b43c.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-05-18",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/a77054e2f0eb7e219b7c5f1f0aa7574e.pdf",
+   "secretario": "CLAUDIO CESAR BENTO PEREIRA",
+   "prefeito": "DANIEL SARRETA",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-05-18",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -151,5 +329,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/d9b7bbc7840c482cef841d3d1f4a4b61.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350820/f4e6b431177f8f621f179bb64836e648.pdf"
  ],
- "atualizado_em": "2026-12-15T16:29"
+ "atualizado_em": "2026-12-15T18:47",
+ "versao_leitor": 2
 }

@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/190a4951b9aad934804cff79ded17357.pdf",
+   "secretario": "IRENE OLIVEIRA ORENHA",
+   "prefeito": "RICHARDSON BRANCO NUNES",
+   "data_consulta": "2022-05-03",
+   "formato": "periodo",
+   "data_registro": "2022-05-03"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2024-10-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/06798d4bd38356de9a1be013de05188c.pdf",
@@ -63,6 +73,16 @@
    "secretario": "ADRIANA GABRIELA DE FREITAS",
    "prefeito": "PAULO SERGIO DE OLIVEIRA",
    "data_consulta": "2023-06-28"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/1ea842882d8d64c8236c2db714ff5bc0.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2023-06-28",
+   "formato": "exercicio",
+   "data_registro": "2023-06-28"
   },
   {
    "documento": "2º RDQA 2023",
@@ -145,6 +165,16 @@
    "data_consulta": "2024-05-20"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/2224cfd93856363b17e00e5724f669f5.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2024-05-20",
+   "formato": "periodo",
+   "data_registro": "2024-05-20"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-09-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/c247bd67bf988d0ed397dd06461e4192.pdf",
@@ -199,6 +229,74 @@
    "secretario": "ADRIANA GABRIELA DE FREITAS",
    "prefeito": "PAULO SERGIO DE OLIVEIRA",
    "data_consulta": "2024-09-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/2cf90b601edde056c2e3eaabfdfb1b52.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2024-10-22",
+   "formato": "exercicio",
+   "data_registro": "2024-10-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/382bf6b182e6ab674ef07843a425d623.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2024-10-22",
+   "formato": "exercicio",
+   "data_registro": "2024-10-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351900/35bcb98cb4bb5193c6c6088d2858ca9a.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/6b6815fc26dde557709d62b75287bbdd.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/b930c1699ad1c269bd80845f7715c2a5.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/227b4ab8a1903a29a9082506bb18cbe4.pdf",
+   "secretario": "ADRIANA GABRIELA DE FREITAS",
+   "prefeito": "PAULO SERGIO DE OLIVEIRA",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -237,5 +335,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/dacee5bb9f589a4faac5ef3cad59ded1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/f87cefdc299abc8475b21627904ce3e9.pdf"
  ],
- "atualizado_em": "2026-12-15T17:25"
+ "atualizado_em": "2026-12-15T19:30",
+ "versao_leitor": 2
 }

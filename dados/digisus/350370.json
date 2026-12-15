@@ -129,12 +129,208 @@
    "data_consulta": "2024-02-26"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/25eb1d60ce97bb78a2a850b4fdf3d518.pdf",
+   "secretario": "MARINA LUCHETTI RIVA",
+   "prefeito": "JOAMIR ROBERTO BARBOZA",
+   "data_consulta": "2024-07-18",
+   "formato": "exercicio",
+   "data_registro": "2024-07-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350370/248a2817e79ca27e984399014d62a116.pdf",
+   "secretario": "PRISCILA CARNELOSSI GALVES",
+   "prefeito": "JOAMIR ROBERTO BARBOZA",
+   "data_consulta": "2025-01-28",
+   "formato": "exercicio",
+   "data_registro": "2025-01-28"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-03-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/bbf5fd7c1b2bf22b10c6379bba578381.pdf",
    "secretario": "PRISCILA CARNELOSSI GALVES",
    "prefeito": "JOAMIR ROBERTO BARBOZA",
    "data_consulta": "2025-01-28"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/3860b246972457c53287e819fcd9f3c8.pdf",
+   "secretario": "PRISCILA CARNELOSSI GALVES",
+   "prefeito": "JOAMIR ROBERTO BARBOZA",
+   "data_consulta": "2025-01-28",
+   "formato": "exercicio",
+   "data_registro": "2025-01-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350370/1119fe7f5bea91b6f9b443bcafc2137d.pdf",
+   "secretario": "PRISCILA CARNELOSSI GALVES",
+   "prefeito": "JOAMIR ROBERTO BARBOZA",
+   "data_consulta": "2025-01-28",
+   "formato": "exercicio",
+   "data_registro": "2025-01-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350370/cf0b8004b80c7f8d47d3271f37b71c6b.pdf",
+   "secretario": "PRISCILA CARNELOSSI GALVES",
+   "prefeito": "JOAMIR ROBERTO BARBOZA",
+   "data_consulta": "2025-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-01-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/cbfa91ffcd5455c69133c8f9d2c41ceb.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/33d1c2254ef040e07ef5b49d28fc084e.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/0759e1034d77a3387934e0015d5786ce.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/e7e5edaeab5c92985951ac208a88ede9.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/5b018ada0372aecbdded26cdefac33a2.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350370/7a2ea929d31bceabc5a513c588456fe3.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350370/946b7d73c91cf6dcedfab3fb6dbb9116.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/9e2cf8833853e13eb611683f1c392a0b.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2026-03-06",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/27be368b70fd208e4bf6c8af424d809d.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2026-03-06",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/58cc3716e50c59784f2d5588ff8b5870.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/2a80762fce3cfc38484f933f6f62a8af.pdf",
+   "secretario": "MARIA BEATRIZ JULIAO LOPRETO",
+   "prefeito": "EMERSON ANTONIO TROVO",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -172,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/d583b7502b24616fd25d01d66e0b0933.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/e7e5edaeab5c92985951ac208a88ede9.pdf"
  ],
- "atualizado_em": "2026-12-15T15:40"
+ "atualizado_em": "2026-12-15T18:14",
+ "versao_leitor": 2
 }

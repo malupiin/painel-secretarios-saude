@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/43efb473c6f8464ab1c52a05b153978a.pdf",
+   "secretario": "CAMILA TAZINAFFO GONCALVES",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2022-09-06",
+   "formato": "periodo",
+   "data_registro": "2022-09-06"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351800/2f198dd2a4e35ac9528972d976f78728.pdf",
@@ -138,11 +148,155 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2024-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/01c6fe3e2a98230ba42143387f52fe33.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2024-08-27",
+   "formato": "exercicio",
+   "data_registro": "2024-08-27"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2024-10-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/40ed1ec338fd66e4cac5f35ac9839fcf.pdf",
    "secretario": "EDMILSON PIRES DO CARMO",
    "prefeito": "NILSON TIMPORIM CAFFER",
    "data_consulta": "2024-08-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351800/23f547493f6446b918f70956b934b2fe.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2024-12-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351800/43507e604aebc0bfc43fa1a09f0b0774.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2024-12-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/e32b0025ef5a6531e44b00994095d5b4.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2025-01-03",
+   "formato": "exercicio",
+   "data_registro": "2025-01-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/8ccefed77241247614364c06bb122af3.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2025-01-03",
+   "formato": "exercicio",
+   "data_registro": "2025-01-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/fdcc47dc8b4faefbbd8a23d555bfaa25.pdf",
+   "secretario": "GISLENE APARECIDA DA TRINDADE RIBEIRO",
+   "prefeito": "NILSON TIMPORIM CAFFER",
+   "data_consulta": "2025-04-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-14"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/a00b95f565e764b33bf2b6662b921615.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "EDMILSON PIRES DO CARMO",
+   "data_consulta": "2026-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/d2886575a51865ecc9ae28caa49a97c7.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "EDMILSON PIRES DO CARMO",
+   "data_consulta": "2026-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/81bf9ed37f88927bdaf159de5bf0d741.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "EDMILSON PIRES DO CARMO",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/1865873406a69dd1b58ed8eff760f998.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "EDMILSON PIRES DO CARMO",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/6fd90482aaf4caa0149b775804ef9105.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "EDMILSON PIRES DO CARMO",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/ae45340a6f69e575bf4f6000eee80bb6.pdf",
+   "secretario": "EDMILSON PIRES DO CARMO",
+   "prefeito": "EDMILSON PIRES DO CARMO",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -178,5 +332,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/f110bf7b8e7ef4f862f5eba1e34070ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/fdcc47dc8b4faefbbd8a23d555bfaa25.pdf"
  ],
- "atualizado_em": "2026-12-15T16:33"
+ "atualizado_em": "2026-12-15T18:49",
+ "versao_leitor": 2
 }

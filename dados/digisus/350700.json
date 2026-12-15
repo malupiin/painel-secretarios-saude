@@ -97,12 +97,42 @@
    "data_consulta": "2024-02-28"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/def41df8790e48c141b06b540ebffd1d.pdf",
+   "secretario": "ANA PAULA SAMPAIO MOURA PERES",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2024-02-28",
+   "formato": "exercicio",
+   "data_registro": "2024-02-28"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/00f3690df05a243d69e67a444832acf3.pdf",
    "secretario": "ANA PAULA SAMPAIO MOURA PERES",
    "prefeito": "EDSON JOS¿ MARCUSSO",
    "data_consulta": "2024-04-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/74d74b6b7bc6d895a0bee1cad390eebe.pdf",
+   "secretario": "ANA PAULA SAMPAIO MOURA PERES",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2024-04-19",
+   "formato": "exercicio",
+   "data_registro": "2024-04-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/0ca4cd22733c9558dc77c8926c436da3.pdf",
+   "secretario": "ANA PAULA SAMPAIO MOURA PERES",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2024-04-19",
+   "formato": "exercicio",
+   "data_registro": "2024-04-19"
   },
   {
    "documento": "3º RDQA 2024",
@@ -135,6 +165,122 @@
    "secretario": "LUCAS DORIGHELLO",
    "prefeito": "EDSON JOS¿ MARCUSSO",
    "data_consulta": "2025-03-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/fd8d549e75390858e465e64228ea7e6c.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/8de81010ee6aef22836502530b2fc884.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/eab5ba7f897ae37ae9e8098d5afc99d5.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/879fb895e6c749c5bfd54832c5931a8d.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350700/6cd6b26576a80617b10ff6daae39bd08.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350700/ccbfaea24c8e2c40d8ad411fa93a07d8.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/70aa7a66ee28f88b2adf5efbf8d87963.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2026-02-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/f627b3fa4106aa23dc46205fba3b391f.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2026-02-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/87a9b5655335f5e5bca2bdb95af84b58.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2026-02-23",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/a12686891d91a0408482539dc039cc24.pdf",
+   "secretario": "LUCAS DORIGHELLO",
+   "prefeito": "EDSON JOS¿ MARCUSSO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2026-02-23",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -169,5 +315,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/f627b3fa4106aa23dc46205fba3b391f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/fd8d549e75390858e465e64228ea7e6c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:32"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

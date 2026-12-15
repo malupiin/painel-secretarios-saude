@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/29e2f1cc530218c18de504ee1db33905.pdf",
+   "secretario": "ELIDIANE VOLPE CAMPOS",
+   "prefeito": "MARCO AURELIO OLIVEIRA PINHEIRO",
+   "data_consulta": "2022-12-14",
+   "formato": "periodo",
+   "data_registro": "2022-12-14"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355050/ad025f09fd846e047624b982e45534a5.pdf",
@@ -81,6 +91,26 @@
    "data_consulta": "2024-03-12"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/22c64f4e98e73e487aa4a1bcadf2e2a2.pdf",
+   "secretario": "ELIDIANE VOLPE CAMPOS",
+   "prefeito": "MARCO AURELIO OLIVEIRA PINHEIRO",
+   "data_consulta": "2024-06-13",
+   "formato": "exercicio",
+   "data_registro": "2024-06-13"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/e29688c2c41c5c57b6215bf16d3e5c6c.pdf",
+   "secretario": "ELIDIANE VOLPE CAMPOS",
+   "prefeito": "MARCO AURELIO OLIVEIRA PINHEIRO",
+   "data_consulta": "2024-06-13",
+   "formato": "exercicio",
+   "data_registro": "2024-06-13"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-11-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/2ba06d891e3a302ea925e1bdb0c020bc.pdf",
@@ -151,6 +181,110 @@
    "secretario": "ELIDIANE VOLPE CAMPOS",
    "prefeito": "MARCO AURELIO OLIVEIRA PINHEIRO",
    "data_consulta": "2025-02-21"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355050/a38fa7d7cf8c80d039d437b967895f8a.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355050/682bc0ddfcd9c9366975486a47498eba.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/27aa3bbc83f8142095dea4e53dbef3e7.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2026-02-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/fb8bc305568384e06ffd028d7a35ee21.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2026-02-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/1277b23887b04b6459b80ba67f213eb1.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2026-07-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/5a8ee2a0eed956cbf1b681d157eb471e.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2026-07-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/6db82e4413b7711d54555db89a543a65.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/0e9a77c759db1ebcfd703cc95fec1d76.pdf",
+   "secretario": "LUIZ FERNANDO CAMARGO RAMOS",
+   "prefeito": "LUIZ FELIPE DE CASTRO TAVARES",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +319,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/fb8bc305568384e06ffd028d7a35ee21.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/fd1e7b1a8de26ede3f1cbdf6270f25f0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:43"
+ "atualizado_em": "2026-12-15T18:55",
+ "versao_leitor": 2
 }

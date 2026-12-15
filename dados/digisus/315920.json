@@ -129,6 +129,26 @@
    "data_consulta": "2024-03-19"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/9c604fa2982c1357887cb058c8c7e24a.pdf",
+   "secretario": "REGIANE VILAS BOAS DA SILVA",
+   "prefeito": "EMILIO TORRIANI DE CARVALHO OLIVEIRA",
+   "data_consulta": "2024-07-08",
+   "formato": "exercicio",
+   "data_registro": "2024-07-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/beafe0396067237cc845620851bee275.pdf",
+   "secretario": "REGIANE VILAS BOAS DA SILVA",
+   "prefeito": "EMILIO TORRIANI DE CARVALHO OLIVEIRA",
+   "data_consulta": "2024-07-08",
+   "formato": "exercicio",
+   "data_registro": "2024-07-08"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/5a4cba5666b302b092a7be0752276aa2.pdf",
@@ -137,12 +157,200 @@
    "data_consulta": "2024-10-31"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/b8800dc1d09e347cb9b3639523a2fb08.pdf",
+   "secretario": "REGIANE VILAS BOAS DA SILVA",
+   "prefeito": "EMILIO TORRIANI DE CARVALHO OLIVEIRA",
+   "data_consulta": "2024-10-31",
+   "formato": "periodo",
+   "data_registro": "2024-10-31"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315920/8834de4ffd594e2d61ed027429b2f45d.pdf",
    "secretario": "REGIANE VILAS BOAS DA SILVA",
    "prefeito": "EMILIO TORRIANI DE CARVALHO OLIVEIRA",
    "data_consulta": "2025-03-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315920/364b755403ba88e4f2b6b2901be666a0.pdf",
+   "secretario": "REGIANE VILAS BOAS DA SILVA",
+   "prefeito": "EMILIO TORRIANI DE CARVALHO OLIVEIRA",
+   "data_consulta": "2025-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-03-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/395644e0ac3f2f095e723c7b8e8b5ee0.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2025-07-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/bab3f9725c91ba5e5884c35838c6bc99.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2025-07-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/22752f2edfcc9a78ad511170c37b97fa.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2025-09-05",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/8b4da5c34efa2c2cc8b07310402e17ca.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2025-09-05",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/8502c5aef724b632ce9d313f09ad3875.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315920/ec4fbd197e91f9201a8bd2c66e897b95.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/51a49cac2989f3f4adfeaa7dc8a92236.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315920/9009f93af6513656c6e6034d7866c959.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/1eb7a9780273dfb1093d1d0a86e91d1b.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/ed4e04f653f1cdbfced6ca07a72a0376.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/cdb5f0fd5b2636f65447ed840b21eced.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/9119ef8ca68db8f0620d90a1f8ecf5ff.pdf",
+   "secretario": "MARIA INES DE LIMA E SILVA",
+   "prefeito": "EDVAN LOPES",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -181,5 +389,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/db63b3dff55adf3a12c3df9f58ea79e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/ed4e04f653f1cdbfced6ca07a72a0376.pdf"
  ],
- "atualizado_em": "2026-12-15T15:29"
+ "atualizado_em": "2026-12-15T18:07",
+ "versao_leitor": 2
 }

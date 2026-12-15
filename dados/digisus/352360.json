@@ -127,6 +127,34 @@
    "secretario": "WLAUKIA SANCHES LEMOS PERONDI",
    "prefeito": "MARIA DA GRA¿A ZUCCHI MORAES",
    "data_consulta": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352360/ddeb8156dbc71dbbcf6a82ff910635e3.pdf",
+   "secretario": "ADRIANA MORO DE LIMA",
+   "prefeito": "MARIA DA GRA¿A ZUCCHI MORAES",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352360/848ab09427e08d58b76bde7d220c91bb.pdf",
+   "secretario": "ADRIANA MORO DE LIMA",
+   "prefeito": "MARIA DA GRA¿A ZUCCHI MORAES",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -149,5 +177,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352360/ddeb8156dbc71dbbcf6a82ff910635e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352360/fd977fb1cdce593e4ea8a96a65183b51.pdf"
  ],
- "atualizado_em": "2026-12-15T16:34"
+ "atualizado_em": "2026-12-15T18:49",
+ "versao_leitor": 2
 }

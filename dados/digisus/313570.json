@@ -161,6 +161,16 @@
    "data_consulta": "2025-04-01"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/39a3a4dc03f22c99e2d72052be41452b.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2025-04-01",
+   "formato": "exercicio",
+   "data_registro": "2025-04-01"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/4533de8522b82653e935008f1555a1b6.pdf",
@@ -177,6 +187,26 @@
    "data_consulta": "2025-04-02"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/2030257ef62f2c05460f2ca6383375cd.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2025-04-02",
+   "formato": "exercicio",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/ba2c0ce7d0b4bb974ff377d1cc67e94b.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2025-04-02",
+   "formato": "exercicio",
+   "data_registro": "2025-04-02"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/bfb19567f1a216fd2dfa0d802be44be8.pdf",
@@ -191,6 +221,90 @@
    "secretario": "MUCIO EDUARDO DA SILVA",
    "prefeito": "LUIZ CARLOS PINHEIRO",
    "data_consulta": "2025-06-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/d2a632aacd4e1ab71d164c7198e38680.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/68b42adf62263eef0a9ef5c8b1af952f.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/cf0f4dde3acfdf348c9089097f620ff1.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/0475bfd9c2cdd3d10e8f0346af7f671a.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313570/32cb841ab91372eaffb5d9477b48bd76.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313570/d7ec733acd83164085ee02ee5ab7e295.pdf",
+   "secretario": "MUCIO EDUARDO DA SILVA",
+   "prefeito": "LUIZ CARLOS PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +342,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/d2a632aacd4e1ab71d164c7198e38680.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313570/f3803c79b7fdf3fe6f7ea381b621f813.pdf"
  ],
- "atualizado_em": "2026-12-15T16:10"
+ "atualizado_em": "2026-12-15T18:36",
+ "versao_leitor": 2
 }

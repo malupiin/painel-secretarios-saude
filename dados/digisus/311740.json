@@ -201,12 +201,154 @@
    "data_consulta": "2025-02-28"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311740/aeb47c2165b1208949fa7ac30b311ae6.pdf",
+   "secretario": "ALESSANDRO PAULO LEMOS SANTOS",
+   "prefeito": "SAMUEL LOPES DE LIMA",
+   "data_consulta": "2025-02-28",
+   "formato": "periodo",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/08c10414f1ac377895478c8efa5d979c.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2025-07-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-01"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/3a9c115a3d7abd67d59eec14282c27ad.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2025-07-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-01"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/736e65f3b73b9e43018139035c952004.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/3ceb7376d6dccb0b8d7227f876d78210.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/8896119716145d034591f78c3249eb0b.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311740/ac92f9c0978bb4bfe624b15530f5a590.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2026-06-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/02296b0755f6bab0c420fe8be6464015.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311740/45211bd9746e7da92a3fc9e9be070382.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2026-06-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2026-02-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/1a6615c365ec33db1e4aa817f3641242.pdf",
    "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
    "prefeito": "",
    "data_consulta": "2026-02-09"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/169e923b81c40129070a5a137f549baa.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/04af59dce5c3e81225996b8d6ca2fb95.pdf",
+   "secretario": "ALESSANDRA FERREIRA DUTRA KNAIP",
+   "prefeito": "WILIAN FRANCISCO DE SOUZA",
+   "data_consulta": "2026-11-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -248,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/de4ac7c37652f0cd0ef9d93ea860208d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/fe0b247cfe7d233c5d0202d40c479a5d.pdf"
  ],
- "atualizado_em": "2026-12-15T16:52"
+ "atualizado_em": "2026-12-15T19:00",
+ "versao_leitor": 2
 }

@@ -153,12 +153,172 @@
    "data_consulta": "2025-02-24"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330510/5ef39aa9dc5ea636702ac27badcb8fa1.pdf",
+   "secretario": "MARCIA FERNANDES LUCAS",
+   "prefeito": "JOÃO FERREIRA NETO",
+   "data_consulta": "2025-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-02-24"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/249fdf2350efc53c87975ec16436015b.pdf",
    "secretario": "CARLOS RIBEIRO NETO",
    "prefeito": "LEONARDO VIEIRA MENDES",
    "data_consulta": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/a57a16c5e650c379feaddbc8ddd7b5e1.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/6fbb1c9472185dedf5b0899cf386cb5d.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/144efa2a071dd8e811391e8745f6a388.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/3da78fca62b7a026553669b9a20b74ec.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/75e1864a6145a08367c16a6cd81b79d6.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330510/1aa0971dda6d6536ea8d00bb08c3043f.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330510/d50d95f78ce53598418c5b04e93aa911.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/c2c10635516ea4cb9085e9c8156074b9.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/7df84656826e54b249030ae8610dd7b4.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/c8f6d8a183814780bab469aabde9437e.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/74d5990035b435044550f66e0d7ac8dc.pdf",
+   "secretario": "CARLOS RIBEIRO NETO",
+   "prefeito": "LEONARDO VIEIRA MENDES",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -195,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/c8f6d8a183814780bab469aabde9437e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330510/f486aff3f3e37c82e902ac063ce2feac.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:48",
+ "versao_leitor": 2
 }

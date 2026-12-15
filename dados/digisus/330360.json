@@ -25,6 +25,16 @@
    "data_consulta": "2022-10-19"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/5637891b71ba3cf4f12396caf68f8dae.pdf",
+   "secretario": "DIEGO XAVIER DE ALMEIDA",
+   "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
+   "data_consulta": "2022-10-19",
+   "formato": "periodo",
+   "data_registro": "2022-10-19"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/2288a3c6428c33eb25a849d8bdd45b05.pdf",
@@ -63,6 +73,16 @@
    "secretario": "DIEGO XAVIER DE ALMEIDA",
    "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
    "data_consulta": "2023-02-03"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330360/921f58b9cf138ee13889f44605ac2401.pdf",
+   "secretario": "DIEGO XAVIER DE ALMEIDA",
+   "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
+   "data_consulta": "2023-02-03",
+   "formato": "periodo",
+   "data_registro": "2023-02-03"
   },
   {
    "documento": "1º RDQA 2023",
@@ -161,6 +181,36 @@
    "data_consulta": "2024-06-24"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/afd69a7408c5a9544a1f314082be6332.pdf",
+   "secretario": "DIEGO XAVIER DE ALMEIDA",
+   "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
+   "data_consulta": "2024-06-24",
+   "formato": "exercicio",
+   "data_registro": "2024-06-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/274e451f73dfc5176a42b5a67d900e3f.pdf",
+   "secretario": "DIEGO XAVIER DE ALMEIDA",
+   "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
+   "data_consulta": "2025-02-21",
+   "formato": "periodo",
+   "data_registro": "2025-02-21"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/6cb1d31513286a2de3cf1ec33f85a171.pdf",
+   "secretario": "DIEGO XAVIER DE ALMEIDA",
+   "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
+   "data_consulta": "2025-02-21",
+   "formato": "periodo",
+   "data_registro": "2025-02-21"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/c5ea1b555c9fad910d374fdda8e1b3a3.pdf",
@@ -183,6 +233,96 @@
    "secretario": "DIEGO XAVIER DE ALMEIDA",
    "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
    "data_consulta": "2025-03-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/2789d203c9f4f21fc8d3532d84ee80b7.pdf",
+   "secretario": "DIEGO XAVIER DE ALMEIDA",
+   "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/7df01dd83c9d327bfebd21416f22c900.pdf",
+   "secretario": "MONIQUE CRISTINA RIBEIRO PIMENTEL TORRES",
+   "prefeito": "ANDRE LUIZ RAMALHO CECILIANO",
+   "data_consulta": "2025-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330360/03afa55d07a84f3ef9745c0449e8750c.pdf",
+   "secretario": "MONIQUE CRISTINA RIBEIRO PIMENTEL TORRES",
+   "prefeito": "ANDRE LUIZ RAMALHO CECILIANO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/fd7364976ca71a095d8b760c2721c452.pdf",
+   "secretario": "MONIQUE CRISTINA RIBEIRO PIMENTEL TORRES",
+   "prefeito": "ANDRE LUIZ RAMALHO CECILIANO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/2d46c4b452ecd11ffe18f02762f97899.pdf",
+   "secretario": "MONIQUE CRISTINA RIBEIRO PIMENTEL TORRES",
+   "prefeito": "ANDRE LUIZ RAMALHO CECILIANO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/88c60a2b0a70f1497a4d0f7727ed2dd9.pdf",
+   "secretario": "MONIQUE CRISTINA RIBEIRO PIMENTEL TORRES",
+   "prefeito": "ANDRE LUIZ RAMALHO CECILIANO",
+   "data_consulta": "2026-07-30",
+   "formato": "periodo",
+   "data_registro": "2026-07-30",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/9c3bce164d18516e8a2ff82b30d7f078.pdf",
+   "secretario": "MONIQUE CRISTINA RIBEIRO PIMENTEL TORRES",
+   "prefeito": "ANDRE LUIZ RAMALHO CECILIANO",
+   "data_consulta": "2026-07-30",
+   "formato": "periodo",
+   "data_registro": "2026-07-30",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -222,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/fd7364976ca71a095d8b760c2721c452.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/fdb99596b99b99c2862d10e4811c4ad3.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:47",
+ "versao_leitor": 2
 }

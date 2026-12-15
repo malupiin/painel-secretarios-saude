@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/e80c64a0ddb859dbf1f8c0b6c11ad05f.pdf",
+   "secretario": "THAIS REZENDE MENDES",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2022-08-16",
+   "formato": "periodo",
+   "data_registro": "2022-08-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/3aee5cb0c11a4093fe3e09a289964876.pdf",
+   "secretario": "THAIS REZENDE MENDES",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2022-09-08",
+   "formato": "periodo",
+   "data_registro": "2022-09-08"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315280/11fcab712a0d13c6d47582bfc8220fbe.pdf",
@@ -113,6 +133,16 @@
    "data_consulta": "2025-02-26"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/efbd7490824a24acf91b647923bbb3b1.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2025-02-26",
+   "formato": "exercicio",
+   "data_registro": "2025-02-26"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-03-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/ed85576a765d0e2f93b45b0769e7e5d7.pdf",
@@ -143,6 +173,104 @@
    "secretario": "IURY RIBEIRO REZENDE",
    "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
    "data_consulta": "2025-02-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/cef881964ec2d63ba096a63baac3625b.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "ANUAR ARANTES AMUI",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/a958a09c63c28ef6e60a7cac2e43a68b.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "ANUAR ARANTES AMUI",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315280/78f2f09ff0f8199eb96990ed07f1ca0f.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/fad156ffbeb643359b046529a7e2d760.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/29aecc1379cead0dd356135e39e3fc3f.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315280/22383c33ca1b6488fd0f09a8f0dcf383.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/8daade10370895890418027eb17f7457.pdf",
+   "secretario": "IURY RIBEIRO REZENDE",
+   "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -175,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/efbd7490824a24acf91b647923bbb3b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/fad156ffbeb643359b046529a7e2d760.pdf"
  ],
- "atualizado_em": "2026-12-15T15:26"
+ "atualizado_em": "2026-12-15T18:08",
+ "versao_leitor": 2
 }

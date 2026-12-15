@@ -129,12 +129,278 @@
    "data_consulta": "2024-03-15"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320240/c004b0a8741df37ce790937b36a5acc7.pdf",
+   "secretario": "ALESSANDRA SANTOS ALBANI",
+   "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
+   "data_consulta": "2024-03-15",
+   "formato": "periodo",
+   "data_registro": "2024-03-15"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-07-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/8643501b5f26fd45c727d6ef064a8190.pdf",
    "secretario": "ALESSANDRA SANTOS ALBANI",
    "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
    "data_consulta": "2024-06-17"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/2a9d4e1464ad99ea92beb9a4f130d41d.pdf",
+   "secretario": "ALESSANDRA SANTOS ALBANI",
+   "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
+   "data_consulta": "2024-06-17",
+   "formato": "periodo",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/4606507fe11eb71ee8c5ee307da0ba72.pdf",
+   "secretario": "ALESSANDRA SANTOS ALBANI",
+   "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/cbbdcf7e5688cd036a052314c9431249.pdf",
+   "secretario": "ALESSANDRA SANTOS ALBANI",
+   "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
+   "data_consulta": "2024-11-07",
+   "formato": "periodo",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/e4883cf2e9139d8d0c0bcc873732ac4b.pdf",
+   "secretario": "ALESSANDRA SANTOS ALBANI",
+   "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
+   "data_consulta": "2024-11-18",
+   "formato": "periodo",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/6dc7be31f0db907e7544a488593b60fb.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2025-05-08",
+   "formato": "periodo",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/049cc293dc87b609bb609f18447e5b8a.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2025-05-08",
+   "formato": "periodo",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/3a1782d8cf787f6f942f125e59b41c83.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2025-07-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-21",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/4de3d74e8ffc8c06307366ffa08495aa.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2025-07-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-21",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320240/3365f11615c4274aade72084ce72ad64.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/c3bfd152ed7a4402265acd9471e75f07.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/e3c24afed2994847c8d1dce8383514d4.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320240/757da1a7e593aee9f5885d8c6f6a77cb.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/e9426d781727308a43d19097dcd71e78.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/228130bf77ca529ffa00f79c923f940c.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/13be0a856b88759a192b58a0534cdbe9.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/5134211fcfc47c92631682e1cd1b8108.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/7cd38208e6afe7ddae99d3d2c45cfd49.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/9b62f50bccd91dd7e1dbeb05981e9e96.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/1823e6e046c222cd05e7ae8155136b0a.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/34e97a8b9ca25485028b77f7465d118f.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/e9426d781727308a43d19097dcd71e78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/ec89f318a44fa01a59e42a7e2b1ea7c1.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:10",
+ "versao_leitor": 2
 }

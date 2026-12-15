@@ -135,6 +135,130 @@
    "secretario": "OTAVIO RIBEIRO BEDINELLI",
    "prefeito": "CLAUDIO MANNARINO",
    "data_consulta": "2025-03-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/5d4a76c7b8f73e150294ff1e1a10e26b.pdf",
+   "secretario": "OTAVIO RIBEIRO BEDINELLI",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2025-04-15",
+   "formato": "exercicio",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/091644aa3b0fc74cd0da82536242c8ec.pdf",
+   "secretario": "OTAVIO RIBEIRO BEDINELLI",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2025-04-15",
+   "formato": "exercicio",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330095/51ebd4b031e52c2d7ffe73f4214e3c4f.pdf",
+   "secretario": "OTAVIO RIBEIRO BEDINELLI",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330095/bb1a2f8fc55bd77216856c44debd32eb.pdf",
+   "secretario": "OTAVIO RIBEIRO BEDINELLI",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/6ab4dc1c53bed34077972b8c67b36162.pdf",
+   "secretario": "JOAO JOSE DE SOUZA",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/99dad5a2ac4c44235589014c05310176.pdf",
+   "secretario": "JOAO JOSE DE SOUZA",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/2a90589a1d4b316a28e4bd31dad20c22.pdf",
+   "secretario": "JOAO JOSE DE SOUZA",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/182d272b40aaf55f530d6f9d9f853455.pdf",
+   "secretario": "JOAO JOSE DE SOUZA",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/94404e8a8bf7d4b09083359ec69f9bd2.pdf",
+   "secretario": "MARCELO GALDINO QUITERIO",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/afca175bbd2c00e70c86a2a10788c8d7.pdf",
+   "secretario": "MARCELO GALDINO QUITERIO",
+   "prefeito": "CLAUDIO MANNARINO",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -166,5 +290,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/f833690bfbe5f9e996e95ba9d3d5e35e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/f8a3d7ba752699d57652d68c783ecc2f.pdf"
  ],
- "atualizado_em": "2026-12-15T15:33"
+ "atualizado_em": "2026-12-15T18:14",
+ "versao_leitor": 2
 }

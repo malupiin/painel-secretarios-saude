@@ -2,6 +2,20 @@
  "retratos": [
   {
    "documento": "1º RDQA 2022",
+   "emissao": "2025-12-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/3337091c30dc1aef8dfe105e9fa89ef3.pdf",
+   "secretario": "ELISA BARRETO DOS SANTOS DAROZ",
+   "prefeito": "THIAGO PECANHA LOPES",
+   "data_consulta": "2025-10-09",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
    "emissao": "2023-03-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/db7c6b61978f87fd8e78943d56d98066.pdf",
    "secretario": "ELISA BARRETO DOS SANTOS DAROZ",
@@ -33,6 +47,78 @@
    "data_consulta": "2023-01-11"
   },
   {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-12-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/fa42a9f46a0957cef9abf63ac72b81eb.pdf",
+   "secretario": "ELISA BARRETO DOS SANTOS DAROZ",
+   "prefeito": "THIAGO PECANHA LOPES",
+   "data_consulta": "2023-01-11",
+   "formato": "periodo",
+   "data_registro": "2023-01-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-12-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/586cad08b635b2615f89d486c086fe5e.pdf",
+   "secretario": "JOSELI JOSE MARQUEZINI",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2023-01-11",
+   "formato": "periodo",
+   "data_registro": "2023-01-11"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-12-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/6db6cda48c8122dfd64e2e300590fd38.pdf",
+   "secretario": "JOSELI JOSE MARQUEZINI",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2023-01-11",
+   "formato": "periodo",
+   "data_registro": "2023-01-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/c93f7de3f937739e315360293611ee0a.pdf",
+   "secretario": "RAFAELA ABDON SOARES",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/13944218f71de52ab57aa1c4d5f087b1.pdf",
+   "secretario": "RAFAELA ABDON SOARES",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/362f5aa95e16f78d4073baeb7b6ba107.pdf",
+   "secretario": "RAFAELA ABDON SOARES",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2025-03-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/84386d088d0d43c4337bfc55a28e6de3.pdf",
@@ -41,12 +127,264 @@
    "data_consulta": "2024-08-09"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/08387d314c5d4f58e3b4c56c8d7588e3.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/4ef3ed3ce70af44c19fa6415b6eda66d.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-11-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/5c5aba2ced288da7ac262d2bad5a41b2.pdf",
    "secretario": "RAFAELA ABDON SOARES",
    "prefeito": "ANTONIO DA ROCHA SALES",
    "data_consulta": "2024-10-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/f88c5e794be9ead7d00eeebc2a0d8568.pdf",
+   "secretario": "RAFAELA ABDON SOARES",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/4c80de1ac3faf5f7f20a696f3be12d48.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/d8b1e96324e2e25e3e13a759e4652f80.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/7efe61fa5ede1ab250567a6e888096c7.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/57035da7254451234c120e844f20af84.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/88f5a2146a6c1903a9895db5ccee3040.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/46f6e49eb237cc5026fc1f0cc8c10672.pdf",
+   "secretario": "JULIO CESAR CARNEIRO",
+   "prefeito": "ANTONIO DA ROCHA SALES",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/833983e252b94497859aa8371bab95d4.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/55fd25f76bfb528c3d79bb2d2c6b5efd.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/2198c5625b57f454dd92326e2fbe273d.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/c543f5a59c12f380441015db47e233a6.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/152059fee6cfa274d9528832a75f6394.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/18bcd910ef6ef9ced62be182060f0b0f.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/0424f0a011c2c5e7dac3e32a9f3be17b.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/39b5a762be4dc692b670e159c746533c.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/2c1a2aa808459f866343c7ff4d0bec7e.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/105600319188966d18c67c2679864b68.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-05-20",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/dbe6520795e3ce3404c5562f41a6005e.pdf",
+   "secretario": "FELIPE AYUB FERNANDES",
+   "prefeito": "GENESIS ALVES BECHARA",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-05-20",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -84,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/f88c5e794be9ead7d00eeebc2a0d8568.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/fa42a9f46a0957cef9abf63ac72b81eb.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

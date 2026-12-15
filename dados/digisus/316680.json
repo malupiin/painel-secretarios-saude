@@ -114,11 +114,31 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/7640c525e5a5f49321e1084fa77ec74d.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "PAULO GIOVANI SILVEIRA DE MELO",
+   "data_consulta": "2024-06-04",
+   "formato": "exercicio",
+   "data_registro": "2024-06-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-06-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/9933af4d35a1633627cf9659f69eb8e8.pdf",
    "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
    "prefeito": "PAULO GIOVANI SILVEIRA DE MELO",
    "data_consulta": "2024-06-04"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/880951513de6129d8a16e839c16226a2.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "PAULO GIOVANI SILVEIRA DE MELO",
+   "data_consulta": "2024-10-08",
+   "formato": "exercicio",
+   "data_registro": "2024-10-08"
   },
   {
    "documento": "2º RDQA 2024",
@@ -151,6 +171,180 @@
    "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
    "prefeito": "PAULO GIOVANI SILVEIRA DE MELO",
    "data_consulta": "2025-03-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316680/f6b14ed8c5f13f94f9d6e0685c3089a3.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "PAULO GIOVANI SILVEIRA DE MELO",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316680/727a0fc04e5cf830882fa77ad7369803.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "PAULO GIOVANI SILVEIRA DE MELO",
+   "data_consulta": "2025-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/a63cb769b6d4e43e296ba989d912e91a.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2025-07-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/8f84a0f4112e9fae587cd39cb7536ac7.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2025-07-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/7132c4d77b75770a994315d3f010d7fc.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/206f9633b639a0f04936a20b142e2ac0.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/e969db8650e18c7a450f866469b57b31.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316680/a6204eb2260c505c9ebf8ee490f460b7.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/76b5127b7f437bf5468cc52214d5ff34.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316680/476827cdffd2771d7e8e03d229e89287.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316680/34f040b8adae68b6db46e89fd9f47999.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/fb0d7004f04752ed249eee118b4f948d.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/99e84ed5effb504938146fa6c23b1060.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -189,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/e969db8650e18c7a450f866469b57b31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/fb0d7004f04752ed249eee118b4f948d.pdf"
  ],
- "atualizado_em": "2026-12-15T15:30"
+ "atualizado_em": "2026-12-15T18:11",
+ "versao_leitor": 2
 }

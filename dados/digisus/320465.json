@@ -81,6 +81,16 @@
    "data_consulta": "2023-02-24"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/dd356e925b18789043045a781dda2038.pdf",
+   "secretario": "WALDIR FERONI JUNIOR",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2023-02-24",
+   "formato": "periodo",
+   "data_registro": "2023-02-24"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-10-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/daecc11cd521ac64ff9c4da4118e0fe7.pdf",
@@ -135,6 +145,172 @@
    "secretario": "ALESSANDRO NICCHIO",
    "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
    "data_consulta": "2024-06-20"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/74c0d821d3dc1c55efb3381bbd19d501.pdf",
+   "secretario": "ALESSANDRO NICCHIO",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2024-06-20",
+   "formato": "periodo",
+   "data_registro": "2024-06-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/c6d20dd4ba88df948f88af539a0001d2.pdf",
+   "secretario": "ALESSANDRO NICCHIO",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2024-06-20",
+   "formato": "periodo",
+   "data_registro": "2024-06-20"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320465/c1ac18305de1942ad26246a751b700c3.pdf",
+   "secretario": "ALESSANDRO NICCHIO",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2024-06-20",
+   "formato": "periodo",
+   "data_registro": "2024-06-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/4216856d4e113dff89a093006a916ef6.pdf",
+   "secretario": "MARTA MARTINS SOSSAI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/6a9de25fd7a7b249955367451adeb6c4.pdf",
+   "secretario": "MARTA MARTINS SOSSAI",
+   "prefeito": "PEDRO AMARILDO DALMONTE",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/ceec13414b6534841345a4153e430d38.pdf",
+   "secretario": "MARTA MARTINS SOSSAI",
+   "prefeito": "PEDRO AMARILDO DALMONTE",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320465/3ef235df49587f21f8af23900ee74ad9.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2025-12-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-12",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320465/bfcb979a6d34298819e8952e0d726af2.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2025-12-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-12",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/2ebea99f4ffa6b109832fe8ee4755ffa.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/a936cf08abc3eb2ded446458d062326c.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/b5291afab9425e07ce45bad15ec79d5f.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/0a529504ae91a70f80c912d9529db390.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/05136b4752afd7fb2f451c002ae19127.pdf",
+   "secretario": "PAULO GERALDO KUSTER GAZOLLI",
+   "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -170,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/dd356e925b18789043045a781dda2038.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/f58350ff03b08006de51ec13f0404cb5.pdf"
  ],
- "atualizado_em": "2026-12-15T16:26"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

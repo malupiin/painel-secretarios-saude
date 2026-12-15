@@ -154,6 +154,16 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/ae4869b037d935981bb52bfc5e9c8d51.pdf",
+   "secretario": "ALEX GUIMARAES NUNES",
+   "prefeito": "ADILIO ALEX DOS REIS",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-10-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/01a1e69d14829b89be228752985cd6e7.pdf",
    "secretario": "ALEX GUIMARAES NUNES",
@@ -167,6 +177,26 @@
    "secretario": "ALEX GUIMARAES NUNES",
    "prefeito": "ADILIO ALEX DOS REIS",
    "data_consulta": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-01-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312890/00d2f00c61c31dbadd0a1085214e16ab.pdf",
+   "secretario": "ALEX GUIMARAES NUNES",
+   "prefeito": "ADILIO ALEX DOS REIS",
+   "data_consulta": "2024-07-10",
+   "formato": "exercicio",
+   "data_registro": "2024-07-10"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/c08c32493f0b3e27b4b9c9edf09f23e5.pdf",
+   "secretario": "ALEX GUIMARAES NUNES",
+   "prefeito": "ADILIO ALEX DOS REIS",
+   "data_consulta": "2024-11-29",
+   "formato": "exercicio",
+   "data_registro": "2024-11-29"
   },
   {
    "documento": "1º RDQA 2024",
@@ -223,6 +253,152 @@
    "secretario": "DANIELLA QUEIROZ MOREIRA",
    "prefeito": "ADILIO ALEX DOS REIS",
    "data_consulta": "2025-01-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/b6228985cda685397d71e39356d23498.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2025-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-02-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/f843f56d933b238587d41c0cc61799aa.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2025-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-02-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/93485f5bbf2993c1ed23f493932f9791.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2025-07-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-14",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/479ac8b156c04a6883f22305118b684a.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/5d87a2f77901fa3906a0c8ad252dc047.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/1ae1e82b9615c3910c76fe8b3491fffb.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312890/7dfc8199955e4f8400b083ee7251c897.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312890/a427e69453f068626b73f8d44b9bac19.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/513ab4600695abde45728cb524df6331.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2026-02-24",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/45c8c1dfc772ca5eeac10b37df90183a.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2026-02-24",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/604d76f8f347de0ccc9dc7095eef6233.pdf",
+   "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
+   "prefeito": "ALEX GUIMARAES NUNES",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -269,5 +445,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/f5cc85c5a1cb0173865e6485b6ef2cb8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/f843f56d933b238587d41c0cc61799aa.pdf"
  ],
- "atualizado_em": "2026-12-15T16:57"
+ "atualizado_em": "2026-12-15T19:02",
+ "versao_leitor": 2
 }

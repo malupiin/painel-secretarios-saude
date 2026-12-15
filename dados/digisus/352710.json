@@ -135,6 +135,94 @@
    "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
    "prefeito": "JO¿O LUIS LOPES PANDOLFI",
    "data_consulta": "2025-01-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352710/0341064e32fd0e9e16f3fe0fa3479041.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352710/10eb71df0d385253ef03d8748011a405.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/3bb8e4791bf2fec6721e1c12aa38f415.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/a1f31a954f06701db3c206cf7fa7bd7a.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/81abe24f41b6e5b5922223ae2fa67d8e.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/e94d95213d8db5492637c1581bc66b58.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/300c122793ae36325ca658ec4ea3aee1.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/d4c36dc05b1462441ddc3e325322faa1.pdf",
+   "secretario": "SILVIA CRISTINA DE OLIVEIRA VASCONCELOS CARDOSO",
+   "prefeito": "JO¿O LUIS LOPES PANDOLFI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -164,5 +252,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/e94d95213d8db5492637c1581bc66b58.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352710/f3877c1f0f60c5eb6cc2df35d8acecc5.pdf"
  ],
- "atualizado_em": "2026-12-15T15:46"
+ "atualizado_em": "2026-12-15T18:21",
+ "versao_leitor": 2
 }

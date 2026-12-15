@@ -145,12 +145,32 @@
    "data_consulta": "2024-12-05"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/3ac8eeda6000176a03ff100fb401af11.pdf",
+   "secretario": "LARA FANTI",
+   "prefeito": "ELI DONISETI CARDOSO",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-04-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/5a85b29696560c8d5f71021d7f1fdffd.pdf",
    "secretario": "LARA FANTI",
    "prefeito": "ELI DONISETI CARDOSO",
    "data_consulta": "2024-12-09"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/dbfffb4f4791cc1fa575445ca616dd20.pdf",
+   "secretario": "LARA FANTI",
+   "prefeito": "ELI DONISETI CARDOSO",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
   },
   {
    "documento": "RAG 2024",
@@ -183,6 +203,146 @@
    "secretario": "KARINA DE MORAES ABDALA ROVERE",
    "prefeito": "APARECIDA DE FATIMA PINHEIRO",
    "data_consulta": "2025-05-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/c3ce32af50b06859f6afd559b001e441.pdf",
+   "secretario": "KARINA DE MORAES ABDALA ROVERE",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/ecdb80367170c367433a0647dfd5969f.pdf",
+   "secretario": "KARINA DE MORAES ABDALA ROVERE",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/ad10c7173440e41c0953b683297fd42d.pdf",
+   "secretario": "KARINA DE MORAES ABDALA ROVERE",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/3aaeda525003227f38f93198ff8d3806.pdf",
+   "secretario": "KARINA DE MORAES ABDALA ROVERE",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351910/7950820a433e9f03ca060edbf63efcee.pdf",
+   "secretario": "KARINA DE MORAES ABDALA ROVERE",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351910/c4e8e6357a1a3811989a6c1b75935d6b.pdf",
+   "secretario": "KARINA DE MORAES ABDALA ROVERE",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/43fc7f18a9cab86a8762894de4a9cf5d.pdf",
+   "secretario": "THAIS PINHEIRO",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/3ffd0227af9e5c5ba660bfc5ba25ac5d.pdf",
+   "secretario": "THAIS PINHEIRO",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/6788daf46b0dec11c7bd62b90c0ba283.pdf",
+   "secretario": "THAIS PINHEIRO",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2026-09-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/e66fc90fc2b28d0263d719b6a9dc9c75.pdf",
+   "secretario": "THAIS PINHEIRO",
+   "prefeito": "APARECIDA DE FATIMA PINHEIRO",
+   "data_consulta": "2026-09-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -222,5 +382,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/ecdb80367170c367433a0647dfd5969f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/f7e856257105f9ddbfe83d00fcb7e3aa.pdf"
  ],
- "atualizado_em": "2026-12-15T15:45"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

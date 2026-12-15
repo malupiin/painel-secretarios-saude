@@ -33,6 +33,16 @@
    "data_consulta": "2023-03-13"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311410/df631af9152237ceb6cf6d01aa03e1e8.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2023-03-13",
+   "formato": "periodo",
+   "data_registro": "2023-03-13"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-02-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/b24a5a083283d0b85c2f4dad4bb3c407.pdf",
@@ -89,6 +99,26 @@
    "data_consulta": "2024-06-19"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/f59b6e01f2522464c696a45e5f2b9e78.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2024-08-24",
+   "formato": "exercicio",
+   "data_registro": "2024-08-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/2f6941e298c1a16ccb75738f2a8b3de2.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2024-10-26",
+   "formato": "exercicio",
+   "data_registro": "2024-10-26"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/a3e3acc1fc3e515ccc6f18211c6f31cd.pdf",
@@ -119,6 +149,160 @@
    "secretario": "KAREN RIBEIRO DE FREITAS",
    "prefeito": "DARCI PALMA DE MELO",
    "data_consulta": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/c7ec1c31fcdbabc06bdefca3dfd12348.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/5a57ab1d18ea5cdbc26d3aa634c1edfe.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/b052d27a93daf97a55aeaa664172c1a8.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2025-10-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/3c1fe816aed8356e77e56ad7f053ead2.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2025-10-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/524c529aae284b100070fef24bc29569.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2025-11-04",
+   "formato": "periodo",
+   "data_registro": "2025-11-04",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/e09af78525f22c73972ffda8ae85c503.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2025-11-04",
+   "formato": "periodo",
+   "data_registro": "2025-11-04",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311410/71f822c5d3c8c1a106aa313c06207c48.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311410/99dbf1720a3f91f43a6d5cb08fe53cc6.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/af1f661b2a82c44ee755eb0c52af3b8d.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2026-08-31",
+   "formato": "periodo",
+   "data_registro": "2026-05-31",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/bb46243b346b428a4e2018ba29f19220.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2026-08-31",
+   "formato": "periodo",
+   "data_registro": "2026-05-31",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-05-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/6ba8605f1754edbc9ea3e8b46d1ac886.pdf",
+   "secretario": "KAREN RIBEIRO DE FREITAS",
+   "prefeito": "DARCI PALMA DE MELO",
+   "data_consulta": "2026-11-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -152,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/f59b6e01f2522464c696a45e5f2b9e78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/fdd7e19c6a966378b355e624061cc980.pdf"
  ],
- "atualizado_em": "2026-12-15T15:11"
+ "atualizado_em": "2026-12-15T17:58",
+ "versao_leitor": 2
 }

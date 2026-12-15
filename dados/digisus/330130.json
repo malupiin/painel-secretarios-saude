@@ -1,12 +1,42 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/fb53100040d05370cc12b9355de19c67.pdf",
+   "secretario": "LUCAS MAIA DE ALMEIDA VEIGA AMARAL",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2022-09-30",
+   "formato": "periodo",
+   "data_registro": "2022-09-30"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/ced424173ee8d5f35b75f09d591a79c5.pdf",
+   "secretario": "LUCAS MAIA DE ALMEIDA VEIGA AMARAL",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2022-09-30",
+   "formato": "periodo",
+   "data_registro": "2022-09-30"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2024-05-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330130/f0ab7b1ac9db7918a1159bbb7844e03a.pdf",
    "secretario": "LUCAS MAIA DE ALMEIDA VEIGA AMARAL",
    "prefeito": "RAMON DIAS GIDALTE",
    "data_consulta": "2023-04-03"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/3caeea342b0b76a869f9aa25387f16d5.pdf",
+   "secretario": "LUCAS MAIA DE ALMEIDA VEIGA AMARAL",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2023-04-03",
+   "formato": "periodo",
+   "data_registro": "2023-04-03"
   },
   {
    "documento": "1º RDQA 2023",
@@ -57,12 +87,144 @@
    "data_consulta": "2024-12-28"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330130/e58a7bb4ddb0ceb3fdf38966b04eb31b.pdf",
+   "secretario": "PEDRO YGOR GADELHA MOTA DOS SANTOS",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/4396794e64485015f5a3720b2b4a6b3e.pdf",
    "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
    "prefeito": "RAMON DIAS GIDALTE",
    "data_consulta": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/755b7f02c332fe3e1bd7cafa2a65393f.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/aa481655a6712c5ebf2b18c8baf464a4.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/7d51ebbef20354ae78727fe832111eee.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330130/29d2987e9dd02bbe21a707aa7924cc52.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/b41f01c2b694971c4cab13652e1cdcb4.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330130/84bf34df94a14d0f2cf6f264bf703515.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/b26498d71719eabcd78982b4180d344f.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/9bbf9795a3af43db618136acb643621a.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/0f8b25ed45963a76527f1d428aebaeb0.pdf",
+   "secretario": "LUCIANA DE OLIVEIRA DAMES FREITAS GARCIA",
+   "prefeito": "RAMON DIAS GIDALTE",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -88,5 +250,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/d595908257a8260033a0cf20a1c322e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/fb53100040d05370cc12b9355de19c67.pdf"
  ],
- "atualizado_em": "2026-12-15T17:17"
+ "atualizado_em": "2026-12-15T19:14",
+ "versao_leitor": 2
 }

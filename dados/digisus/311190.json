@@ -137,6 +137,16 @@
    "data_consulta": "2024-01-02"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/42b2cd2dca3a5ff42d365f060cf5e5de.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-02-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/d6a36d1c4a39a0e413d3db8c705ac6dc.pdf",
@@ -151,6 +161,184 @@
    "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
    "prefeito": "AENDER ANASTACIO DE MORAIS",
    "data_consulta": "2024-08-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311190/79d916317d72c646cb49643f1b1b473e.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2025-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/bfba1b656a3c9d9bce069d880e4127e7.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/f28c2c65cbed3b20bbbf2b17fa322beb.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/c318486ef975723bda80f6925a9ca478.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/d65d2fff1efc05682ae7a29d4f2abf67.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/07b44961a6249f280c4bc77fa38d711f.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311190/0c5e0a019828979ca73fcf43472fd2c7.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311190/6960fa248b91948c7fcae88893a4c11f.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/1699652a53766a1beab5f46413c1774a.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/2f4c18d94972cd8b972a1c583c1a1557.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/673177b324d703717ee27040f171c7e4.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/f2cfd019d9f359ec97a6bee518b331bc.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-11-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/677bf434707953bde4f86d62412e77c2.pdf",
+   "secretario": "EDNEA APARECIDA JERONIMO MARTINS",
+   "prefeito": "AENDER ANASTACIO DE MORAIS",
+   "data_consulta": "2026-11-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -188,5 +376,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/f2a13c361e13a61b946c689b2e49219e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311190/f2cfd019d9f359ec97a6bee518b331bc.pdf"
  ],
- "atualizado_em": "2026-12-15T15:11"
+ "atualizado_em": "2026-12-15T17:57",
+ "versao_leitor": 2
 }

@@ -25,6 +25,26 @@
    "data_consulta": "2023-04-23"
   },
   {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-07-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/a60d7eeb9cc015c370667155ce21c755.pdf",
+   "secretario": "ELIZABETH HELENA CORREA LEITE",
+   "prefeito": "CELSO ANTONIO ROMANO",
+   "data_consulta": "2023-04-23",
+   "formato": "periodo",
+   "data_registro": "2023-04-23"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-07-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/79368fde5cb82f6bed95a5f91fe704a5.pdf",
+   "secretario": "ELIZABETH HELENA CORREA LEITE",
+   "prefeito": "CELSO ANTONIO ROMANO",
+   "data_consulta": "2023-04-23",
+   "formato": "periodo",
+   "data_registro": "2023-04-23"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-07-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/61d866332f3c46fd8c56c701527c7056.pdf",
@@ -151,6 +171,50 @@
    "secretario": "ELIZABETH HELENA CORREA LEITE",
    "prefeito": "CELSO ANTONIO ROMANO",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/4009761237c18598ec989e7e1f43a6f7.pdf",
+   "secretario": "MARIA JANETE VALERIO",
+   "prefeito": "FRANCISCO DIAS MANCANO JUNIOR",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/56a6457709ad839b91991081def440b1.pdf",
+   "secretario": "MARIA JANETE VALERIO",
+   "prefeito": "FRANCISCO DIAS MANCANO JUNIOR",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/abb3d8e6c3d13df7703e95f1b6a81034.pdf",
+   "secretario": "MARIA JANETE VALERIO",
+   "prefeito": "FRANCISCO DIAS MANCANO JUNIOR",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351860/370068932db10e5e09b3aa71fcb4fa8a.pdf",
+   "secretario": "MARIA JANETE VALERIO",
+   "prefeito": "FRANCISCO DIAS MANCANO JUNIOR",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -180,5 +244,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/c9d7c19e2900a039c39d13eb52013682.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351860/f0473c067c802fc164e779d4c029a1e8.pdf"
  ],
- "atualizado_em": "2026-12-15T15:45"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

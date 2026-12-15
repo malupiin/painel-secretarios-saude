@@ -183,6 +183,216 @@
    "secretario": "ROGERIO LEMOS DE SOUSA",
    "prefeito": "AÉCIO GUEDES SOARES",
    "data_consulta": "2024-10-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314180/dd513f913dc8ad48f0ca2d7bdcaf4d8e.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314180/9f21ac8b761b64dacc1b65710e471aab.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/f38a3300083fef8980dba7ad18a959af.pdf",
+   "secretario": "ROGERIO LEMOS DE SOUSA",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/17e20cdf35a2fc117fd7133a3701f10f.pdf",
+   "secretario": "ROGERIO LEMOS DE SOUSA",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/c56a1d2611f5fa1609edaabf09c63b23.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/7cf788dee80d1191675aee95c79ca0f7.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/0da1a4dd4aa9d15a14eaf8da7e08e448.pdf",
+   "secretario": "ROGERIO LEMOS DE SOUSA",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/4964e758e373142a587107fe1aed6d0c.pdf",
+   "secretario": "ROGERIO LEMOS DE SOUSA",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/6902d2e9323e453dad4bad241584b510.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "AÉCIO GUEDES SOARES",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/5275c228d99fafa3312832b0d12a685e.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/3b28e8456718ca69830a1f5de023e20c.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/ae351bbab8594b943d59a7ab7932bb4f.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/581e3a686a344ae873de7f068c616bca.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314180/946cb6df682f43a25e44f503fb175317.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314180/35e7dff7440bbc6bf0e1a0c42b379aa8.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/5ed693e6a083f3e642ca539afdf5a8e3.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2026-07-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/23bca90b6c7879c5933135b99433b344.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -227,5 +437,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/e150d495c72576449a9ae6a8acc515a1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/f38a3300083fef8980dba7ad18a959af.pdf"
  ],
- "atualizado_em": "2026-12-15T15:21"
+ "atualizado_em": "2026-12-15T18:06",
+ "versao_leitor": 2
 }

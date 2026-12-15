@@ -161,12 +161,174 @@
    "data_consulta": "2024-10-15"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320255/5fea4148cf4d4bc5d124f9cdd55e70be.pdf",
+   "secretario": "FLEDSON DIAS MESSIAS",
+   "prefeito": "AILTON DA COSTA SILVA",
+   "data_consulta": "2024-10-15",
+   "formato": "periodo",
+   "data_registro": "2024-10-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320255/465773f70e22d6d638e1ae50f58bf891.pdf",
+   "secretario": "FLEDSON DIAS MESSIAS",
+   "prefeito": "AILTON DA COSTA SILVA",
+   "data_consulta": "2024-10-15",
+   "formato": "periodo",
+   "data_registro": "2024-10-15"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/05d620061c9ca34c7ff6c2a81d696f18.pdf",
    "secretario": "KEYLA LIMA PEREIRA",
    "prefeito": "AILTON DA COSTA SILVA",
    "data_consulta": "2025-01-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/3ee5f97f1bb11e96a8de4957eb54d296.pdf",
+   "secretario": "KEYLA LIMA PEREIRA",
+   "prefeito": "AILTON DA COSTA SILVA",
+   "data_consulta": "2025-01-24",
+   "formato": "periodo",
+   "data_registro": "2025-01-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/75d7c38bfceb2d8d25e9d3b91d7b6719.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/103f1a7f4455453af44df6857349a321.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/74bda4c2821f81b3112bc74023cb5e2e.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/1ecaac9d1c1e3047363382d22db0d1c2.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/0423a53c446aa1fc267facb249e75327.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320255/7f34de5443588583722ed71c77bbbb68.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/6f3dc4b1f7f675bbc38866ec65f85874.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320255/9743843dc5edf54a90accbf0f9543cfe.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/6db66ad2eea1c139bd7ea27b5adf8a9d.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/7bbe747af2f90d5374edec539fca4d85.pdf",
+   "secretario": "MARCIO CLAYTON DA SILVA",
+   "prefeito": "REGINALDO SIMAO DE SOUZA",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -205,5 +367,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/fca5a42c7dd4b0d8991f67b571342c0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320255/fe36fd0afb53fdfacedd46615085b59e.pdf"
  ],
- "atualizado_em": "2026-12-15T16:22"
+ "atualizado_em": "2026-12-15T18:43",
+ "versao_leitor": 2
 }

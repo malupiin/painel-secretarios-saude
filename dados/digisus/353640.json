@@ -57,6 +57,16 @@
    "data_consulta": "2023-01-04"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353640/2cd49d6dfaa4f9b079fc38a4709ff054.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2023-01-04",
+   "formato": "periodo",
+   "data_registro": "2023-01-04"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-05-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/77af21c9f300abfe5849575961760347.pdf",
@@ -154,6 +164,16 @@
   },
   {
    "documento": "RAG 2024",
+   "emissao": "2025-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353640/4cd36580aedf86b88a70b45c6a599786.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2024-04-30",
+   "formato": "exercicio",
+   "data_registro": "2024-04-30"
+  },
+  {
+   "documento": "RAG 2024",
    "emissao": "2025-05-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353640/4aaf861c88c4a062694034d358dcfb49.pdf",
    "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
@@ -186,11 +206,51 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2024-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/ce54a8eeb5b88c0d748ead7004acc836.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2024-09-09",
+   "formato": "exercicio",
+   "data_registro": "2024-09-09"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2025-05-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/80d4bf40674406369252f3d6886619b5.pdf",
    "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
    "prefeito": "ANTONIO SIMONATO",
    "data_consulta": "2024-09-09"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353640/773b6552e361524f9b2eba682d37123f.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353640/4706ef535de98db8788efa629aec7694.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353640/63607f3a4e34f1eca2495b185bfb655f.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
   },
   {
    "documento": "1º RDQA 2025",
@@ -199,6 +259,124 @@
    "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
    "prefeito": "ANTONIO SIMONATO",
    "data_consulta": "2025-05-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/ee6340a5abf3677608c8dd86c6f0c1a2.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2025-05-08",
+   "formato": "periodo",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/2419f6fa67486d9f473575f2cbd07ee5.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2025-05-08",
+   "formato": "periodo",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/a55986db14802266e6eec1b90f8c274b.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ERMES DA SILVA",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/2ad73eec6dae1f89a89a988dd19a459e.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ERMES DA SILVA",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/cc6e3a77bc5f575b8a6177e0d3830593.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ERMES DA SILVA",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/a297e18dbe05477029d2dd64e4c1ccb8.pdf",
+   "secretario": "MARCOS ROBERTO DA COSTA GIRALDO",
+   "prefeito": "ERMES DA SILVA",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/3526ae96b83512b31f9720819d94d0a7.pdf",
+   "secretario": "CRISTINA FERNANDES BAZILIO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/8e66d50afb8e7d877499f96a0915886d.pdf",
+   "secretario": "CRISTINA FERNANDES BAZILIO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/6976340f2b7b3cb0f3012c91a1d269df.pdf",
+   "secretario": "CRISTINA FERNANDES BAZILIO",
+   "prefeito": "ANTONIO SIMONATO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -243,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/ee6340a5abf3677608c8dd86c6f0c1a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/f9a1f3ef30ec4efc0b5709507095b752.pdf"
  ],
- "atualizado_em": "2026-12-15T15:49"
+ "atualizado_em": "2026-12-15T18:23",
+ "versao_leitor": 2
 }

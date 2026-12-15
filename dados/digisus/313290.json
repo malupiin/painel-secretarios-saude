@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "RAG 2022",
+   "emissao": "2023-09-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/71ed172b2136a5bc0638f5e79e0b38f3.pdf",
+   "secretario": "PRISCILA MARCOMINI DIAS",
+   "prefeito": "RONALDO PEREIRA DIAS",
+   "data_consulta": "2023-05-05",
+   "formato": "exercicio",
+   "data_registro": "2023-05-05"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/bbbb276f54d2905aac11f41bc79e9346.pdf",
+   "secretario": "PRISCILA MARCOMINI DIAS",
+   "prefeito": "RONALDO PEREIRA DIAS",
+   "data_consulta": "2023-05-05",
+   "formato": "exercicio",
+   "data_registro": "2023-05-05"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2024-06-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/b5e6b3f477f933f20fa86b84d3470b07.pdf",
@@ -89,6 +109,16 @@
    "data_consulta": "2024-03-01"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/02d77527361c9da8cbb7aabde9a4419c.pdf",
+   "secretario": "PRISCILA MARCOMINI DIAS",
+   "prefeito": "RONALDO PEREIRA DIAS",
+   "data_consulta": "2024-05-24",
+   "formato": "exercicio",
+   "data_registro": "2024-05-24"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/52a9c46cc7d920fb477c6df80d2552e1.pdf",
@@ -97,12 +127,196 @@
    "data_consulta": "2024-12-02"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/9c22480c2ceb6bd3680ab307a36a2c45.pdf",
+   "secretario": "PRISCILA MARCOMINI DIAS",
+   "prefeito": "RONALDO PEREIRA DIAS",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/62cd02ec1e3623fd7d6db492293baa18.pdf",
+   "secretario": "PRISCILA MARCOMINI DIAS",
+   "prefeito": "RONALDO PEREIRA DIAS",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/c13739c480415fc383843d348b6a7321.pdf",
    "secretario": "PRISCILA MARCOMINI DIAS",
    "prefeito": "RONALDO PEREIRA DIAS",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/edea8c3355739f58af28d088caf3933f.pdf",
+   "secretario": "PRISCILA MARCOMINI DIAS",
+   "prefeito": "RONALDO PEREIRA DIAS",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/7e9fb3b7c28701af3af065f82f53a43a.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/090db27079a05a57815613d4d78198f0.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/d0fcc8b976069def3deec7f967d664a6.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/3f18e13607c2fc45f52b80441fe94973.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/3c7f0430014de2961881908df15fb60f.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/002ff3ea70832df186784bc2f6424871.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/3fe37383ccdf603a1303578e7d4c9aba.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/95880c6383361a4c2cd615c5ebf69680.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/5a92f21340be99c0108f72ab42a8f5fa.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/8b877de131ce91d0e7e86e265051e6c7.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/05a4d67e65202d45757c2e6d7735155f.pdf",
+   "secretario": "ARIANE LEONEL COLOMBAROLLI",
+   "prefeito": "ROGERIO ANTONIO CAMPAGNOLI DA SILVA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-07-02",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -137,5 +351,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/d0fcc8b976069def3deec7f967d664a6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/f35f693276c8ca9a645f3a30e6b4a84a.pdf"
  ],
- "atualizado_em": "2026-12-15T16:06"
+ "atualizado_em": "2026-12-15T18:34",
+ "versao_leitor": 2
 }

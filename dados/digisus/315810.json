@@ -49,6 +49,16 @@
    "data_consulta": "2023-01-09"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315810/8196ce7d585c28214df0a89a0694835a.pdf",
+   "secretario": "ARLENE VIANA CAMPOS",
+   "prefeito": "MARCOS VINICIUS SOUZA CARVALHO",
+   "data_consulta": "2023-01-09",
+   "formato": "periodo",
+   "data_registro": "2023-01-09"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315810/5eae5a26057bbcf94ee9f66782968f1c.pdf",
@@ -145,12 +155,70 @@
    "data_consulta": "2024-10-31"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315810/089b56f05853dc8a6eb9680fda75e6e7.pdf",
+   "secretario": "ARLENE VIANA CAMPOS",
+   "prefeito": "MARCOS VINICIUS SOUZA CARVALHO",
+   "data_consulta": "2024-10-31",
+   "formato": "periodo",
+   "data_registro": "2024-10-31"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-06-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315810/78e7a7e487602efeb5907adfc302dcbb.pdf",
    "secretario": "ARLENE VIANA CAMPOS",
    "prefeito": "MARCOS VINICIUS SOUZA CARVALHO",
    "data_consulta": "2025-05-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315810/0d2c820904871db75bd585de61da4c51.pdf",
+   "secretario": "ARLENE VIANA CAMPOS",
+   "prefeito": "MARCOS VINICIUS SOUZA CARVALHO",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315810/763fc4e6a1b52c34cec289f985ec80c2.pdf",
+   "secretario": "VANUSA DIAS COSTA",
+   "prefeito": "DAMIAO SOUZA ORMUNDO",
+   "data_consulta": "2025-05-18",
+   "formato": "periodo",
+   "data_registro": "2025-05-18"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315810/5689e6e8529b33eac8db1568a0308837.pdf",
+   "secretario": "VANUSA DIAS COSTA",
+   "prefeito": "DAMIAO SOUZA ORMUNDO",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315810/caf20d5fea4626f8f20ecfd6e574c0bc.pdf",
+   "secretario": "VANUSA DIAS COSTA",
+   "prefeito": "DAMIAO SOUZA ORMUNDO",
+   "data_consulta": "2026-07-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -180,5 +248,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315810/cd21ac4f9ebc2c9c33afb364ac3f5fd0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315810/e0653c660c2e1c0be6081137771065cc.pdf"
  ],
- "atualizado_em": "2026-12-15T16:18"
+ "atualizado_em": "2026-12-15T18:41",
+ "versao_leitor": 2
 }

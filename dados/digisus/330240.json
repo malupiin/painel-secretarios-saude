@@ -129,6 +129,16 @@
    "data_consulta": "2024-03-30"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330240/324edc385528145155e849a814fed966.pdf",
+   "secretario": "ALEXANDRE AZEVEDO DA CRUZ",
+   "prefeito": "WELBERTH PORTO DE REZENDE",
+   "data_consulta": "2024-03-30",
+   "formato": "periodo",
+   "data_registro": "2024-03-30"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/edad4fad2d9417a4195268f1ce51a855.pdf",
@@ -167,6 +177,90 @@
    "secretario": "LUCAS DIAS RODRIGUES",
    "prefeito": "WELBERTH PORTO DE REZENDE",
    "data_consulta": "2025-05-28"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330240/4167fce8db5af8dc1592b5e06083ba66.pdf",
+   "secretario": "LUCAS DIAS RODRIGUES",
+   "prefeito": "ALUIZIO DOS SANTOS JUNIOR",
+   "data_consulta": "2025-07-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-09",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330240/039e674d4932f8fef4e44e8176aff6f7.pdf",
+   "secretario": "LUCAS DIAS RODRIGUES",
+   "prefeito": "ALUIZIO DOS SANTOS JUNIOR",
+   "data_consulta": "2025-07-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-09",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/32784d115b8f0380104aaa0c4df535e6.pdf",
+   "secretario": "LUCAS DIAS RODRIGUES",
+   "prefeito": "WELBERTH PORTO DE REZENDE",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/2dcaafac280a72038601cba99c0620cf.pdf",
+   "secretario": "LUCAS DIAS RODRIGUES",
+   "prefeito": "WELBERTH PORTO DE REZENDE",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/0aa9c42985e80dd73f7cdf690e3ff4d2.pdf",
+   "secretario": "LUCAS DIAS RODRIGUES",
+   "prefeito": "WELBERTH PORTO DE REZENDE",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/5868a9c0ea5e5868af2df4909beaeef6.pdf",
+   "secretario": "LUCAS DIAS RODRIGUES",
+   "prefeito": "WELBERTH PORTO DE REZENDE",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -199,5 +293,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/e1d7d2ef2efa2cc81df0d7847a232cfd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330240/edad4fad2d9417a4195268f1ce51a855.pdf"
  ],
- "atualizado_em": "2026-12-15T17:18"
+ "atualizado_em": "2026-12-15T19:14",
+ "versao_leitor": 2
 }

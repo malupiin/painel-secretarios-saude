@@ -1,6 +1,46 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/8bc78500f1a03fc149de421ba40f71fc.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2024-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-14"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/e13de9af0e93683a34c21cf823276b0e.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2024-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315590/94a0d61653fcdec36ca0718d05c5173d.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2024-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315590/5e09cb160a15aefc623abb2ce386ac0d.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2024-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-14"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-12-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/44b03c73aae89d0d52ce4ac40b2eb888.pdf",
@@ -15,6 +55,92 @@
    "secretario": "MARCELO NACARATE PEREIRA SIMOES",
    "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
    "data_consulta": "2024-12-15"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/02f30d23357b53f661bdf2f4f30f09b9.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2025-08-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315590/4dd3451916bf27e01ab4dc01860e0abe.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315590/22896dd1f60ac150faeb3b2d85fbf555.pdf",
+   "secretario": "MARCELO NACARATE PEREIRA SIMOES",
+   "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/76cafe68a8a0b714692cdad2e4514242.pdf",
+   "secretario": "DANIEL PEREIRA PAIVA",
+   "prefeito": "ANTONIO MARCIO VIEIRA",
+   "data_consulta": "2025-06-27",
+   "formato": "periodo",
+   "data_registro": "2025-06-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/68a2fc7215b5d06e85c282c9270b4260.pdf",
+   "secretario": "DANIEL PEREIRA PAIVA",
+   "prefeito": "ANTONIO MARCIO VIEIRA",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/92d5dea8d2faf815fda4ca2815b31eb2.pdf",
+   "secretario": "DANIEL PEREIRA PAIVA",
+   "prefeito": "ANTONIO MARCIO VIEIRA",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/11ae1b653a04b5d22b8b09dd24c56783.pdf",
+   "secretario": "DANIEL PEREIRA PAIVA",
+   "prefeito": "ANTONIO MARCIO VIEIRA",
+   "data_consulta": "2026-11-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -32,5 +158,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/d0b260c352a3aa384fb91eeae0ec6143.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/e13de9af0e93683a34c21cf823276b0e.pdf"
  ],
- "atualizado_em": "2026-12-15T15:28"
+ "atualizado_em": "2026-12-15T18:06",
+ "versao_leitor": 2
 }

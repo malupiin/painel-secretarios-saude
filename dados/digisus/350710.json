@@ -161,6 +161,16 @@
    "data_consulta": "2024-12-26"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/6eef4b0c29c205392aa30ba442670e4a.pdf",
+   "secretario": "HELIO MUSCIO FILHO",
+   "prefeito": "BENEDITO RODRIGUES DA SILVA FILHO",
+   "data_consulta": "2024-12-26",
+   "formato": "exercicio",
+   "data_registro": "2024-12-26"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/49f978801a46f743dafb59189b54f86f.pdf",
@@ -169,12 +179,182 @@
    "data_consulta": "2024-12-26"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/2d60fc310bf97b1b1b6bb46d03714163.pdf",
+   "secretario": "HELIO MUSCIO FILHO",
+   "prefeito": "BENEDITO RODRIGUES DA SILVA FILHO",
+   "data_consulta": "2024-12-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-26"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350710/dded2ed78a11f77ce57fc5e271cb3741.pdf",
    "secretario": "MARIA GORETI PINAFFI HEGER",
    "prefeito": "BENEDITO RODRIGUES DA SILVA FILHO",
    "data_consulta": "2025-03-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350710/d0582e8cdbd0da044dae807500bc87ec.pdf",
+   "secretario": "MARIA GORETI PINAFFI HEGER",
+   "prefeito": "BENEDITO RODRIGUES DA SILVA FILHO",
+   "data_consulta": "2025-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-03-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/6101eaa7e331a3100268d70aed4a772c.pdf",
+   "secretario": "ANA LUCIA DE ALMEIDA",
+   "prefeito": "SERGIO FERREIRA",
+   "data_consulta": "2025-06-02",
+   "formato": "periodo",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/fb2a4af4effaf1ad620a89f7df01d166.pdf",
+   "secretario": "ANA LUCIA DE ALMEIDA",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2025-11-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/3cbc9e673a17391036ec4b09e8f9a2de.pdf",
+   "secretario": "ANA LUCIA DE ALMEIDA",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2025-11-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/e9d1c2fdaa228e88bbefcb24583ef67a.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/ad97edf90f7f84bf307730218104e384.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350710/84784b318ff4f331367250e8e81cff9b.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/875789e1db93bb7ff020533e391db2e2.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-07-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/c35b3234afa8efe35004cc5632ce61a9.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-07-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/89002c823c4c70e4cf77feaba17f01f4.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-11-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/2f3ff246ac9bae0df37620c461ddecbd.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-11-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/9a2188327eb0aa84953f1334604ff6ae.pdf",
+   "secretario": "JANE MIRIAN CRISPIM",
+   "prefeito": "PAULO AFONSO FERREIRA BUENO",
+   "data_consulta": "2026-11-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -215,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/fb2a4af4effaf1ad620a89f7df01d166.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/fd032b6c4a1f943c12f3a681ad3d4e25.pdf"
  ],
- "atualizado_em": "2026-12-15T17:21"
+ "atualizado_em": "2026-12-15T19:27",
+ "versao_leitor": 2
 }

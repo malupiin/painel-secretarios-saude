@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/409b3f3451b43eb655a28d92a55e218f.pdf",
+   "secretario": "MIRIAM CURCIO LOPES DE CASTRO",
+   "prefeito": "ANA VIRTUDES MIRON SOLER",
+   "data_consulta": "2022-06-28",
+   "formato": "exercicio",
+   "data_registro": "2022-06-28"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/173e3fff0848f4cc3ef6d0966c606e06.pdf",
@@ -159,6 +169,170 @@
    "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
    "prefeito": "WALTER RODRIGO DA SILVA",
    "data_consulta": "2025-05-22"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/aa3dfc598fd7fed5b5654cf8f26f758c.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/743268a72140a5872fbb1abf0094e86e.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/95b09bd12aaf72910c816c7698e2e05b.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/b1b8f75c76c693dd409df9ee15309f2c.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354180/69d6c2bbb55893f07b61d4736c43ff32.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/c9630c6a43f3ed12ef338a8007ad8dab.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354180/b2e2b072389aeb95b0e7274cc875c6af.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/1b063e6366e644ecea658c77a1b93255.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/83b3685a0924c21c9d82ebfce6732c08.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/bf7fe50160e24fe74cb14fd47850ec85.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/ec5fe1e78294ceaacf6ffaa57d9f5baa.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/8dadea92b0f0a561b2e77d3f8d508737.pdf",
+   "secretario": "FRANCISLAINE APARECIDA MADALENA DE SOUZA",
+   "prefeito": "WALTER RODRIGO DA SILVA",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -196,5 +370,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/e03d0726b2f0f668cda96f53fe6ab9e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/ec5fe1e78294ceaacf6ffaa57d9f5baa.pdf"
  ],
- "atualizado_em": "2026-12-15T16:40"
+ "atualizado_em": "2026-12-15T18:52",
+ "versao_leitor": 2
 }

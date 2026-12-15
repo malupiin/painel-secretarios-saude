@@ -105,12 +105,52 @@
    "data_consulta": "2024-02-24"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/6bc637050dc8f9ad1f137af780fd2894.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "SIDICLEI GILES DE ANDRADE",
+   "data_consulta": "2024-05-07",
+   "formato": "exercicio",
+   "data_registro": "2024-05-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/f48d7b3a9378b306ee076b688b72bc9a.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "SIDICLEI GILES DE ANDRADE",
+   "data_consulta": "2024-05-07",
+   "formato": "exercicio",
+   "data_registro": "2024-05-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/a76ef85eedc546bf08e27b12e44622b5.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "SIDICLEI GILES DE ANDRADE",
+   "data_consulta": "2024-05-07",
+   "formato": "exercicio",
+   "data_registro": "2024-05-07"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/6bdf81954d60a171aa11838ec530d269.pdf",
    "secretario": "VINICIUS DE MOURA STANGE",
    "prefeito": "SIDICLEI GILES DE ANDRADE",
    "data_consulta": "2024-09-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/814e96edbc4e4d381fb22b02af6b445d.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "SIDICLEI GILES DE ANDRADE",
+   "data_consulta": "2024-11-13",
+   "formato": "exercicio",
+   "data_registro": "2024-11-13"
   },
   {
    "documento": "3º RDQA 2024",
@@ -151,6 +191,146 @@
    "secretario": "VINICIUS DE MOURA STANGE",
    "prefeito": "AGMAIR ARAUJO NASCIMENTO",
    "data_consulta": "2025-06-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/7a32fb463dde1b5503fa7ee40db35c0d.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/06f4f14f7a4dff71346948460edc9503.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/11ff69948d46bf5cea191f4a31946bcd.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/b8344f823c425a081e7b7112a9fbcfdd.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320400/c6219a7d9ebd74c8f858d850a5964523.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320400/cd654de2107f712bafe62960008100be.pdf",
+   "secretario": "VINICIUS DE MOURA STANGE",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/a1814e73d502e1d6ed131a6d055823e9.pdf",
+   "secretario": "MARCIO MARQUES DOS REIS",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/00734ebced7060b037e65c5bcff35d11.pdf",
+   "secretario": "MARCIO MARQUES DOS REIS",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/b819bac4cefe932708a1c2983ec4d905.pdf",
+   "secretario": "MARCIO MARQUES DOS REIS",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-06-16",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/a7b88c5b4f84eea76a4cc250e2161997.pdf",
+   "secretario": "MARCIO MARQUES DOS REIS",
+   "prefeito": "AGMAIR ARAUJO NASCIMENTO",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-06-16",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -188,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/f48d7b3a9378b306ee076b688b72bc9a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320400/f8fdc9c7835e27e011720ceb081f4fbb.pdf"
  ],
- "atualizado_em": "2026-12-15T15:32"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

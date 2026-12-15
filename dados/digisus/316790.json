@@ -193,6 +193,36 @@
    "data_consulta": "2025-02-03"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316790/d35088dbdc36a40b5f274fa828cef8c3.pdf",
+   "secretario": "IVAIR SOARES DE SOUZA FILHO",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-02-14",
+   "formato": "periodo",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316790/71dd8cd7e4eead12c062713b2eb9c266.pdf",
+   "secretario": "IVAIR SOARES DE SOUZA FILHO",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-02-14",
+   "formato": "periodo",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316790/a2a076c1ca9696fa5884b4fc83e93173.pdf",
+   "secretario": "IVAIR SOARES DE SOUZA FILHO",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-02-14",
+   "formato": "periodo",
+   "data_registro": "2025-02-14"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/63674e4d99eabde35a491f43b455f670.pdf",
@@ -215,6 +245,102 @@
    "secretario": "JOSE APARECIDO DE SOUSA",
    "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
    "data_consulta": "2025-04-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/9735279776914b7bd63175cafaf971d2.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/df596d5efdf140cac5533eb5215ce68f.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/daac0f7e8deceebba1727d241817984e.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/a1296440653a5967ea43a05146a3b394.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/9af3ff0030651651d616117fbc120298.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/2fc3644d303861368630833141fb3ca5.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/8061ae50613c95f34afd810637b5ca3a.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2026-07-10",
+   "formato": "periodo",
+   "data_registro": "2026-07-10",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/f3243aa0de75adf5b6f38fb7c53708db.pdf",
+   "secretario": "JOSE APARECIDO DE SOUSA",
+   "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
+   "data_consulta": "2026-07-10",
+   "formato": "periodo",
+   "data_registro": "2026-07-10",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -257,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/df596d5efdf140cac5533eb5215ce68f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/f3243aa0de75adf5b6f38fb7c53708db.pdf"
  ],
- "atualizado_em": "2026-12-15T16:19"
+ "atualizado_em": "2026-12-15T18:41",
+ "versao_leitor": 2
 }

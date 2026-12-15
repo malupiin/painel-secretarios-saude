@@ -87,6 +87,86 @@
    "secretario": "MARIA ALICE FERNANDES FERREIRA",
    "prefeito": "DANILO WAGNER VELOSO",
    "data_consulta": "2024-10-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316240/471ba15721008c3152fe6f34dfe046e9.pdf",
+   "secretario": "MARIA ALICE FERNANDES FERREIRA",
+   "prefeito": "DANILO WAGNER VELOSO",
+   "data_consulta": "2024-12-03",
+   "formato": "periodo",
+   "data_registro": "2024-12-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316240/b318cdcb8476d26eb9aaa36aa355811b.pdf",
+   "secretario": "MARIA ALICE FERNANDES FERREIRA",
+   "prefeito": "DANILO WAGNER VELOSO",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316240/c99afc09c0685bb4b29cd66814e46edc.pdf",
+   "secretario": "FAGNER MAGELA FERNANDES CORDEIRO",
+   "prefeito": "FABIO LUIZ FERNANDES CORDEIRO",
+   "data_consulta": "2025-08-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316240/68679c37f48e77474f7f9e6ed44bd149.pdf",
+   "secretario": "FAGNER MAGELA FERNANDES CORDEIRO",
+   "prefeito": "FABIO LUIZ FERNANDES CORDEIRO",
+   "data_consulta": "2026-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316240/61c7b29be3d9c5dd8c79cfa3dcadde12.pdf",
+   "secretario": "FAGNER MAGELA FERNANDES CORDEIRO",
+   "prefeito": "FABIO LUIZ FERNANDES CORDEIRO",
+   "data_consulta": "2026-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316240/a90a6aeaa60e9d58b04d790aec77e700.pdf",
+   "secretario": "FAGNER MAGELA FERNANDES CORDEIRO",
+   "prefeito": "FABIO LUIZ FERNANDES CORDEIRO",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -108,5 +188,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316240/d9ebef039ac1ce44bfbad0d622a15f39.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316240/f8dbbace21ca69d368b147111cb3045e.pdf"
  ],
- "atualizado_em": "2026-12-15T17:10"
+ "atualizado_em": "2026-12-15T19:09",
+ "versao_leitor": 2
 }

@@ -135,6 +135,96 @@
    "secretario": "LUCIANO OTAVIO BAETA CHARTONE DE PAULA",
    "prefeito": "AMARILIO ANTONIO FERREIRA",
    "data_consulta": "2025-03-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310163/83007954b2a97388ddf354527d36646e.pdf",
+   "secretario": "LUCIANO OTAVIO BAETA CHARTONE DE PAULA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2025-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-03-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/a7929fcf8de2f4d423b9e961c74f35cf.pdf",
+   "secretario": "FABIO JOSE DE SOUZA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2025-05-25",
+   "formato": "exercicio",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/a92483129448441a8b73c8d489898bbd.pdf",
+   "secretario": "FABIO JOSE DE SOUZA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/6c0139adcb4a4a2ea3889ae2b7f6481c.pdf",
+   "secretario": "FABIO JOSE DE SOUZA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310163/befd8750fd520a1b406b8dc666bdbf14.pdf",
+   "secretario": "FABIO JOSE DE SOUZA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/d9ae03ebaeb81e87e48e73c07f0440db.pdf",
+   "secretario": "FABIO JOSE DE SOUZA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/634a84d902c38bba0d86c2df97d06793.pdf",
+   "secretario": "FABIO JOSE DE SOUZA",
+   "prefeito": "AMARILIO ANTONIO FERREIRA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -163,5 +253,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/ca116e54733737a577719571a49323c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/d9ae03ebaeb81e87e48e73c07f0440db.pdf"
  ],
- "atualizado_em": "2026-12-15T15:07"
+ "atualizado_em": "2026-12-15T17:55",
+ "versao_leitor": 2
 }

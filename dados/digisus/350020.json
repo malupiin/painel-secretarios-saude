@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/aab26a9a10ef63949f1a1b59f75627f0.pdf",
+   "secretario": "WILLIAM ALBERTO NOGUEIRA DE ALMEIDA",
+   "prefeito": "IZAEL ANTONIO FERNANDES",
+   "data_consulta": "2022-05-16",
+   "formato": "exercicio",
+   "data_registro": "2022-05-16"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2024-02-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/fbc609ce823667d21d302b4605ad0f12.pdf",
@@ -175,6 +185,140 @@
    "secretario": "SIRLEI TERUKO FURUSIO",
    "prefeito": "RICARDO DI GIORGIO ROBLES",
    "data_consulta": "2025-02-14"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/1c2b67c5ba25d30d7d7c36372a3b35bc.pdf",
+   "secretario": "MARA GHIZELLINI JACINTO",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/4393a1b01dced6eaf3f1c23c08ebdc99.pdf",
+   "secretario": "MARA GHIZELLINI JACINTO",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350020/b38fe30eb0638c17c3710c3027bc406f.pdf",
+   "secretario": "MARA GHIZELLINI JACINTO",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350020/703a6ca14e068de02886948ef821e0dc.pdf",
+   "secretario": "MARA GHIZELLINI JACINTO",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350020/e9d0e862d7e408ac5ef6a26eb968807d.pdf",
+   "secretario": "MARA GHIZELLINI JACINTO",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/e6bdf34ed96d0da242824d7e37153751.pdf",
+   "secretario": "MARCIA FERNANDA CHAGAS",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-10-23",
+   "formato": "periodo",
+   "data_registro": "2025-10-23",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/59d8dad091c1d61aa66c946b9897989c.pdf",
+   "secretario": "MARCIA FERNANDA CHAGAS",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2025-10-23",
+   "formato": "periodo",
+   "data_registro": "2025-10-23",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/e7840def480ded851b7faffcfbc18bea.pdf",
+   "secretario": "MARCIA FERNANDA CHAGAS",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/827b38677a5c3a88a37ffc2fd1a75588.pdf",
+   "secretario": "MARCIA FERNANDA CHAGAS",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/dc6dd37ef441310aa808838dc6230f91.pdf",
+   "secretario": "MARCIA FERNANDA CHAGAS",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-05-29",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/b5660a4ef5929e050b15779339498a8a.pdf",
+   "secretario": "MARCIA FERNANDA CHAGAS",
+   "prefeito": "RICARDO DI GIORGIO ROBLES",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-05-29",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -213,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/fbc609ce823667d21d302b4605ad0f12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350020/fe09c2734070c71f8446c00737d33d85.pdf"
  ],
- "atualizado_em": "2026-12-15T15:38"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

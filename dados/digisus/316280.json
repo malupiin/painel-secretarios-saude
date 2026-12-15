@@ -137,6 +137,16 @@
    "data_consulta": "2024-02-05"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/a702fa8615380f375782b8e0c35f319f.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2024-02-06",
+   "formato": "exercicio",
+   "data_registro": "2024-02-06"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/1f1ba3dbed59dfa2eabf71dd426e9edd.pdf",
@@ -167,6 +177,156 @@
    "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
    "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
    "data_consulta": "2025-01-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/b8e91226eb2c2dae4bb691f7e99c7d94.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2025-06-27",
+   "formato": "periodo",
+   "data_registro": "2025-06-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/117638e25aa2950e6460ab6dd012e5ae.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "PEDRO DE QUEIROZ BRAGA",
+   "data_consulta": "2025-07-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-18",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/e2717982607320c51db364bda4ef7824.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "PEDRO DE QUEIROZ BRAGA",
+   "data_consulta": "2025-07-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-18",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/fafe14685718fb141e379220bfc25b73.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/e806cb257b8d544a3eeabb5eba68ad29.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316280/ccf265b3d6ddfeaa5bec57f101af89e4.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316280/398e33ed1d03dfb078c6aa4289f75bac.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/5794c506b6135e159019492ff431627d.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/496809f38a909e55da6f5d4a72d529f2.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/d68383188d5570851260f71f1de839cd.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2026-09-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/4e7129b3a48806b6270eb50fda945c40.pdf",
+   "secretario": "JOSE MARIA DE ALMEIDA JUNIOR",
+   "prefeito": "H¿RCULES JOS¿ PROC¿PIO",
+   "data_consulta": "2026-09-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -204,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/f3b10d448aca3681628425b6362575c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316280/fafe14685718fb141e379220bfc25b73.pdf"
  ],
- "atualizado_em": "2026-12-15T17:10"
+ "atualizado_em": "2026-12-15T19:09",
+ "versao_leitor": 2
 }

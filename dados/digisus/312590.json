@@ -234,11 +234,147 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/7f5bcef7d14f296eab6099de78bbe855.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2025-05-30",
+   "formato": "exercicio",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/6a565208f4f52b8ab1ad9771cdd15a08.pdf",
    "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
    "prefeito": "CARLOS ELISIO DE OLIVEIRA",
    "data_consulta": "2025-05-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/b2a7d8fd7b82a25ef8adfb9911975697.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/b7ee6bb582346cd00436e41efe864c40.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/117e756fc869031005df51c1f0c214a8.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312590/c03b4eb22b075b6a957258e7e268941c.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/e135da11963ef5abf162df9565072840.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312590/a1c551c42f8d9c06857c22997f2748de.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312590/13a1ebe2fad2962e6ebc1338305f79e0.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/35c77fefee2981993409b10c1db37f6c.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/5002146e95640c365e263cebc4b933c7.pdf",
+   "secretario": "MIRELLE DIAS CAMPOS SILVEIRA",
+   "prefeito": "CARLOS ELISIO DE OLIVEIRA",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -283,5 +419,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/e135da11963ef5abf162df9565072840.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/f67835e3b6614e5684608ad1e52b6903.pdf"
  ],
- "atualizado_em": "2026-12-15T16:57"
+ "atualizado_em": "2026-12-15T19:02",
+ "versao_leitor": 2
 }

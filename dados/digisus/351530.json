@@ -159,6 +159,116 @@
    "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
    "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
    "data_consulta": "2025-05-07"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/5c9d2ef58cbeaa2848af9313b34e6d48.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2025-05-07",
+   "formato": "periodo",
+   "data_registro": "2025-05-07"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/a0cc01eafcb3a2e86ba4409ffe45527b.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2025-05-07",
+   "formato": "periodo",
+   "data_registro": "2025-05-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/45bcf34b87cd1698a464eb723271be1a.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2025-06-02",
+   "formato": "periodo",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/86a17b0f84651124f7c2f8130fc5c946.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2025-06-02",
+   "formato": "periodo",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351530/e1dc7e488dcc11c3f32e385c027c4c20.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/2d81c43ad108cf11ead941b919812fe1.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/bd9053bec8e7569cd24a39fbc069325d.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/f21109b5fde37222c0ac920b922d1f48.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/6902b5452d982b6afc373c18310aad93.pdf",
+   "secretario": "MARIA DENISE DA SILVA TOSO PADOVAN SANTOS",
+   "prefeito": "ALBERTO MARTINS DE OLIVEIRA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -192,5 +302,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/e0798aa6c843c1bc8dbd840aad56a6b8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351530/f21109b5fde37222c0ac920b922d1f48.pdf"
  ],
- "atualizado_em": "2026-12-15T16:35"
+ "atualizado_em": "2026-12-15T18:52",
+ "versao_leitor": 2
 }

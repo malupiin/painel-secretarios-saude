@@ -17,6 +17,16 @@
    "data_consulta": "2022-11-04"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/0fff38b034640938e143e63c97a790ef.pdf",
+   "secretario": "GEISA GONCALVES DIAS",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2022-11-04",
+   "formato": "periodo",
+   "data_registro": "2022-11-04"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/5716be3d2fd49537a3d9c2d0e499a27f.pdf",
@@ -105,6 +115,26 @@
    "data_consulta": "2025-02-12"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/8c7650ddf3b36406854e9e8bd24fa313.pdf",
+   "secretario": "SUELLEN VIRGINIA DA SILVA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2025-02-28",
+   "formato": "exercicio",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/4488fdb86d52e0e9d91e516ecac8e50a.pdf",
+   "secretario": "SUELLEN VIRGINIA DA SILVA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2025-02-28",
+   "formato": "exercicio",
+   "data_registro": "2025-02-28"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-06-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316180/b31eaf507578b5cdbfaf3dc7f2279051.pdf",
@@ -119,6 +149,118 @@
    "secretario": "SUELLEN VIRGINIA DA SILVA",
    "prefeito": "OSVALDO DE SOUZA MAIA",
    "data_consulta": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/145b44e69b2746a8aa7e0bed169e3f6a.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "ANTONIO ANDRÉ NASCIMENTO GUIMARÃES",
+   "data_consulta": "2025-08-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/93e7b9aa265f9c25621a42d1440b9e6a.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "ANTONIO ANDRÉ NASCIMENTO GUIMARÃES",
+   "data_consulta": "2025-08-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/44ca025b34ac715f8dfae9c2db95d893.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "ANTONIO ANDRÉ NASCIMENTO GUIMARÃES",
+   "data_consulta": "2025-08-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/409d4f08cdc9b0df6f572d65ae0397fe.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/d4f6d23339e65109e8c98b93a534dcf0.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316180/2fda9798801f5a7f2b26ec022b13fc65.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316180/33f560525360f9545b0469bada387b32.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316180/dd541162910800ed0d62727a33db84ca.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -151,5 +293,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/f146ce62afbafc6e8cd5b8d928491fdd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/fbf57b92f129e8e9d69f0168bf6f38ab.pdf"
  ],
- "atualizado_em": "2026-12-15T15:29"
+ "atualizado_em": "2026-12-15T18:09",
+ "versao_leitor": 2
 }

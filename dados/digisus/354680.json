@@ -47,6 +47,104 @@
    "secretario": "HELENA MARIA FERREIRA INACIO CHINCHILLA",
    "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
    "data_consulta": "2025-03-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/08e3f4042e51a043b8763624933616bd.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/0d14310a05613d04cc72f96c4fe839bf.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/52277866476bb4d8c4082b26925f97ec.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/45575d299917406e38a3e45552728ef8.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/f18a5a849685ea15af3d3f5b8a4ce444.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354680/ce51c15776204b02bf8c30f21bfd116e.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354680/3e9802812d92e314402f7b50d067baf1.pdf",
+   "secretario": "FELIPE NABIL VARGAS BOU ASSI",
+   "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -64,5 +162,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/52277866476bb4d8c4082b26925f97ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/f18a5a849685ea15af3d3f5b8a4ce444.pdf"
  ],
- "atualizado_em": "2026-12-15T15:48"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

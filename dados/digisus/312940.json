@@ -137,12 +137,214 @@
    "data_consulta": "2024-10-09"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/91575737e0f4f75a70c9a8bf5797b36e.pdf",
+   "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
+   "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
+   "data_consulta": "2024-10-22",
+   "formato": "exercicio",
+   "data_registro": "2024-10-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/8975fdab4792c4b7a7cc5b127afb1f5e.pdf",
+   "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
+   "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/dcb6181299f7cd23560dca82ce3dfba8.pdf",
    "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
    "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
    "data_consulta": "2025-02-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/f2f2b3dbd2dae2b78d68186c26f29e2d.pdf",
+   "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
+   "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
+   "data_consulta": "2025-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-02-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312940/43af1d0a7f9c98005eb28ab845542a60.pdf",
+   "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
+   "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
+   "data_consulta": "2025-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-03-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312940/5fedbd225234448ea24594e9d6641751.pdf",
+   "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
+   "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
+   "data_consulta": "2025-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-03-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/fc67f013001957784b32a095a086788b.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2025-04-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/6a4421174e6db527f0e64b82d973cb65.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2025-04-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/1e93a06de7d3751772a159bdcb55bcfc.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2025-05-25",
+   "formato": "exercicio",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/e29796df7d1f97c180b24262c39554c0.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/24e7b8b6f6bdb59514d5699bbc7d9b43.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312940/5bb0b61ada61b76c22580d3b0195fe07.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/0d5ca102e7d18a7233f14454400f6e5f.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312940/9904720566d3f45e7fc80bda9dea2817.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/b1b530f2ee4a7553b9949ce2f2db6609.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/0e56f8b8085c61eefa3a6e5e760c9310.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/d61e3dafca3bb1985e060e27402257c5.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/dff5fd6ff866a2ff961b1d4187524d31.pdf",
+   "secretario": "LUCIMAR MARIA DE SOUZA CAMPOS",
+   "prefeito": "JOSE FRANCISCO RODRIGUES DE ALMEIDA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -182,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/f5dd50b09fcebda0dfec8f7da5c2ec00.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/fc67f013001957784b32a095a086788b.pdf"
  ],
- "atualizado_em": "2026-12-15T16:05"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

@@ -97,6 +97,16 @@
    "data_consulta": "2024-04-03"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/79a6541a7b87c7e58a8fe38458baaeac.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/f23cc46bb5cfb0533bdc5d05402bba20.pdf",
@@ -121,6 +131,16 @@
    "data_consulta": "2025-01-14"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/aaa77a7c3e4d28e87a2707994658becc.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2025-01-14",
+   "formato": "exercicio",
+   "data_registro": "2025-01-14"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351950/ec90f617c78dfec01c975d931716f9af.pdf",
@@ -143,6 +163,166 @@
    "secretario": "DANIELE DIONISIO ALVES",
    "prefeito": "JOSE BENEDITO CAMACHO",
    "data_consulta": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/e7bd8d6d3a02b21bfad050e4a807002d.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2025-05-13",
+   "formato": "periodo",
+   "data_registro": "2025-05-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/93bb70744f03e9fe750ba51980492225.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2025-05-13",
+   "formato": "periodo",
+   "data_registro": "2025-05-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/2d7c7dd68794681eab8800f4b46ca035.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/ab702f27eb82eeed00200353b036c54a.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/e2b144673590105f021938c4c1abe4ed.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "THIAGO ANTONIO BRIGANÓ",
+   "data_consulta": "2026-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/c5953aa43ce8969b69bfbe44ad623303.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "THIAGO ANTONIO BRIGANÓ",
+   "data_consulta": "2026-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351950/a73e2f2a84c0126ea3edcbe7d8753a97.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351950/d1f683219eac37dc854717d1a4327f12.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351950/9fb4468073b11fa2203bec032ef22527.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/dd3bb0e41c75ecb69728618983b304dd.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/8cfc22f2a80168ba4684906dbdc411bf.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/75201ed0e1916d36f32cf83082022f64.pdf",
+   "secretario": "DANIELE DIONISIO ALVES",
+   "prefeito": "JOSE BENEDITO CAMACHO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -179,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/e7bd8d6d3a02b21bfad050e4a807002d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/f23cc46bb5cfb0533bdc5d05402bba20.pdf"
  ],
- "atualizado_em": "2026-12-15T17:25"
+ "atualizado_em": "2026-12-15T19:31",
+ "versao_leitor": 2
 }

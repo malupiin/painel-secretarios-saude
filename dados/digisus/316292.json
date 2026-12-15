@@ -1,12 +1,32 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/4ec85a7140fd511d2304c835313cacd8.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "ANTONIO AUGUSTO RESENDE MAIA",
+   "data_consulta": "2022-10-13",
+   "formato": "periodo",
+   "data_registro": "2022-10-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/92748ff17da1cb288bc6e47cab06fe86.pdf",
    "secretario": "TALITA MARCELLE PAIVA",
    "prefeito": "ANTONIO AUGUSTO RESENDE MAIA",
    "data_consulta": "2023-01-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/9f5366925e844e6af0c6752feba273f0.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "ANTONIO AUGUSTO RESENDE MAIA",
+   "data_consulta": "2023-01-30",
+   "formato": "periodo",
+   "data_registro": "2023-01-30"
   },
   {
    "documento": "RAG 2022",
@@ -23,6 +43,16 @@
    "secretario": "TALITA MARCELLE PAIVA",
    "prefeito": "ANTONIO AUGUSTO RESENDE MAIA",
    "data_consulta": "2023-03-16"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316292/a1bb7d5ea3945c2f7ec68e004ff54ae9.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "ANTONIO AUGUSTO RESENDE MAIA",
+   "data_consulta": "2023-03-16",
+   "formato": "periodo",
+   "data_registro": "2023-03-16"
   },
   {
    "documento": "RAG 2023",
@@ -151,6 +181,74 @@
    "secretario": "TALITA MARCELLE PAIVA",
    "prefeito": "ANTONIO AUGUSTO RESENDE MAIA",
    "data_consulta": "2025-02-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/4b31b1f8fc16613711df3d434fe6a99a.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "MATHEUS ANTONIO LARA MAIA RESENDE",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/cabac42fcd7ba09bb160c9eccf070c8c.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "MATHEUS ANTONIO LARA MAIA RESENDE",
+   "data_consulta": "2025-05-09",
+   "formato": "periodo",
+   "data_registro": "2025-05-09"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/27b4f465f57979aba9759c1bf34d5be8.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "MATHEUS ANTONIO LARA MAIA RESENDE",
+   "data_consulta": "2025-05-09",
+   "formato": "periodo",
+   "data_registro": "2025-05-09"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316292/3ff1b68971aa64bb02c486c7a6c40638.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "MATHEUS ANTONIO LARA MAIA RESENDE",
+   "data_consulta": "2025-05-09",
+   "formato": "periodo",
+   "data_registro": "2025-05-09"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/12ca2a20bb286e3888b1d5799059036f.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "MATHEUS ANTONIO LARA MAIA RESENDE",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2026-02-19",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/a108601c044055eb86d670598962430f.pdf",
+   "secretario": "TALITA MARCELLE PAIVA",
+   "prefeito": "MATHEUS ANTONIO LARA MAIA RESENDE",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2026-02-19",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -183,5 +281,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/cabac42fcd7ba09bb160c9eccf070c8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/dfa51b431f97296b0e9bab9281487fff.pdf"
  ],
- "atualizado_em": "2026-12-15T15:30"
+ "atualizado_em": "2026-12-15T18:08",
+ "versao_leitor": 2
 }

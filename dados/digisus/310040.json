@@ -41,6 +41,26 @@
    "data_consulta": "2023-03-15"
   },
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/6eeb3fcb4dd2601fd245bf96f29cfacf.pdf",
+   "secretario": "EDUARDO ANTONIO GOMES",
+   "prefeito": "LUIZ CARLOS FAUSTINO",
+   "data_consulta": "2023-08-10",
+   "formato": "periodo",
+   "data_registro": "2023-08-10"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/4b4159e39abce2d8422700a7ebeefcc7.pdf",
+   "secretario": "EDUARDO ANTONIO GOMES",
+   "prefeito": "LUIZ CARLOS FAUSTINO",
+   "data_consulta": "2023-09-04",
+   "formato": "periodo",
+   "data_registro": "2023-09-04"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-05-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310040/5ba259da19c52c2d0ff729b25a5f7670.pdf",
@@ -65,6 +85,16 @@
    "data_consulta": "2024-04-26"
   },
   {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/9688362d2cc14d06c3daeb344515eddb.pdf",
+   "secretario": "EDUARDO ANTONIO GOMES",
+   "prefeito": "LUIZ CARLOS FAUSTINO",
+   "data_consulta": "2024-05-22",
+   "formato": "periodo",
+   "data_registro": "2024-05-22"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-03-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/dcef5d4e27e9d0b9da4f9199c1035fc4.pdf",
@@ -87,6 +117,152 @@
    "secretario": "EDUARDO ANTONIO GOMES",
    "prefeito": "LUIZ CARLOS FAUSTINO",
    "data_consulta": "2025-02-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/e307bef4a50f7b34271515636c75a945.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/2d376a7c163dd2e31b120ae5aad35215.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/6cea1dfd5e245608d64843d1b038a151.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/569f59c90760db40b7535276d42f1b73.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/f1cb060feef30798a077a8ce53be270e.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310040/8b4bfe66aad4725a155f6312635bcbef.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310040/612f8a0a7ba528c9783f03b2535cdd9b.pdf",
+   "secretario": "RENATA CAROLINA DE ALMEIDA VILAS BOAS",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/5e3f7cb6743a868ee0654136a9f2cb85.pdf",
+   "secretario": "MARIO ROBERTO CAMILO JUNIOR",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-04-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/0ed9d1eae2c9bcbe2f28c823a20fbcfa.pdf",
+   "secretario": "MARIO ROBERTO CAMILO JUNIOR",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-04-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/4176b023a15ccac0f6dab3b297b01219.pdf",
+   "secretario": "EDUARDO ANTONIO GOMES",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-06-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/233430f2dd528871e2ae3eb70847fabe.pdf",
+   "secretario": "EDUARDO ANTONIO GOMES",
+   "prefeito": "LUIZ ALBERTO PEREIRA",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-06-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -116,5 +292,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/e307bef4a50f7b34271515636c75a945.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/f1cb060feef30798a077a8ce53be270e.pdf"
  ],
- "atualizado_em": "2026-12-15T15:51"
+ "atualizado_em": "2026-12-15T18:23",
+ "versao_leitor": 2
 }

@@ -41,6 +41,26 @@
    "data_consulta": "2023-05-16"
   },
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/86e9bcb90267de973e9942db7ab23dd5.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2023-05-16",
+   "formato": "periodo",
+   "data_registro": "2023-05-16"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/ec5e660227b224dab874558432a0775e.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2023-05-16",
+   "formato": "periodo",
+   "data_registro": "2023-05-16"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-05-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310810/cedfd2b6a590389e76cffcb961f8f473.pdf",
@@ -81,6 +101,34 @@
    "data_consulta": "2023-06-22"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/2423c43389bb81c6cbfc60c677680ba1.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/8a9b80a44294b11c0f32269849459109.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2025-05-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/316ec96a7d956fcc80abefc0ad7d9365.pdf",
@@ -113,6 +161,68 @@
    "data_consulta": "2024-06-04"
   },
   {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/300e96c09c9becf176d51e824888602d.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2024-06-04",
+   "formato": "periodo",
+   "data_registro": "2024-06-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/276020af95cba804a303fc87f6c695b4.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2024-06-04",
+   "formato": "periodo",
+   "data_registro": "2024-06-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310810/afaecc99384dc441ae071456a67278ce.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310810/2421d508d852023d8a01feee5763f8a4.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310810/63b9b61e863325a91b3f16fb02c7eb73.pdf",
+   "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
+   "prefeito": "GUSTAVO MARQUES RIBEIRO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2025-01-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310810/dde62ac007ddd754a6555a3b74bfa6fb.pdf",
@@ -127,6 +237,34 @@
    "secretario": "ADRIANA ANGELICA DE JESUS GOMES",
    "prefeito": "GUSTAVO MARQUES RIBEIRO",
    "data_consulta": "2025-01-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/7c5d766f93a633df8c9bb1257fe14927.pdf",
+   "secretario": "FERNANDA MORAIS AZEVEDO",
+   "prefeito": "MARCONI MARQUES PARREIRAS",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310810/fe6e2aa44b309b367441f00892b17941.pdf",
+   "secretario": "FERNANDA MORAIS AZEVEDO",
+   "prefeito": "MARCONI MARQUES PARREIRAS",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -158,5 +296,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/ec5e660227b224dab874558432a0775e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310810/fae0d0be60d4fc336ff331990b4235ee.pdf"
  ],
- "atualizado_em": "2026-12-15T16:00"
+ "atualizado_em": "2026-12-15T18:29",
+ "versao_leitor": 2
 }

@@ -89,6 +89,26 @@
    "data_consulta": "2024-03-20"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/15abaae1e1720eb37a87157c198d046b.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2024-03-20",
+   "formato": "exercicio",
+   "data_registro": "2024-03-20"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311240/9f94f0d95e31717a278dea287ba45c2e.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2024-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-03-20"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311240/522064023469dec938d9ff5d929099b9.pdf",
@@ -111,6 +131,196 @@
    "secretario": "CRISTINA APARECIDA MAIA FALEIROS DE SOUZA",
    "prefeito": "LUIZ CESAR GUILHERME",
    "data_consulta": "2024-04-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/51e88733b358e63017652565f85278c4.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2024-11-18",
+   "formato": "exercicio",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/931de3271a07053181b63e71b137dc72.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2024-11-18",
+   "formato": "exercicio",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/fe75eaeb512e655c6b4e29c89ab50305.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2025-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/7e6c0bc917a601cfa3db327a1eece311.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/ea55b702d82970708fd6b7d73302b0e2.pdf",
+   "secretario": "VALBER VIDAL CINTRA",
+   "prefeito": "LUIZ CESAR GUILHERME",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/e0228b91e8d8144c2f05f1e42eebfbb1.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2025-08-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/ef570ec10211b62de8d5873b9f5edac0.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2025-08-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/10f19c49db374752eb6d367d5baf5200.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2025-10-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/07250d4c8a7d82802207dd2155fddc4e.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2025-10-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311240/1e6340377048a1c51d4e7dc59e1398e3.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311240/818e7dfa86e74cd609dbf8ec4b34d83d.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/c6bbd29d7e413c2bbf84cd2131f1c1c2.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2026-06-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/f5824d6f82b4b6780e94c7b3119a02b1.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2026-06-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/4173223e4cd565b84f81c336e4326ca2.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/3b98c5958d43d18f3ba831791c47f808.pdf",
+   "secretario": "DAYANE ANDRADE DE MENDONCA SILVA",
+   "prefeito": "REGINALDO DE MENDONCA",
+   "data_consulta": "2026-12-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -146,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/f5824d6f82b4b6780e94c7b3119a02b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311240/fe75eaeb512e655c6b4e29c89ab50305.pdf"
  ],
- "atualizado_em": "2026-12-15T16:50"
+ "atualizado_em": "2026-12-15T18:59",
+ "versao_leitor": 2
 }

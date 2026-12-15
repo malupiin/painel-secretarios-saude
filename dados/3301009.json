@@ -1,0 +1,58 @@
+{
+ "municipio": "Campos Dos Goytacazes",
+ "uf": "RJ",
+ "ibge": "3301009",
+ "diarios": 1209,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-07-03",
+ "periodos": [
+  {
+   "nome": "Paulo Roberto Hirano",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2026-07-03",
+   "n_publicacoes": 1719,
+   "dias_com_assinatura": 501,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3301009/2023-01-02/40f1d3a5a3fe16c3564f2f70b695545e467778a9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3301009/2026-07-03/faee6a5eb6549c48cd667bac78c34607986f4859.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2026-07-03",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": ". Prefeitura Municipal de Campos dos Goytacazes/RJ, 27 de dezembro de 2022 Paulo Roberto Hirano - Secretário Municipal de Saúde – REPUBLICADA POR TER SAÍDO COM INCORR",
+     "url": "https://data.queridodiario.ok.org.br/3301009/2023-01-02/40f1d3a5a3fe16c3564f2f70b695545e467778a9.pdf"
+    },
+    {
+     "data": "2026-07-03",
+     "trecho": "es. Data da Assinatura:28/05/2026 Campos dos Goytacazes, 28 de maio de 2026. Paulo Roberto Hirano Secretário Municipal de Saúde Matrícula nº. 40.407 PREFEITURA MUNIC",
+     "url": "https://data.queridodiario.ok.org.br/3301009/2026-07-03/faee6a5eb6549c48cd667bac78c34607986f4859.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-09-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Paulo Roberto Hirano",
+   "trecho": "DOS GOYTACAZES, no uso de suas atribuições legais, RESOLVE, nomear, com base na Lei nº 9.605/2025, Paulo Roberto Hirano, para exercer na Secretaria Municipal de Saúde, o cargo em comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, Símbolo DAS 1, com vigência a contar de 12/09/2025. PREFEITURA MUNICIPAL DE CA",
+   "url": "https://data.queridodiario.ok.org.br/3301009/2025-09-02/220bf2307a3c339f74197b7add18da2ab8ab2443.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-15",
+  "gerado_em": "2026-12-15T21:24"
+ }
+}

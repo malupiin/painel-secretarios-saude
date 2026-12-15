@@ -105,6 +105,26 @@
    "data_consulta": "2024-01-29"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/c426419639ad99e2d8cc7fa86b33a6ea.pdf",
+   "secretario": "FABIANA FELIX DA SILVA",
+   "prefeito": "JOSE NILSON BISPO DE SA",
+   "data_consulta": "2024-06-06",
+   "formato": "exercicio",
+   "data_registro": "2024-06-06"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/9b59a01072ae2671c923f0ac117c3b6d.pdf",
+   "secretario": "FABIANA FELIX DA SILVA",
+   "prefeito": "JOSE NILSON BISPO DE SA",
+   "data_consulta": "2024-06-06",
+   "formato": "exercicio",
+   "data_registro": "2024-06-06"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/65d96970ba06f0e78cce6072f9d2e064.pdf",
@@ -129,12 +149,192 @@
    "data_consulta": "2025-01-22"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/b0b42dd74e48ce43249748a2edb554c8.pdf",
+   "secretario": "FABIANA FELIX DA SILVA",
+   "prefeito": "JOSE NILSON BISPO DE SA",
+   "data_consulta": "2025-01-22",
+   "formato": "exercicio",
+   "data_registro": "2025-01-22"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314625/a7cada37f86880732a0b417dfcfe6f77.pdf",
    "secretario": "FABIANA FELIX DA SILVA",
    "prefeito": "JOSE NILSON BISPO DE SA",
    "data_consulta": "2025-01-22"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/e3edcad262eb1c542523f29f5a02b9f6.pdf",
+   "secretario": "FABIANA FELIX DA SILVA",
+   "prefeito": "JOSE NILSON BISPO DE SA",
+   "data_consulta": "2025-01-22",
+   "formato": "exercicio",
+   "data_registro": "2025-01-22"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/72e23c593d50c7b14100627767af9671.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2025-05-21",
+   "formato": "exercicio",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/6e061e41945a541db3626c4ceaaf874a.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/736464e5c14f90d2564aaf20a1abc8aa.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/ea2aff8d5d4a415de49f350a57de75d1.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/21748a2861bd2585538dcd41137fe55f.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/aed74ac0a492aad9d33e71172964ff03.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314625/038651e1a4ea9bf2838b1d2251d24f09.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314625/51d622beb20fe19509d7a00b2db42c6c.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/9e6e26766f5d95c3eb797800c722367f.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-06",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/3224fbf3522f374a8597c48d95395284.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-06",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/15ad3fd05346fa1f5ce80f21d758cbb8.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/9d94a93cec3da61570a26bd9404bc8d2.pdf",
+   "secretario": "CLEMENTE VINICIUS GUIMARAES NETO",
+   "prefeito": "SAMIA FERES GOMES DE MEDEIROS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -172,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/ed2095e5b0265936bbc9be61d8afdfc2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/f7735c2aae061362d65be3bb381262ad.pdf"
  ],
- "atualizado_em": "2026-12-15T16:11"
+ "atualizado_em": "2026-12-15T18:37",
+ "versao_leitor": 2
 }

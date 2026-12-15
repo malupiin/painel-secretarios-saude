@@ -103,6 +103,54 @@
    "secretario": "JANNILY AARAO CORDEIRO",
    "prefeito": "HERMES ADALTO GOMES DA CUNHA",
    "data_consulta": "2024-04-09"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313920/c3e58c32cec6d2cc7a3c5d733389b211.pdf",
+   "secretario": "JANNILY AARAO CORDEIRO",
+   "prefeito": "HERMES ADALTO GOMES DA CUNHA",
+   "data_consulta": "2025-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313920/c79cd2fea5293ba0a0b9adc62429b838.pdf",
+   "secretario": "JANNILY AARAO CORDEIRO",
+   "prefeito": "HERMES ADALTO GOMES DA CUNHA",
+   "data_consulta": "2025-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313920/d9eb13190d0b4ba81fb31c6f65fbb8b6.pdf",
+   "secretario": "MARCUS VINICIUS ESTEVES DA SILVA",
+   "prefeito": "HERMES ADALTO GOMES DA CUNHA",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313920/868e4c0a80f979478f296023e6834a67.pdf",
+   "secretario": "MARCUS VINICIUS ESTEVES DA SILVA",
+   "prefeito": "HERMES ADALTO GOMES DA CUNHA",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -124,5 +172,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313920/d1f3e11641ebbccb33f94055ffac080a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313920/e39cd531eed064319fb558af6faf6928.pdf"
  ],
- "atualizado_em": "2026-12-15T16:05"
+ "atualizado_em": "2026-12-15T18:32",
+ "versao_leitor": 2
 }

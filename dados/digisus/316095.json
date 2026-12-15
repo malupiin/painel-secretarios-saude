@@ -145,6 +145,26 @@
    "data_consulta": "2024-09-25"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/019c92b833cd9cd5e9686e22e68de949.pdf",
+   "secretario": "MARCIO SANTANA COIMBRA",
+   "prefeito": "JOSE ADAIR DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/c41c6a985b26a8d823107ed3bdfdbad4.pdf",
+   "secretario": "MARCIO SANTANA COIMBRA",
+   "prefeito": "JOSE ADAIR DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316095/35482ae552db214561f985d99057f8a0.pdf",
@@ -159,6 +179,90 @@
    "secretario": "MARCIO SANTANA COIMBRA",
    "prefeito": "JOSE ADAIR DA SILVA",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/35ef5816b8a49e9f080d5b8697cf19eb.pdf",
+   "secretario": "CLAUDIANO JOSE DA SILVA",
+   "prefeito": "SUELY PEREIRA DE SOUZA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/95c6f3764bc5fa68eb3d15ad7f41e7f5.pdf",
+   "secretario": "CLAUDIANO JOSE DA SILVA",
+   "prefeito": "SUELY PEREIRA DE SOUZA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316095/6d8249e8e0eeaf0b4199ea59393ae92b.pdf",
+   "secretario": "CLAUDIANO JOSE DA SILVA",
+   "prefeito": "SUELY PEREIRA DE SOUZA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316095/416f54c1327fc16efcf27b942a9650cd.pdf",
+   "secretario": "CLAUDIANO JOSE DA SILVA",
+   "prefeito": "SUELY PEREIRA DE SOUZA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/1d71ecae8c649a3376447a88c1c1569a.pdf",
+   "secretario": "CLAUDIANO JOSE DA SILVA",
+   "prefeito": "SUELY PEREIRA DE SOUZA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/09c69b089dfaa8df5feafd2c32516a5a.pdf",
+   "secretario": "CLAUDIANO JOSE DA SILVA",
+   "prefeito": "SUELY PEREIRA DE SOUZA",
+   "data_consulta": "2026-08-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +295,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/eff04a05c13644cfdf76e27296944ade.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316095/fcc5e255e61f64805275882cfb804323.pdf"
  ],
- "atualizado_em": "2026-12-15T16:19"
+ "atualizado_em": "2026-12-15T18:42",
+ "versao_leitor": 2
 }

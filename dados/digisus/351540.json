@@ -161,6 +161,26 @@
    "data_consulta": "2024-12-18"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/6752afcbe16382f7893845ea4eff15c6.pdf",
+   "secretario": "REGIANE SILVA DE MEDEIROS",
+   "prefeito": "LUIZ MARCOS DE SOUZA",
+   "data_consulta": "2025-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-02-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351540/bca013e117754291a04b34f9adc10f3c.pdf",
+   "secretario": "REGIANE SILVA DE MEDEIROS",
+   "prefeito": "LUIZ MARCOS DE SOUZA",
+   "data_consulta": "2025-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-02-06"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/6afbd6d3f0222fcd5bb7be2a620510fe.pdf",
@@ -207,6 +227,48 @@
    "secretario": "REGIANE SILVA DE MEDEIROS",
    "prefeito": "LUIZ MARCOS DE SOUZA",
    "data_consulta": "2025-05-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/4f52a21a3fea6f862b4042e5131710bb.pdf",
+   "secretario": "REGIANE SILVA DE MEDEIROS",
+   "prefeito": "LUIZ MARCOS DE SOUZA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/b68ee31512536bfeb850f3f08fd00f5e.pdf",
+   "secretario": "REGIANE SILVA DE MEDEIROS",
+   "prefeito": "LUIZ MARCOS DE SOUZA",
+   "data_consulta": "2026-04-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-15",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/f3cda6622ff1065e713a88edfef38d92.pdf",
+   "secretario": "REGIANE SILVA DE MEDEIROS",
+   "prefeito": "LUIZ MARCOS DE SOUZA",
+   "data_consulta": "2026-12-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -242,5 +304,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/f3cda6622ff1065e713a88edfef38d92.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/fe45213d4bc122fa2fa95ca6e452cb42.pdf"
  ],
- "atualizado_em": "2026-12-15T17:26"
+ "atualizado_em": "2026-12-15T19:18",
+ "versao_leitor": 2
 }

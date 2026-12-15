@@ -97,6 +97,26 @@
    "data_consulta": "2023-02-15"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/accc06d5bad97fc99b64d4c0b9788b36.pdf",
+   "secretario": "CLAUDINELLY MARIA DAS NEVES MORAIS ZAGHI",
+   "prefeito": "GILBERTO TADASHI MATSUSUE",
+   "data_consulta": "2023-02-15",
+   "formato": "periodo",
+   "data_registro": "2023-02-15"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352610/24d3d0ced98d87098ddf354b6ab5d909.pdf",
+   "secretario": "CLAUDINELLY MARIA DAS NEVES MORAIS ZAGHI",
+   "prefeito": "GILBERTO TADASHI MATSUSUE",
+   "data_consulta": "2023-02-15",
+   "formato": "periodo",
+   "data_registro": "2023-02-15"
+  },
+  {
    "documento": "2º RDQA 2023",
    "emissao": "2024-02-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/df077c3dd474cab7e329af86b02d0a6f.pdf",
@@ -169,12 +189,42 @@
    "data_consulta": "2024-11-21"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/b563000f964220bfacd6eb2c93aa24df.pdf",
+   "secretario": "CLAUDINELLY MARIA DAS NEVES MORAIS ZAGHI",
+   "prefeito": "GILBERTO TADASHI MATSUSUE",
+   "data_consulta": "2024-12-06",
+   "formato": "exercicio",
+   "data_registro": "2024-12-06"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352610/6fe9d1178bf503cf7f59a889aae5d54e.pdf",
    "secretario": "CLAUDINELLY MARIA DAS NEVES MORAIS ZAGHI",
    "prefeito": "GILBERTO TADASHI MATSUSUE",
    "data_consulta": "2024-12-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/35613f0211271e7b56efcc4b53579842.pdf",
+   "secretario": "ODAIR FERNANDO DE MATTOS FILHO",
+   "prefeito": "CICERO CIRILO DOS SANTOS",
+   "data_consulta": "2025-05-30",
+   "formato": "periodo",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/65f7b2966e1cd85a8b36454c5a5ad6a8.pdf",
+   "secretario": "ODAIR FERNANDO DE MATTOS FILHO",
+   "prefeito": "CICERO CIRILO DOS SANTOS",
+   "data_consulta": "2025-05-30",
+   "formato": "periodo",
+   "data_registro": "2025-05-30"
   },
   {
    "documento": "1º RDQA 2025",
@@ -191,6 +241,62 @@
    "secretario": "ODAIR FERNANDO DE MATTOS FILHO",
    "prefeito": "CICERO CIRILO DOS SANTOS",
    "data_consulta": "2025-06-20"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/7979d67b38836e4ca5cd82b5f6324395.pdf",
+   "secretario": "ROBERTO HIDEKI FUJIMOTO",
+   "prefeito": "CICERO CIRILO DOS SANTOS",
+   "data_consulta": "2026-01-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352610/5002012ae9f4fe1d555f7faa0768a6f3.pdf",
+   "secretario": "ROBERTO HIDEKI FUJIMOTO",
+   "prefeito": "CICERO CIRILO DOS SANTOS",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/d2c3599b4b3027b6a94ca17d1233a58f.pdf",
+   "secretario": "ROBERTO HIDEKI FUJIMOTO",
+   "prefeito": "CICERO CIRILO DOS SANTOS",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2026-03-09",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/62387f9e973d77526d9e1955a7179594.pdf",
+   "secretario": "ROBERTO HIDEKI FUJIMOTO",
+   "prefeito": "CICERO CIRILO DOS SANTOS",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2026-06-12",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +334,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/df077c3dd474cab7e329af86b02d0a6f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/ebd5cf58b2fbb5e173ab81e6bb4bb70d.pdf"
  ],
- "atualizado_em": "2026-12-15T17:27"
+ "atualizado_em": "2026-12-15T19:32",
+ "versao_leitor": 2
 }

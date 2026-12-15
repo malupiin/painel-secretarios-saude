@@ -41,6 +41,16 @@
    "data_consulta": "2023-08-25"
   },
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/18a13e6095d1033c87c1d8689a4acd1b.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2023-08-25",
+   "formato": "periodo",
+   "data_registro": "2023-08-25"
+  },
+  {
    "documento": "2º RDQA 2023",
    "emissao": "2024-01-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/8211d6091149504d985b5a1ab6cb02d1.pdf",
@@ -49,12 +59,32 @@
    "data_consulta": "2023-10-03"
   },
   {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/b7877068ba70f1c5cf94c9d08c886125.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2023-10-03",
+   "formato": "periodo",
+   "data_registro": "2023-10-03"
+  },
+  {
    "documento": "3º RDQA 2023",
    "emissao": "2024-03-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/791420fb086ab1aceb919c6d98e8bc78.pdf",
    "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
    "prefeito": "JOSE APRIGIO DA SILVA",
    "data_consulta": "2024-01-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/521f24c0fd934a10f5b869aa34f1caca.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2024-01-05",
+   "formato": "periodo",
+   "data_registro": "2024-01-05"
   },
   {
    "documento": "RAG 2023",
@@ -79,6 +109,312 @@
    "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
    "prefeito": "JOSE APRIGIO DA SILVA",
    "data_consulta": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/7764d4dc1debf11a859d47af95c29916.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/a397f1056b2c67a41eddc2ec71e53055.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/2a7d3df41c7a1c7d63c77b70680e58bd.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355280/e7cd78d7e406c6ea1d9ca8a7fb187724.pdf",
+   "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
+   "prefeito": "JOSE APRIGIO DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/f678df2e558f92eb4ded2a24768adf63.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2025-11-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/06d45eeb9ffccab8427379187dbc0b1e.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2025-11-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/3285234ac80c16554311542cd2224be3.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/17df37bfc0cbc3e4c7fe769016f4dc42.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/c04b0ac610cf76ef55ea9e366c32480c.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355280/8912b75160bdad0dc2623df74fc395af.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355280/2409d89dbb82490ade292a94e706f60f.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/e176bf99f6321de48532f1d6b62a93cf.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/eb450ea03c76281bb0aa5c95d4efb0f2.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/8f0c89ec49eb9876e65af565cf36fae2.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/32c63234d3c6e49072f4ebecc63a6a4f.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/e79b287eae9030da1b3c0e285b3fd55a.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/eec498618876196e91dc5c49276efc09.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/168c46aa7bdec4520d2baf8b86768aee.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/396911fe0e1ab46b827e6b54f110888b.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/1baa64f1b53b67ff7ae4e9aee7a90028.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/0e5358a7249c9e7de0d19c27cb9b2b2b.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/9bba97c663c4805b45fa60766f914b68.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/ecb338683fe3a8755c74c7d0b207db66.pdf",
+   "secretario": "AILTON GARCIA BOGALHO JUNIOR",
+   "prefeito": "DANIEL PLANA BOGALHO",
+   "data_consulta": "2026-09-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -119,5 +455,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/eec498618876196e91dc5c49276efc09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/f678df2e558f92eb4ded2a24768adf63.pdf"
  ],
- "atualizado_em": "2026-12-15T16:44"
+ "atualizado_em": "2026-12-15T18:55",
+ "versao_leitor": 2
 }

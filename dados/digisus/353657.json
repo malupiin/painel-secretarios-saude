@@ -47,6 +47,26 @@
    "secretario": "ALAN FABRICIO CAPELINO PEREIRA",
    "prefeito": "PAULO AUGUSTO GRANCHI",
    "data_consulta": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353657/3acd4a1a1fed5dd7afca7c287c494f83.pdf",
+   "secretario": "CLAUDINEIA DE MORAES MARQUES",
+   "prefeito": "LUIZ CARLOS MARQUES",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353657/59f9f39df34ca09bf77782c2037d02ce.pdf",
+   "secretario": "CLAUDINEIA DE MORAES MARQUES",
+   "prefeito": "LUIZ CARLOS MARQUES",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
   }
  ],
  "lidos": [
@@ -59,5 +79,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353657/f0ed16c79feb803da2b947a4ed6211a8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353657/f43af5585a533d840e1e53196b296808.pdf"
  ],
- "atualizado_em": "2026-12-15T15:45"
+ "atualizado_em": "2026-12-15T18:22",
+ "versao_leitor": 2
 }

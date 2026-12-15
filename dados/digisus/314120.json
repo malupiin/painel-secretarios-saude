@@ -113,6 +113,16 @@
    "data_consulta": "2025-01-08"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314120/fdd27d76ec7f448637f02e3d2f881d7c.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2025-01-08",
+   "formato": "exercicio",
+   "data_registro": "2025-01-08"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-08",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/c30c1713f80900444f963f11de7c9f7c.pdf",
@@ -127,6 +137,132 @@
    "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
    "prefeito": "GILBERTO ERNANE DE LIMA",
    "data_consulta": "2025-03-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/123c53cef86ae251430752aac926fcc5.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "JOSE ADOLFO RIBEIRO JUNIOR",
+   "data_consulta": "2025-07-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-18",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/ebe3b389cfb7fc9594b57ff4bece1541.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "JOSE ADOLFO RIBEIRO JUNIOR",
+   "data_consulta": "2025-07-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-18",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/dddb3e4d7fdf76d4345a1c31666e2edb.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/74fe15e9219e4542f96c66fc0a36ab0f.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314120/ac54e01d2399b1724ff0a925fec260ee.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314120/c02f64310ca3c024fd2c421ca9ba2eca.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/e3125c0a70f966eb2c62bd23e6761c9d.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/a53866fdbf3deab44473062f24b336e4.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/5287d786aa47f4d1ac36a49c43b00678.pdf",
+   "secretario": "LEILA APARECIDA LEONEL OLIVEIRA",
+   "prefeito": "GILBERTO ERNANE DE LIMA",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -157,5 +293,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/eaf8ad62493069afa67260cd4a8383af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/ebe3b389cfb7fc9594b57ff4bece1541.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:36",
+ "versao_leitor": 2
 }

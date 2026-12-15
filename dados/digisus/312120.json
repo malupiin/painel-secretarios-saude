@@ -121,12 +121,32 @@
    "data_consulta": "2024-05-15"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/b3e37e77324391b01cb1761254bba652.pdf",
+   "secretario": "ELISA CAMPOS PINTO",
+   "prefeito": "SUELY ALVES FERREIRA LEMOS",
+   "data_consulta": "2024-05-15",
+   "formato": "periodo",
+   "data_registro": "2024-05-15"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-11-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/fef6f7acfc1170d9ff908938eef042a5.pdf",
    "secretario": "ELISA CAMPOS PINTO",
    "prefeito": "SUELY ALVES FERREIRA LEMOS",
    "data_consulta": "2024-10-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/92c5a5d3aa3aa7591cf0d074479657ab.pdf",
+   "secretario": "ELISA CAMPOS PINTO",
+   "prefeito": "SUELY ALVES FERREIRA LEMOS",
+   "data_consulta": "2024-10-15",
+   "formato": "periodo",
+   "data_registro": "2024-10-15"
   },
   {
    "documento": "RAG 2024",
@@ -145,12 +165,140 @@
    "data_consulta": "2025-02-28"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/5be597985ed60b5f97fdfa5fd4eb94b4.pdf",
+   "secretario": "ELISA CAMPOS PINTO",
+   "prefeito": "SUELY ALVES FERREIRA LEMOS",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/8303b8a5d31beb38e5515d19a64570b2.pdf",
+   "secretario": "ELISA CAMPOS PINTO",
+   "prefeito": "SUELY ALVES FERREIRA LEMOS",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/62bcc393c1bab13d930f6d3b0b0994af.pdf",
    "secretario": "BIANCA CASTRO PINTO",
    "prefeito": "PEDRO PAULO PINTO",
    "data_consulta": "2025-05-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/f0afc2774f57eefe31c24f792f588a5a.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/098d3903dc26f99998c64c0731f4285d.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/8112bd56915c2a9e82c2c1e1b24f0812.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312120/60196aebff1652ec8db12aba0b8ccc67.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2025-12-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-26",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312120/1f2ccd3cbc8e3cfaf00dcf1fa3c05668.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2025-12-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-26",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/6389d7e78791357932e3cfcd065cab71.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2026-05-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/a20d6023f10a7423e95f6528b8df69a9.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2026-05-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/660d6011ee36aa524c120d86f98aef7a.pdf",
+   "secretario": "BIANCA CASTRO PINTO",
+   "prefeito": "PEDRO PAULO PINTO",
+   "data_consulta": "2026-08-31",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -186,5 +334,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/f54fce2d07a60ddad6ec4837bfb5c061.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/fef6f7acfc1170d9ff908938eef042a5.pdf"
  ],
- "atualizado_em": "2026-12-15T15:13"
+ "atualizado_em": "2026-12-15T18:00",
+ "versao_leitor": 2
 }

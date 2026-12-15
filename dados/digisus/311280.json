@@ -121,6 +121,26 @@
    "data_consulta": "2024-02-15"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/bb2c922a1735711484c588620bf61f8f.pdf",
+   "secretario": "VANESSA GRACIELE NEVES OLIVEIRA",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2024-09-09",
+   "formato": "exercicio",
+   "data_registro": "2024-09-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/25ebf6e28fac20ff31a8fd08eea76363.pdf",
+   "secretario": "VANESSA GRACIELE NEVES OLIVEIRA",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2024-09-09",
+   "formato": "periodo",
+   "data_registro": "2024-09-09"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/d85d99809fb9ba96f1bd3113478b1361.pdf",
@@ -151,6 +171,146 @@
    "secretario": "VANESSA GRACIELE NEVES OLIVEIRA",
    "prefeito": "CRISTIANO GERALDO DA SILVA",
    "data_consulta": "2024-09-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/fa330f9cfd6939f4a96da9bcbee43280.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "JOSE EDUARDO TERRA VALLORY",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311280/7c3c7dc4a100c073e3dc7c76902bd1eb.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "JOSE EDUARDO TERRA VALLORY",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311280/d403b66feb89d610954a1e89674b71ec.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "JOSE EDUARDO TERRA VALLORY",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/003f22a618ad931534ef2cae8cecc02f.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/8912b75160bdad0dc2623df74fc395af.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/3631cb978758ef87ce3caeb8ca4af8b4.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/5463737fe946172dfc4e6e2f26a4493f.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/f18c6152a08fa9e555d7fe32d6976c3d.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-08-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/c24c021d1d7cd98f1af6d7a965dceb17.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-08-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/dc0b7af5b4d633983c4500503d5a5084.pdf",
+   "secretario": "ALINE SILVA BARBOSA DE CASTRO",
+   "prefeito": "CRISTIANO GERALDO DA SILVA",
+   "data_consulta": "2026-08-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -186,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/f99b43505ccb542728724ed82db6a237.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/fa330f9cfd6939f4a96da9bcbee43280.pdf"
  ],
- "atualizado_em": "2026-12-15T15:55"
+ "atualizado_em": "2026-12-15T18:26",
+ "versao_leitor": 2
 }

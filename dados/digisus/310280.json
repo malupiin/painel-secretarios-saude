@@ -49,6 +49,16 @@
    "data_consulta": "2023-05-26"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/316a5b370466ee7b1fe59347cb3d044e.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO CARLOS RIVELLI",
+   "data_consulta": "2023-05-26",
+   "formato": "periodo",
+   "data_registro": "2023-05-26"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-09-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/ff9df73033d0bd1b849760b4c2e80cb0.pdf",
@@ -137,12 +147,158 @@
    "data_consulta": "2024-03-28"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/c6f9d5bfea43f8c313c7ac15d059cd93.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO CARLOS RIVELLI",
+   "data_consulta": "2024-03-28",
+   "formato": "periodo",
+   "data_registro": "2024-03-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310280/a31acbcce4d795fc179cd8a166564167.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO CARLOS RIVELLI",
+   "data_consulta": "2024-03-28",
+   "formato": "periodo",
+   "data_registro": "2024-03-28"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/d070370aca22be34278ad58f65c8674f.pdf",
    "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
    "prefeito": "FRANCISCO CARLOS RIVELLI",
    "data_consulta": "2024-11-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/5a1f6d082a7bb01913c2c6bb380cd478.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO CARLOS RIVELLI",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/10ebff6d0ea7ac42aa30d7a2054c9184.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO CARLOS RIVELLI",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/04e9027113e6792103e749732b8f65fb.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2025-07-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310280/1466201513bc8fd13a562876ea40f579.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2025-07-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310280/ecbc6457bf49916528874e98e047f11c.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2025-07-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/4fde1541f6a6a111ab7d59d30bdeac9f.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2025-10-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/0a6f70ec7d823eb4a1c96ae0ebef3c04.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2025-10-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/7623b4c324e211f8fec5967dce52b85e.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/a37202c611bbe9303217d64da54a6d01.pdf",
+   "secretario": "ADEODATA KENEA LEITE DOS SANTOS",
+   "prefeito": "FRANCISCO REGINALDO NOGUEIRA",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +333,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/f83df7dee92e0eabb2293328268057ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310280/ff9df73033d0bd1b849760b4c2e80cb0.pdf"
  ],
- "atualizado_em": "2026-12-15T15:58"
+ "atualizado_em": "2026-12-15T18:28",
+ "versao_leitor": 2
 }

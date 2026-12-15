@@ -41,6 +41,16 @@
    "data_consulta": "2023-03-13"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/ec2d6d8683fcc5971b62a27d7f66cc64.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2023-03-13",
+   "formato": "periodo",
+   "data_registro": "2023-03-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-03-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/d24eca2a47e3d2814b0cc2129c901aba.pdf",
@@ -71,6 +81,16 @@
    "secretario": "VINICIUS DETTONI GOBBO",
    "prefeito": "LASTENIO LUIZ CARDOSO",
    "data_consulta": "2023-03-14"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/0c838a639941254f92ec9aa0c957f851.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2023-03-14",
+   "formato": "periodo",
+   "data_registro": "2023-03-14"
   },
   {
    "documento": "RAG 2023",
@@ -137,6 +157,16 @@
    "data_consulta": "2023-12-28"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/c006d85ed7661c0b9c509d70292809ff.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2024-05-15",
+   "formato": "exercicio",
+   "data_registro": "2024-05-15"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/79bdb94e71de21d782f1faac51ac55f5.pdf",
@@ -153,12 +183,194 @@
    "data_consulta": "2024-09-25"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/5f72a981a11d3b99ec02ecb58b839f7b.pdf",
+   "secretario": "ELISANGELA CRISTINA BERGAMASCHI CUBA",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2024-10-30",
+   "formato": "periodo",
+   "data_registro": "2024-10-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320080/407a73ac57825f7f76d7fb004047170b.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320080/5a7dcc4cb4f11ecdfba765159d510acd.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320080/64fe32eb25c8e92bbbf0e793aea3d2b0.pdf",
    "secretario": "VINICIUS DETTONI GOBBO",
    "prefeito": "LASTENIO LUIZ CARDOSO",
    "data_consulta": "2025-01-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/c5efdc652a9fed4c2e78a4a2c99f52d3.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/7cc7257b637e6c171bb65482d6c629a3.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/2dcbbb1481f4455c5485ab975bb87ba2.pdf",
+   "secretario": "ELISANGELA CRISTINA BERGAMASCHI CUBA",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/95421b633428a2a9d4cebc59952d5b9f.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/139cd5e839986eaf6e81ba768d3e9d98.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/8f45b92271187294f68aeb387d5bb5f1.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320080/d1c908c44659618fa6dd04b5883a9126.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-09-19",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320080/a001a8fd774bd17384e798cf2a1f059c.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-09-19",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/a0936c2c72fd4a2599cb1fef571f6762.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2026-03-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/aa1991dd6ad2e80a533807b52ca1ce16.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2026-03-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/c9ca541d77ce526b3af6821be9d98487.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/702d53ede5dac5b759f90a03b56efe61.pdf",
+   "secretario": "VINICIUS DETTONI GOBBO",
+   "prefeito": "LASTENIO LUIZ CARDOSO",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -201,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/e0735ecc81d77e4dbeea3fa638cc71d1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/ec2d6d8683fcc5971b62a27d7f66cc64.pdf"
  ],
- "atualizado_em": "2026-12-15T17:14"
+ "atualizado_em": "2026-12-15T19:12",
+ "versao_leitor": 2
 }

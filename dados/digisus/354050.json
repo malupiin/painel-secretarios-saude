@@ -207,6 +207,74 @@
    "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
    "prefeito": "JO¿O CARLOS ALVES BARROS",
    "data_consulta": "2025-05-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354050/dd1fe4884f7afd63adc40ef8b906bad6.pdf",
+   "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
+   "prefeito": "JO¿O CARLOS ALVES BARROS",
+   "data_consulta": "2025-05-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354050/ae724347994ea4404476aed00d589fe0.pdf",
+   "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
+   "prefeito": "JO¿O CARLOS ALVES BARROS",
+   "data_consulta": "2025-05-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354050/5115c65373ed71f03bbfe7ffdc44d720.pdf",
+   "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
+   "prefeito": "JO¿O CARLOS ALVES BARROS",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354050/713c5731a54dce4b2843f9a585071609.pdf",
+   "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
+   "prefeito": "JO¿O CARLOS ALVES BARROS",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354050/bfff576ba25db7f947be03e29b7c9e6e.pdf",
+   "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
+   "prefeito": "JO¿O CARLOS ALVES BARROS",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354050/fc66deb6c9019557cf62fc7cc8c57287.pdf",
+   "secretario": "JOAO LUIS DA SILVEIRA WAGNER",
+   "prefeito": "JO¿O CARLOS ALVES BARROS",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -243,5 +311,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354050/dd1fe4884f7afd63adc40ef8b906bad6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354050/fc66deb6c9019557cf62fc7cc8c57287.pdf"
  ],
- "atualizado_em": "2026-12-15T16:40"
+ "atualizado_em": "2026-12-15T18:53",
+ "versao_leitor": 2
 }

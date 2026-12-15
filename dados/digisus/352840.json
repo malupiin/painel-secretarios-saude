@@ -25,6 +25,36 @@
    "data_consulta": "2023-01-17"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2023-01-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/ce144c3b2c5f5e6c49f943470e373ebb.pdf",
+   "secretario": "VALDIR DE SOUZA PAIXAO",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-02-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/9153a651b018137d938b4496f99dfaf5.pdf",
+   "secretario": "VALDIR DE SOUZA PAIXAO",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/35f4373367cd4152aa0fc6eb2e76d354.pdf",
+   "secretario": "VALDIR DE SOUZA PAIXAO",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-09-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/650a99253321927a6cd7a1d6957fa744.pdf",
@@ -113,6 +143,46 @@
    "data_consulta": "2024-05-29"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/80b98e4965dcff10ba56b6c19c4de96a.pdf",
+   "secretario": "ROBERTA GONZALEZ DELLADEA",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2024-05-29",
+   "formato": "exercicio",
+   "data_registro": "2024-05-29"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/5d35d2e4690a01e776e2d22a49dfd4cb.pdf",
+   "secretario": "ROBERTA GONZALEZ DELLADEA",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2024-10-17",
+   "formato": "exercicio",
+   "data_registro": "2024-10-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/10a9e0c0df17a54d16ed5fa4ee5ab59e.pdf",
+   "secretario": "ROBERTA GONZALEZ DELLADEA",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2024-10-17",
+   "formato": "exercicio",
+   "data_registro": "2024-10-17"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/22f24aec6a65b8df4d89611a024829a7.pdf",
+   "secretario": "ROBERTA GONZALEZ DELLADEA",
+   "prefeito": "ANTONIO ALEXANDRE GEMENTE",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/91b7a6c394f47bd3a41d0b8fd65ed6f5.pdf",
@@ -135,6 +205,156 @@
    "secretario": "JOAO GABRIEL VIEIRA",
    "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
    "data_consulta": "2025-06-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/f34cb8fa9300ed362bf1bd1aa47382fe.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/6294ecd1de20e0a221d7f9fb281edda5.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/f9b67f561a461a10c44444207a592ce5.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/4076f5baf160eb7f98e75846de7fc4db.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/50cdf2265bc74f8d9465ebd131ea848b.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/0619bc5729dcf630cee5ce3c2c7b4899.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/c102ec4bddf26d9dae6241883a77893e.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/a094d6a8ecbaab1aff82ce6c5d5f3057.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/717f5482c287a8cd45db2316491ab57c.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/6e0bef9aae6c882198a1bcef1607c41d.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/bb5e1c1bba6423b58745d1002fb91d21.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "CARLOS EDUARDO THOMAZ PEDROSO",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -174,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/f9b67f561a461a10c44444207a592ce5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/fa6e9a5ee3fd0ba4f520ab8a8c9fcc4f.pdf"
  ],
- "atualizado_em": "2026-12-15T17:28"
+ "atualizado_em": "2026-12-15T19:33",
+ "versao_leitor": 2
 }

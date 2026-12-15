@@ -41,6 +41,16 @@
    "data_consulta": "2025-02-17"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314910/9360615b042d6e0e0457b52e37f9b42c.pdf",
+   "secretario": "EDUARDO GUIMARAES DA ROCHA",
+   "prefeito": "JOSIMAR SILVA DE FREITAS",
+   "data_consulta": "2025-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-02-17"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2025-05-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/b1b7af96896c993377160f265d89c619.pdf",
@@ -95,6 +105,140 @@
    "secretario": "RAFAELA DA SILVA",
    "prefeito": "JOEL SILVA",
    "data_consulta": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/6e9f56f9a7482c79b5c0bfc0d7cfe513.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/9ed58b014faa69944c60ec230fc18673.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/d5e2deaaec84bd2dd1e787b39b05c8b7.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/c237b962107e889d5a74ea37dfcaa1f2.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/1c4f01e667803fa3bc25d6e4952a4a50.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/85c60df57b114ea69c4047d3b4897cce.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-09-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/0283b11b36ad52d2e0edbd1b31cb0c9e.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-09-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314910/6ce99779d833170b18161b5f2b977449.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314910/72e7c22001913060c4b2ba9c18e8b794.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/14cc0b65d133c01b1c61277b22c7c0eb.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/c4666540d999acb244b375d28fe90186.pdf",
+   "secretario": "RAFAELA DA SILVA",
+   "prefeito": "JOEL SILVA",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -123,5 +267,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/d5e2deaaec84bd2dd1e787b39b05c8b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314910/f46441e6491810810aa36f6664950812.pdf"
  ],
- "atualizado_em": "2026-12-15T16:12"
+ "atualizado_em": "2026-12-15T18:37",
+ "versao_leitor": 2
 }

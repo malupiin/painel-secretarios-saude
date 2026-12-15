@@ -201,6 +201,26 @@
    "data_consulta": "2025-03-21"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352680/f7d77da7d1064655f3fddde40bfb7c27.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352680/d6053bbc7612b41067f5094b24ee0748.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/2ac1ce182052cc6172fa582defb3057c.pdf",
@@ -215,6 +235,104 @@
    "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
    "prefeito": "ANDRE PACCOLA SASSO",
    "data_consulta": "2025-06-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/be6f4c89fbdc9b90f2cf9ec48bc83843.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/a1be9a2f37398f39273913a9c9fbc5d6.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/07f486409fb51cf267116a25abd2185c.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/bc7741a4b1e68032908576ba40f13b89.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2026-03-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/4e4b71f6ef31dad59e70b67a63cb1df1.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2026-03-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/7f583bbf101c1c08e8168b8ac8aaada2.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/9c72d240a0942ed5c6a7ef18bc349db3.pdf",
+   "secretario": "MURILO PAVANELLO RODRIGUES MORAES",
+   "prefeito": "ANDRE PACCOLA SASSO",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -255,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/da93a97e4f656d89afca3c6d67fd2c77.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/f21c2e145d5114839942797e3e79dd81.pdf"
  ],
- "atualizado_em": "2026-12-15T16:38"
+ "atualizado_em": "2026-12-15T18:54",
+ "versao_leitor": 2
 }

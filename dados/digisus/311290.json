@@ -177,12 +177,184 @@
    "data_consulta": "2025-03-15"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311290/4946feca0ea05ead0439418195ddde63.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-03-15"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311290/abdc37735687e4d7f542fa10b54dd6db.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-03-16"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311290/4e2c3509841edc7975ddc9cf97102774.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-03-16"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-06-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/9f3748e4aeb0816c5c711d21d50d1ac2.pdf",
    "secretario": "ROMILDO FERNANDES",
    "prefeito": "CELSO GONÇALVES ANTUNES",
    "data_consulta": "2025-03-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/b9bceabe9e2d45c838254c38eec70ce8.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/f8a045eee4eb1f34a43ea21f6794647c.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/c629df7bc855e09ddef0df2ec287f293.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/93971f8b4bc982fc3ce85e0aafcb39e8.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-08-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/76c8163982784b017545663a001cfd69.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-08-08"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/1513ef57e4ad2dac05732dc45d14f76c.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/74df73cb09bb097b1d9bd48ba74f5c3d.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/11e0053d71375989ed570e183f51c820.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/a94dae776bd1e5592667d8d3eda6bd6c.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "CELSO GONÇALVES ANTUNES",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/8d33c0b5f672a9d846a48cd7cce8f951.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "EDGAR GERALDO DE ARAUJO",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/81bfa8fa3371cb4623a399409f4afd6c.pdf",
+   "secretario": "ROMILDO FERNANDES",
+   "prefeito": "EDGAR GERALDO DE ARAUJO",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -224,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/f2e4a65d0e7a320c7c1bfc4a9aec0f09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311290/f8a045eee4eb1f34a43ea21f6794647c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:59"
+ "atualizado_em": "2026-12-15T18:29",
+ "versao_leitor": 2
 }

@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/45f50099dc5aa040eb5ca65bdc18f817.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2022-09-08",
+   "formato": "periodo",
+   "data_registro": "2022-09-08"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/44fff0ec5961a55cf14694fedd852117.pdf",
@@ -151,6 +161,142 @@
    "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
    "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
    "data_consulta": "2025-05-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/a922fabe2b7b97fa79ce385b358d12e9.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2025-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/414cffdf0ca88fad4dd12d76a303047d.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/2ae60851c31e0cd1ad269ec31c7fd2e8.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-10-27",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/48272e28ecb31b5343a54f0b87f0ee0e.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-10-27",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330060/5a078f65efcdacfc48376a8f7ebdc05b.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330060/2791d0e8b29f2dec6c0093a004ba972f.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/989bb1a55d716f4a660b937f712faed7.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2026-03-17",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/e687cd153e3390f1afb787e62bf5685d.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2026-03-17",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/09286d62f1fdac2a55aceb768abacb5e.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-07-13",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/84d6bb6f14f9f8b3a00c3258d968b66f.pdf",
+   "secretario": "MARCIA ALESSANDRA DA SILVA AZEVEDO",
+   "prefeito": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-07-13",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/ea9af4f3f169887c6abc5775e9bf7883.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330060/f83faa8e8305193cc96332485fb8e73f.pdf"
  ],
- "atualizado_em": "2026-12-15T16:26"
+ "atualizado_em": "2026-12-15T18:47",
+ "versao_leitor": 2
 }

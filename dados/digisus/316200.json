@@ -49,6 +49,16 @@
    "data_consulta": "2022-11-24"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/617f8f3e66d8131c065acb0aa48dbd5d.pdf",
+   "secretario": "VANESSA DE CASSIA FERREIRA GONCALVES",
+   "prefeito": "BRIAN MENDES DRAGO",
+   "data_consulta": "2022-11-24",
+   "formato": "periodo",
+   "data_registro": "2022-11-24"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2024-09-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/8d152e88c3d669e207ebb1e949437f25.pdf",
@@ -161,6 +171,26 @@
    "data_consulta": "2024-02-07"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/493e6b1d4d5482b7e5315fa7660f234c.pdf",
+   "secretario": "VANESSA DE CASSIA FERREIRA GONCALVES",
+   "prefeito": "BRIAN MENDES DRAGO",
+   "data_consulta": "2024-07-12",
+   "formato": "periodo",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/d86193e8fb5c4637dad2d478c88df329.pdf",
+   "secretario": "VANESSA DE CASSIA FERREIRA GONCALVES",
+   "prefeito": "BRIAN MENDES DRAGO",
+   "data_consulta": "2024-09-03",
+   "formato": "periodo",
+   "data_registro": "2024-09-03"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/c32232bd84a3d6d0ed0b52f78b9d512d.pdf",
@@ -169,12 +199,108 @@
    "data_consulta": "2024-09-11"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/31ace680f98b3076dd495243904f9487.pdf",
+   "secretario": "VANESSA DE CASSIA FERREIRA GONCALVES",
+   "prefeito": "BRIAN MENDES DRAGO",
+   "data_consulta": "2024-09-11",
+   "formato": "periodo",
+   "data_registro": "2024-09-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316200/1022548ff60aae29199c84050d8a2700.pdf",
+   "secretario": "VANESSA DE CASSIA FERREIRA GONCALVES",
+   "prefeito": "BRIAN MENDES DRAGO",
+   "data_consulta": "2024-09-16",
+   "formato": "periodo",
+   "data_registro": "2024-09-16"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/e61915ce2887a00079355999a91e9ba8.pdf",
    "secretario": "THIAGO EUGENIO SOUZA MARLIER",
    "prefeito": "ELOI RADIN ALLERAND",
    "data_consulta": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/6135d2f1489f4978c8721648df6ab60a.pdf",
+   "secretario": "THIAGO EUGENIO SOUZA MARLIER",
+   "prefeito": "ELOI RADIN ALLERAND",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/4cd1cfc75035c786b6ba62569ad0613d.pdf",
+   "secretario": "THIAGO EUGENIO SOUZA MARLIER",
+   "prefeito": "ELOI RADIN ALLERAND",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/6f9fd097869ee8abeba3ee3b5b539937.pdf",
+   "secretario": "THIAGO EUGENIO SOUZA MARLIER",
+   "prefeito": "ELOI RADIN ALLERAND",
+   "data_consulta": "2026-02-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/ba4fce1e51fa4f00eb306703fd8ba1df.pdf",
+   "secretario": "THIAGO EUGENIO SOUZA MARLIER",
+   "prefeito": "ELOI RADIN ALLERAND",
+   "data_consulta": "2026-02-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316200/3c52e8524a0a49de6b425df3f4460af7.pdf",
+   "secretario": "THIAGO EUGENIO SOUZA MARLIER",
+   "prefeito": "ELOI RADIN ALLERAND",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316200/90d4400f76aa7edcd2b3b7c6469b51a9.pdf",
+   "secretario": "THIAGO EUGENIO SOUZA MARLIER",
+   "prefeito": "ELOI RADIN ALLERAND",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -212,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/d86193e8fb5c4637dad2d478c88df329.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/e61915ce2887a00079355999a91e9ba8.pdf"
  ],
- "atualizado_em": "2026-12-15T15:27"
+ "atualizado_em": "2026-12-15T18:10",
+ "versao_leitor": 2
 }

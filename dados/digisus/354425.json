@@ -145,12 +145,162 @@
    "data_consulta": "2025-03-12"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354425/ff13c15e2c988e4b59d5e890e5665efb.pdf",
+   "secretario": "ANTONIO CEZAR DA SILVA",
+   "prefeito": "SILVIO GABRIEL",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2025-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354425/63148a4d834f9ef3dba57571b5a7c21a.pdf",
    "secretario": "ANTONIO CEZAR DA SILVA",
    "prefeito": "SILVIO GABRIEL",
    "data_consulta": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/8ec09aa3431ddc9f025e2073d82d9f5d.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-01-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/1b597db2c8c6997595d16a5f335b9974.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-01-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/86679fb98cdad33f18d3ff1274defa53.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-01-03",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/72f2c8e2c09df1dcbaddeab080684865.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-01-03",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/bb4d1a9af8d23c8a5f5223c6c1eb990e.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/59d1b33105273185f80c5308b9ca3d8b.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354425/9f304ddd8081e867e466ec56f8a2fa5e.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354425/0e1aea14b7d58a00a6b86da9d700f629.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/0ef911353b38943301ab46a3bb81a32e.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-07-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/ee6ba55feefca59c90b0d497bf7ae2bf.pdf",
+   "secretario": "MARIA ALICE GARCIA BOSCA RODRIGUES",
+   "prefeito": "CLAUDEMIR PERES FRANCISCO DE OLIVEIRA",
+   "data_consulta": "2026-07-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +335,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/e87e272420a56374071162929d6247e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/ee6ba55feefca59c90b0d497bf7ae2bf.pdf"
  ],
- "atualizado_em": "2026-12-15T17:36"
+ "atualizado_em": "2026-12-15T19:22",
+ "versao_leitor": 2
 }

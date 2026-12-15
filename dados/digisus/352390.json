@@ -167,6 +167,36 @@
    "secretario": "JANAINA GUERINO DE CAMARGO",
    "prefeito": "GUILHERME DOS REIS GAZZOLA",
    "data_consulta": "2025-03-18"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352390/093d706ddabb9e4426f9bf68f6ec3142.pdf",
+   "secretario": "JANAINA GUERINO DE CAMARGO",
+   "prefeito": "GUILHERME DOS REIS GAZZOLA",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352390/8d96ad98d2160f2758207e96b91c950c.pdf",
+   "secretario": "TIAGO TEXERA",
+   "prefeito": "HERCULANO CASTILHO PASSOS JUNIOR",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352390/54f1763528e5dc6df5c4e8a4ca5cf611.pdf",
+   "secretario": "TIAGO TEXERA",
+   "prefeito": "HERCULANO CASTILHO PASSOS JUNIOR",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
   }
  ],
  "lidos": [
@@ -195,5 +225,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352390/dd7d37749bd8f173ea28e7572bf1c233.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352390/e8fad4846be05d288f60289d6b3e594c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:30"
+ "atualizado_em": "2026-12-15T19:19",
+ "versao_leitor": 2
 }

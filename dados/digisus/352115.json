@@ -169,6 +169,16 @@
    "data_consulta": "2024-09-02"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/cc8142b37d24e3e75668562380e780f5.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2024-09-02",
+   "formato": "periodo",
+   "data_registro": "2024-09-02"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/7afe9f04e9a18888a62a01d8fd8d1ae6.pdf",
@@ -215,6 +225,132 @@
    "secretario": "SUZANA DAHER BATISTA",
    "prefeito": "EFRAIM GARCIA LOPES",
    "data_consulta": "2025-05-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/3f7d478e20a4e3691c6f812bbb3dff6c.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/3cf0608e6360fe9360b2848b4dfeea5e.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/3d2559686bb7aedb6737d016f986aa77.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352115/4e588365da58be7d0f0ac5b92fa5b1c5.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352115/ac10cdc87a310c85fb65f230736585a2.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/2c7716b040c617ba594a1ebf42b2d001.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2026-04-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-29",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/25c3ea7b7d09c5a7680a91d568b483f7.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2026-04-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-29",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/5a662fda6f7dbddc1f21fd813aea60a2.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2026-04-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-29",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/e6f695349714c216495f82b9cae8dc4e.pdf",
+   "secretario": "SUZANA DAHER BATISTA",
+   "prefeito": "EFRAIM GARCIA LOPES",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -256,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/e0525b8a3028dd1bdadd16758efb256b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/e6f695349714c216495f82b9cae8dc4e.pdf"
  ],
- "atualizado_em": "2026-12-15T15:46"
+ "atualizado_em": "2026-12-15T18:17",
+ "versao_leitor": 2
 }

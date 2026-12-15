@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/0ce08d19b8d272a7a375594795114c90.pdf",
+   "secretario": "MARISTELA SIQUEIRA MACEDO DE PAULA SANTOS",
+   "prefeito": "MARCUS AUGUSTIN SOLIVA",
+   "data_consulta": "2022-05-13",
+   "formato": "exercicio",
+   "data_registro": "2022-05-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-01-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/e57004757e39ce27547cfcc1a9aeb9e4.pdf",
@@ -121,6 +131,16 @@
    "data_consulta": "2024-05-27"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351840/cc57abc477eeb723e2025ed4bf6218b4.pdf",
+   "secretario": "MARISTELA SIQUEIRA MACEDO DE PAULA SANTOS",
+   "prefeito": "MARCUS AUGUSTIN SOLIVA",
+   "data_consulta": "2024-05-27",
+   "formato": "periodo",
+   "data_registro": "2024-05-27"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-08-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/d7f989cadbfdae67850e71a385a29c64.pdf",
@@ -175,6 +195,114 @@
    "secretario": "NADIA MARIA MAGALHAES MEIRELES",
    "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
    "data_consulta": "2025-05-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/ae2aa12b0a6bc37b329286db1cd88581.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2025-05-23",
+   "formato": "periodo",
+   "data_registro": "2025-05-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/b85644bf000e31b0d48e94de827608eb.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/4dae74615ce0a5c648e86c2627919c51.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/b8bd6c3a6bef2d69f67e446198f24499.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/4d2d1e54aff9f2f15be195155fe4be09.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351840/4ba2294ce697ec86fc1762f05968dbe2.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351840/be27d2d15113311727508a4dbd4bf2c9.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/a16f0800d77ac5dd90281a1c0266a376.pdf",
+   "secretario": "NADIA MARIA MAGALHAES MEIRELES",
+   "prefeito": "ANTONIO GILBERTO FILIPPO FERNANDES JUNIOR",
+   "data_consulta": "2026-11-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -211,5 +339,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/e57004757e39ce27547cfcc1a9aeb9e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/fae418ced39332de72357fe4e6487e73.pdf"
  ],
- "atualizado_em": "2026-12-15T17:27"
+ "atualizado_em": "2026-12-15T19:18",
+ "versao_leitor": 2
 }

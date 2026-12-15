@@ -183,6 +183,90 @@
    "secretario": "ANA RITA DE ARAUJO E SILVA",
    "prefeito": "VICTOR DE CASSIO MIRANDA",
    "data_consulta": "2025-02-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/8126730445123fa44e600147b0e8d603.pdf",
+   "secretario": "ANA RITA DE ARAUJO E SILVA",
+   "prefeito": "HELOISA ANTUNES DE FARIA SANTOS",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/68bf12f5084fb11656c51fc906204304.pdf",
+   "secretario": "ANA RITA DE ARAUJO E SILVA",
+   "prefeito": "HELOISA ANTUNES DE FARIA SANTOS",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/93a179eef49df96b7e266bfa0d02835b.pdf",
+   "secretario": "ANA RITA DE ARAUJO E SILVA",
+   "prefeito": "HELOISA ANTUNES DE FARIA SANTOS",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353560/942ffc36b4be907a46c7f55ce5827e37.pdf",
+   "secretario": "ANA RITA DE ARAUJO E SILVA",
+   "prefeito": "HELOISA ANTUNES DE FARIA SANTOS",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/c41a073fb79b93ee651c73eb6cdb2c8e.pdf",
+   "secretario": "ANA RITA DE ARAUJO E SILVA",
+   "prefeito": "HELOISA ANTUNES DE FARIA SANTOS",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/6d376d538feb7a6b197017a0e097e31a.pdf",
+   "secretario": "ANA RITA DE ARAUJO E SILVA",
+   "prefeito": "HELOISA ANTUNES DE FARIA SANTOS",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -216,5 +300,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/d623253d507851240853fd6bb99f6801.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/fa0a61a9c32def17f9bd5b6f65c1362e.pdf"
  ],
- "atualizado_em": "2026-12-15T17:33"
+ "atualizado_em": "2026-12-15T19:21",
+ "versao_leitor": 2
 }

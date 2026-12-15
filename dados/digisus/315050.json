@@ -129,12 +129,42 @@
    "data_consulta": "2024-03-22"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/489d7ddb913329ec0b9122ca5ede2f69.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2024-08-07",
+   "formato": "exercicio",
+   "data_registro": "2024-08-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/963d4b940b99d58e8bb11e7c33497310.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2024-08-07",
+   "formato": "periodo",
+   "data_registro": "2024-08-07"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-02-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/e14fe2802a5c6e9798271f6a4cd01099.pdf",
    "secretario": "LINARA MIRELLE DOMINGOS",
    "prefeito": "GEOVANIO GUALBERTO MACEDO",
    "data_consulta": "2025-01-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/220af931270f8b52a0bcafff0d27329d.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2025-01-10",
+   "formato": "periodo",
+   "data_registro": "2025-01-10"
   },
   {
    "documento": "3º RDQA 2024",
@@ -167,6 +197,118 @@
    "secretario": "LINARA MIRELLE DOMINGOS",
    "prefeito": "GEOVANIO GUALBERTO MACEDO",
    "data_consulta": "2025-03-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/c2f4ff6959d91254893509ab2d7a19a3.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/469fcd100c5ccba0f10b390779d66346.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315050/b60ed05bbf01b3e3fc293c38e83d0a66.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/d6e9dad2cb65e9e29f22e41835669185.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/42a08c673f8d8135a853cc8fff1ae29c.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315050/ed35b7c6a9e3abb39114ade3fb988c85.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/feb3a3cbeb88452114ea1794819b5fbb.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/b54671026dfb6aacf5799dff1be62b86.pdf",
+   "secretario": "LINARA MIRELLE DOMINGOS",
+   "prefeito": "GEOVANIO GUALBERTO MACEDO",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -203,5 +345,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/feb3a3cbeb88452114ea1794819b5fbb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/ff8f5659f0d48602e878b776e1933694.pdf"
  ],
- "atualizado_em": "2026-12-15T16:15"
+ "atualizado_em": "2026-12-15T18:40",
+ "versao_leitor": 2
 }

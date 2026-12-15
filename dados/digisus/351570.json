@@ -111,6 +111,86 @@
    "secretario": "CLECIO FRANCISCO GONCALVES",
    "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
    "data_consulta": "2025-04-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/86e21d27cef8a68d39d6e24c6e1f4077.pdf",
+   "secretario": "CLECIO FRANCISCO GONCALVES",
+   "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
+   "data_consulta": "2025-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-06-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/acb4d2d783a91f9adc3578a230925f90.pdf",
+   "secretario": "CLECIO FRANCISCO GONCALVES",
+   "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/12e138102822ae3a8da3c7c304c8ad62.pdf",
+   "secretario": "CLECIO FRANCISCO GONCALVES",
+   "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-09-23",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351570/ca971be2adb8d1257409a478a1f7e982.pdf",
+   "secretario": "CLECIO FRANCISCO GONCALVES",
+   "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/69edcea432380078b4a574a47bee3b6d.pdf",
+   "secretario": "CLECIO FRANCISCO GONCALVES",
+   "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2026-03-27",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/16ae3cc7ee6c9bf932930a439fc6b82e.pdf",
+   "secretario": "CLECIO FRANCISCO GONCALVES",
+   "prefeito": "PRISCILA CONCEICAO GAMBALE VIEIRA MATOS",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2026-03-27",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -135,5 +215,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/e722eb7e2b4f11480144755f6ebab881.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351570/f6257c592776949dfd66b208c13d56e6.pdf"
  ],
- "atualizado_em": "2026-12-15T16:32"
+ "atualizado_em": "2026-12-15T18:48",
+ "versao_leitor": 2
 }

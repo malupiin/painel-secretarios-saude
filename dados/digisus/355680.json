@@ -130,6 +130,16 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/50cf7c8a9ace3bc1e9bd36115de90666.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ANTONIO CARLOS RIBEIRO DE SOUZA",
+   "data_consulta": "2024-03-14",
+   "formato": "exercicio",
+   "data_registro": "2024-03-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-10-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/8b75654c0039a1007ad931e7c02206ba.pdf",
    "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
@@ -193,12 +203,154 @@
    "data_consulta": "2024-10-23"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355680/4675b099a2ca2a4375feb6d0c3ae3183.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ANTONIO CARLOS RIBEIRO DE SOUZA",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355680/5de2e15a9fcf4fc3d117689ff6adfbc5.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ANTONIO CARLOS RIBEIRO DE SOUZA",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/6c23d73d16bc0775a5b87ed15f8fddee.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2025-05-22",
+   "formato": "exercicio",
+   "data_registro": "2025-05-22"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/009d9d6a4befa72bc294dc5591b8313c.pdf",
    "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
    "prefeito": "NILTON AUGUSTO ALVES FILHO",
    "data_consulta": "2025-05-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/e64938b258f5735d0a55e83282067422.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/2ce63812edcccd7fa3750015274d63ec.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/dd722f28c44d6f3dcb708738b4e5e41c.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/9c1e368a967ee62197440c93d739a2ee.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/fb8d28aa9c0c7571c28e61579662a251.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2026-03-11",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/4018c40748d1d7a296f9a484d0406832.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2026-03-11",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/d38a45b5a261d8880cbadd96269273b3.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/55d132f8a81854610f683e6f1566de31.pdf",
+   "secretario": "GLEICE APARECIDA FERREIRA DA SILVA",
+   "prefeito": "NILTON AUGUSTO ALVES FILHO",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -240,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/f0b9f017c8b161f7a06e02e13686814d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/fb8d28aa9c0c7571c28e61579662a251.pdf"
  ],
- "atualizado_em": "2026-12-15T16:45"
+ "atualizado_em": "2026-12-15T18:56",
+ "versao_leitor": 2
 }

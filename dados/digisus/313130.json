@@ -151,6 +151,86 @@
    "secretario": "WALISSON SILVA MEDEIROS",
    "prefeito": "GUSTAVO MORAIS NUNES",
    "data_consulta": "2025-04-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/0fb33a9eadffd625e97b36f418aa4d6c.pdf",
+   "secretario": "WALISSON SILVA MEDEIROS",
+   "prefeito": "GUSTAVO MORAIS NUNES",
+   "data_consulta": "2025-04-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/086cda6549310d8399dcf82749879ba2.pdf",
+   "secretario": "WALISSON SILVA MEDEIROS",
+   "prefeito": "NARDYELLO ROCHA DE OLIVEIRA",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/bce6621369c267ac5c7200e442e54d27.pdf",
+   "secretario": "WALISSON SILVA MEDEIROS",
+   "prefeito": "GUSTAVO MORAIS NUNES",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313130/0214ad87430f9cbdaba54a7f2796eb5e.pdf",
+   "secretario": "WALISSON SILVA MEDEIROS",
+   "prefeito": "GUSTAVO MORAIS NUNES",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/e8d7fa29fa85abf782093e3e8c49021d.pdf",
+   "secretario": "WALISSON SILVA MEDEIROS",
+   "prefeito": "GUSTAVO MORAIS NUNES",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/a530221c7c2e3a9ff565e4d2e27508c8.pdf",
+   "secretario": "WALISSON SILVA MEDEIROS",
+   "prefeito": "GUSTAVO MORAIS NUNES",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -180,5 +260,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/ea4ac6cb9185eff7f5002e79c05c5534.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/ef8bf36550a8141eb0d391400ac3b2c1.pdf"
  ],
- "atualizado_em": "2026-12-15T16:06"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

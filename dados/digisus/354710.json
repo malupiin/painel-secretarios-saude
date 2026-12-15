@@ -105,6 +105,16 @@
    "data_consulta": "2024-02-05"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/f106bbe7a6493c445c351daab6ee1bfb.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2024-04-18",
+   "formato": "exercicio",
+   "data_registro": "2024-04-18"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/8b300cbdc5cc4f0af799b96fffba646b.pdf",
@@ -137,12 +147,156 @@
    "data_consulta": "2024-05-22"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/89f8cc99d24d77518f0aff844c7797c0.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/d42764a42e75b499a97dde6a9383770a.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354710/eaa4f6c113ca56895595cd10e72794bf.pdf",
    "secretario": "VALDIR VERONA",
    "prefeito": "VALDIR VERONA",
    "data_consulta": "2025-02-07"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/e3b2d4471662df802aefa7d6a27d295b.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/596d22fc1e1093af9ca0977d95132b83.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354710/680e6eefd16acbf2c515907c3fc4537b.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354710/9275624af136b5df4ff90329fb730985.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/3da5a8e07419c507ab086c6cd918a538.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/a5f870b84babbcf6a1ab83184d86cfb2.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/1596fd49c8267abcd19a12c4f5a04743.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/2b30dca0c2d69a3a6da0f6f0096eff83.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/2ba308cfa3bded13a1e93131a7c108f0.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/6c3d68201397cc796e2ebf2df78a1d49.pdf",
+   "secretario": "VALDIR VERONA",
+   "prefeito": "VALDIR VERONA",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -178,5 +332,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/f106bbe7a6493c445c351daab6ee1bfb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354710/f68d9371c8d5af49a17cb0f2081ea037.pdf"
  ],
- "atualizado_em": "2026-12-15T16:44"
+ "atualizado_em": "2026-12-15T18:58",
+ "versao_leitor": 2
 }

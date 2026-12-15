@@ -73,12 +73,102 @@
    "data_consulta": "2024-04-02"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/a9f80df5bb60d8f4b2e7a67f7ad128cf.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2024-04-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-02"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/e2d82a3b5ad1ba0f4b895cd0782c3b77.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2024-04-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-02"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-01-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/56204b166855a73a17d6b6084c76c0a1.pdf",
    "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
    "prefeito": "EDILEIDE LOPES DOS SANTOS",
    "data_consulta": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/2baab4845280fd215cef94e2c92f1152.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315057/8938be41baaff518d13a31639b62e6b6.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/984f6c195f4f0a47d84738c1e98f89c0.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/0e93bdd9afa41ccc4e074760d04c8915.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/baece7fb3e2dc77d9e1973aafc161395.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/f9e7ec836a4cd59c45bcaf31d86f29b0.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315057/ae742756e7fa5b1afc0c615c087f7546.pdf",
+   "secretario": "ELZA NASCIMENTO SANTOS DE AGUIAR",
+   "prefeito": "EDILEIDE LOPES DOS SANTOS",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
   }
  ],
  "lidos": [
@@ -102,5 +192,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/f57c97a5f8b43021988b5612afec213a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315057/f9e7ec836a4cd59c45bcaf31d86f29b0.pdf"
  ],
- "atualizado_em": "2026-12-15T17:06"
+ "atualizado_em": "2026-12-15T19:07",
+ "versao_leitor": 2
 }

@@ -135,6 +135,110 @@
    "secretario": "IRACY CRISTINE DAVID MENDES QUEIROZ",
    "prefeito": "WAGNER ANTUNES SPOSITO",
    "data_consulta": "2024-03-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314465/3decbd62322f6606fc5d7408dd8e4011.pdf",
+   "secretario": "IRACY CRISTINE DAVID MENDES QUEIROZ",
+   "prefeito": "WAGNER ANTUNES SPOSITO",
+   "data_consulta": "2024-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-08-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/7af002423b4289dd9a5e58fa9c3cd8da.pdf",
+   "secretario": "IRACY CRISTINE DAVID MENDES QUEIROZ",
+   "prefeito": "WAGNER ANTUNES SPOSITO",
+   "data_consulta": "2024-12-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/b77c0bf8a316da3ed2d0ccd6ab8d8861.pdf",
+   "secretario": "ANA JACQUELINE CAMARGO SILVA",
+   "prefeito": "NODECIR PEREIRA",
+   "data_consulta": "2025-09-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/c298cea3a157e59e0c42530b1f3f21d8.pdf",
+   "secretario": "ANA JACQUELINE CAMARGO SILVA",
+   "prefeito": "NODECIR PEREIRA",
+   "data_consulta": "2025-10-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/198e445a90f4ada9ee9e6a2668c7c5fe.pdf",
+   "secretario": "ANA JACQUELINE CAMARGO SILVA",
+   "prefeito": "NODECIR PEREIRA",
+   "data_consulta": "2025-10-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/5bb07317dfe0d739ef9ef0ffd8237558.pdf",
+   "secretario": "ANA JACQUELINE CAMARGO SILVA",
+   "prefeito": "NODECIR PEREIRA",
+   "data_consulta": "2026-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314465/f3f24634c6caba4f0ae5323c28b37860.pdf",
+   "secretario": "ANA JACQUELINE CAMARGO SILVA",
+   "prefeito": "NODECIR PEREIRA",
+   "data_consulta": "2026-03-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/c1b3c17683de85e8a30b123eeeb92067.pdf",
+   "secretario": "ANA JACQUELINE CAMARGO SILVA",
+   "prefeito": "NODECIR PEREIRA",
+   "data_consulta": "2026-07-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -164,5 +268,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/deb1d70e9427ecee61965a97b180fce5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/e7faffebc4be685da2e021b5264b323e.pdf"
  ],
- "atualizado_em": "2026-12-15T16:11"
+ "atualizado_em": "2026-12-15T18:36",
+ "versao_leitor": 2
 }

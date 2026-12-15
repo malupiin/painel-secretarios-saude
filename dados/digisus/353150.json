@@ -135,6 +135,128 @@
    "secretario": "CAMILA BATISTA DE OLIVEIRA",
    "prefeito": "MARCELO OTAVIANO DOS SANTOS",
    "data_consulta": "2025-01-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/08ad4428cd1266dcca14a6955d01ad5a.pdf",
+   "secretario": "CAMILA BATISTA DE OLIVEIRA",
+   "prefeito": "MARCELO OTAVIANO DOS SANTOS",
+   "data_consulta": "2025-01-09",
+   "formato": "periodo",
+   "data_registro": "2025-01-09"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/af434c22e38b4aba539f8c1c648c3986.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/775c727d1379d38102f8638f91f4a83a.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353150/69ff09f32e034d2aea77e2fca8efbb47.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353150/38dd038ef51f456d5677003f9e9fb2cd.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/60fd3f11412da20912344970a66e890e.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/e521178f63f62ddee345c8bfa114ab5e.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/755f7331884fb6b49d5cc5c52cf1e776.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2026-11-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/c36ba7f13693dce1556d45826bff9764.pdf",
+   "secretario": "FABIANO ARAUJO COSTA",
+   "prefeito": "MARDQUEU SILVIO FRANCA",
+   "data_consulta": "2026-11-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -167,5 +289,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/e9a20d4fe2ca6f9be1117ef8d8c16870.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/eeb4fdc1298a6412bbea1538d789ec96.pdf"
  ],
- "atualizado_em": "2026-12-15T17:32"
+ "atualizado_em": "2026-12-15T19:20",
+ "versao_leitor": 2
 }

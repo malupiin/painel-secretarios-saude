@@ -167,6 +167,96 @@
    "secretario": "BEATRIZ DA SILVA LIMA",
    "prefeito": "PEDRO DONIZETTI DE GODOY",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/e03763732313f62a823206b41a5a0274.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/7bb7870c0074435ee5490387f6f897c6.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/9c21f3bfe1e7f6875a2bfa99ed423fe2.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/92275b28cb3a8e4898e79029f019514b.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/6ebcb1d591ecd16fe9f8266e9f20ff2a.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/31935f7e9b70f076ed4a51faec8ea6d9.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355495/62b12c39ad490fce34de08362c0d45f6.pdf",
+   "secretario": "FILIPE APARECIDO DOS SANTOS",
+   "prefeito": "ALEXANDRE TADEU GONCALVES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -199,5 +289,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/de41a3a09e4bc5db668948446b3fd767.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355495/e03763732313f62a823206b41a5a0274.pdf"
  ],
- "atualizado_em": "2026-12-15T17:36"
+ "atualizado_em": "2026-12-15T19:39",
+ "versao_leitor": 2
 }

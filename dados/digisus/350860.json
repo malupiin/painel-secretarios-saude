@@ -105,6 +105,16 @@
    "data_consulta": "2024-08-22"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/aff23b333a2e10f93fa54fc4f398d8af.pdf",
+   "secretario": "RAFAEL CARVALHO FRANCO",
+   "prefeito": "ANTONIO CARLOS MINEIRO",
+   "data_consulta": "2024-08-22",
+   "formato": "periodo",
+   "data_registro": "2024-08-22"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/4d46d88f310d483a3dd2d9fce18c5c7d.pdf",
@@ -151,6 +161,88 @@
    "secretario": "ROSIANE ARAUJO FERREIRA",
    "prefeito": "ANTONIO CARLOS MINEIRO",
    "data_consulta": "2024-11-01"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/d1bb187e9da6c8bec844649faa38c2e5.pdf",
+   "secretario": "ROSIANE ARAUJO FERREIRA",
+   "prefeito": "ANTONIO CARLOS MINEIRO",
+   "data_consulta": "2024-11-01",
+   "formato": "exercicio",
+   "data_registro": "2024-11-01"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350860/29e8f2bde07f2e36aa080d9b99e5f2ad.pdf",
+   "secretario": "ROSIANE ARAUJO FERREIRA",
+   "prefeito": "ANTONIO CARLOS MINEIRO",
+   "data_consulta": "2024-11-01",
+   "formato": "exercicio",
+   "data_registro": "2024-11-01"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/3a71c047bfc9878ee7964ff7b2a07c6e.pdf",
+   "secretario": "JOSE JOAQUIM DOS SANTOS NETO",
+   "prefeito": "BRENO BARBOSA ANAYA XAVIER",
+   "data_consulta": "2025-04-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-11"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350860/96671bb60bac3afa5ad74bac0db33ac6.pdf",
+   "secretario": "JOSE JOAQUIM DOS SANTOS NETO",
+   "prefeito": "BRENO BARBOSA ANAYA XAVIER",
+   "data_consulta": "2025-06-09",
+   "formato": "periodo",
+   "data_registro": "2025-06-09"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/602cc76b34714cf5576af07d31922b62.pdf",
+   "secretario": "GUILHERME CAPUCHO BUENO",
+   "prefeito": "BRENO BARBOSA ANAYA XAVIER",
+   "data_consulta": "2025-08-28",
+   "formato": "periodo",
+   "data_registro": "2025-08-28",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/0e703caf8185432dbf10180d52765df2.pdf",
+   "secretario": "GUILHERME CAPUCHO BUENO",
+   "prefeito": "BRENO BARBOSA ANAYA XAVIER",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/041a56098df3be93a23d44b750bbdebf.pdf",
+   "secretario": "GUILHERME CAPUCHO BUENO",
+   "prefeito": "BRENO BARBOSA ANAYA XAVIER",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -182,5 +274,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/de34d491ba9bc2673567fc89506ed17a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/edfb06dcfdba7afcfa73f0c4bb2e29ed.pdf"
  ],
- "atualizado_em": "2026-12-15T15:40"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

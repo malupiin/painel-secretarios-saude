@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/c39dd5b1562c11540ede245d9b658262.pdf",
+   "secretario": "ALEX WINGLER LUCAS",
+   "prefeito": "VICTOR DA SILVA COELHO",
+   "data_consulta": "2022-09-13",
+   "formato": "periodo",
+   "data_registro": "2022-09-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/8a9a9370f78dd5c5fa52df0bc9432cd3.pdf",
@@ -175,6 +185,128 @@
    "secretario": "RENATA SABRA BAIAO FIORIO NASCIMENTO",
    "prefeito": "THEODORICO DE ASSIS FERRACO",
    "data_consulta": "2025-05-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/2191b3115362aeeb0d6fa358120b89f5.pdf",
+   "secretario": "RENATA SABRA BAIAO FIORIO NASCIMENTO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2025-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/b622953dbfef2c10cfa2245d29a67ccb.pdf",
+   "secretario": "RENATA SABRA BAIAO FIORIO NASCIMENTO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2025-08-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320120/a034364d0542b8fb149ed6b53705783a.pdf",
+   "secretario": "RENATA SABRA BAIAO FIORIO NASCIMENTO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-09-23",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/e11dbfbc24eac6c155633bb092c7deb2.pdf",
+   "secretario": "RENATA SABRA BAIAO FIORIO NASCIMENTO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-09-23",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320120/31c14e04089e613cf8d6a1c986fd98e8.pdf",
+   "secretario": "RENATA SABRA BAIAO FIORIO NASCIMENTO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-09-23",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/e2f089bb9183feb48c0b62654a0622cc.pdf",
+   "secretario": "VILSON CARLOS GOMES COELHO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/d8d2810403b65e458c6839bbd1f46d7d.pdf",
+   "secretario": "VILSON CARLOS GOMES COELHO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/7b208a3ef6a193f972cfafda3284dfd4.pdf",
+   "secretario": "VILSON CARLOS GOMES COELHO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2026-08-31",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/fec3a98e92ca7c7dd4a278e2dcc1067b.pdf",
+   "secretario": "VILSON CARLOS GOMES COELHO",
+   "prefeito": "THEODORICO DE ASSIS FERRACO",
+   "data_consulta": "2026-08-31",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -211,5 +343,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/fea7ae95832d94229b0faf239138b41d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/fec3a98e92ca7c7dd4a278e2dcc1067b.pdf"
  ],
- "atualizado_em": "2026-12-15T16:21"
+ "atualizado_em": "2026-12-15T18:42",
+ "versao_leitor": 2
 }

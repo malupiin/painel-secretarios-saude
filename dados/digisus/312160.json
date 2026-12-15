@@ -33,6 +33,16 @@
    "data_consulta": "2023-03-15"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312160/3e1a576378b6489c8e702be5a3315327.pdf",
+   "secretario": "WALLISON SILVA GONCALVES",
+   "prefeito": "JUSCELINO BRASILIANO ROQUE",
+   "data_consulta": "2023-03-15",
+   "formato": "periodo",
+   "data_registro": "2023-03-15"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-06-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/49500112994f1a682e07e987245681cc.pdf",
@@ -153,12 +163,186 @@
    "data_consulta": "2024-11-05"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312160/6b77e7f10df4130970a3891edab41003.pdf",
+   "secretario": "LILIANY MARA SILVA CARVALHO",
+   "prefeito": "JUSCELINO BRASILIANO ROQUE",
+   "data_consulta": "2024-11-05",
+   "formato": "periodo",
+   "data_registro": "2024-11-05"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/63813fb3d86fa30b041cac90076b5b9f.pdf",
    "secretario": "LILIANY MARA SILVA CARVALHO",
    "prefeito": "JUSCELINO BRASILIANO ROQUE",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/65eeb293172ab3308ded6e22355901f5.pdf",
+   "secretario": "LILIANY MARA SILVA CARVALHO",
+   "prefeito": "JUSCELINO BRASILIANO ROQUE",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/8a4decbd33af0ec1684849669e56943e.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/9af78556a794c66259512519a4e5bed8.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/7a25d09268f66e00839502ea46c9ce3d.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2025-10-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/6fb47304d7813071a408a20cd75283ec.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2025-10-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/881c32320a1fbcc603eb341dd290beac.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/66e96ad12f4e5a41043503066c4144d8.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312160/beab274954c897951d9ab6d3575bf7fe.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312160/3f48b356867d571ff0da3d226bc721df.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/4afc869c6d9fe1f548adc57cbefe52f9.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/f46186aacf8c04c6af270ccc1b73c1fa.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/d801dd46808bb1845a14aa14d3c638a4.pdf",
+   "secretario": "JAQUELINE GOMES DE SOUZA",
+   "prefeito": "GEFERSON GIORDANI BURGARELLI",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -197,5 +381,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/fc8b6898ea08fe31fd356b5fcab8f3a8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/feb53d5c750ec0572e9a09c7ef13e102.pdf"
  ],
- "atualizado_em": "2026-12-15T16:55"
+ "atualizado_em": "2026-12-15T19:01",
+ "versao_leitor": 2
 }

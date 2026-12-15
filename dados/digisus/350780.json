@@ -106,11 +106,31 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/a652d8fb4e3439ff337f6dc2696f3b2d.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-10-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/7ee76abd9222ee5066ae1636b8eacc58.pdf",
    "secretario": "ROBERTO LOPES",
    "prefeito": "JOSE LUIZ PEREZ",
    "data_consulta": "2024-06-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/573ae8d2e1e3c5d7692adab3e17d2bd2.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2024-10-10",
+   "formato": "exercicio",
+   "data_registro": "2024-10-10"
   },
   {
    "documento": "3º RDQA 2024",
@@ -127,6 +147,76 @@
    "secretario": "ROBERTO LOPES",
    "prefeito": "JOSE LUIZ PEREZ",
    "data_consulta": "2025-03-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/6fe99846b0625b24533bd16be8c12675.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/22c23748796c050d93e48ed88ef689e8.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/1c866487ce93f8576064465a90fd68c4.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350780/c2066dd3246e8edf108dbd3aff801763.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350780/ae30f0b39927f0da51473cf139afbb17.pdf",
+   "secretario": "ROBERTO LOPES",
+   "prefeito": "JOSE LUIZ PEREZ",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -154,5 +244,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/f3ddfbf94a158e3694988ad6c50c3e85.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/f8c97a94328da981e329b4b2724b6b14.pdf"
  ],
- "atualizado_em": "2026-12-15T15:40"
+ "atualizado_em": "2026-12-15T18:17",
+ "versao_leitor": 2
 }

@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/fb8eb725f267ac75f008fcfefef6f0c7.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2022-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-10-07"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/b39674c2066bf402d854b689b67b3cd8.pdf",
@@ -65,6 +75,16 @@
    "data_consulta": "2023-12-07"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/5601b63a3fefa3c464b20bf996184bb7.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2023-12-07",
+   "formato": "exercicio",
+   "data_registro": "2023-12-07"
+  },
+  {
    "documento": "3º RDQA 2023",
    "emissao": "2024-01-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/8456a4818a498a8c8c82c57a405c8f44.pdf",
@@ -121,6 +141,16 @@
    "data_consulta": "2024-06-26"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/75e0dca69266877a362191f3f468d006.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2024-06-26",
+   "formato": "exercicio",
+   "data_registro": "2024-06-26"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-02-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311090/9f097a64d9fe63f38082f5f098c8bfba.pdf",
@@ -138,11 +168,161 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/9c55e5181548e2147dfb544e8d7b8d5d.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2025-05-28",
+   "formato": "exercicio",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/f27f8f4a673c79da2a728c6bfa563705.pdf",
    "secretario": "RAFAELA PEREIRA MAGALHAES",
    "prefeito": "L¿ZARO ROBERTO DA SILVA",
    "data_consulta": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/aa138b3068c53fcf8f126136445f723a.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2025-10-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/13915145e0b20f14f9a926d87819e934.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "LUIZ FERNANDO TAVARES",
+   "data_consulta": "2026-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/ea1b5a92dedfa90626ef2108795166e9.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "LUIZ FERNANDO TAVARES",
+   "data_consulta": "2026-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/0153ebad5945a8200f72e97e257ae88a.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "LUIZ FERNANDO TAVARES",
+   "data_consulta": "2026-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311090/e193cace1093beb196ee4afab63b845a.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311090/bad4ca15393b393e35bca610fe0e5c44.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/22aa171031a6c539a9952176594c6ad5.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2026-02-12",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/783a4679983f47db6689e93a39d9eb2e.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2026-02-12",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/ccbd1be36245b790d8c32df67ad53d66.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/90b3c550fffd55521a1a1c78f77a0a3d.pdf",
+   "secretario": "RAFAELA PEREIRA MAGALHAES",
+   "prefeito": "L¿ZARO ROBERTO DA SILVA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -179,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/f6e3ad83482173fcd550a5c08efbbd3e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311090/fb8eb725f267ac75f008fcfefef6f0c7.pdf"
  ],
- "atualizado_em": "2026-12-15T16:01"
+ "atualizado_em": "2026-12-15T18:30",
+ "versao_leitor": 2
 }

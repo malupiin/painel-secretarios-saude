@@ -31,6 +31,168 @@
    "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
    "prefeito": "EURICO PINHEIRO BERNARDES NETO",
    "data_consulta": "2023-01-19"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/bb9c6c8cc3ae5f94436d1238d85c0ed7.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2023-10-28",
+   "formato": "periodo",
+   "data_registro": "2023-10-28"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330385/bd5d7881463da0f324c8bd09af2acac3.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2024-02-19",
+   "formato": "periodo",
+   "data_registro": "2024-02-19"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/67dc0541ff7f1a0047ce7320e39d630a.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/600b33dc27fb34cd88771fa831e0f43b.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/0a990630bc656f71671e86bad558afb1.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2024-12-07",
+   "formato": "periodo",
+   "data_registro": "2024-12-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330385/5875ac93259cafc260fd22673d681c68.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2024-12-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/716d80252f5abb238316637e12c94a0c.pdf",
+   "secretario": "FABIANA CERQUEIRA DA SILVA ABREU",
+   "prefeito": "EURICO PINHEIRO BERNARDES NETO",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/383e78fde335932fd9536e24ed885d9e.pdf",
+   "secretario": "ANA CLAUDIA SIERRA MARTINS",
+   "prefeito": "JULIO AVELINO OLIVEIRA DE MOURA JUNIOR",
+   "data_consulta": "2025-04-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/76918fbd3ebac554bf6d3559124c8355.pdf",
+   "secretario": "ANA CLAUDIA SIERRA MARTINS",
+   "prefeito": "JULIO AVELINO OLIVEIRA DE MOURA JUNIOR",
+   "data_consulta": "2025-08-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330385/ee32ef24edcb549590b113bcec81b64e.pdf",
+   "secretario": "LEONARDO PEREIRA DOS SANTOS",
+   "prefeito": "JULIO AVELINO OLIVEIRA DE MOURA JUNIOR",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/079e1a239cc5a28f5169fcd1ee27bdc3.pdf",
+   "secretario": "LEONARDO PEREIRA DOS SANTOS",
+   "prefeito": "JULIO AVELINO OLIVEIRA DE MOURA JUNIOR",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2026-02-25",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/55d03996cd4f2790752ccf891cc727c4.pdf",
+   "secretario": "LEONARDO PEREIRA DOS SANTOS",
+   "prefeito": "JULIO AVELINO OLIVEIRA DE MOURA JUNIOR",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2026-02-25",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/e42041cd6a5fdbe25e3615930929cba2.pdf",
+   "secretario": "LEONARDO PEREIRA DOS SANTOS",
+   "prefeito": "JULIO AVELINO OLIVEIRA DE MOURA JUNIOR",
+   "data_consulta": "2026-05-07",
+   "formato": "periodo",
+   "data_registro": "2026-05-07",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -52,5 +214,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/bb9c6c8cc3ae5f94436d1238d85c0ed7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/e42041cd6a5fdbe25e3615930929cba2.pdf"
  ],
- "atualizado_em": "2026-12-15T15:36"
+ "atualizado_em": "2026-12-15T18:15",
+ "versao_leitor": 2
 }

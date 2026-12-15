@@ -105,6 +105,36 @@
    "data_consulta": "2024-03-27"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/3b1a9fd7ba31f5c08e99d9c0d81ec84f.pdf",
+   "secretario": "CELIA DE FATIMA FIALHO DIAS",
+   "prefeito": "VALQUIRIA RODRIGUES CARDOSO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317090/d8dc100ee672b11ac285f637b408db33.pdf",
+   "secretario": "CELIA DE FATIMA FIALHO DIAS",
+   "prefeito": "VALQUIRIA RODRIGUES CARDOSO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317090/e4195f45b42601d95a8f0feea3fb8a86.pdf",
+   "secretario": "CELIA DE FATIMA FIALHO DIAS",
+   "prefeito": "VALQUIRIA RODRIGUES CARDOSO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-12-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/8afbf989c21c5f5d6e6a602b2ef1584e.pdf",
@@ -121,12 +151,32 @@
    "data_consulta": "2024-05-23"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/409d6395d23d1cb206eab9337f627d7c.pdf",
+   "secretario": "CELIA DE FATIMA FIALHO DIAS",
+   "prefeito": "VALQUIRIA RODRIGUES CARDOSO",
+   "data_consulta": "2024-05-23",
+   "formato": "periodo",
+   "data_registro": "2024-05-23"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/d02f626f340720c93b4b7d529983c820.pdf",
    "secretario": "CELIA DE FATIMA FIALHO DIAS",
    "prefeito": "VALQUIRIA RODRIGUES CARDOSO",
    "data_consulta": "2024-12-31"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/8792dc17061abc4c0c75f283a87897e3.pdf",
+   "secretario": "CELIA DE FATIMA FIALHO DIAS",
+   "prefeito": "VALQUIRIA RODRIGUES CARDOSO",
+   "data_consulta": "2024-12-31",
+   "formato": "periodo",
+   "data_registro": "2024-12-31"
   }
  ],
  "lidos": [
@@ -152,5 +202,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/defefc45aa058934aeedb12094f849cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317090/e7de31c8e066ee65a8783a9b6a5e6d87.pdf"
  ],
- "atualizado_em": "2026-12-15T16:20"
+ "atualizado_em": "2026-12-15T18:42",
+ "versao_leitor": 2
 }

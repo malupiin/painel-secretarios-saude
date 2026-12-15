@@ -1,12 +1,168 @@
 {
  "retratos": [
   {
+   "documento": "RAG 2023",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350160/119513ef339f6e0eeee87153400be81a.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350160/697bf0d699847ae57385d6c302fa6979.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/13a3bc616ca24321a9b2d4aad340246f.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "OMAR NAJAR",
+   "data_consulta": "2025-08-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-05-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/5e5a75256b09f7e50fa7b4d2418f5dfc.pdf",
    "secretario": "DANILO CARVALHO OLIVEIRA",
    "prefeito": "FRANCISCO ANTONIO SARDELLI",
    "data_consulta": "2025-05-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/9e961e1156d5a7c05982e263d7f0a20d.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/aa66167468bd8462d30d66052d55e276.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350160/ef5bcdcbaa9a917b8ff12f3e434db631.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/2890877d1d002dd0aae1d003bd33d114.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/ed22277db4f72b92ad5e36468dcafb73.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "OMAR NAJAR",
+   "data_consulta": "2026-01-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350160/5ff9aa56b5fbb6bee8b11e47bd9a4609.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350160/b8bbeb400a2dcde31650f95d9bfc7a06.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/4e2c4df1989bacc78e23e778f74e4cd8.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/af72eafeedff189bb1a9608053a7a4aa.pdf",
+   "secretario": "DANILO CARVALHO OLIVEIRA",
+   "prefeito": "FRANCISCO ANTONIO SARDELLI",
+   "data_consulta": "2026-06-23",
+   "formato": "periodo",
+   "data_registro": "2026-06-23",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -24,5 +180,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/af72eafeedff189bb1a9608053a7a4aa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350160/ed22277db4f72b92ad5e36468dcafb73.pdf"
  ],
- "atualizado_em": "2026-12-15T15:40"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

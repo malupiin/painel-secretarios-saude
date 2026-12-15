@@ -122,6 +122,16 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2024-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/dfec6feb9ccae2b491ba14d91cb53239.pdf",
+   "secretario": "MARCIA MITIKO ANAMI YAMAMOTO",
+   "prefeito": "JOAO DE ALTAYR DOMINGUES",
+   "data_consulta": "2024-09-05",
+   "formato": "exercicio",
+   "data_registro": "2024-09-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2024-12-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/ab82d3134de8444ada81840079bc524d.pdf",
    "secretario": "MARCIA MITIKO ANAMI YAMAMOTO",
@@ -137,12 +147,116 @@
    "data_consulta": "2024-12-16"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/289f44438aee85d17d0681808dc1fc3c.pdf",
+   "secretario": "MARCIA MITIKO ANAMI YAMAMOTO",
+   "prefeito": "JOAO DE ALTAYR DOMINGUES",
+   "data_consulta": "2024-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-16"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353740/9db20a213102391f5067364c9750c97e.pdf",
    "secretario": "MARCIA MITIKO ANAMI YAMAMOTO",
    "prefeito": "JOAO DE ALTAYR DOMINGUES",
    "data_consulta": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/6296134b6150079281deff5f03a27b59.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2025-03-31",
+   "formato": "exercicio",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/8e8b4ed85ba84a1b281ed7bd00d10d09.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/a30ec95888bffd953a84b696f90a8578.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2026-01-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353740/f5f940c4d5f88c86b945bef36ec4143b.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/564f4683a3372bedcf4316b1563a22a9.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2026-06-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/eff90b6fbe417c4c26092194a31aaef8.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2026-06-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/d37c3709cb3fb5bf284de227b8374c76.pdf",
+   "secretario": "VANESSA APARECIDA DA SILVA ROSA",
+   "prefeito": "HERMINIO BARBOSA KOMATSU",
+   "data_consulta": "2026-10-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -174,5 +288,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/f8a3ae523b8607f7852b670e8c84b79c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/fef70e9f16f76de2bc1efe48e2e062d9.pdf"
  ],
- "atualizado_em": "2026-12-15T16:38"
+ "atualizado_em": "2026-12-15T18:51",
+ "versao_leitor": 2
 }

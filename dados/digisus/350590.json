@@ -17,12 +17,32 @@
    "data_consulta": "2022-05-01"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/40e4803bc30d4ab4a87dad63626da5c6.pdf",
+   "secretario": "LUCIANA APARECIDA NAZAR ARANTES",
+   "prefeito": "JOSE LUIS ROMAGNOLI",
+   "data_consulta": "2022-05-01",
+   "formato": "periodo",
+   "data_registro": "2022-05-01"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2024-06-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/f40a8a17ff7069a216fa21dd19e5cd1c.pdf",
    "secretario": "BRUNA FRANCIELLE TONETI",
    "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
    "data_consulta": "2022-09-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/508b4469176bb43d595caa8ae725881a.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2022-09-03",
+   "formato": "periodo",
+   "data_registro": "2022-09-03"
   },
   {
    "documento": "RAG 2022",
@@ -129,12 +149,42 @@
    "data_consulta": "2025-02-22"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/36b3ce85494355a8afb3339bf33323d7.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2025-02-22",
+   "formato": "periodo",
+   "data_registro": "2025-02-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/bc6fd95449687cee3585f25972ac6153.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2025-02-22",
+   "formato": "periodo",
+   "data_registro": "2025-02-22"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/4f4221dcf7455330366ed2a43905018e.pdf",
    "secretario": "BRUNA FRANCIELLE TONETI",
    "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
    "data_consulta": "2025-04-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/901a3ea1a721333b5e622af11a98e773.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2025-04-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-10"
   },
   {
    "documento": "RAG 2024",
@@ -151,6 +201,114 @@
    "secretario": "BRUNA FRANCIELLE TONETI",
    "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
    "data_consulta": "2025-04-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/ae2b9971789cda3d97addf9a484bba80.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/20ddbba205622d30dad0e029655ff624.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/053a7b807b2a4346233c6b7552311488.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2026-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350590/2b237ab40d5b96a1616b6f5eaf10ff59.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2026-04-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/09a473a78639a02ca8afb84d3e129e16.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2026-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350590/0869690dadc7896f907c7dce95d6d99c.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2026-04-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/dc0c0c33a392c7d2b6baf8270c185821.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/6d59e841a79a1aef020e7ebe189dd01b.pdf",
+   "secretario": "BRUNA FRANCIELLE TONETI",
+   "prefeito": "LUIS FERNANDO BENEDINI GASPAR JUNIOR",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -187,5 +345,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/e035b2dfbd656ce734b6345d31c9031e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/f40a8a17ff7069a216fa21dd19e5cd1c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:41"
+ "atualizado_em": "2026-12-15T18:14",
+ "versao_leitor": 2
 }

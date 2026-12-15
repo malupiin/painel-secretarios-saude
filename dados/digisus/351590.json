@@ -159,6 +159,118 @@
    "secretario": "LUIS ALBERTO BERGAMASCO",
    "prefeito": "NORIVAL FRANCISCO GARCIA JUNIOR",
    "data_consulta": "2025-02-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/0301da663e2e4b819491b8079303710e.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/f471f3ac4f40af509de72c29a945063a.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/f213d937c158805703ed7ac1c8aa90f7.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/3b086733cf4be4256bb5d815a6a58ed8.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/56a918bc1acc1da585ef21b817d71dd5.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351590/806a25179ad528520dc74894b8415f57.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/7e7719b81c3f5b168a7553dc9fdb3d40.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351590/83277b49d394b34e177382d11f135c68.pdf",
+   "secretario": "ADILSON SOUZA",
+   "prefeito": "RAUL SCALON",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/f471f3ac4f40af509de72c29a945063a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/fa505506af7bb2c42386ac2cd3c58f4f.pdf"
  ],
- "atualizado_em": "2026-12-15T16:35"
+ "atualizado_em": "2026-12-15T18:52",
+ "versao_leitor": 2
 }

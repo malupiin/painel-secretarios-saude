@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/5b0dff8841a7761e965f3a3383f9f64e.pdf",
+   "secretario": "CELIA DAS GRACAS DE ALMEIDA RIBEIRO",
+   "prefeito": "JOSÉ FERNANDO COURA",
+   "data_consulta": "2022-06-06",
+   "formato": "periodo",
+   "data_registro": "2022-06-06"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-11-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/2ff9c168dd83152edcb5363db6bca55e.pdf",
@@ -191,6 +201,122 @@
    "secretario": "TULIO GODOY SANTOS AZEVEDO",
    "prefeito": "EDILBERTO MARQUES DA CRUZ",
    "data_consulta": "2025-02-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/2b314ebafcd20c9c2f2cac75c798c0af.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-03-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/c70536c98dac4a1fe6823fcf38e5249a.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-03-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/c0b250691a31ed9863cc49d8d118eede.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/1bd54bedb10e977701be9b9f79b1641b.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312110/cfee6bea9c894e0a372bfe8b0c39a9bc.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312110/f91169d733caeb3f85d18ccef1506450.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/22fabd6a65fb435dcbd8130fa30bc729.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/03bc94c2a9353dd1cadaf1cde54b6e16.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/45fe6b121509aedb9e361825f7b5d223.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/3697070c575393369436732fe7f6bb66.pdf",
+   "secretario": "TULIO GODOY SANTOS AZEVEDO",
+   "prefeito": "EDILBERTO MARQUES DA CRUZ",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -230,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/f063f5e47a3de122bf9ad094d4cce387.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/f47db616145fb36cd713167e121674a6.pdf"
  ],
- "atualizado_em": "2026-12-15T15:15"
+ "atualizado_em": "2026-12-15T17:58",
+ "versao_leitor": 2
 }

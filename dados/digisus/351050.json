@@ -121,6 +121,26 @@
    "data_consulta": "2025-02-07"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/36a398cff5948def18d1f7d308602552.pdf",
+   "secretario": "GUSTAVO ALEXEY BOHER LOPES",
+   "prefeito": "JOSE PEREIRA DE AGUILAR JUNIOR",
+   "data_consulta": "2025-02-10",
+   "formato": "exercicio",
+   "data_registro": "2025-02-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/a8820beb965b8b3eaf961fbdc097c826.pdf",
+   "secretario": "GUSTAVO ALEXEY BOHER LOPES",
+   "prefeito": "JOSE PEREIRA DE AGUILAR JUNIOR",
+   "data_consulta": "2025-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-02-10"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-02-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351050/3551101ddcc4a2476766f88e1588e9da.pdf",
@@ -129,12 +149,158 @@
    "data_consulta": "2025-02-20"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351050/8aee74a8269ce2e317ac8a917ac9fc58.pdf",
+   "secretario": "GUSTAVO ALEXEY BOHER LOPES",
+   "prefeito": "JOSE PEREIRA DE AGUILAR JUNIOR",
+   "data_consulta": "2025-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-02-20"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d53fdc823cc131693db29bcf57e5586d.pdf",
    "secretario": "RAPHAEL GHETTI BAUERMANN OLIVEIRA",
    "prefeito": "MATEUS VENEZIANI DA SILVA",
    "data_consulta": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d098bcc25755220e090f83359f709a76.pdf",
+   "secretario": "RAPHAEL GHETTI BAUERMANN OLIVEIRA",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/5a87254cbf42f0324b6cbed27342db57.pdf",
+   "secretario": "RAPHAEL GHETTI BAUERMANN OLIVEIRA",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/4906cb407fe1f08affc292c38038ffdd.pdf",
+   "secretario": "RAPHAEL GHETTI BAUERMANN OLIVEIRA",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/07d7f71e5ff04c990a94899b90586654.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351050/5c50744ce531b42a8cd1ef7c90ae2add.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/293649173170cc30129971c3a63fccee.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351050/22a6f7caeaac874ae4fe97ada4fd6d28.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/0e1a133226a30bf3f56c5b5a9e06be15.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/aefe8c6564b7607f10fbb506bf3ccb15.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/37419b73455d51b4001c768bee96e4a5.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -169,5 +335,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d74292a6f23c35bc03399c2b767fea86.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/f890f486b494075798fb2d5200a1e410.pdf"
  ],
- "atualizado_em": "2026-12-15T17:24"
+ "atualizado_em": "2026-12-15T19:17",
+ "versao_leitor": 2
 }

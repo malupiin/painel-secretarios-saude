@@ -127,6 +127,64 @@
    "secretario": "CARLA CRISTINA ALVES VALLE FREIRE",
    "prefeito": "VANTOIL MEDEIROS MARTINS",
    "data_consulta": "2025-02-12"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330187/b7f827cc1eb38cc49507ed22f46c4c82.pdf",
+   "secretario": "CARLA CRISTINA ALVES VALLE FREIRE",
+   "prefeito": "VANTOIL MEDEIROS MARTINS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/5a0acc5265de553b42f4193f83afb12e.pdf",
+   "secretario": "KARIN NETTO DE CASTRO",
+   "prefeito": "FABIO DE OLIVEIRA COSTA",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/2b249cb1d7a81d541d8e76ea4166f729.pdf",
+   "secretario": "KARIN NETTO DE CASTRO",
+   "prefeito": "FABIO DE OLIVEIRA COSTA",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/047e93169d3635868bc8b12299db1740.pdf",
+   "secretario": "KARIN NETTO DE CASTRO",
+   "prefeito": "FABIO DE OLIVEIRA COSTA",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/3fa68d5456dbb38b49eaf2cb459aec6a.pdf",
+   "secretario": "KARIN NETTO DE CASTRO",
+   "prefeito": "FABIO DE OLIVEIRA COSTA",
+   "data_consulta": "2026-08-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -152,5 +210,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/c52b4eb72ba99af16222f9880d99e59c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/fb8633e530a5996d9fd268e710c6ffb9.pdf"
  ],
- "atualizado_em": "2026-12-15T17:15"
+ "atualizado_em": "2026-12-15T19:20",
+ "versao_leitor": 2
 }

@@ -33,6 +33,16 @@
    "data_consulta": "2023-03-16"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/20a5241753d502947eaa22337ba5eb31.pdf",
+   "secretario": "PATRICIA HADDAD",
+   "prefeito": "DANILO BARBOSA MACHADO",
+   "data_consulta": "2023-03-16",
+   "formato": "periodo",
+   "data_registro": "2023-03-16"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-07-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/b3028c79366a2c387080f6e36431075e.pdf",
@@ -87,6 +97,16 @@
    "secretario": "JOSE ENOQUE DA SILVA GARCIA",
    "prefeito": "DANILO BARBOSA MACHADO",
    "data_consulta": "2024-04-09"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/17ef7add7ff7dae50a7ee223d19ea1b9.pdf",
+   "secretario": "JOSE ENOQUE DA SILVA GARCIA",
+   "prefeito": "DANILO BARBOSA MACHADO",
+   "data_consulta": "2024-07-29",
+   "formato": "exercicio",
+   "data_registro": "2024-07-29"
   },
   {
    "documento": "1º RDQA 2024",
@@ -151,6 +171,132 @@
    "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
    "prefeito": "KAUAN BERTO SOUSA SANTOS",
    "data_consulta": "2025-05-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/507184b76989ddc25360057da2192bb3.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/40881513e10baf4f0b014e9d5d83b290.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/5a904c128d5b36deab9c2733a92d92e0.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2025-10-08",
+   "formato": "periodo",
+   "data_registro": "2025-10-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350920/867646cca41a4172164c961a90184336.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350920/0e9721e6d23ec74f1eddfaec3da43cc9.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/650276140aaa1751137099639a449efd.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/bcddd19bbf55817e16780d489ded5157.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/c5943eb4069ef8acf63711b276484121.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/6640f6a2c7b1bd5f66780969e2b9c953.pdf",
+   "secretario": "DANIEL GONCALVES DE FREITAS PAULINO",
+   "prefeito": "KAUAN BERTO SOUSA SANTOS",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/e1239d28bc12e375b30e5c1dae7355e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350920/f94c20df9d178a779f83db10b6cadaf2.pdf"
  ],
- "atualizado_em": "2026-12-15T17:22"
+ "atualizado_em": "2026-12-15T19:28",
+ "versao_leitor": 2
 }

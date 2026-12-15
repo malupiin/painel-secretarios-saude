@@ -103,6 +103,26 @@
    "secretario": "FABIO SILVERIO FERRAZ",
    "prefeito": "MARIA TERESINHA DE JESUS PEDROZA",
    "data_consulta": "2025-03-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354910/ee1b829b567649463527edf711ffa0a1.pdf",
+   "secretario": "HELOISA APARECIDA BERNARDI TRAFANI",
+   "prefeito": "VANDERLEI BORGES DE CARVALHO",
+   "data_consulta": "2025-04-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354910/ac9aa17ba68e74462358c851b3c9f3d4.pdf",
+   "secretario": "HELOISA APARECIDA BERNARDI TRAFANI",
+   "prefeito": "VANDERLEI BORGES DE CARVALHO",
+   "data_consulta": "2025-04-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-14"
   }
  ],
  "lidos": [
@@ -122,5 +142,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354910/c9ada5dbf2bffbef8acf3e77764bd256.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354910/e4164cebab9eae47e5a9f188b392ed33.pdf"
  ],
- "atualizado_em": "2026-12-15T16:43"
+ "atualizado_em": "2026-12-15T18:55",
+ "versao_leitor": 2
 }

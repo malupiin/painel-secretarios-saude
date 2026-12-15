@@ -113,6 +113,16 @@
    "data_consulta": "2023-11-06"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350230/27b26d2936ce2d261f7b635b9b082cdf.pdf",
+   "secretario": "SILVIA MARIA AUGUSTO ESTEVES",
+   "prefeito": "MIGUEL VIEIRA MACHADO NETO",
+   "data_consulta": "2023-11-06",
+   "formato": "periodo",
+   "data_registro": "2023-11-06"
+  },
+  {
    "documento": "3º RDQA 2023",
    "emissao": "2024-03-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/28f90de0afc940002ffbd38425770cab.pdf",
@@ -153,6 +163,26 @@
    "data_consulta": "2024-02-15"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350230/d9bd8ebbea692aa41572f9f7d82893cf.pdf",
+   "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
+   "prefeito": "MIGUEL VIEIRA MACHADO NETO",
+   "data_consulta": "2024-02-28",
+   "formato": "periodo",
+   "data_registro": "2024-02-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350230/75e501741cee7904f90eff5bec1c2d2a.pdf",
+   "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
+   "prefeito": "MIGUEL VIEIRA MACHADO NETO",
+   "data_consulta": "2024-02-28",
+   "formato": "periodo",
+   "data_registro": "2024-02-28"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-01-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/c2cfafb5861ca7ba3b0b684a64106d8a.pdf",
@@ -167,6 +197,20 @@
    "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
    "prefeito": "MIGUEL VIEIRA MACHADO NETO",
    "data_consulta": "2024-12-31"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350230/f4aab0fcecc607666347ba11896f05b7.pdf",
+   "secretario": "MICAELA ROMEU SILVA DE CAMARGO",
+   "prefeito": "JAIRO DE GOIS",
+   "data_consulta": "2026-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -196,5 +240,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/f3f40290ed2cf13907649e1332c2f1e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/fba9ebdc7e2207225f5f3c7aac014604.pdf"
  ],
- "atualizado_em": "2026-12-15T15:38"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

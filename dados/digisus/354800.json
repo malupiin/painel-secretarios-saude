@@ -41,6 +41,16 @@
    "data_consulta": "2024-11-21"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/56735d9a12051a7bf8b0229c38b524fd.pdf",
+   "secretario": "JONAS MARCELO ROSA",
+   "prefeito": "JO¿O LEANDRO LOLLI",
+   "data_consulta": "2024-11-21",
+   "formato": "periodo",
+   "data_registro": "2024-11-21"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/b2d181ea2b3d5f1cf12968206cffeec3.pdf",
@@ -71,6 +81,104 @@
    "secretario": "PAULO JOSE RODRIGUES DE SOUZA",
    "prefeito": "JO¿O LEANDRO LOLLI",
    "data_consulta": "2025-04-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/7f84821a719d579943af39ee0d4ce912.pdf",
+   "secretario": "PAULO JOSE RODRIGUES DE SOUZA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/2663f0cf69a74b81b63911316eae5e84.pdf",
+   "secretario": "PAULO JOSE RODRIGUES DE SOUZA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/70f1de80849a5407e6decac62003d9d1.pdf",
+   "secretario": "GRAZIELA CRISTIANE DE LIMA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/312fffcd70baf298efb299e661bf2b3e.pdf",
+   "secretario": "GRAZIELA CRISTIANE DE LIMA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/76dda1c5a94b5f7abbd56579667a5bea.pdf",
+   "secretario": "GRAZIELA CRISTIANE DE LIMA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/34c444ffa01fd22a430901254bd37337.pdf",
+   "secretario": "GRAZIELA CRISTIANE DE LIMA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354800/d9e9dcec3e842b8fab12a63430041e8a.pdf",
+   "secretario": "GRAZIELA CRISTIANE DE LIMA",
+   "prefeito": "JOSE RICARDO CORTEZ",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -92,5 +200,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/b2d181ea2b3d5f1cf12968206cffeec3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354800/d2c9bea162957ce64e75fe6d30c92645.pdf"
  ],
- "atualizado_em": "2026-12-15T17:38"
+ "atualizado_em": "2026-12-15T19:23",
+ "versao_leitor": 2
 }

@@ -175,6 +175,34 @@
    "secretario": "ROBERTA AMORIM PEREIRA",
    "prefeito": "LUIZ ANTONIO TOBARDINI",
    "data_consulta": "2025-01-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350460/537597a20c8133256259732e3898b7a4.pdf",
+   "secretario": "ELAINE PRISCILA RUFINO ARAUJO",
+   "prefeito": "JANIMEIRI CATELANI BUZZI",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350460/61becb2627e551122b56f459cb006642.pdf",
+   "secretario": "SIRLEI TERUKO FURUSIO",
+   "prefeito": "JANIMEIRI CATELANI BUZZI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -203,5 +231,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350460/edcfb2f0e9a543b7c9ca83d46dc20152.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350460/f053c9f5b7f72191fce3c43d37d0cb3c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

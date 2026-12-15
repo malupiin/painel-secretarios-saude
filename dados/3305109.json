@@ -1,0 +1,163 @@
+{
+ "municipio": "São João de Meriti",
+ "uf": "RJ",
+ "ibge": "3305109",
+ "diarios": 903,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-10",
+ "periodos": [
+  {
+   "nome": "Roberta Ferreira Queiroz",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-01",
+   "ultima_assinatura": "2025-05-29",
+   "n_publicacoes": 62,
+   "dias_com_assinatura": 62,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305109/2025-01-01/edb8f6cb3ecbd2bfb50aea0e11d64a4102ed18ae.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305109/2025-05-29/53a311e39043a6458e44e02593e857ba17401dfc.pdf",
+   "data_entrada": "2025-01-01",
+   "data_saida": "2025-05-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-01",
+     "trecho": "RIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, DIREITOS HUMANOS E IGUALDADE RACIAL Roberta Ferreira Queiroz SECRETÁRIA MUNICIPAL DE SAÚDE Carlos Ribeiro Neto GABINETE DE APOIO ",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2025-01-01/edb8f6cb3ecbd2bfb50aea0e11d64a4102ed18ae.pdf"
+    },
+    {
+     "data": "2025-05-29",
+     "trecho": "Leonardo Braga Vieira Mendes SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL Roberta Ferreira Queiroz SECRETÁRIO MUNICIPAL DE SAÚDE Carlos Ribeiro Neto SECRETÁRIO MUNICIP",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2025-05-29/53a311e39043a6458e44e02593e857ba17401dfc.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Ana Cristina de Oliveira Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-04-05",
+   "ultima_assinatura": "2024-12-27",
+   "n_publicacoes": 146,
+   "dias_com_assinatura": 145,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305109/2024-04-05/4e9b39531f600768f2d98fb5648c26f96ab56857.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305109/2024-12-27/6e01605041572c296d09220d86723a9b5f081c9e.pdf",
+   "data_entrada": "2024-04-05",
+   "data_saida": "2024-12-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-04-05",
+     "trecho": "CIPAL DE ASSISTÊNCIA SOCIAL, DIREITOS HUMANOS E IGUALDADE RACIAL Ana Cristina de Oliveira Silva SECRETÁRIA MUNICIPAL DE SAÚDE Altair Soares Pereira Neto São João ",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2024-04-05/4e9b39531f600768f2d98fb5648c26f96ab56857.pdf"
+    },
+    {
+     "data": "2024-12-27",
+     "trecho": "ICIPAL DE ASSISTÊNCIA SOCIAL, DIREITOS HUMANOS E IGUALDADE RACIAL Ana Cristina de Oliveira Silva SECRETÁRIA MUNICIPAL DE SAÚDE Altair Soares Pereira Neto São João ",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2024-12-27/6e01605041572c296d09220d86723a9b5f081c9e.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Igualdade Racial",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-04-02",
+   "ultima_assinatura": "2024-04-04",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305109/2024-04-02/81a9d4540c9a111aa2ac40a97a89bc6742fe56d1.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305109/2024-04-04/587aa5f64fa806c5ebfd18c17e0c79be6ef279ec.pdf",
+   "data_entrada": "2024-04-02",
+   "data_saida": "2024-04-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-04-02",
+     "trecho": "ão Roberto Silva SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, DIREITOS HUMANOS E IGUALDADE RACIAL SECRETÁRIA MUNICIPAL DE SAÚDE Altair Soares Pereira Neto ",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2024-04-02/81a9d4540c9a111aa2ac40a97a89bc6742fe56d1.pdf"
+    },
+    {
+     "data": "2024-04-04",
+     "trecho": "ão Roberto Silva SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, DIREITOS HUMANOS E IGUALDADE RACIAL SECRETÁRIA MUNICIPAL DE SAÚDE Altair Soares Pereira Neto São João ",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2024-04-04/587aa5f64fa806c5ebfd18c17e0c79be6ef279ec.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Almerinda Filgueiras de Carvalho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2024-04-01",
+   "n_publicacoes": 221,
+   "dias_com_assinatura": 221,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305109/2023-01-02/a4ae3719697fc7e0a042db425c90e520776d4e87.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305109/2024-04-01/abd4400cd7b10e9263286fc86d4b239700f9e254.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2024-04-01",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "OS João Roberto Silva SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL Almerinda Filgueiras de Carvalho SECRETÁRIA MUNICIPAL DE SAÚDE Márcia Fernandes Lucas São João de M",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2023-01-02/a4ae3719697fc7e0a042db425c90e520776d4e87.pdf"
+    },
+    {
+     "data": "2024-04-01",
+     "trecho": "IPAL DE ASSISTÊNCIA SOCIAL, DIREITOS HUMANOS E IGUALDADE RACIAL Almerinda Filgueiras de Carvalho SECRETÁRIA MUNICIPAL DE SAÚDE Altair Soares Pereira Neto São João ",
+     "url": "https://data.queridodiario.ok.org.br/3305109/2024-04-01/abd4400cd7b10e9263286fc86d4b239700f9e254.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "CARLOS RIBEIRO NETO",
+   "trecho": "tribuições que lhe são conferidas por L E I, R E S O L V E: NOMEAR, a contar de 01 de janeiro de 2025, CARLOS RIBEIRO NETO-Matrícula nº 46925, para exercer o Cargo em comissão de Secretário de Saúde, Símbolo SM, da Secretaria Municipal de Saúde. PREFEITURA DA CIDADE DE SÃO JOÃO",
+   "url": "https://data.queridodiario.ok.org.br/3305109/2025-01-01/edb8f6cb3ecbd2bfb50aea0e11d64a4102ed18ae.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "CARLOS RIBEI",
+   "trecho": "ibuições que lhe são confe- ridas por L E I, R E S O L V E: NOMEAR, a contar de 02 de janeiro de 2025, CARLOS RIBEI- RO NETO Matrícula nº 46925, para exercer o Cargo em Comis- são de Secretário Municipal de Saúde, Símbolo SM, da Secretaria Municipal de Saúde. PREFEITURA DA CIDADE DE SÃO JOÃO",
+   "url": "https://data.queridodiario.ok.org.br/3305109/2025-01-02/f9c534c68b2baf0c75489a85db778773fcf6ad64.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-15",
+  "gerado_em": "2026-12-15T21:28"
+ }
+}

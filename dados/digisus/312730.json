@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/a882b30c10adb4707f4154126ca085d1.pdf",
+   "secretario": "WANDERSON ALVES DA SILVA",
+   "prefeito": "JUAREZ DA SILVA LIMA",
+   "data_consulta": "2022-05-30",
+   "formato": "exercicio",
+   "data_registro": "2022-05-30"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-01-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/761ed40668f231e3f14dc468c8e38724.pdf",
@@ -151,6 +161,160 @@
    "secretario": "MANOELA FERREIRA BOARETO",
    "prefeito": "JUAREZ DA SILVA LIMA",
    "data_consulta": "2025-03-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/5aa25a53e416ba10a77dddf8c08009fb.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2025-07-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d059065e7f8276d418a858498e7e4567.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2025-07-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/ba34bacc114dad9a05df46a5b98cf5a6.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2025-11-22",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d304421dcd37452fca4a76c2a9f99c8e.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2025-11-22",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/a6cb8909af67388aed2c774831379fb9.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312730/e83d3605288f31be9080046067a70962.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d7c24ee8f278cfa131ec602419edbd86.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312730/956d475bbae8e991d4f529bc4cf4ddd7.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/a2f786bffa1239b107b4f1ce0db29e02.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-06-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/1016433f278a574f52ea81318ca5ec0d.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-06-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/6e01d8da328efd337069812324ea7c19.pdf",
+   "secretario": "MANOELA FERREIRA BOARETO",
+   "prefeito": "MARIA AUREA DA COSTA PEREIRA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -186,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d5ca480d6cbd3d2964503ef285c7082a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d7c24ee8f278cfa131ec602419edbd86.pdf"
  ],
- "atualizado_em": "2026-12-15T15:16"
+ "atualizado_em": "2026-12-15T18:01",
+ "versao_leitor": 2
 }

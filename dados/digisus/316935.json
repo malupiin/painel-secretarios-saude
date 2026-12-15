@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/f60726269e6093c44c1ed51dafc8994d.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2022-09-27",
+   "formato": "periodo",
+   "data_registro": "2022-09-27"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-03-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/7a0945e34c636ae2a6f0e53b05c675bd.pdf",
@@ -113,6 +123,16 @@
    "data_consulta": "2024-04-17"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316935/be47e4c7fec346843b321bb12328e782.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2024-04-17",
+   "formato": "periodo",
+   "data_registro": "2024-04-17"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-06-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/2c6e5fb7d85f0ca7354964ecf0177928.pdf",
@@ -122,11 +142,31 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-07-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/ee57366fda9bd900e0f0ca4ba2998a7f.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2024-04-24",
+   "formato": "exercicio",
+   "data_registro": "2024-04-24"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-07-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/b05a7dcdc63d01909af105a80a7c262f.pdf",
    "secretario": "EUZENIR RODRIGUES BRANDES",
    "prefeito": "ADAIR DIVINO DA SILVA",
    "data_consulta": "2024-04-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/5327b22851cea771fb30e0b4a487adc7.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2024-05-15",
+   "formato": "periodo",
+   "data_registro": "2024-05-15"
   },
   {
    "documento": "2º RDQA 2024",
@@ -159,6 +199,152 @@
    "secretario": "EUZENIR RODRIGUES BRANDES",
    "prefeito": "ADAIR DIVINO DA SILVA",
    "data_consulta": "2024-05-16"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/595bfaae5c3f0d3c3fc2fdc0dd4e764b.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/1c2b389f0fa6e8c60ea8fb3c1e2be472.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/0dd3a4cd679f992bfe62e457bd60a821.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2025-01-31",
+   "formato": "periodo",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/a3013da77f110fac695b7712336bd167.pdf",
+   "secretario": "EUZENIR RODRIGUES BRANDES",
+   "prefeito": "ADAIR DIVINO DA SILVA",
+   "data_consulta": "2025-01-31",
+   "formato": "periodo",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/fdf8829ee36b0b15deac0bb5920cc943.pdf",
+   "secretario": "MILTON GERALDO DA SILVA",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316935/76076a27aaedfa5097e185fec9f7f543.pdf",
+   "secretario": "MILTON GERALDO DA SILVA",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316935/f31f01000bd1f5cabf2061a68106d707.pdf",
+   "secretario": "MILTON GERALDO DA SILVA",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/74adddfb6d2bf6749b16c1cc161cb0b2.pdf",
+   "secretario": "ROGERIO GERALDO PONTES",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2026-05-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/4e28f43eadde27ad7c0beedbc143dd11.pdf",
+   "secretario": "ROGERIO GERALDO PONTES",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2026-05-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/26bb149d00feb8891d7f8dff821ba40d.pdf",
+   "secretario": "ROGERIO GERALDO PONTES",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2026-10-20",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/004ec8b8ab89f58d86478f2b71c94764.pdf",
+   "secretario": "ROGERIO GERALDO PONTES",
+   "prefeito": "DANILO BARBOSA REZENDE",
+   "data_consulta": "2026-10-20",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -198,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/f60726269e6093c44c1ed51dafc8994d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316935/fdf8829ee36b0b15deac0bb5920cc943.pdf"
  ],
- "atualizado_em": "2026-12-15T16:22"
+ "atualizado_em": "2026-12-15T18:44",
+ "versao_leitor": 2
 }

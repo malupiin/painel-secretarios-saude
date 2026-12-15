@@ -9,6 +9,16 @@
    "data_consulta": "2023-04-03"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350610/ad8dea7f517e90866e47f58812089a78.pdf",
+   "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2023-04-03",
+   "formato": "periodo",
+   "data_registro": "2023-04-03"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2023-11-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/91e382ceadfea9fe103a84dad138300b.pdf",
@@ -58,6 +68,16 @@
   },
   {
    "documento": "1º RDQA 2023",
+   "emissao": "2023-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/157f7147f7b2eab0091a74ca9f1153e6.pdf",
+   "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2023-07-19",
+   "formato": "exercicio",
+   "data_registro": "2023-07-19"
+  },
+  {
+   "documento": "1º RDQA 2023",
    "emissao": "2024-12-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/901731280ef0acd3dc95fc265dddbcff.pdf",
    "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
@@ -79,6 +99,26 @@
    "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
    "prefeito": "LUCAS GIBIN SEREN",
    "data_consulta": "2023-11-30"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/c5bff5711afe2c9917789d4fe60269b4.pdf",
+   "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2023-11-30",
+   "formato": "periodo",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/96e3c03681f725b91e907664e4c33732.pdf",
+   "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2023-11-30",
+   "formato": "periodo",
+   "data_registro": "2023-11-30"
   },
   {
    "documento": "RAG 2023",
@@ -143,6 +183,96 @@
    "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
    "prefeito": "LUCAS GIBIN SEREN",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/06f7f27b5274423a8a11453065a8a754.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2025-07-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/3739e17508fce03c9bcd4ec7810235a2.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2025-07-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/43baff9c3177902ab96c30c509e2fc12.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/e372b3a97445c90c378e97f4946f4ac9.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/3895a0d4a69b03829f2b174da9eab28a.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "FERNANDO GALVÃO MOURA",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/10840047d42b18794e7d039630bda27a.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "FERNANDO GALVÃO MOURA",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350610/3d4939e4a60da73d2f8134147b7551ba.pdf",
+   "secretario": "ANA PAULA TILELLI MARQUES CATUNDA",
+   "prefeito": "LUCAS GIBIN SEREN",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -176,5 +306,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/dd079ba407e8f67383ca32edd9280d9b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/e372b3a97445c90c378e97f4946f4ac9.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

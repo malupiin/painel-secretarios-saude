@@ -25,6 +25,16 @@
    "data_consulta": "2023-03-14"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/ba1df9b849d9059ff08ef994f2b65283.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2023-03-14",
+   "formato": "periodo",
+   "data_registro": "2023-03-14"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-09-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/07e35aa533cbeec7414977bb1affa8f6.pdf",
@@ -175,6 +185,104 @@
    "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
    "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
    "data_consulta": "2025-05-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/0a3cd0217a94625782b39bf468225830.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330550/28e27ba5c36ecd0e2a820062133d9cdf.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-10-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/8846f4dee445b7a6bfe2cb632ad6a26b.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/87b1d054951e6a0ad327a9d04394c41d.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/96da2af2fdcf6978cc39264c15386735.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/c21421ee9463c51e3ce193bcc96371a2.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/00ee0226a07555f0264af0c71a633239.pdf",
+   "secretario": "JOAO ALBERTO TEIXEIRA OLIVEIRA",
+   "prefeito": "MANOELA RAMOS DE SOUZA GOMES ALVES",
+   "data_consulta": "2026-09-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -209,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/f70bd3ea15062e1614e99aa9fe245afc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/fc6528f6724febb35c9b601fdc0ee4be.pdf"
  ],
- "atualizado_em": "2026-12-15T16:26"
+ "atualizado_em": "2026-12-15T18:45",
+ "versao_leitor": 2
 }

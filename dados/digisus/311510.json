@@ -199,6 +199,128 @@
    "secretario": "JOSE ELITON FERNANDES",
    "prefeito": "DONIZETE VILELA",
    "data_consulta": "2025-05-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/572c8c096bef6bb32c6058e9095cb069.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/2456bbd52049d4c51cc42d56a4338dd5.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/5ab3cc1b76225ab8f60953a915c99168.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/be823842fc143578f8ef0621e200ae88.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/990cc53c9b9eb3f2e514253b4c533761.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311510/2de5f073225d40e23f43e3b94ca62e15.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-12-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311510/54af03405245347fb886dfae7aefbec0.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2025-12-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/2a750b8fe54630246f9c579e1c462c96.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/9b60a8c25adacd8ab5aff4be11f38795.pdf",
+   "secretario": "JOSE ELITON FERNANDES",
+   "prefeito": "DONIZETE VILELA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -237,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/f83cbbd92b206c0a6d32bef5ac336721.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/fc63f4e943f867d54a71250e6ab31d51.pdf"
  ],
- "atualizado_em": "2026-12-15T15:56"
+ "atualizado_em": "2026-12-15T18:26",
+ "versao_leitor": 2
 }

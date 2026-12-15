@@ -129,6 +129,26 @@
    "data_consulta": "2024-04-09"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/c771beb63354163548433d2f37f0858c.pdf",
+   "secretario": "THAIS FAURO PEREIRA",
+   "prefeito": "DOUGLAS ROBERTO BENINI",
+   "data_consulta": "2024-08-05",
+   "formato": "exercicio",
+   "data_registro": "2024-08-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/e6ecc6cce6e2634e3c4480e2751b1b0d.pdf",
+   "secretario": "THAIS FAURO PEREIRA",
+   "prefeito": "DOUGLAS ROBERTO BENINI",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352280/187a72a57f4ea298a80a10ab0fd86d9e.pdf",
@@ -145,6 +165,54 @@
    "data_consulta": "2024-12-03"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/3fa6ec93a6d82c4095464495a829e969.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/33594e8896e1226abec0d2bf5b642f7b.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352280/4e2353eb57b68cb4dce8f47fc220942c.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-05-23",
+   "formato": "periodo",
+   "data_registro": "2025-05-23"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352280/f73a6df601d6035103f3bde806bcf3d4.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-05-23",
+   "formato": "periodo",
+   "data_registro": "2025-05-23"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/64b6e3d02ac7143a387ba22d5dd8e7f4.pdf",
@@ -159,6 +227,104 @@
    "secretario": "THAIS FAURO PEREIRA",
    "prefeito": "DOUGLAS ROBERTO BENINI",
    "data_consulta": "2025-05-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/9999a3e1ba2e5d1127a7fa2eb3d5bf44.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-10-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/90b8a49dd261603e5a47b5fd4682b192.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-10-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/009da0eafada7eaffb91aace7066d924.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/86c1ce0b4f61a3f652e04808cd274c29.pdf",
+   "secretario": "RENATA MACEDO DAMANTE SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/3faf7e618a63c005b8c53a4d92adcaca.pdf",
+   "secretario": "CINTHIA MARIA VILELA ALVES DOS SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2026-03-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/8117cf51dd2944d006cce8629fb0e456.pdf",
+   "secretario": "CINTHIA MARIA VILELA ALVES DOS SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2026-03-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/b6725fcaec92375e32e21a28d837320a.pdf",
+   "secretario": "ALAN FABIO DOS SANTOS",
+   "prefeito": "FABIO BRUNO GURGEL BENINI",
+   "data_consulta": "2026-11-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -196,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/f7b6687f0e5898f2511bf878b7328c63.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352280/f9ccf699284865368a2b0188b256d361.pdf"
  ],
- "atualizado_em": "2026-12-15T16:34"
+ "atualizado_em": "2026-12-15T18:49",
+ "versao_leitor": 2
 }

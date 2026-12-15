@@ -1,6 +1,44 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/7265958d2a42d2ee6447cf956007ae24.pdf",
+   "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2022-07-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/1e0cfcdb7e985b51c47cb40882caf2f5.pdf",
+   "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/c94dfb57ac72de0dca2dbe99a237ba36.pdf",
+   "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
+   "data_consulta": "2023-01-13",
+   "formato": "periodo",
+   "data_registro": "2023-01-13"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355250/07227a40c79fca27361dfad88de2da72.pdf",
@@ -23,6 +61,80 @@
    "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
    "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
    "data_consulta": "2024-03-20"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355250/c7260f1c001db0544baa7b5b34c3f852.pdf",
+   "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
+   "data_consulta": "2024-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-03-20"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355250/a72f6e17dc76fd999e235877c2b369f0.pdf",
+   "secretario": "DIEGO ALVES FERREIRA",
+   "prefeito": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355250/9ec25b83fd8f44a5cfdd4d9d4966a38b.pdf",
+   "secretario": "DIEGO ALVES FERREIRA",
+   "prefeito": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/76b7742444c9cee20b8d0e356719c5ab.pdf",
+   "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
+   "data_consulta": "2025-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/62cee3f0fdd7e68654272b4f7a0842ae.pdf",
+   "secretario": "DIEGO ALVES FERREIRA",
+   "prefeito": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "data_consulta": "2025-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-02"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/7e48db0d7b31bff3d7af3b9287e084dc.pdf",
+   "secretario": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "prefeito": "RODRIGO KENJI DE SOUZA ASHIUCHI",
+   "data_consulta": "2025-07-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/e42d22243522f4ec6d3fd01a2e4796dd.pdf",
+   "secretario": "DIEGO ALVES FERREIRA",
+   "prefeito": "PEDRO CHARLES SHIRAKAWA ISHI",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
   }
  ],
  "lidos": [
@@ -40,5 +152,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/c94dfb57ac72de0dca2dbe99a237ba36.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355250/e42d22243522f4ec6d3fd01a2e4796dd.pdf"
  ],
- "atualizado_em": "2026-12-15T17:39"
+ "atualizado_em": "2026-12-15T19:23",
+ "versao_leitor": 2
 }

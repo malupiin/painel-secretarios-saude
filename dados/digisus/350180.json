@@ -271,6 +271,118 @@
    "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
    "prefeito": "CARLOS ROBERTO ACHILLES",
    "data_consulta": "2025-03-22"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/63e7c57526af1106c42f0d046c97988e.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/0cb2d4d45e3c693c54f25091ae162ff0.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/a979d9f4b81e418964b5930475b03610.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/4eb3572e3542c21145a16c07da33e49f.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/480776f0f7f8ba0762d613755daba3d6.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/bc348892da90d19224fd876ec21aa0ec.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350180/07bdd783fb8d62e0b42fe7d5401d1db8.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350180/03dac4593e75a25ee891f4ed9f4e1970.pdf",
+   "secretario": "NILMARA CRISTINA DE CASTRO MACHADO DE OLIVEIRA",
+   "prefeito": "RAFAEL GIMENEZ MARIOTO",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -317,5 +429,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/f8f518ac5c5781247ad7b585ec7b96d3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350180/fe9b7026c620411342de9eeff5a2fb97.pdf"
  ],
- "atualizado_em": "2026-12-15T16:27"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

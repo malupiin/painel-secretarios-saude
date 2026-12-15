@@ -2,6 +2,16 @@
  "retratos": [
   {
    "documento": "3º RDQA 2022",
+   "emissao": "2023-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/f4cf4b30ad0b2b6aafbc8632372f9854.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2023-01-11",
+   "formato": "exercicio",
+   "data_registro": "2023-01-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
    "emissao": "2023-03-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/7c11d7667bcb977781d595d75e12c04c.pdf",
    "secretario": "MARIANGELA GIACOMINI BELATI",
@@ -145,6 +155,26 @@
    "data_consulta": "2025-04-28"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352820/73c9463caf874ec6b8b7280263d9b6ea.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352820/c9eebc3564427a7546f8254498160a3d.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/04dc8d677a45c752ac28b11c67b72c6b.pdf",
@@ -159,6 +189,132 @@
    "secretario": "MARIANGELA GIACOMINI BELATI",
    "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
    "data_consulta": "2025-05-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/fe006c479238fef9151742db0d4baabf.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/5d96a5af1305065840f7d6f4a9f3fb9b.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/2d11425a6ef4cde5f73ffc31eb71961f.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/f4338a21d6733d9a8136e8859ce4966a.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/909a374e9e43dc47a4a9b7f8c4d4c1f3.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/3e86429f59d77a8cea1363f16d25a57f.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/2d659e8e931db85e8ec00238ce9757f2.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/8f39843cb2a74b2518f69bcfbc6586ef.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/f4e3d51e5eda213b77f4428ca51c4ba3.pdf",
+   "secretario": "MARIANGELA GIACOMINI BELATI",
+   "prefeito": "REGINALDO ELOY MARCOMINI DOS REIS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -195,5 +351,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/f4e3d51e5eda213b77f4428ca51c4ba3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352820/fe006c479238fef9151742db0d4baabf.pdf"
  ],
- "atualizado_em": "2026-12-15T16:36"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

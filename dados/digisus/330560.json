@@ -23,6 +23,48 @@
    "secretario": "THAIS DE OLIVEIRA GLASER",
    "prefeito": "MAIRA BRANCO MONTEIRO",
    "data_consulta": "2024-09-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330560/844798ca42059696ea26647457b0c3ab.pdf",
+   "secretario": "WILLIAN POLICIANO PERES SOARES",
+   "prefeito": "MAIRA BRANCO MONTEIRO",
+   "data_consulta": "2025-07-07",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330560/e6a4fee033fb17f1c9a21071bc93eb66.pdf",
+   "secretario": "WILLIAN POLICIANO PERES SOARES",
+   "prefeito": "MAIRA BRANCO MONTEIRO",
+   "data_consulta": "2025-07-07",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330560/fc3ac52323370f11ca0936dcd30ea343.pdf",
+   "secretario": "WILLIAN POLICIANO PERES SOARES",
+   "prefeito": "MAIRA BRANCO MONTEIRO",
+   "data_consulta": "2026-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -33,5 +75,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330560/e6a4fee033fb17f1c9a21071bc93eb66.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330560/fc3ac52323370f11ca0936dcd30ea343.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:48",
+ "versao_leitor": 2
 }

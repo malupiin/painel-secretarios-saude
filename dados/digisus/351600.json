@@ -1,12 +1,162 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/ea999e399ebafaf6a1553a32900ce4a2.pdf",
+   "secretario": "MARCELO RODRIGUES",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/9e3baf69c55f7e1a32544b4359ce42d0.pdf",
+   "secretario": "MARCELO RODRIGUES",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/a2803e0f21b8ea106f3cffbb1741bd3a.pdf",
+   "secretario": "IRENE RACHEL DA SILVA DUARTE",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/8d553bfedc4b99e2f570b227d6affece.pdf",
+   "secretario": "IRENE RACHEL DA SILVA DUARTE",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/5045ac8915fd5d2582dbcdfec6c71630.pdf",
+   "secretario": "IRENE RACHEL DA SILVA DUARTE",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-05-13",
+   "formato": "periodo",
+   "data_registro": "2025-05-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/dc9dc7caa325942175f0b6d083705995.pdf",
+   "secretario": "MARCELO RODRIGUES",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-05-13",
+   "formato": "periodo",
+   "data_registro": "2025-05-13"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351600/635e618c50787c94dfc82f6c6adfc331.pdf",
    "secretario": "IRENE RACHEL DA SILVA DUARTE",
    "prefeito": "WILSON FROIO JUNIOR",
    "data_consulta": "2025-05-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351600/9a931ce664daa7cbff3e80e3e10f534d.pdf",
+   "secretario": "IRENE RACHEL DA SILVA DUARTE",
+   "prefeito": "WILSON FROIO JUNIOR",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/9a6d5c1fd6d48c3793ee5d0254726e2c.pdf",
+   "secretario": "FRANCIELE APARECIDA ANSELMO DE CAMPOS",
+   "prefeito": "JOSE ANDRIOTTI",
+   "data_consulta": "2025-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/b20110967fbb083afc36db87c99c7373.pdf",
+   "secretario": "FRANCIELE APARECIDA ANSELMO DE CAMPOS",
+   "prefeito": "JOSE ANDRIOTTI",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/8beb3a80bf8ab1a3737820ae33b2bc12.pdf",
+   "secretario": "FRANCIELE APARECIDA ANSELMO DE CAMPOS",
+   "prefeito": "JOSE ANDRIOTTI",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-10-21",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351600/949211d60f48a68431212ea8258009b6.pdf",
+   "secretario": "FRANCIELE APARECIDA ANSELMO DE CAMPOS",
+   "prefeito": "JOSE ANDRIOTTI",
+   "data_consulta": "2025-11-05",
+   "formato": "periodo",
+   "data_registro": "2025-11-05",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351600/aa3cfde771d36c0c79dcf20f50efe7f7.pdf",
+   "secretario": "FRANCIELE APARECIDA ANSELMO DE CAMPOS",
+   "prefeito": "JOSE ANDRIOTTI",
+   "data_consulta": "2025-11-05",
+   "formato": "periodo",
+   "data_registro": "2025-11-05",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/63a2b5ba340beeb586184779df976554.pdf",
+   "secretario": "ALAIDE YUKI YOKOYAMA",
+   "prefeito": "JOSE ANDRIOTTI",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -25,5 +175,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/dc9dc7caa325942175f0b6d083705995.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/ea999e399ebafaf6a1553a32900ce4a2.pdf"
  ],
- "atualizado_em": "2026-12-15T17:24"
+ "atualizado_em": "2026-12-15T19:30",
+ "versao_leitor": 2
 }

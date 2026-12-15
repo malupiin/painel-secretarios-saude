@@ -113,6 +113,26 @@
    "data_consulta": "2024-03-25"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/97c0b0f6573b38e531ffb87ac4105d0e.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2024-06-05",
+   "formato": "exercicio",
+   "data_registro": "2024-06-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/03c0efaccf5dc09f8922ccfd41838da2.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/1921adb1d17318849889e8f7dc108516.pdf",
@@ -121,12 +141,156 @@
    "data_consulta": "2024-12-09"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/44bf47398d453c8bc88d948218550bad.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2024-12-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-09"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315040/ee8a72135a760dee0e784501be44c80d.pdf",
    "secretario": "ANIELLE MORAIS ANDRADE",
    "prefeito": "DANIEL MAURICIO REIS",
    "data_consulta": "2025-02-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315040/94d98edb79e1b1021edbd14cb0c1eb91.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/69360296546898f0674560acf1eead71.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2025-07-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/4340216b80df3b1692dbcd4b3aa581b2.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2025-07-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/5c30aeaba20416813b6e7c0115e4aa29.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/f5b90887ee4ca508ddcab01954e43a53.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/bd2144f09610d2c45da6bbc700874446.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "ROGERIO MENDES DA COSTA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-22",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315040/3eec282a9335b068345fb5b5ec89307c.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "ROGERIO MENDES DA COSTA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-22",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/48492bcb19f0b3970fd193b573774cf8.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "ROGERIO MENDES DA COSTA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-22",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315040/bb35fca2920e7879a4fb98e62a8f2868.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "ROGERIO MENDES DA COSTA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-22",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/0db918a40a460c0d494e42c656e81155.pdf",
+   "secretario": "ANIELLE MORAIS ANDRADE",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/4093bb2d2b0d34104a9ced2c645dc181.pdf",
+   "secretario": "FABIANA MARCIA GUIMARAES GROSSI",
+   "prefeito": "DANIEL MAURICIO REIS",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -161,5 +325,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/e33f96a9649ff3d9b4e0e76df39fe7af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315040/f5b90887ee4ca508ddcab01954e43a53.pdf"
  ],
- "atualizado_em": "2026-12-15T16:13"
+ "atualizado_em": "2026-12-15T18:38",
+ "versao_leitor": 2
 }

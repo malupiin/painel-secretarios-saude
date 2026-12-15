@@ -49,6 +49,16 @@
    "data_consulta": "2023-02-16"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/37842d107cd26120f1298fda2c96c46e.pdf",
+   "secretario": "MARCELO COSENTINI",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2023-02-16",
+   "formato": "periodo",
+   "data_registro": "2023-02-16"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-04-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/59c8b4a1e1f9bbbb8cd8ee7d2ec691a8.pdf",
@@ -175,6 +185,202 @@
    "secretario": "JOAO GABRIEL VIEIRA",
    "prefeito": "LUCIMARA GODOY VILAS BOAS",
    "data_consulta": "2025-02-13"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/85069bb875f44850e7e9991b82b9697a.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/c27634c57660938727a74218c996f79f.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/335d1eaafbdfc64ead975b31c27fbe76.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/dd31685f2f435c76ae3b9a3126f63d95.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/866cd53a3a7f3b7859492383d0b28a3e.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/90e1ccba5eb4e743ad156acc01cda7a3.pdf",
+   "secretario": "JOAO GABRIEL VIEIRA",
+   "prefeito": "LUCIMARA GODOY VILAS BOAS",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/1f074bfe219529a6035d8cca7e7af111.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/b9381b500306e82a54b16231f71fbd91.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/30d78a368b497bb8c20d4767b90d1e32.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/ac402db2bdbc64b5e4237799c27a1efc.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/e998225cdec2b69a2e8e81994ac21518.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355620/56ea53d7e80c157caee9fb0d31edec25.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/f0483b1bbcd3f77fbf093a27ffaf7b72.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/cf42e5536958362f260cecae6a232bbb.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/f79c87d49c3bc1018c4ccb8bb1ca88fa.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/c34decf168a99a8a89862e49027c2617.pdf",
+   "secretario": "LUCIANA PIGNATTA BRITO",
+   "prefeito": "FRANKLIN DUARTE DE LIMA",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -218,5 +424,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/f79c87d49c3bc1018c4ccb8bb1ca88fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/fe6d46c01b0e6cf4bf09dfeab6e17cdf.pdf"
  ],
- "atualizado_em": "2026-12-15T16:45"
+ "atualizado_em": "2026-12-15T18:55",
+ "versao_leitor": 2
 }

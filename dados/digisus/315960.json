@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/6efee060fe7a68c7edd50a62d59ca7fe.pdf",
+   "secretario": "ROSE MARY BUENO DE PAIVA ALCANTARA CUNHA",
+   "prefeito": "WANDER WILSON CHAVES",
+   "data_consulta": "2022-05-10",
+   "formato": "exercicio",
+   "data_registro": "2022-05-10"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-01-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/795144c9882e6dcd5de732300ed6ccba.pdf",
@@ -129,6 +139,16 @@
    "data_consulta": "2024-09-24"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/36f45f5de29918ca000c744c2ad4aea0.pdf",
+   "secretario": "ALEXANDRE DIAS KIMURA",
+   "prefeito": "WANDER WILSON CHAVES",
+   "data_consulta": "2024-09-24",
+   "formato": "exercicio",
+   "data_registro": "2024-09-24"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-19",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/19cd289f84de2421dff261058d51e4fd.pdf",
@@ -159,6 +179,176 @@
    "secretario": "ALEXANDRE DIAS KIMURA",
    "prefeito": "WANDER WILSON CHAVES",
    "data_consulta": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/4611b785c1ac74d5ed68ff456ec1d351.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2025-05-26",
+   "formato": "exercicio",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/7c85d380d084ecddce61cc72dd351815.pdf",
+   "secretario": "ALEXANDRE DIAS KIMURA",
+   "prefeito": "WANDER WILSON CHAVES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/859e0feb3f817a1c78fc6507e8ab0c6d.pdf",
+   "secretario": "ALEXANDRE DIAS KIMURA",
+   "prefeito": "WANDER WILSON CHAVES",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/56abc069d8ffba6e81b83199f4fd1f1e.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/547dd06774bf685141fa53e80f5425af.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315960/04e2f18ac1954105edd08c67cdb1b3c1.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315960/e06159784ae1cd6ddef616981741e870.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315960/196631d5c264cd8761849c6f5436b4c9.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/5ac5799119bf3caf52db1849baba5b50.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/a8f52d54abf162ce36cc95a4c07e94d9.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/157c55b65bb213b46a0263c8a42415f1.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-07-16",
+   "formato": "periodo",
+   "data_registro": "2026-07-16",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/41f2837493cfabad857481d2566836b9.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-07-16",
+   "formato": "periodo",
+   "data_registro": "2026-07-16",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/c0e6708156d92b84d46021860c3b3a3a.pdf",
+   "secretario": "SILVIA REGINA PEREIRA DA SILVA",
+   "prefeito": "LEANDRO HENRIQUE MENDES",
+   "data_consulta": "2026-07-16",
+   "formato": "periodo",
+   "data_registro": "2026-07-16",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -198,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/d48d43b0285e62f3f051a45df48c0d70.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315960/e44bab68f1d86b191a5bf731de85a98f.pdf"
  ],
- "atualizado_em": "2026-12-15T17:06"
+ "atualizado_em": "2026-12-15T19:13",
+ "versao_leitor": 2
 }

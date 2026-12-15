@@ -57,12 +57,32 @@
    "data_consulta": "2023-07-12"
   },
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/4dcbb73ab4c9cbe643828ea591209c96.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2023-07-12",
+   "formato": "periodo",
+   "data_registro": "2023-07-12"
+  },
+  {
    "documento": "2º RDQA 2023",
    "emissao": "2023-11-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/48a260b6ea5026e5e2a4e556dd182080.pdf",
    "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
    "prefeito": "DIOGO CURI HAUEGEN",
    "data_consulta": "2023-11-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/088923bd434decaecfc71c203d59e4a0.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2023-11-16",
+   "formato": "periodo",
+   "data_registro": "2023-11-16"
   },
   {
    "documento": "RAG 2023",
@@ -73,12 +93,32 @@
    "data_consulta": "2024-02-15"
   },
   {
+   "documento": "RAG 2023",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311550/cdbf5787839df9416bcf51178a769e43.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2024-02-15",
+   "formato": "periodo",
+   "data_registro": "2024-02-15"
+  },
+  {
    "documento": "3º RDQA 2023",
    "emissao": "2024-02-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/2c55e9f04a9e4ebe3ce7727be2321dc1.pdf",
    "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
    "prefeito": "DIOGO CURI HAUEGEN",
    "data_consulta": "2024-02-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/5698014240df7ec2d6c4b8f19b281923.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2024-02-26",
+   "formato": "periodo",
+   "data_registro": "2024-02-26"
   },
   {
    "documento": "1º RDQA 2024",
@@ -89,12 +129,154 @@
    "data_consulta": "2024-06-10"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-01-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/f54d3c416b312b6de11c3d4be45ab9e8.pdf",
+   "secretario": "DYDYMO NECOMEDES DE SOUZA PEREIRA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2024-06-10",
+   "formato": "periodo",
+   "data_registro": "2024-06-10"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-01-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/a5deadbbf06846dffb787a4218911f0c.pdf",
+   "secretario": "DYDYMO NECOMEDES DE SOUZA PEREIRA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2024-10-10",
+   "formato": "periodo",
+   "data_registro": "2024-10-10"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/fbe8c92c48792a43cf6da58f53337d29.pdf",
    "secretario": "DYDYMO NECOMEDES DE SOUZA PEREIRA",
    "prefeito": "DIOGO CURI HAUEGEN",
    "data_consulta": "2024-10-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311550/9938de8bd1cfc6d24d1d0ad2c24e841f.pdf",
+   "secretario": "DYDYMO NECOMEDES DE SOUZA PEREIRA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2025-07-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/91eb12d08019b0a758521f5c0e7f4a61.pdf",
+   "secretario": "DYDYMO NECOMEDES DE SOUZA PEREIRA",
+   "prefeito": "DIOGO CURI HAUEGEN",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/e581943b22762198231ba0e1e7c48e56.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/9cf4af881512827a77e57dfde61ef7c4.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/2a02da4e432c27040bab380424ec6b15.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/de2639bfc3cc7d6789987a73447dbbf8.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-11-24",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311550/1842b998e577b894d8962b8567cec71c.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/a13dbf164ea648f649d76fc91f0f52a7.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2026-03-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/2721ba5b53803164ebdaec56792c0eb6.pdf",
+   "secretario": "MARIA BERNADETE BORTONE DE SOUZA",
+   "prefeito": "LUIZ HENRIQUE DIORIO DE SOUZA",
+   "data_consulta": "2026-10-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -126,5 +308,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/f54d3c416b312b6de11c3d4be45ab9e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/fbe8c92c48792a43cf6da58f53337d29.pdf"
  ],
- "atualizado_em": "2026-12-15T15:12"
+ "atualizado_em": "2026-12-15T17:58",
+ "versao_leitor": 2
 }

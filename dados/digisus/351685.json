@@ -63,6 +63,118 @@
    "secretario": "ROSENEIA BRAZ DE SOUZA",
    "prefeito": "ADRIANO MAR¿AL DA SILVA",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/beba9da112a71b5761d01c6db634a4cd.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/05290336fb3527c97b8beaca5c1b7c85.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/f603c98a644f1c06fc4b180122d83f88.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/d6693ad62bcb5822cb29803322758c75.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/8d2f1b655f77867bfb08458206d10e89.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/12ee121816cd951ea8e6d0961ec0ff9f.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351685/27ef2023198a6d1b02af3566ced96af0.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351685/19d26e74f33c5e00a377b25c93cdd7d4.pdf",
+   "secretario": "ROSENEIA BRAZ DE SOUZA",
+   "prefeito": "ADRIANO MAR¿AL DA SILVA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -83,5 +195,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/d6693ad62bcb5822cb29803322758c75.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351685/f603c98a644f1c06fc4b180122d83f88.pdf"
  ],
- "atualizado_em": "2026-12-15T17:26"
+ "atualizado_em": "2026-12-15T19:18",
+ "versao_leitor": 2
 }

@@ -129,6 +129,16 @@
    "data_consulta": "2024-02-05"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/0eb607baee0a677a4eab2ab3d04664d7.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350090/2e1556c09dbce53e96c4524e3e091387.pdf",
@@ -199,6 +209,16 @@
    "secretario": "GABRIELA ALVES MACHADO CRUZ",
    "prefeito": "MARCO ANTONIO FERREIRA",
    "data_consulta": "2024-05-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/bc865789664fe82d4336f0c55e4f18b9.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2024-05-07",
+   "formato": "exercicio",
+   "data_registro": "2024-05-07"
   },
   {
    "documento": "1º RDQA 2024",
@@ -274,11 +294,255 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/03a4270744c4325f418eb994a34b81a4.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "BRENDA VANESSA SQUIAPATI",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/67a328e2cd5d2bd7e18b04bb70fe6906.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "BRENDA VANESSA SQUIAPATI",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/1cdad738655e0b667935580ee356919d.pdf",
    "secretario": "GABRIELA ALVES MACHADO CRUZ",
    "prefeito": "MARCO ANTONIO FERREIRA",
    "data_consulta": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/f5bc05b6c4fa9d3955af0b30c2c4d4f6.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "exercicio",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/de4f37d6cb46346006f4362ecb6fb02d.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/5e279be067a449ee045eddbd26d91e64.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/a335d839af9f8b6236f88d801f68a633.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2025-09-12",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/8e7695b80ddb6c1753676a7b2f351cbb.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/c22b376bae0cf8ad96cd4379beea8901.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350090/75e4254d160ad77ec1e5ad6c2bff73ea.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350090/d442dd11839614cbe9865b49fb75d701.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/a38c5a9a07bf73a120f11cf1430b2a3f.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/6877aae8e644b7ccfcbb838e9048202a.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/964bed08333d6bcc49a58d56a9bfe556.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/8a72bc1e8ac9635f0d1f0553df12c5ad.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/002827c7d20a141a1349e5401269595d.pdf",
+   "secretario": "MARCO ANTONIO FERREIRA",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/809fb1c885c237fdabcfd9d9b390a941.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/52e02161dbc5a398af08858d223ea3ed.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-10-20",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/1fc51612ad9000f3f311aca443629a69.pdf",
+   "secretario": "GABRIELA ALVES MACHADO CRUZ",
+   "prefeito": "MARCO ANTONIO FERREIRA",
+   "data_consulta": "2026-10-20",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -338,5 +602,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/f9e0b993f81efe6a9256450f7f4c7c2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/fe1d60140dac8f59bc061e8590fbdfe8.pdf"
  ],
- "atualizado_em": "2026-12-15T15:40"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

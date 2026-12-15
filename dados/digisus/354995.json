@@ -159,6 +159,118 @@
    "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
    "prefeito": "FELIPE GEFERSON SEME AMED",
    "data_consulta": "2025-02-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/1dcdc7d5080efe609227407bb61bc49b.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/7a340be475c55aa4201ccaed984fcb41.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/7ea2cfbe3eb426e3db3dbedb3d435eab.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/b20f16908254ca6a730d7b74fe8835cc.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354995/b6ae264723dd8123b756beba879aa9de.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2025-12-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-24",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354995/c4bfc589c8c4008b625ba037426058d6.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2025-12-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-24",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/e32573a34246f1f832a03ca7558d6309.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/d28f4885816f667b687d9bc2fa22a51c.pdf",
+   "secretario": "MICHELE SALES DOS SANTOS DA SILVA",
+   "prefeito": "FELIPE GEFERSON SEME AMED",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/f00958973bef08cc4d1b36bfc5310a47.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354995/f9ab7001ccc865b463a0393fbc40551d.pdf"
  ],
- "atualizado_em": "2026-12-15T16:45"
+ "atualizado_em": "2026-12-15T18:59",
+ "versao_leitor": 2
 }

@@ -122,6 +122,16 @@
   },
   {
    "documento": "1º RDQA 2023",
+   "emissao": "2023-07-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/d377f420b2bda7dc83507ad904d7865b.pdf",
+   "secretario": "ALANA TRABULSI BURGO",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2023-06-28",
+   "formato": "exercicio",
+   "data_registro": "2023-06-28"
+  },
+  {
+   "documento": "1º RDQA 2023",
    "emissao": "2023-09-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/7396ca6a805f51c0c4d757a28bc41b50.pdf",
    "secretario": "ALANA TRABULSI BURGO",
@@ -247,6 +257,148 @@
    "secretario": "MARCIO CIDADE GOMES",
    "prefeito": "SUELLEN SILVA ROSIM",
    "data_consulta": "2025-03-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/f7e70005a95f0b75891e70c7baaca4ef.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2025-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-03-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/0daba00174e0c628d8491cc7c74a8cac.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/ed133b8db244b73eaaac29856c45d2be.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/8bb9f99afbbc098c4fc9340998e15757.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/a0982606d1efa848856c291e1716f7a6.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350600/88249651e03fc854591dc88554686c74.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350600/5f78cbe8850103ecaf3a363ef5be2486.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/8a74226ff38fb834da44861ad1ccdd51.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/8ec9d7550ad9b8408e09c67200ba84a1.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/2303416cb879118ac4196c73462c5398.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/895112035024cd4f2f7e14069f8396c9.pdf",
+   "secretario": "MARCIO CIDADE GOMES",
+   "prefeito": "SUELLEN SILVA ROSIM",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -294,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/f47dcd774aec88385a4b3ca26a9b041e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/f7e70005a95f0b75891e70c7baaca4ef.pdf"
  ],
- "atualizado_em": "2026-12-15T15:37"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

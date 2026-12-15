@@ -167,6 +167,130 @@
    "secretario": "ANAMARIA CARVALHO SCHNEIDER",
    "prefeito": "AXEL SCHMIDT GRAEL",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/411903a21c4c80af8413e3740ff72b57.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/83b063e2cb7f4516758d5b978d19dd95.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/bddcbb6864fee8896c7ff2e2c82e2e44.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2025-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/071263ed4eb0c6d9a51b10d45e757bcd.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2025-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/d2f7734d46c00fd567b79053571f0a2f.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330330/16cc1afd28e664ae76e0738c2bdc7d80.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/9e730010d6b727ade2eb2d0a388bbfd6.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330330/56d6ea9ef0fa52df2ff019e316f5b26e.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/c9740c918e7ca787fa9aa5d95b52bff0.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2026-06-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/12d408516347c8ff74647354298b6079.pdf",
+   "secretario": "ILZA BOEIRA FELLOWS",
+   "prefeito": "RODRIGO NEVES BARRETO",
+   "data_consulta": "2026-06-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -202,5 +326,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/fb2f20b211d33b29a3270a6658bbdbad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/fd2929319dd0413efa02d0ed649d10e5.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:14",
+ "versao_leitor": 2
 }

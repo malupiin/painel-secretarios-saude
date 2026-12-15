@@ -167,6 +167,116 @@
    "secretario": "JOAO LEME BLUMER NETO",
    "prefeito": "MARIO CELSO LOPES",
    "data_consulta": "2025-03-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/7ab37f3a94bafda0fd77da55862adf03.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/91b464f5e9c49f86e33b4a962e6b4a82.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350210/5ff5e64c18e9ee6f544f86f148f7fa75.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350210/7a02ce041c5e750e5b8dbe5b001c4a14.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/f44f5ed90763ac8234a68cf708b8c6f8.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "TAMIKO INOUE",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/182b52863078a75935eaf36f504a34bb.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "TAMIKO INOUE",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/9798552d8ad988407949999621e9463b.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/e055779269102993437ed48fe346911d.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/9aa457295dba85d3112d57b9b074f4fa.pdf",
+   "secretario": "JOAO LEME BLUMER NETO",
+   "prefeito": "MARIO CELSO LOPES",
+   "data_consulta": "2026-06-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -201,5 +311,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/e0b7083aba6ce7fb10ef76bd7a23a660.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350210/f44f5ed90763ac8234a68cf708b8c6f8.pdf"
  ],
- "atualizado_em": "2026-12-15T17:20"
+ "atualizado_em": "2026-12-15T19:26",
+ "versao_leitor": 2
 }

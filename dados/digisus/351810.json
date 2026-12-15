@@ -47,6 +47,34 @@
    "secretario": "DEBORA BENTO DA SILVA",
    "prefeito": "MARCOS ROBERTO FRUGERI",
    "data_consulta": "2025-03-20"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/d681754b2aaa2ab0dc0765d12ca30795.pdf",
+   "secretario": "DEBORA BENTO DA SILVA",
+   "prefeito": "MARCOS ROBERTO FRUGERI",
+   "data_consulta": "2025-12-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-10",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/84a813c3b050dc70985688d4674f3d26.pdf",
+   "secretario": "DEBORA BENTO DA SILVA",
+   "prefeito": "MARCOS ROBERTO FRUGERI",
+   "data_consulta": "2025-12-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-10",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -59,5 +87,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/d681754b2aaa2ab0dc0765d12ca30795.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/ed15d8bdbf5337c1b71897405f6199e1.pdf"
  ],
- "atualizado_em": "2026-12-15T16:32"
+ "atualizado_em": "2026-12-15T18:48",
+ "versao_leitor": 2
 }

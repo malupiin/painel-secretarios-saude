@@ -49,6 +49,16 @@
    "data_consulta": "2023-02-14"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352590/6b7fd10373d56b9084022fc5a5a50ed1.pdf",
+   "secretario": "TIAGO TEXERA",
+   "prefeito": "LUIZ FERNANDO ARANTES MACHADO",
+   "data_consulta": "2023-02-14",
+   "formato": "periodo",
+   "data_registro": "2023-02-14"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-12-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/79555e4a36d10b6570cb0d5f9a1dccc5.pdf",
@@ -151,6 +161,68 @@
    "secretario": "TIAGO TEXERA",
    "prefeito": "LUIZ FERNANDO ARANTES MACHADO",
    "data_consulta": "2025-02-20"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352590/6078062ed42c41cc52d9189045eb0a08.pdf",
+   "secretario": "MARCIA PEREIRA DOBARRO FACCI",
+   "prefeito": "GUSTAVO MARTINELLI",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/ff3f882c8537846189923bbf0621b197.pdf",
+   "secretario": "MARCIA PEREIRA DOBARRO FACCI",
+   "prefeito": "GUSTAVO MARTINELLI",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/6c1d251d282df199579c724021abfe06.pdf",
+   "secretario": "MARCIA PEREIRA DOBARRO FACCI",
+   "prefeito": "GUSTAVO MARTINELLI",
+   "data_consulta": "2026-04-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/1d6cf5f103fa9da2ae5ba97a02f1a2ad.pdf",
+   "secretario": "MARCIA PEREIRA DOBARRO FACCI",
+   "prefeito": "GUSTAVO MARTINELLI",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/026c9196869251f54280ca676fea936c.pdf",
+   "secretario": "MARCIA PEREIRA DOBARRO FACCI",
+   "prefeito": "GUSTAVO MARTINELLI",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -180,5 +252,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/cc36338c5dcc7c8ed38777e4ed797497.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/ff3f882c8537846189923bbf0621b197.pdf"
  ],
- "atualizado_em": "2026-12-15T16:35"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

@@ -103,6 +103,132 @@
    "secretario": "EDER LUCIO SANTANA CARNEIRO",
    "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
    "data_consulta": "2024-03-13"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/8c19877210829776d7df2ec72955b5d1.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/0b2dae16fcdca3dca698c7a95d707676.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/102852fe0c765ab4b7d55acb19ef660c.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312620/066bc507f77a6a222f4d06de7d94dcae.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/27a31e5ed7b43075adab55a3664218f5.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "LUIZ CARLOS DA SILVA",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/5a60b050913e4182acdb7766b43a25c9.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "LUIZ CARLOS DA SILVA",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/47e4c7338d92b30e2459dc35daa635d7.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312620/e779f058ba450543a2b39011db0b6441.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312620/8598b3fb365091f7a1b5b7716a56d792.pdf",
+   "secretario": "EDER LUCIO SANTANA CARNEIRO",
+   "prefeito": "DINARTE HENRIQUE GUEDES DE ORNELAS",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -129,5 +255,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/8c19877210829776d7df2ec72955b5d1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312620/c21bfde9c718370667e364b7650c579c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:59"
+ "atualizado_em": "2026-12-15T18:29",
+ "versao_leitor": 2
 }

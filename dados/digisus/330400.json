@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/836b8ccee2d7db0616c4a49dfea9e1b9.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ ANTONIO DA SILVA NEVES",
+   "data_consulta": "2022-06-13",
+   "formato": "periodo",
+   "data_registro": "2022-06-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-03-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/8ad95d00ab87f4f52f891aa1b15e97d8.pdf",
@@ -137,12 +147,186 @@
    "data_consulta": "2024-09-16"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/35f2218728d75510ccaf54eb967f2ad1.pdf",
+   "secretario": "GIANE APARECIDA GIOIA",
+   "prefeito": "RICARDO CAMPOS PASSOS",
+   "data_consulta": "2024-09-18",
+   "formato": "periodo",
+   "data_registro": "2024-09-18"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330400/4dde22ba2292eebdc235cc717e770761.pdf",
    "secretario": "GIANE APARECIDA GIOIA",
    "prefeito": "RICARDO CAMPOS PASSOS",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330400/7ab556b3f080a4252480a12a2a4a83fb.pdf",
+   "secretario": "GIANE APARECIDA GIOIA",
+   "prefeito": "RICARDO CAMPOS PASSOS",
+   "data_consulta": "2025-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/5bbc1d891d0b41646324b5014556c846.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/11545ade5c4f8af3641edba7cbf6fa33.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/c6c4fdcd54df01f3b1d49ad431606a75.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/7f9b7fd7ec8e0157691ddaa34fd84f23.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/c8284d601a3056ec35c24f2ebd1d7fc9.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330400/f232f1492ab93b94f1d4a99f5d940886.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330400/781b458fd3f94bfe77d00e95e50bc205.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/6ad0ad95b32937176117e8ea247bb670.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2026-03-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/460c8bfe3539f2d0ba7d814c80701e78.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2026-03-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/fa551d2f0863210f65e9910c2c6d6913.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/7738c582f20bf5d53746f6ab37d180e6.pdf",
+   "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
+   "prefeito": "LUIZ FERNANDO DE SOUZA",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -179,5 +363,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/ee88526b0f39bb87a378e715178c691f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/fa551d2f0863210f65e9910c2c6d6913.pdf"
  ],
- "atualizado_em": "2026-12-15T16:25"
+ "atualizado_em": "2026-12-15T18:44",
+ "versao_leitor": 2
 }

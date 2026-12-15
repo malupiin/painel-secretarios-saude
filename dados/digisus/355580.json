@@ -135,6 +135,120 @@
    "secretario": "ALESSANDRA DIAS MARIN",
    "prefeito": "MARCIO ARJOL DOMINGUES",
    "data_consulta": "2024-10-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/4d561ce6909228f8f0d124ed05eeea1f.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "IVAN SOUBHIA GARCIA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/3efb617359dce93042858185d07d674a.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "IVAN SOUBHIA GARCIA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/b8d3504ffd5eae8b89f5d39d47b2bafd.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "IVAN SOUBHIA GARCIA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/8568f8ec6d1d3230f9e5b0913681ec4f.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "IVAN SOUBHIA GARCIA",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-10-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/e0656313e12e687b1c14db64a49f1b72.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "IVAN SOUBHIA GARCIA",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-10-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355580/7563436fd3b680eac65bb482381e3cf7.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "APARECIDO FAZZIO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355580/990f8f4412cddf8a0b115d2350980962.pdf",
+   "secretario": "ELTON RICARDO RIZZATO",
+   "prefeito": "APARECIDO FAZZIO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/83770a3e2accd2c73e8f93ca9692cf40.pdf",
+   "secretario": "MICAELA FERNANDES ROCHA CHRISTIANO",
+   "prefeito": "APARECIDO FAZZIO",
+   "data_consulta": "2026-04-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/b5d288cf4032f3fa187d143e270d1266.pdf",
+   "secretario": "MICAELA FERNANDES ROCHA CHRISTIANO",
+   "prefeito": "APARECIDO FAZZIO",
+   "data_consulta": "2026-04-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-23",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -165,5 +279,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/d85259acbacc2543b9198868d0b7dbf9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/e0656313e12e687b1c14db64a49f1b72.pdf"
  ],
- "atualizado_em": "2026-12-15T15:55"
+ "atualizado_em": "2026-12-15T18:27",
+ "versao_leitor": 2
 }

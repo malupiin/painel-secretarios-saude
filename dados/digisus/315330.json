@@ -153,6 +153,26 @@
    "data_consulta": "2024-11-15"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/b75774fa540b60eb6fb0c11b3ceb4a20.pdf",
+   "secretario": "MEIRE BORGES FARNEZI FERNANDES",
+   "prefeito": "LAURO DE OLIVEIRA",
+   "data_consulta": "2024-12-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/5ce69c50a2f232c82fe2672dacf4cccf.pdf",
+   "secretario": "MEIRE BORGES FARNEZI FERNANDES",
+   "prefeito": "LAURO DE OLIVEIRA",
+   "data_consulta": "2024-12-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-12"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/99cbf3cdec03e8dfb7f23a7e0206c38d.pdf",
@@ -183,6 +203,34 @@
    "secretario": "MEIRE BORGES FARNEZI FERNANDES",
    "prefeito": "LAURO DE OLIVEIRA",
    "data_consulta": "2025-01-03"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315330/b173f1bca2099a82f84b3f0c19c0086c.pdf",
+   "secretario": "IRIS DA SILVA RODRIGUES",
+   "prefeito": "OSVALDINO REIS DA SILVA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315330/72b9be26f37eb2ca2b7d098c56adc145.pdf",
+   "secretario": "IRIS DA SILVA RODRIGUES",
+   "prefeito": "OSVALDINO REIS DA SILVA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -214,5 +262,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/da6f47b8e1817e840caa338959671ffe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/fbe8412f9a15151c9c101bcc8bdc53b7.pdf"
  ],
- "atualizado_em": "2026-12-15T16:16"
+ "atualizado_em": "2026-12-15T18:40",
+ "versao_leitor": 2
 }

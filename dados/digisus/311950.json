@@ -103,6 +103,20 @@
    "secretario": "GLEOMARCIO FREIRE JARDIM",
    "prefeito": "JOS¿ AILTON FREIRE JARDIM",
    "data_consulta": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311950/ea64389731caa0ea04dde2760f003c44.pdf",
+   "secretario": "GLEOMARCIO FREIRE JARDIM",
+   "prefeito": "JOS¿ AILTON FREIRE JARDIM",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -121,5 +135,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311950/d1d1157e622dd76b2c61b834a1a6e945.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311950/d4d12434e725ac591985585010c119ee.pdf"
  ],
- "atualizado_em": "2026-12-15T16:05"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

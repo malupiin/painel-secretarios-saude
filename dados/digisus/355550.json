@@ -73,6 +73,16 @@
    "data_consulta": "2024-03-21"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/f0f213d264436ba6f24a4f1e60fe73e3.pdf",
+   "secretario": "GIOVANA GUERRA BOCARDI FERREIRA",
+   "prefeito": "ADRIANA BOCARDI ALLEGRETTI",
+   "data_consulta": "2024-05-20",
+   "formato": "exercicio",
+   "data_registro": "2024-05-20"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/6dd09137e2cfbd97966d08ac573603cd.pdf",
@@ -106,11 +116,161 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/0d17c2d83dafb64555c785b04c3c33ac.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2025-05-12",
+   "formato": "exercicio",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-05-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/43d33c3360f1174d66929e7d31b19b92.pdf",
    "secretario": "JOAO LOPES",
    "prefeito": "LEILA ALVIM BORDIM",
    "data_consulta": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/17faf6538b3eda724b920ec5c41ba02f.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/5e3dc2d8d52be95ccb5176de762924fa.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/fddaaf02372ee47abc552ab8bab7ba93.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/8c1c898256c0a740e9ea342b3af227bb.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355550/37941d52d9fd596d76f968f7490baa23.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355550/3347e3169a375f066fad66195feb789f.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/4c39deb6227a1dd1b3828e37e5bc5a57.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-04-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-28",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/200e3e6ee569d3071e6485ed0da506e6.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-04-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-28",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/11343d9e77139e6cf2f8ad898d874023.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/8002663ba5029c783831a31bd072d7c7.pdf",
+   "secretario": "JOAO LOPES",
+   "prefeito": "LEILA ALVIM BORDIM",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -141,5 +301,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/f0f213d264436ba6f24a4f1e60fe73e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/fddaaf02372ee47abc552ab8bab7ba93.pdf"
  ],
- "atualizado_em": "2026-12-15T16:46"
+ "atualizado_em": "2026-12-15T19:00",
+ "versao_leitor": 2
 }

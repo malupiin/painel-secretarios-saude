@@ -137,12 +137,152 @@
    "data_consulta": "2024-06-25"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/5a58351905a2b77b6b1109274cb53b13.pdf",
+   "secretario": "NONATA ELISANGELA DAS DORES NETO",
+   "prefeito": "CRISTINE LASMAR DE MOURA RESENDE",
+   "data_consulta": "2024-06-25",
+   "formato": "exercicio",
+   "data_registro": "2024-06-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314560/e01b984655c8c3fc4f4f6a5da7ea0d19.pdf",
+   "secretario": "NONATA ELISANGELA DAS DORES NETO",
+   "prefeito": "CRISTINE LASMAR DE MOURA RESENDE",
+   "data_consulta": "2024-10-03",
+   "formato": "periodo",
+   "data_registro": "2024-10-03"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/fc11e50101d03516efe6e3865b6e58a5.pdf",
    "secretario": "NONATA ELISANGELA DAS DORES NETO",
    "prefeito": "CRISTINE LASMAR DE MOURA RESENDE",
    "data_consulta": "2025-03-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/af8e70eba118b10bcd891079ea62b1f4.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/e5dd3a06bba579f550c0e68c66e1c670.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/c292c19231440b0130101425dec21ce5.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314560/43a6fadd73b0de5635a353ce0226036c.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314560/016e84fdceac6b333c076625eeb17d86.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/26717a94303d4166deb1a23f474184ed.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/bca000fd3b70755c912eff62811cb805.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/35022c7210c0e027828f8133277e8e43.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2026-04-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-28",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/a471b7d44aed3db4543328f6522e2b0c.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2026-04-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-28",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/67d1c8766bb634f93eed890883f9f97c.pdf",
+   "secretario": "JULIANA CARVALHO DE ANDRADE TEIXEIRA",
+   "prefeito": "ERIK ASSIS CASTRO",
+   "data_consulta": "2026-08-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/e5dd3a06bba579f550c0e68c66e1c670.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/fc11e50101d03516efe6e3865b6e58a5.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:34",
+ "versao_leitor": 2
 }

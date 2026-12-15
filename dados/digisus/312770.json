@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/945ce0d7810a9c499e9c40cbe6d87bc1.pdf",
+   "secretario": "RUY MOREIRA DE CARVALHO",
+   "prefeito": "ANDRE LUIZ COELHO MERLO",
+   "data_consulta": "2022-09-05",
+   "formato": "periodo",
+   "data_registro": "2022-09-05"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/bbd98257a5f354634a4e671869d40393.pdf",
@@ -159,6 +169,118 @@
    "secretario": "RODRIGO ALYSSON MOREIRA CUNHA",
    "prefeito": "SANDRO LUCIO FONSECA",
    "data_consulta": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/e86b59e70c9320a83357b80b3f4cf9e6.pdf",
+   "secretario": "RODRIGO ALYSSON MOREIRA CUNHA",
+   "prefeito": "SANDRO LUCIO FONSECA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/337d52974cf90194ee9d3df25ed5247b.pdf",
+   "secretario": "RODRIGO ALYSSON MOREIRA CUNHA",
+   "prefeito": "SANDRO LUCIO FONSECA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312770/4e95b8848f1ac4740f60ca3760db058d.pdf",
+   "secretario": "RODRIGO ALYSSON MOREIRA CUNHA",
+   "prefeito": "SANDRO LUCIO FONSECA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312770/69e2c24cff6d77e070f481b4f351b35b.pdf",
+   "secretario": "RODRIGO ALYSSON MOREIRA CUNHA",
+   "prefeito": "SANDRO LUCIO FONSECA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/3093556dbf7351e00414f11de6662e50.pdf",
+   "secretario": "JACIARA RICARDO",
+   "prefeito": "SANDRO LUCIO FONSECA",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/7ee8b20cc965d1a825683fa154c3a153.pdf",
+   "secretario": "JACIARA RICARDO",
+   "prefeito": "SANDRO LUCIO FONSECA",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/5bade7b6dfc201cf19bf86c4e0c71d8f.pdf",
+   "secretario": "JACIARA RICARDO",
+   "prefeito": "JOSE BONIFACIO MOURAO",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-05-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/b143bbf09b87f96d5025c08f082061fa.pdf",
+   "secretario": "JACIARA RICARDO",
+   "prefeito": "JOSE BONIFACIO MOURAO",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-05-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -192,5 +314,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/f3f72c02d3fd84d5b756f831b29ed54d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312770/fd60982df2ac45b3d9b3aa1832cd91a7.pdf"
  ],
- "atualizado_em": "2026-12-15T15:16"
+ "atualizado_em": "2026-12-15T18:02",
+ "versao_leitor": 2
 }

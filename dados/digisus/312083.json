@@ -130,6 +130,16 @@
   },
   {
    "documento": "RAG 2024",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312083/800767cd2d07dbf5457cbd24d3449448.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2024-04-19",
+   "formato": "exercicio",
+   "data_registro": "2024-04-19"
+  },
+  {
+   "documento": "RAG 2024",
    "emissao": "2025-06-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312083/b220c5539edc424c6037c413fa934884.pdf",
    "secretario": "DHIEGO DOS SANTOS SILVA",
@@ -191,6 +201,118 @@
    "secretario": "DHIEGO DOS SANTOS SILVA",
    "prefeito": "ROG¿RIO VICENTE MENDES",
    "data_consulta": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/6462a88a259cfe2e3023558344924721.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/3b107c632ef83bb4768244015520002f.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/68f2283fc5f8df0e74c237b0287c65d4.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312083/5778ffe53632131212f2703a2861c563.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/2a5ed06c43366dd388ffa3539e4d7010.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312083/47afc1ff8535aa851d72a36f751dd0c1.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/60dfdb3968eb6529900f7228192d09b1.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-14",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/17269a95a7c74d00147d46242674e8bb.pdf",
+   "secretario": "DHIEGO DOS SANTOS SILVA",
+   "prefeito": "ROG¿RIO VICENTE MENDES",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-14",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/f61b0eb894804011a5e2e3e6628961a4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/f8447d633b4d011241fc6182ce8b5856.pdf"
  ],
- "atualizado_em": "2026-12-15T16:05"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

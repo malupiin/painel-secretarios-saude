@@ -169,6 +169,34 @@
    "data_consulta": "2025-02-26"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/f43b0ba5bfb2f5d94191cc47ed2c1f8c.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/d551fe20ce6ff4bbd1c332de5027987b.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-05-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/0ad0089612a13340cf538e9836512bb4.pdf",
@@ -183,6 +211,76 @@
    "secretario": "TARLI GOMES DE ARAUJO",
    "prefeito": "IRONE BENTO DIAS OLIVEIRA",
    "data_consulta": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/436df107d1eba86d66644191fac0f776.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/fdf0ea3d7e0ca1bd1cac214ebed084c7.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/583b4790ea9ce5c7b2c1b173f05bfa3d.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-11-03",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314055/7ea741f314068814edcea36659d8c2c5.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314055/62ab16c6a930a2f202ae0fe5d3df37c2.pdf",
+   "secretario": "TARLI GOMES DE ARAUJO",
+   "prefeito": "IRONE BENTO DIAS OLIVEIRA",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -217,5 +315,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/f43b0ba5bfb2f5d94191cc47ed2c1f8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314055/fdf0ea3d7e0ca1bd1cac214ebed084c7.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:35",
+ "versao_leitor": 2
 }

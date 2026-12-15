@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/ea222c2c47ca95267fb98245776e8bf6.pdf",
+   "secretario": "CONCEICAO DE FATIMA VERONEZI MARTINELLI",
+   "prefeito": "BENEDITO JOSÉ RIBEIRO",
+   "data_consulta": "2022-05-10",
+   "formato": "exercicio",
+   "data_registro": "2022-05-10"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/118c9d602621a066c62b8084b2114517.pdf",
+   "secretario": "CONCEICAO DE FATIMA VERONEZI MARTINELLI",
+   "prefeito": "BENEDITO JOSÉ RIBEIRO",
+   "data_consulta": "2022-05-10",
+   "formato": "exercicio",
+   "data_registro": "2022-05-10"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-03-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/7239ea0e3051c07111d9606c711affed.pdf",
@@ -145,6 +165,26 @@
    "data_consulta": "2024-01-09"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/3ceda43e6be5c4062382d118c9211d8a.pdf",
+   "secretario": "MARGARETH GRANDE GRAMINHA",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2024-05-02",
+   "formato": "exercicio",
+   "data_registro": "2024-05-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/898fb540b0b479d797e216c31cf56025.pdf",
+   "secretario": "MARGARETH GRANDE GRAMINHA",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2024-05-02",
+   "formato": "exercicio",
+   "data_registro": "2024-05-02"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/f81d1e74fb29a69eccc30304f808f7f7.pdf",
@@ -159,6 +199,196 @@
    "secretario": "MARGARETH GRANDE GRAMINHA",
    "prefeito": "ROBSON EDUARDO FORTE",
    "data_consulta": "2024-09-02"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/910466e9bc8f160fe88adea9aaf6a9b3.pdf",
+   "secretario": "MARGARETH GRANDE GRAMINHA",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2025-02-08",
+   "formato": "exercicio",
+   "data_registro": "2025-02-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355590/9d981af24798f5bcf263696c3a4017c0.pdf",
+   "secretario": "MARGARETH GRANDE GRAMINHA",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2025-02-27",
+   "formato": "exercicio",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355590/de9765f9ba9c7aff0289e59d1ec361d3.pdf",
+   "secretario": "MARGARETH GRANDE GRAMINHA",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2025-02-27",
+   "formato": "exercicio",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/a25ca35ab3ce4609f143c51b9a45b457.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2025-05-19",
+   "formato": "exercicio",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/7a70d46871d3d1443385aaaf26c8adf3.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2025-05-19",
+   "formato": "exercicio",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/d7f4ebea9e6af1950931e84762c04826.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "BENEDITO JOSÉ RIBEIRO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/bb283cc7282c4154c4089a4e9366c06f.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "BENEDITO JOSÉ RIBEIRO",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/e3cc7079d908c8836b508514c8617a15.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/96c86caca7654640cfe6e9171a0a9889.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355590/77fbb16463e4242ee2e40c7a336df03b.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355590/f436b80ed5109cad1416e8dd447a2421.pdf",
+   "secretario": "VALDICEIA DA SILVA ROCHA MACHADO",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/7d5acd8637f4d5aff1affb7a80a6daf2.pdf",
+   "secretario": "GISLENE PASCHOAL RONCARI",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/8706a3167ebc00b6c622577fe3e418b4.pdf",
+   "secretario": "GISLENE PASCHOAL RONCARI",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/e16a0eee98344d2d4ad7909e2b886cff.pdf",
+   "secretario": "GISLENE PASCHOAL RONCARI",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/ee47f96f83340b5a9ca1dfb340bfdb12.pdf",
+   "secretario": "GISLENE PASCHOAL RONCARI",
+   "prefeito": "ROBSON EDUARDO FORTE",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -202,5 +432,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/ee47f96f83340b5a9ca1dfb340bfdb12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355590/f81d1e74fb29a69eccc30304f808f7f7.pdf"
  ],
- "atualizado_em": "2026-12-15T15:57"
+ "atualizado_em": "2026-12-15T18:22",
+ "versao_leitor": 2
 }

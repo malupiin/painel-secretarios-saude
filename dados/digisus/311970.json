@@ -153,12 +153,214 @@
    "data_consulta": "2025-02-23"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311970/f837e301ca12e4a502b3993b02751dba.pdf",
+   "secretario": "CLAUDIANO ASSUNCAO",
+   "prefeito": "FÚVIO OLÍMPIO DE OLIVEIRA PINTO",
+   "data_consulta": "2025-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-03-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311970/06353ef677dbf897a145ddfd94e7b283.pdf",
+   "secretario": "CLAUDIANO ASSUNCAO",
+   "prefeito": "FÚVIO OLÍMPIO DE OLIVEIRA PINTO",
+   "data_consulta": "2025-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-03-29"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/af4a6663d4834ad2fe8c764e73109d16.pdf",
    "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
    "prefeito": "SIDINEI RESENDE PAIVA",
    "data_consulta": "2025-05-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/711405a43c222dd6cd90d54d3c928769.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/3a97ac3794963eb42331d0da8da22153.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/861ec4464ae125c295af4d9f9ad83c8c.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/d87877819443de734001e765a703f1e0.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311970/c841893c6ea2a1fb4f3b8ad3f1d9358d.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/1108c273b0c1ced8989f8f4b0e48ae85.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311970/018c58c0a4b93dd1fc26504600203e52.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/f3676d45db4eb7074133d91c2b158685.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311970/638f2dfc13c6e7346d2d8af67cd679c3.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/dafc4f40a2743b17a465f18bbdd969f4.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/6485a2128dba67f92233b34aab4a7962.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/6cbfe67246a3e92a7f48f78617272b8c.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/5ad441e189c63ecfed9faa3e5bed60d1.pdf",
+   "secretario": "RITA DE CASSIA AGUIAR BARBOZA",
+   "prefeito": "SIDINEI RESENDE PAIVA",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -198,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/ec759d20576be8dec78355b82ca42d58.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/f3676d45db4eb7074133d91c2b158685.pdf"
  ],
- "atualizado_em": "2026-12-15T16:54"
+ "atualizado_em": "2026-12-15T19:01",
+ "versao_leitor": 2
 }

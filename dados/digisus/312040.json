@@ -50,6 +50,16 @@
   },
   {
    "documento": "RAG 2022",
+   "emissao": "2023-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312040/aec0584478ae01fe857209493433e9c3.pdf",
+   "secretario": "LEONARDO AUGUSTO DE OLIVEIRA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2023-01-20",
+   "formato": "exercicio",
+   "data_registro": "2023-01-20"
+  },
+  {
+   "documento": "RAG 2022",
    "emissao": "2023-02-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312040/af4600d47d6576dd9f22c5e2360f811e.pdf",
    "secretario": "LEONARDO AUGUSTO DE OLIVEIRA",
@@ -154,6 +164,16 @@
   },
   {
    "documento": "3º RDQA 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/27076a5ad5877f646e9fea4fd73f5f4c.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2024-11-22",
+   "formato": "exercicio",
+   "data_registro": "2024-11-22"
+  },
+  {
+   "documento": "3º RDQA 2024",
    "emissao": "2025-04-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/b15084e92e243d2087c3f6c26f0d6cfe.pdf",
    "secretario": "DAIANE VIEIRA DA SILVA",
@@ -183,6 +203,156 @@
    "secretario": "DAIANE VIEIRA DA SILVA",
    "prefeito": "CARLOS ROBERTO DE REZENDE",
    "data_consulta": "2025-06-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/20363f1f8b310d99333e13898baa06bd.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/317d40d1b23a61a773bbad18c81205f9.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "EVALDO JESUS DE SOUZA",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/6f48d24461e4a838d02f87881e87d960.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "EVALDO JESUS DE SOUZA",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/2659b589a54edf6bf89ef1a8504c924d.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "EVALDO JESUS DE SOUZA",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/266ce3a167270572e925cec20700fd6d.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "EVALDO JESUS DE SOUZA",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312040/b35c4b344f8b52b480f2dc982211867d.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312040/8dba59bc43387046de6d5aad4456f070.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/153ff36459f26490c84e328bd399732f.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/d699edf8b3fc09dad207d302bfd5358f.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/54897a85638a2ee73ee9c139d749b3c5.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2026-10-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/050a0221b0b3c2dc9fdd8a655ff781b1.pdf",
+   "secretario": "DAIANE VIEIRA DA SILVA",
+   "prefeito": "CARLOS ROBERTO DE REZENDE",
+   "data_consulta": "2026-10-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -223,5 +393,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/d699edf8b3fc09dad207d302bfd5358f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/dc096a222c935bf1974fb77209158b5a.pdf"
  ],
- "atualizado_em": "2026-12-15T15:13"
+ "atualizado_em": "2026-12-15T18:00",
+ "versao_leitor": 2
 }

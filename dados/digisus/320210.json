@@ -106,6 +106,16 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/7eccdb095a905a4a322897dccc8fb320.pdf",
+   "secretario": "FERNANDO ALVES PERES",
+   "prefeito": "ELIAS DAL COL",
+   "data_consulta": "2024-04-15",
+   "formato": "exercicio",
+   "data_registro": "2024-04-15"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-07-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/6d10ca38e1132c502e6937669dee2550.pdf",
    "secretario": "FERNANDO ALVES PERES",
@@ -138,6 +148,16 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/a570f9fdc9d0bf6df36bffc5b725df4c.pdf",
+   "secretario": "FERNANDO ALVES PERES",
+   "prefeito": "ELIAS DAL COL",
+   "data_consulta": "2024-09-25",
+   "formato": "exercicio",
+   "data_registro": "2024-09-25"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2024-10-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/e4c6a0d5136ada5ec406b70f0e6b7b83.pdf",
    "secretario": "FERNANDO ALVES PERES",
@@ -151,6 +171,118 @@
    "secretario": "FERNANDO ALVES PERES",
    "prefeito": "ELIAS DAL COL",
    "data_consulta": "2024-10-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/3686b689357c089bf5fede127100f0e0.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2025-08-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/efc7f885e55d95e7a82021da599a5bc5.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2025-08-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/f73536bc8e2862c8b4494d099e51d5b6.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/ea57b637542086bffab1a280da24baf5.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/a965dccb246fcd9a1fffdf8b90ed4476.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/844b17de5f3d1f21df582f0edbd87ba2.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320210/376f5d1ac581258c27f7f8d41bc0ecdc.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320210/59465b5dfcb21a12ee3ee185a76cee9f.pdf",
+   "secretario": "MICHEL FERNANDO BARTH",
+   "prefeito": "JOSE LUIZ MENDES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -184,5 +316,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/f0a8459c7cfcb4bdeefd8d22cdca1db4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/f73536bc8e2862c8b4494d099e51d5b6.pdf"
  ],
- "atualizado_em": "2026-12-15T16:24"
+ "atualizado_em": "2026-12-15T18:45",
+ "versao_leitor": 2
 }

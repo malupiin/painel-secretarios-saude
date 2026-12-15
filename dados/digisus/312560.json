@@ -47,6 +47,20 @@
    "secretario": "ALESSANDRO BRAGA SOUTO",
    "prefeito": "IDEUVAN DE SOUZA AVELAR",
    "data_consulta": "2024-01-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312560/14d0f0f7960877abfaf35e6078c934e5.pdf",
+   "secretario": "WAGILA MARQUES DE SOUZA",
+   "prefeito": "IDEUVAN DE SOUZA AVELAR",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -58,5 +72,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312560/6a0313a3077ac27e1fcee3e05248a9ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312560/6ac93e90afc16a3605a1620af84c4a09.pdf"
  ],
- "atualizado_em": "2026-12-15T16:04"
+ "atualizado_em": "2026-12-15T18:32",
+ "versao_leitor": 2
 }

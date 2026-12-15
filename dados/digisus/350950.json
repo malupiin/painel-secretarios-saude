@@ -33,6 +33,16 @@
    "data_consulta": "2022-05-04"
   },
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/ca57ab560aefb768e9c1d16aeba08d34.pdf",
+   "secretario": "CARMINO ANTONIO DE SOUZA",
+   "prefeito": "JONAS DONIZETTE FERREIRA",
+   "data_consulta": "2022-05-04",
+   "formato": "periodo",
+   "data_registro": "2022-05-04"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2025-05-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/c527d3588343cfef7502bd120e0f48fb.pdf",
@@ -97,6 +107,16 @@
    "data_consulta": "2023-01-24"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350950/a9306d0af03b0ad84a1732215854b220.pdf",
+   "secretario": "LAIR ZAMBON",
+   "prefeito": "DARIO JORGE GIOLO SAADI",
+   "data_consulta": "2023-01-24",
+   "formato": "periodo",
+   "data_registro": "2023-01-24"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-06-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/5dbf23fcf66d8e48106abea058ce345d.pdf",
@@ -111,6 +131,16 @@
    "secretario": "LAIR ZAMBON",
    "prefeito": "DARIO JORGE GIOLO SAADI",
    "data_consulta": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/18b7b1482e7725be4c7307a8715337c8.pdf",
+   "secretario": "LAIR ZAMBON",
+   "prefeito": "DARIO JORGE GIOLO SAADI",
+   "data_consulta": "2023-09-21",
+   "formato": "periodo",
+   "data_registro": "2023-09-21"
   },
   {
    "documento": "RAG 2023",
@@ -145,6 +175,16 @@
    "data_consulta": "2024-11-11"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350950/465df190e1f9ec6d4bd06d3203aadb2d.pdf",
+   "secretario": "LAIR ZAMBON",
+   "prefeito": "DARIO JORGE GIOLO SAADI",
+   "data_consulta": "2025-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-03-13"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350950/c71722fad7f8b3a487527ab55d5d1ca2.pdf",
@@ -159,6 +199,34 @@
    "secretario": "LAIR ZAMBON",
    "prefeito": "DARIO JORGE GIOLO SAADI",
    "data_consulta": "2025-04-10"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/5b5976a0918ebdebe353fa1214e4dba2.pdf",
+   "secretario": "LAIR ZAMBON",
+   "prefeito": "DARIO JORGE GIOLO SAADI",
+   "data_consulta": "2026-04-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-24",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/535ae450519fccc5ef80e62289d6853d.pdf",
+   "secretario": "LAIR ZAMBON",
+   "prefeito": "DARIO JORGE GIOLO SAADI",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -189,5 +257,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/dbb92530328a199e53ee92c524801eb3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/f66334ffc506305e19890ccf16f6b0f5.pdf"
  ],
- "atualizado_em": "2026-12-15T16:29"
+ "atualizado_em": "2026-12-15T18:47",
+ "versao_leitor": 2
 }

@@ -87,6 +87,62 @@
    "secretario": "APARECIDO JUARES MENDONCA",
    "prefeito": "HEDER JEAN BRUNO DE OLIVEIRA",
    "data_consulta": "2025-03-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355715/3819181ff42cff44f48a515a1db97b21.pdf",
+   "secretario": "APARECIDO JUARES MENDONCA",
+   "prefeito": "HEDER JEAN BRUNO DE OLIVEIRA",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355715/968a0bc2c6cb45624826a8e1a7f0bc2f.pdf",
+   "secretario": "APARECIDO JUARES MENDONCA",
+   "prefeito": "HEDER JEAN BRUNO DE OLIVEIRA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355715/0852e01e6f7ad62f0000a955909afbc0.pdf",
+   "secretario": "APARECIDO JUARES MENDONCA",
+   "prefeito": "HEDER JEAN BRUNO DE OLIVEIRA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355715/f2d6c23f5d846d238810c679f9ca5c02.pdf",
+   "secretario": "APARECIDO JUARES MENDONCA",
+   "prefeito": "HEDER JEAN BRUNO DE OLIVEIRA",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -106,5 +162,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355715/acd01d429d5e870770cfe98a56f49ad7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355715/b8f1a7a790d9a64673c9e644ca47cec0.pdf"
  ],
- "atualizado_em": "2026-12-15T15:57"
+ "atualizado_em": "2026-12-15T18:22",
+ "versao_leitor": 2
 }

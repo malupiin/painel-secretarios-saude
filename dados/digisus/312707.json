@@ -41,6 +41,16 @@
    "data_consulta": "2024-03-07"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312707/b2fc7e4e6bcef5e961d5d5526faffa68.pdf",
+   "secretario": "ELISLANIO FLAVIO BARBOSA",
+   "prefeito": "NIXON MARLON GON¿ALVES DAS NEVES",
+   "data_consulta": "2024-03-07",
+   "formato": "periodo",
+   "data_registro": "2024-03-07"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-04-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312707/6097c8ab5195644b19941dbf5ae9def9.pdf",
@@ -55,6 +65,34 @@
    "secretario": "ELISLANIO FLAVIO BARBOSA",
    "prefeito": "NIXON MARLON GON¿ALVES DAS NEVES",
    "data_consulta": "2025-04-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312707/3f71f71b9006accfd3755238a8836ca4.pdf",
+   "secretario": "WASHINGTON ISRAEL ELBER DE SOUZA",
+   "prefeito": "NIXON MARLON GON¿ALVES DAS NEVES",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312707/7dea5876d6f1f2ded627ed7d419e3fd1.pdf",
+   "secretario": "WASHINGTON ISRAEL ELBER DE SOUZA",
+   "prefeito": "NIXON MARLON GON¿ALVES DAS NEVES",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -69,5 +107,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312707/7dea5876d6f1f2ded627ed7d419e3fd1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312707/ed47628b4d210872a8a0bfd5437e15a0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:57"
+ "atualizado_em": "2026-12-15T19:02",
+ "versao_leitor": 2
 }

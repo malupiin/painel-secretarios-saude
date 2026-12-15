@@ -159,6 +159,94 @@
    "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
    "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/ab876c3ecd4953c11d5fd84ae24f93a3.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/88e4b9196acaffce8d35fbc0a29c6e9b.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/41105f98f40888ff31cbc723f36ea4f8.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/0a357c7ebed8dd1f944b353967b5d2c2.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353060/5e5022062d43a8d37688671e909b9a2c.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353060/2489b1c163c144590cf097b9d9e820c5.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/624ba4b9564cfce4af76b97146f0a66b.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/e99c924c4f3bad5cf6ea867e731a5ec9.pdf",
+   "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
+   "prefeito": "MARIA LUISA PICCOLOMINI BERTAIOLLI",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +279,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/f3cafa7688e3945117b0d298f26ae285.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/ffec22feae712696c41aaf9566810ebf.pdf"
  ],
- "atualizado_em": "2026-12-15T17:28"
+ "atualizado_em": "2026-12-15T19:33",
+ "versao_leitor": 2
 }

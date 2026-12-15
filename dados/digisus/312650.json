@@ -113,6 +113,16 @@
    "data_consulta": "2024-01-08"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/b7c8d09efcc1b49dd1f760ba82c555f1.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/ab963e74a2f35ddac4562777d6f865ea.pdf",
@@ -169,12 +179,146 @@
    "data_consulta": "2024-05-09"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/735ab4a12353912554eb8df2b9b1c565.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2024-12-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/493afacca0bace0c29e4a9f361937563.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2024-12-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/d3915c56183e35b2a63c0822a2094a3b.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2025-01-09",
+   "formato": "exercicio",
+   "data_registro": "2025-01-09"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/4df610ce0fe40a3ec90cfa231482fa66.pdf",
    "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
    "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
    "data_consulta": "2025-01-09"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/39752e01d9eb8f101c56e39713331dc1.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/5f4c697418268b219c4357271fb47c8b.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312650/06f6d8f9baff7e1fc4e7a2b804ac1cc6.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312650/e9b53211cae0e9e746b84b3b703c650f.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/fed4e73e2bcc94059ce06af753ef87aa.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/e82709982d537f57ec39563f99dda110.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/a41136a977c78e4ac001687cc1c1e735.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-05-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/c966a6c37c391ff1a418fb38549e1a16.pdf",
+   "secretario": "CLAUDIO VANDERLEY DE ARAUJO",
+   "prefeito": "ANTONIO REGINALDO MARTINS MOREIRA",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-05-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -213,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/e82709982d537f57ec39563f99dda110.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312650/fed4e73e2bcc94059ce06af753ef87aa.pdf"
  ],
- "atualizado_em": "2026-12-15T16:55"
+ "atualizado_em": "2026-12-15T19:03",
+ "versao_leitor": 2
 }

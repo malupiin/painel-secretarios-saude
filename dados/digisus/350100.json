@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/8328b37733f90f6b4675dbf01697d9e4.pdf",
+   "secretario": "GIANI MARA DE SOUZA CAVALCANTE",
+   "prefeito": "JOSÉ ROBERTO FERRACIN MARQUES",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/0cf53cb3de98e0fe5f177b9b53dad790.pdf",
+   "secretario": "GIANI MARA DE SOUZA CAVALCANTE",
+   "prefeito": "JOSÉ ROBERTO FERRACIN MARQUES",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-10-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/5eeae5cb8eca6e91f73f35270a4e7b3d.pdf",
@@ -39,6 +59,40 @@
    "secretario": "GIANI MARA DE SOUZA CAVALCANTE",
    "prefeito": "JOSÉ ROBERTO FERRACIN MARQUES",
    "data_consulta": "2025-03-25"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/22826ad70c69013d8f601b528aebb691.pdf",
+   "secretario": "HUMBERTO DE ASSIS CASTRO",
+   "prefeito": "HUELDER DONIZETE MALAGUTTI FERREIRA",
+   "data_consulta": "2025-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-03-25"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/a6185660bd55e14f0ab597f75763628c.pdf",
+   "secretario": "HUMBERTO DE ASSIS CASTRO",
+   "prefeito": "HUELDER DONIZETE MALAGUTTI FERREIRA",
+   "data_consulta": "2025-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-03-25"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350100/5ceded0cf15a3881ae6b3fbf0a2de2ee.pdf",
+   "secretario": "HUMBERTO DE ASSIS CASTRO",
+   "prefeito": "HUELDER DONIZETE MALAGUTTI FERREIRA",
+   "data_consulta": "2026-05-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -53,5 +107,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/f7f86fcb2e3387ecf4b14c1134d54038.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350100/5ceded0cf15a3881ae6b3fbf0a2de2ee.pdf"
  ],
- "atualizado_em": "2026-12-15T15:36"
+ "atualizado_em": "2026-12-15T18:15",
+ "versao_leitor": 2
 }

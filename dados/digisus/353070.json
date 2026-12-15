@@ -47,6 +47,62 @@
    "secretario": "LUCIANO FIRMINO VIEIRA",
    "prefeito": "RODRIGO FALSETTI",
    "data_consulta": "2025-05-28"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353070/4f115cbdde956336c8e0781440969d56.pdf",
+   "secretario": "LUCIANO FIRMINO VIEIRA",
+   "prefeito": "RODRIGO FALSETTI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353070/eade0571fdb800b23bc100e2b3766c0b.pdf",
+   "secretario": "LUCIANO FIRMINO VIEIRA",
+   "prefeito": "RODRIGO FALSETTI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353070/85267d37d1d1d549a5749ad7b0029bb1.pdf",
+   "secretario": "LUCIANO FIRMINO VIEIRA",
+   "prefeito": "RODRIGO FALSETTI",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353070/ffb9d16026f748ea924fb0ca1b771dd7.pdf",
+   "secretario": "LUCIANO FIRMINO VIEIRA",
+   "prefeito": "RODRIGO FALSETTI",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -61,5 +117,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353070/85267d37d1d1d549a5749ad7b0029bb1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353070/ffb9d16026f748ea924fb0ca1b771dd7.pdf"
  ],
- "atualizado_em": "2026-12-15T17:32"
+ "atualizado_em": "2026-12-15T19:20",
+ "versao_leitor": 2
 }

@@ -191,6 +191,90 @@
    "secretario": "CECILIA PEREIRA DA SILVA ARAUJO",
    "prefeito": "ADEMILSON LOPES DA SILVEIRA",
    "data_consulta": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/46ca400e065e87bb1bae7529f1173c70.pdf",
+   "secretario": "DAPHINE DE LIMA NASCIMENTO",
+   "prefeito": "DANIEL FRANCO DA SILVEIRA",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/c2c4402e57e217ecd52263f5b06a71c7.pdf",
+   "secretario": "JONES AILTON DE REZENDE",
+   "prefeito": "DANIEL FRANCO DA SILVEIRA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/a2f88cb4677c1b7ec19dbcde1aa1787e.pdf",
+   "secretario": "JONES AILTON DE REZENDE",
+   "prefeito": "DANIEL FRANCO DA SILVEIRA",
+   "data_consulta": "2025-12-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-12",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316557/13219eec62b06373ebcfce38d421f2bb.pdf",
+   "secretario": "JONES AILTON DE REZENDE",
+   "prefeito": "DANIEL FRANCO DA SILVEIRA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/a7a5f62a7c90d516d7aae8f39a3b26b9.pdf",
+   "secretario": "JONES AILTON DE REZENDE",
+   "prefeito": "DANIEL FRANCO DA SILVEIRA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/05a1443ba9f54b9d35a8860a532e4cdd.pdf",
+   "secretario": "JONES AILTON DE REZENDE",
+   "prefeito": "DANIEL FRANCO DA SILVEIRA",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-06-02",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -225,5 +309,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/d1c0cb2c339892c2d0f0cb7bb1f4f1be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/fe6faf10714495d72f89121503a17a25.pdf"
  ],
- "atualizado_em": "2026-12-15T16:16"
+ "atualizado_em": "2026-12-15T18:39",
+ "versao_leitor": 2
 }

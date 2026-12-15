@@ -191,6 +191,116 @@
    "secretario": "ROGERIO VIEIRA DA SILVA",
    "prefeito": "RENATO BARROS",
    "data_consulta": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/bcff0b876c9707babc19a0fdb946b2e5.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-04-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/27a3ef3c940bf637b3a539db3c333fa0.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-04-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/1eba6a709742d8020d342b284cd714b1.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-04-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/0d37f76397708d2862b905f0dafa3959.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-04-04",
+   "formato": "periodo",
+   "data_registro": "2025-04-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/a6d09ff1420f188088e5d42c2007aef6.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-12-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-12",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/b2d421f9fbf665421db32ff21ea6e072.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-12-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-12",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320100/108abf00ac3f42762b0c428b925c9fd1.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320100/cab40b759dcfbfa2ab1baf7598b78a0d.pdf",
+   "secretario": "WANDERSON MORAL",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/c9a9ff9e3a2e51400898b360a87bcc9f.pdf",
+   "secretario": "BRUNNO FRANCISCO DE SOUSA",
+   "prefeito": "CLAUDIO RODRIGUES DA SILVA",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/e85450f8ddfbb91b5e292e28dd3db2fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/f170bf8a0300ce2775099067cd308ed5.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:10",
+ "versao_leitor": 2
 }

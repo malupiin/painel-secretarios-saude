@@ -89,12 +89,32 @@
    "data_consulta": "2024-03-13"
   },
   {
+   "documento": "RAG 2023",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311530/3864b124fc03fc7773d7c4c91f1a526c.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2024-03-13",
+   "formato": "periodo",
+   "data_registro": "2024-03-13"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-01-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/c7f965199ae31966e7afb72cad92a086.pdf",
    "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
    "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
    "data_consulta": "2024-05-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/a12904297ae3621b74e923ae9be74506.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2024-05-07",
+   "formato": "periodo",
+   "data_registro": "2024-05-07"
   },
   {
    "documento": "2º RDQA 2024",
@@ -105,6 +125,16 @@
    "data_consulta": "2024-09-05"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/4d9c6f1e15ec2e5ab1a9595f2a786efd.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2024-09-05",
+   "formato": "periodo",
+   "data_registro": "2024-09-05"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/ff0d4500d87237afcd7793b64281c409.pdf",
@@ -113,12 +143,172 @@
    "data_consulta": "2025-02-11"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/d23ab63e39e22217eb8f6ce976199226.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311530/aa668c2204e9ded362aa499356badc4b.pdf",
    "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
    "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
    "data_consulta": "2025-03-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311530/ac1cf6b26318053efc3ccd5871cbe337.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/34ffca9e295c9846575145a3a2d53793.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "WILLIAN LOBO DE ALMEIDA",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/37fea447ce9b32bf147227c3123ca653.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "WILLIAN LOBO DE ALMEIDA",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/ac45818edd9faa2df89325b13afa7e45.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/d57bb62ee3bd1e4d15ca97a29b425ee0.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/52315b0a1a9cdde417316f53d546a610.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311530/fe8252a30a56592c7379ef105fdbbfc4.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/846cfae475748d194e03d68028b73c82.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311530/b90739cab6a4ff2bc0b2f5daa0850ef9.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/7e5740b18a765aacb7d8d1d2e914d0e6.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/32f99d8a8a05c7e0261304e9cabd4094.pdf",
+   "secretario": "VINICIUS FRANZONI BARBOSA FERREIRA",
+   "prefeito": "JOS¿ IN¿CIO PEIXOTO PARREIRAS HENRIQUES",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -153,5 +343,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/d57bb62ee3bd1e4d15ca97a29b425ee0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311530/ff0d4500d87237afcd7793b64281c409.pdf"
  ],
- "atualizado_em": "2026-12-15T16:03"
+ "atualizado_em": "2026-12-15T18:32",
+ "versao_leitor": 2
 }

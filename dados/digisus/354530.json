@@ -151,6 +151,118 @@
    "secretario": "ROBERTSON MAGALHAES JORDAO",
    "prefeito": "MATHEUS MARUM DE CAMPOS",
    "data_consulta": "2025-03-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/e7943a810133f427d50b48a8ef9b35cb.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "JOEL DAVID HADDAD",
+   "data_consulta": "2025-08-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/b1594412876982aba8294c7c04a2114f.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "JOEL DAVID HADDAD",
+   "data_consulta": "2025-08-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/85c1027a686fe6a448788dede931ed08.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "JOEL DAVID HADDAD",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/ebfe437d06e2630a17940da9c3dec459.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "JOEL DAVID HADDAD",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/5c6c1221f3f2b9be8d42a1cc3f38ea9d.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "MATHEUS MARUM DE CAMPOS",
+   "data_consulta": "2026-02-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/8ab736ee6b4f95c2e7832eaa013433fb.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "MATHEUS MARUM DE CAMPOS",
+   "data_consulta": "2026-02-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354530/37246c988d8cd8e403b189f9563b9562.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "MATHEUS MARUM DE CAMPOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354530/bd9801a9db647fda4895761b198acc6d.pdf",
+   "secretario": "RITA DE CASSIA QUEIROZ CARVALHO",
+   "prefeito": "MATHEUS MARUM DE CAMPOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -182,5 +294,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/ebfe437d06e2630a17940da9c3dec459.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/faee39633beaff462884e6c53a954b78.pdf"
  ],
- "atualizado_em": "2026-12-15T16:42"
+ "atualizado_em": "2026-12-15T18:54",
+ "versao_leitor": 2
 }

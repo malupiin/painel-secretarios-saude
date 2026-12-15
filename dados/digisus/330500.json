@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/3e13768dd0ffd52e250dbf87b790e5a5.pdf",
+   "secretario": "SAVIO SABOIA DA FONSECA",
+   "prefeito": "CARLA MARIA MACHADO DOS SANTOS",
+   "data_consulta": "2022-05-12",
+   "formato": "exercicio",
+   "data_registro": "2022-05-12"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/2284237158ea8c065b9bab797ab5bf6d.pdf",
@@ -151,6 +161,160 @@
    "secretario": "ARLENY VALDES ARIAS",
    "prefeito": "KARLA CHAGAS MAIA",
    "data_consulta": "2025-05-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/e33c1ad73561dfa797b13ec3f77fc0f1.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/ee28973b8a4370932ffd7f0dd6bbe396.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/d1fb74cade05378933737fea21073168.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/a6d8bac7f93f4ee80ecc8ff6de00a0d0.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330500/3380d6de4b7a78cc6bb6aa9cd82924d7.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330500/3ca60a3c30da5590c0733cb7bffc3aea.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330500/606279e92114fee4af83baabf3c0b691.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/016e248a6cfa700d6e60e9a5e6f8cb0e.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-05-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/de2d5ef0f079384f84e1b314f0ac0439.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-05-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/0f62181701445ae230299750fbfc3586.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/d963115c126803b0138c8642a3074c9d.pdf",
+   "secretario": "ARLENY VALDES ARIAS",
+   "prefeito": "KARLA CHAGAS MAIA",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -186,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/ee28973b8a4370932ffd7f0dd6bbe396.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330500/fb94eb08cb222646d2cb6e7713d67f2e.pdf"
  ],
- "atualizado_em": "2026-12-15T16:26"
+ "atualizado_em": "2026-12-15T18:45",
+ "versao_leitor": 2
 }

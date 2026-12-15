@@ -191,6 +191,124 @@
    "secretario": "MARIANE DE CASSIA ALVES FREITAS",
    "prefeito": "HIGINO ZACARIAS DE SOUSA",
    "data_consulta": "2025-03-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/9acdb6e5af53ddd955006fd2287d31ae.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2025-05-25",
+   "formato": "exercicio",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/8c3e10fb84c0f7fd7027b00acb4c0aad.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/ece7255c085977cc31855708c24e13be.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/113a4e1f5dde31eefa2b4a526d0c88ba.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/6ff4271e0a50e5aa0f344d6bb12758cd.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315610/90cfc9c9d7b757614dae721a7196af92.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/759be09a3b72085c5b59bf26c75ebe36.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/dfcce3c7471b807f87ae346f0df8f885.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/8a7498281b23272b9de7968a97a95389.pdf",
+   "secretario": "MARIANE DE CASSIA ALVES FREITAS",
+   "prefeito": "HIGINO ZACARIAS DE SOUSA",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/ece7255c085977cc31855708c24e13be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/f9877a4a8d1750373691477cdae203a0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:12"
+ "atualizado_em": "2026-12-15T18:37",
+ "versao_leitor": 2
 }

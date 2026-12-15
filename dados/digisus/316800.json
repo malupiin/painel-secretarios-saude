@@ -74,6 +74,16 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2025-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/a908af647b5632600ae2f19151a2ec90.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-04-22",
+   "formato": "exercicio",
+   "data_registro": "2025-04-22"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2025-06-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/3741164ee2f8f1327b609b5d9c321e03.pdf",
    "secretario": "MARLON HALLISON CARDOSO RAMOS",
@@ -82,11 +92,103 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2025-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/5bfccdd4a41e0bfbea57368ccacf4e3e.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-05-12",
+   "formato": "exercicio",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2025-06-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/ebd36f5f57ffeafdf5357322e3a7f407.pdf",
    "secretario": "MARLON HALLISON CARDOSO RAMOS",
    "prefeito": "DENERVAL GERMANO DA CRUZ",
    "data_consulta": "2025-05-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/ec255f37107f513c1fb682bfb43d224c.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-06-25",
+   "formato": "periodo",
+   "data_registro": "2025-06-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/570a23766162831decc111db56662228.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-06-25",
+   "formato": "periodo",
+   "data_registro": "2025-06-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/9a4637cf456f01ed3cd54152cdb1988f.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-06-25",
+   "formato": "periodo",
+   "data_registro": "2025-06-25"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316800/fea4525564b2606c6310bc41949e22e0.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/adb2f501ffa2704fc777b99d6eb1ed44.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-09-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/535f39b58337dec1dede12666db20e3c.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2026-07-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/e48f34304b22c29463baf19a16aafc7b.pdf",
+   "secretario": "MARLON HALLISON CARDOSO RAMOS",
+   "prefeito": "DENERVAL GERMANO DA CRUZ",
+   "data_consulta": "2026-07-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -111,5 +213,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/ebd36f5f57ffeafdf5357322e3a7f407.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/ec255f37107f513c1fb682bfb43d224c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:22"
+ "atualizado_em": "2026-12-15T18:44",
+ "versao_leitor": 2
 }

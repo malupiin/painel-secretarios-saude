@@ -89,12 +89,42 @@
    "data_consulta": "2024-02-26"
   },
   {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/8a70d5ed784d0597f9682d2497473a00.pdf",
+   "secretario": "SILVANA VALESI DE ARAUJO LIMA",
+   "prefeito": "JOAO SOARES DOS SANTOS",
+   "data_consulta": "2024-05-21",
+   "formato": "exercicio",
+   "data_registro": "2024-05-21"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-06-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/d4e36af07225b5bff37187a92f3d64b0.pdf",
    "secretario": "SILVANA VALESI DE ARAUJO LIMA",
    "prefeito": "JOAO SOARES DOS SANTOS",
    "data_consulta": "2024-06-11"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/2fcbcc6a1b8a137aea9cf5cf89f80d61.pdf",
+   "secretario": "SILVANA VALESI DE ARAUJO LIMA",
+   "prefeito": "JOAO SOARES DOS SANTOS",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/926068d099707c35e198c7a52c1b3a93.pdf",
+   "secretario": "SILVANA VALESI DE ARAUJO LIMA",
+   "prefeito": "JOAO SOARES DOS SANTOS",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
   },
   {
    "documento": "3º RDQA 2024",
@@ -119,6 +149,138 @@
    "secretario": "SILVANA VALESI DE ARAUJO LIMA",
    "prefeito": "JOAO SOARES DOS SANTOS",
    "data_consulta": "2025-03-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352080/e93dae4248337c0d05c32a152f07b7e0.pdf",
+   "secretario": "SILVANA VALESI DE ARAUJO LIMA",
+   "prefeito": "JOAO SOARES DOS SANTOS",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352080/2ae1b9e75670c08dcf9663ea2b6445d6.pdf",
+   "secretario": "SILVANA VALESI DE ARAUJO LIMA",
+   "prefeito": "JOAO SOARES DOS SANTOS",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/f548d53346fa8a86301f861fff8a969c.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/af7aad99cb741da542011afad9ebe073.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/47964c7fff276f0389b6267f34e49ab5.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/9f5de8f6bcca4d93728d57c727e5402d.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/5858448cc4a1db9f9667a9bffd8e43bd.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/d8db57753866f0e31ccd0e6b368f763e.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/d05fa49404cd9154d77d8f500a243fdc.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2026-09-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/b67a78a1345ce90278c901557437fb13.pdf",
+   "secretario": "PAOLA MARIA RAGASSI COTRIM RODRIGUES",
+   "prefeito": "FERNANDO ROSSI",
+   "data_consulta": "2026-09-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -151,5 +313,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/eff88c6bf4d64bd75ec7fcddeb108bcd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/f548d53346fa8a86301f861fff8a969c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:36"
+ "atualizado_em": "2026-12-15T18:53",
+ "versao_leitor": 2
 }

@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/e3a9061a128716d7e77dc8b15991758c.pdf",
+   "secretario": "VAGMAR CARLOS SOARES",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2022-09-02",
+   "formato": "periodo",
+   "data_registro": "2022-09-02"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/67f2bb2049342779d219f4788bf49921.pdf",
@@ -129,12 +139,204 @@
    "data_consulta": "2024-03-04"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/704ccaaf3db28bd1dbfbd4ab35bdeb56.pdf",
+   "secretario": "IVANETE SARA ANDRADE COELHO",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2024-06-13",
+   "formato": "exercicio",
+   "data_registro": "2024-06-13"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/7a7c1a61d3c7a22c13673847ce427e65.pdf",
+   "secretario": "IVANETE SARA ANDRADE COELHO",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2024-06-13",
+   "formato": "exercicio",
+   "data_registro": "2024-06-13"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/a447ee774fd7d335d4e767505f2b7422.pdf",
+   "secretario": "IVANETE SARA ANDRADE COELHO",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2024-07-22",
+   "formato": "exercicio",
+   "data_registro": "2024-07-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/abeb37746adf411d82476a4222ec1c66.pdf",
+   "secretario": "IVANETE SARA ANDRADE COELHO",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2024-07-22",
+   "formato": "exercicio",
+   "data_registro": "2024-07-22"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/ad7f2fc61f34eb76f4fb0ca758060313.pdf",
    "secretario": "IVANETE SARA ANDRADE COELHO",
    "prefeito": "RODRIGO MAGALHAES COELHO",
    "data_consulta": "2024-10-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/80be6bd93ee18a39ea6b401829f5fe6f.pdf",
+   "secretario": "IVANETE SARA ANDRADE COELHO",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2024-12-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/d56c476f789b6d764fbb17242f730c93.pdf",
+   "secretario": "IVANETE SARA ANDRADE COELHO",
+   "prefeito": "RODRIGO MAGALHAES COELHO",
+   "data_consulta": "2024-12-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-10"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312220/66c17e2f395291cc3464a0524e02ffa9.pdf",
+   "secretario": "MARIA SOCORRO DA SILVA",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312220/184f75ee22565ae9b4da8bc4528c89db.pdf",
+   "secretario": "MARIA SOCORRO DA SILVA",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/6c70c7a07a2ba28e4881811f2bee8efe.pdf",
+   "secretario": "MARIA SOCORRO DA SILVA",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2025-12-11",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/4cca78091118d5ee1957d73cd0e77489.pdf",
+   "secretario": "MARIA SOCORRO DA SILVA",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2025-12-11",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/04111a7aa246ab5405334e9ce20683e5.pdf",
+   "secretario": "EDEILSON CARDOSO SILVA",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/82eac53c305ba2d4b7480d9d678e337d.pdf",
+   "secretario": "EDEILSON CARDOSO SILVA",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2026-01-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/04236710ceb9e14894b57ae2e350bb6a.pdf",
+   "secretario": "ELIZIARIO ESTEVAM AGUIAR",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/f5814e23c80bff7d1b59224c7745c171.pdf",
+   "secretario": "ELIZIARIO ESTEVAM AGUIAR",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/c98a2c2b841bf786ffdb403e00ce5503.pdf",
+   "secretario": "ELIZIARIO ESTEVAM AGUIAR",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-05-21",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/ab9fa0c7753b2abb3babe70874d1b014.pdf",
+   "secretario": "ELIZIARIO ESTEVAM AGUIAR",
+   "prefeito": "GEUBER DE PINHO CAMPOS",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-05-21",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -173,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/f3a7bf250d947a152a508f742c845561.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312220/f5814e23c80bff7d1b59224c7745c171.pdf"
  ],
- "atualizado_em": "2026-12-15T16:05"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/80ab363c9e100fed89ae266bed44f92b.pdf",
+   "secretario": "OCIMAR RUFINO PEREIRA",
+   "prefeito": "JOÃO RUFINO SOBRINHO",
+   "data_consulta": "2022-05-31",
+   "formato": "periodo",
+   "data_registro": "2022-05-31"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/264d037feb1e42899a06fe9500408c8d.pdf",
@@ -194,6 +204,20 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/3abe6f7eb9796a426df25fb6909146cf.pdf",
+   "secretario": "LUCIANE MATA DA CRUZ CARRIJO",
+   "prefeito": "GENTIL MATA DA CRUZ",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/3c9f5fa98b31c5a3fc57b0e2b63242d4.pdf",
    "secretario": "LUCIANE MATA DA CRUZ CARRIJO",
@@ -207,6 +231,76 @@
    "secretario": "LUCIANE MATA DA CRUZ CARRIJO",
    "prefeito": "GENTIL MATA DA CRUZ",
    "data_consulta": "2025-06-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/995e732e3f492359f90a0c38953a4736.pdf",
+   "secretario": "LUCIANE MATA DA CRUZ CARRIJO",
+   "prefeito": "GENTIL MATA DA CRUZ",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/d3dc423a2b738f7cd47057ed8fddae81.pdf",
+   "secretario": "MURILO VALENTIM VIEIRA DE ANDRADE",
+   "prefeito": "GENTIL MATA DA CRUZ",
+   "data_consulta": "2026-02-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313960/2d9ccb2a111034e5f90d6224a0ac6f2e.pdf",
+   "secretario": "MURILO VALENTIM VIEIRA DE ANDRADE",
+   "prefeito": "GENTIL MATA DA CRUZ",
+   "data_consulta": "2026-04-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/c6def78d939ec83e7fafe0fe2b10d727.pdf",
+   "secretario": "MURILO VALENTIM VIEIRA DE ANDRADE",
+   "prefeito": "GENTIL MATA DA CRUZ",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/6d1f36dce70bde1a2d5a1dcd742b6e77.pdf",
+   "secretario": "MURILO VALENTIM VIEIRA DE ANDRADE",
+   "prefeito": "GENTIL MATA DA CRUZ",
+   "data_consulta": "2026-08-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -244,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/d3dc423a2b738f7cd47057ed8fddae81.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313960/e63f2793296353db6ac04c137d4261ff.pdf"
  ],
- "atualizado_em": "2026-12-15T15:21"
+ "atualizado_em": "2026-12-15T18:05",
+ "versao_leitor": 2
 }

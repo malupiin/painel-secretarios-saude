@@ -1,12 +1,82 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/2328ddf3a0a5ace6ec4004b43cdb6a0e.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2022-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-10-07"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/2b29b211834814db73254d6cefc38fca.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2022-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-10-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/7a4288a3fd3c4f03e26af08c592e6a81.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2022-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-10-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/eed0651ddd593bc55652f0e56b99b541.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2022-10-07",
+   "formato": "periodo",
+   "data_registro": "2022-10-07"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/de4ab1d9ab6f2b3011cb17f3e726e917.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2023-02-27",
+   "formato": "periodo",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/ad6a6843543abce1023ef5c20fa6cf3a.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2023-02-27",
+   "formato": "periodo",
+   "data_registro": "2023-02-27"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316980/b3708b47feb31df89486d1e779adcdc9.pdf",
    "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
    "prefeito": "JOSE NELSON MARTINS",
    "data_consulta": "2023-03-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316980/c863579b886eaa65c8dfe6ee1334a7f6.pdf",
+   "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2023-03-17",
+   "formato": "periodo",
+   "data_registro": "2023-03-17"
   },
   {
    "documento": "1º RDQA 2023",
@@ -23,6 +93,48 @@
    "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
    "prefeito": "JOSE NELSON MARTINS",
    "data_consulta": "2024-02-23"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316980/b87380c995aab1ea3c805266152b3440.pdf",
+   "secretario": "HENRIQUE DOS REIS SILVA",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/ea47b80cb9d98d3152e39906d11beaf3.pdf",
+   "secretario": "HENRIQUE DOS REIS SILVA",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2026-06-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/74df418e0ccad5ce6be91b48e1226669.pdf",
+   "secretario": "HENRIQUE DOS REIS SILVA",
+   "prefeito": "JOSE NELSON MARTINS",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -40,5 +152,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/ea47b80cb9d98d3152e39906d11beaf3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/eed0651ddd593bc55652f0e56b99b541.pdf"
  ],
- "atualizado_em": "2026-12-15T15:29"
+ "atualizado_em": "2026-12-15T18:12",
+ "versao_leitor": 2
 }

@@ -146,11 +146,41 @@
   },
   {
    "documento": "3º RDQA 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/64c34b18ad74b1dee5619219f4cc6931.pdf",
+   "secretario": "SIGRID STUHR",
+   "prefeito": "ROMERO LUIZ ENDRINGER",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "3º RDQA 2024",
    "emissao": "2025-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/c37b7e61abbb01d7a23e93b5595cb6f3.pdf",
    "secretario": "SIGRID STUHR",
    "prefeito": "ROMERO LUIZ ENDRINGER",
    "data_consulta": "2025-01-31"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/1b56a731a09b1d0e7b64cd71a79bae78.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/3238544d12e8869e63fc60243b803b19.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
   },
   {
    "documento": "RAG 2024",
@@ -185,6 +215,16 @@
    "data_consulta": "2025-02-19"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320450/7ba27f7a9bed20e159f019d66341a364.pdf",
+   "secretario": "SIGRID STUHR",
+   "prefeito": "ROMERO LUIZ ENDRINGER",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/ac48e62c0178eef124f02ab95f5e89df.pdf",
@@ -199,6 +239,110 @@
    "secretario": "LORENA LOUREIRO LEONCIO",
    "prefeito": "FERNANDO CASTRO ROCHA",
    "data_consulta": "2025-04-25"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320450/22286b72b0147a5fb1f1c54209791ddd.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320450/8f27219a42bf6790a9cd63718380f8a7.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/6a3ba8824587e5f3f40ae7472fdc6678.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/8cc9e6a06da42571891c087b418af3a7.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/9b6a37f217da2db6c043ec6dfbde9e01.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2026-03-05",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/917ce11b8bf9edab11a14b433a7f6b7a.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2026-03-05",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/1d1f230abbbcce519df77b51839408c0.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-05-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/c36f44ac83e3e30b8d6289613a524d0b.pdf",
+   "secretario": "LORENA LOUREIRO LEONCIO",
+   "prefeito": "FERNANDO CASTRO ROCHA",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-05-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -240,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/e0b29c3fb29ec7209ae7e6127a166a84.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/fa91d323ced21c80a15debc5cb978d76.pdf"
  ],
- "atualizado_em": "2026-12-15T15:32"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

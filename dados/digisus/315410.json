@@ -103,6 +103,118 @@
    "secretario": "FELIPE MEIRA",
    "prefeito": "JOSE MARIA ANDRE DE BARROS",
    "data_consulta": "2025-02-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/1ad8f14b9285d882e42584e844e68680.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/cb1f6e464ef349b61cac70b08db9f6e9.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/411627406007f75cd52934a44483ec86.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/cb7fd92988a82d09c5f70ad36b49f3a0.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/f3ec08a5ca2899273e03003bd1e48f3d.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/63b16b0b213e64ead1a740dd526011e6.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315410/c5eb79ef72e559ef31a99f8c876edc95.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315410/d180792ba2ddaa6c1995603e079af035.pdf",
+   "secretario": "FELIPE MEIRA",
+   "prefeito": "LEANDRO FERREIRA MEDEIROS",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -128,5 +240,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/f341ba6f7875fd0f7470bc1eb8009c79.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315410/f3ec08a5ca2899273e03003bd1e48f3d.pdf"
  ],
- "atualizado_em": "2026-12-15T16:17"
+ "atualizado_em": "2026-12-15T18:40",
+ "versao_leitor": 2
 }

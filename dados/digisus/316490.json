@@ -105,6 +105,46 @@
    "data_consulta": "2023-11-30"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/468f94caa03986e860e4e620153418f5.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2023-11-30",
+   "formato": "periodo",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/76a462feffda2651ce4fcfa0076ade2c.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2023-11-30",
+   "formato": "periodo",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/36d370fa96620518a93761231a918143.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2023-11-30",
+   "formato": "periodo",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316490/3dc1bcc2885b8ae739fa0ea1df0f1974.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2023-11-30",
+   "formato": "periodo",
+   "data_registro": "2023-11-30"
+  },
+  {
    "documento": "3º RDQA 2023",
    "emissao": "2024-05-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/ccf534f50a4eac1d90d900ed4e75681b.pdf",
@@ -121,6 +161,36 @@
    "data_consulta": "2024-05-29"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/d595341646114b62f508571146d0b0a8.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2024-06-02",
+   "formato": "exercicio",
+   "data_registro": "2024-06-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/8e80f6cd808b2a1cd43d54dfbb4ad979.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2024-06-02",
+   "formato": "exercicio",
+   "data_registro": "2024-06-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/b6ff6efb2211fb65edfbf631de18f23d.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2024-12-02",
+   "formato": "exercicio",
+   "data_registro": "2024-12-02"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/a2f219880c5d8e29f9d6a1e0eed0d779.pdf",
@@ -135,6 +205,138 @@
    "secretario": "MICHELLE APARECIDA GAIOZO",
    "prefeito": "SANDRO LISBOA MARTINS",
    "data_consulta": "2025-04-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/bcca78d9a23a313b999cf09e95871b4a.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/61ae20df02a54210f169e3c707860ea7.pdf",
+   "secretario": "MICHELLE APARECIDA GAIOZO",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2025-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316490/d2cc3ae79b929d78d2c18d964d134af6.pdf",
+   "secretario": "MICHELLE APARECIDA GAIOZO",
+   "prefeito": "SANDRO LISBOA MARTINS",
+   "data_consulta": "2025-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/49e3b44d178f48e63ac24636462db177.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/245b0797b3ce15bb457de088074bf166.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316490/dfca1978892c2d7727887ae42368a769.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/5cec031c2c0600da214d699e9f727ba8.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/553c026970c637d89df052ae637ca152.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/8c6e0899d4b670ce0485d849402a1f98.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/d93700b22fda7087b7bfd721789c2dd0.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "PAULO HENRIQUE DE SOUZA PINTO",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -173,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/fa110a970b8701432c2c1e8be91d4504.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316490/fc8c17bf98fcfefc4d4e07f1e7797f63.pdf"
  ],
- "atualizado_em": "2026-12-15T15:31"
+ "atualizado_em": "2026-12-15T18:08",
+ "versao_leitor": 2
 }

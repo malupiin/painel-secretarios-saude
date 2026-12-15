@@ -105,6 +105,16 @@
    "data_consulta": "2024-05-08"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/48f9b02917d475b5942d3e4ccd8e8f99.pdf",
+   "secretario": "NATALICIO CORREA DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2024-05-08",
+   "formato": "exercicio",
+   "data_registro": "2024-05-08"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-09-12",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/574b44a656d200f916f6b0c75c279b4f.pdf",
@@ -153,6 +163,46 @@
    "data_consulta": "2024-09-12"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/8b4472b3b58b77bb911b77351677a680.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2024-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-11"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/3c09254a78c603c9021ef54466fd849d.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2024-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-11"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330185/e0d53dfdc13be5d9a3e7f0cbaaf7d184.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2024-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-11"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330185/442e114abdf78e12f66444ac459b30f1.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2024-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-11"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/21d9c0d05a8318492107e6aaf1b2119a.pdf",
@@ -167,6 +217,90 @@
    "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
    "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
    "data_consulta": "2025-02-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/e3d7aef37ef5d63721d274e9a82b3ef9.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "JOCELITO PEREIRA DE OLIVEIRA",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/aa2a7e9f5d3393f46c62c9bd18489ff3.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "JOCELITO PEREIRA DE OLIVEIRA",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/8421c7c561309ddd744d640d8838c1f7.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2026-05-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/ff27fcde018d740eb1abbc6b8cf979ba.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2026-05-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/ffc780b3838a7bfb193817674c41f8c7.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/b446496bc66591f08dc05d2dd7266999.pdf",
+   "secretario": "FERNANDO WALLACE CLEMENTE DA SILVA",
+   "prefeito": "MARINA PEREIRA DA ROCHA FERNANDEZ",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -203,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/ff27fcde018d740eb1abbc6b8cf979ba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330185/ffc780b3838a7bfb193817674c41f8c7.pdf"
  ],
- "atualizado_em": "2026-12-15T16:27"
+ "atualizado_em": "2026-12-15T18:47",
+ "versao_leitor": 2
 }

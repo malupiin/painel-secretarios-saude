@@ -159,6 +159,146 @@
    "secretario": "FLAVIA BARBARA DE CARVALHO",
    "prefeito": "FRANCISCO ANTONIO PEREIRA",
    "data_consulta": "2024-02-01"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/bbeb83416fe1196dcf2296f0d777d168.pdf",
+   "secretario": "FLAVIA BARBARA DE CARVALHO",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2024-04-22",
+   "formato": "exercicio",
+   "data_registro": "2024-04-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/023aba661f039dc20b05997e2eef06aa.pdf",
+   "secretario": "FLAVIA BARBARA DE CARVALHO",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2024-10-30",
+   "formato": "exercicio",
+   "data_registro": "2024-10-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/21ec69f6e1217fa10a0673dd494c21f0.pdf",
+   "secretario": "FLAVIA BARBARA DE CARVALHO",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2024-10-30",
+   "formato": "exercicio",
+   "data_registro": "2024-10-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/39f258a5c3d2b58f3ae3db13bc59b07b.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2025-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-03-16"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/cc3dcf73a0412f4cf8e3669f5a8746f9.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2025-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-03-16"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313000/2bc7ca0dc85165ab394addcb15c6fd71.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313000/9451b73f5c08e3ad61996d072f9aa010.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "FRANCISCO ANTONIO PEREIRA",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/52b5b43c6a32238375ab79c73b4e0a5e.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "DEVANIL VITOR DE SOUSA",
+   "data_consulta": "2025-08-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/8389779299e77a0931fa8b85552fd002.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "DEVANIL VITOR DE SOUSA",
+   "data_consulta": "2026-02-21",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/42420d91d0a87aeefb5f1d3b95c06248.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "DEVANIL VITOR DE SOUSA",
+   "data_consulta": "2026-02-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313000/8a0f2df77fc21f215498a5bf8f359fbb.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "DEVANIL VITOR DE SOUSA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313000/2bb367cae7873875c2462b6557ddba49.pdf",
+   "secretario": "THAMIRES SANTOS SILVA",
+   "prefeito": "DEVANIL VITOR DE SOUSA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -195,5 +335,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/dd45900f370d365412037f9dfa932b9b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/e1028eec3deaa4ad5159250d4ba43ca0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:01"
+ "atualizado_em": "2026-12-15T18:30",
+ "versao_leitor": 2
 }

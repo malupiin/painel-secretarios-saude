@@ -137,6 +137,16 @@
    "data_consulta": "2024-05-22"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/841caf053358ae4f0cbbd495e874d0ad.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2024-05-22",
+   "formato": "periodo",
+   "data_registro": "2024-05-22"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-12",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/bfe5f56cb3d88f72e174f1c791d0f0fb.pdf",
@@ -175,6 +185,110 @@
    "secretario": "ANDERSON MAZZEU JUNQUEIRA",
    "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
    "data_consulta": "2024-06-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/839b0c433e51b5d5d0cf5940f4b09e2a.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/d72074769cbffd0fa11688caa0372d36.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/1e6e15f1ca2bd161bebdf9431bb1006e.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/4b08adb92bad89abfb6bc9299c393706.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/6cdba61d18929d5248e2dc8f120481ba.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314720/f731c7cdb1d1d38fcdde37409cee3a1b.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/a7d8a83be14993c26b1be99d1b262969.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314720/9394b285fcf2d68fd7128f0ab1429b89.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "data_consulta": "2025-12-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-18",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -210,5 +324,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/e87dfac65bf499a862a0ef3c270fc10a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/ef4bdc5a31650e679633e1270cf4c5ed.pdf"
  ],
- "atualizado_em": "2026-12-15T17:05"
+ "atualizado_em": "2026-12-15T19:06",
+ "versao_leitor": 2
 }

@@ -113,6 +113,16 @@
    "data_consulta": "2024-02-05"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/e508f61b2ef848b474555445f7b85979.pdf",
+   "secretario": "FABIO JUNIOR DA SILVA",
+   "prefeito": "AFRANIO ALVES MENDONÇA NETO",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314640/54c184aad6985245a058eda044b929c6.pdf",
@@ -127,6 +137,26 @@
    "secretario": "FABIO JUNIOR DA SILVA",
    "prefeito": "AFRANIO ALVES MENDONÇA NETO",
    "data_consulta": "2024-02-20"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/ada3640e14ac5c4f4417fce5aba3d9a8.pdf",
+   "secretario": "FABIO JUNIOR DA SILVA",
+   "prefeito": "AFRANIO ALVES MENDONÇA NETO",
+   "data_consulta": "2024-07-30",
+   "formato": "exercicio",
+   "data_registro": "2024-07-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/0ff41abe18aad6c0b82fe80d7040fd4e.pdf",
+   "secretario": "FABIO JUNIOR DA SILVA",
+   "prefeito": "AFRANIO ALVES MENDONÇA NETO",
+   "data_consulta": "2024-07-30",
+   "formato": "exercicio",
+   "data_registro": "2024-07-30"
   },
   {
    "documento": "RAG 2024",
@@ -151,6 +181,160 @@
    "secretario": "FABIO JUNIOR DA SILVA",
    "prefeito": "AFRANIO ALVES MENDONÇA NETO",
    "data_consulta": "2025-03-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/51c0b90e89f7fdedf8798bb85d201699.pdf",
+   "secretario": "ALEXANDRE DA SILVA CRUZ",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/fe5753d4bc7386fd919e415450aed7f6.pdf",
+   "secretario": "ALEXANDRE DA SILVA CRUZ",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/94fb8cb557340031f3b5e2c7a92eb668.pdf",
+   "secretario": "ALEXANDRE DA SILVA CRUZ",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/559ed090add824e7f248d81dfe797b69.pdf",
+   "secretario": "ALEXANDRE DA SILVA CRUZ",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/7855adfff7a72db725c5587faddbf4de.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/20f47aba1cee50aaa666286b42ac50b9.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314640/16b3c1cf2579d63a22a54060723ca165.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314640/0ecf64d12d55b8ea1a0ac7e0030f2e78.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/8dfc718e50868c10917480773c0ece59.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/c024c6e83495cf341e2ea3d9f23a0af9.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/87ce9941f3c11c2a67ca287ae2fcb56e.pdf",
+   "secretario": "ALVIMAR BERNARDES DA SILVA",
+   "prefeito": "OSMAN DE CASTRO MENEZES",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -188,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/e508f61b2ef848b474555445f7b85979.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314640/fe5753d4bc7386fd919e415450aed7f6.pdf"
  ],
- "atualizado_em": "2026-12-15T17:02"
+ "atualizado_em": "2026-12-15T19:09",
+ "versao_leitor": 2
 }

@@ -129,6 +129,26 @@
    "data_consulta": "2024-06-12"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/d7c09c0f93d02fd3f360a29ddf2283e7.pdf",
+   "secretario": "JOSIANE VALIM DIAS",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2024-06-12",
+   "formato": "exercicio",
+   "data_registro": "2024-06-12"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/90598dcf1fbf007b90fd448c6a12084d.pdf",
+   "secretario": "JOSIANE VALIM DIAS",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2024-09-10",
+   "formato": "exercicio",
+   "data_registro": "2024-09-10"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-01-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/230e28085ac3b96448158db8359a904f.pdf",
@@ -154,11 +174,175 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/d626b10172ba8447e7dd0597e3d1bbb8.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2025-05-20",
+   "formato": "exercicio",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/3f8c5a5f0966e356551e16380bbdd656.pdf",
    "secretario": "ANA BEATRIZ SASSERON",
    "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
    "data_consulta": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/0d18f1e4f859611a6c7cdcbd92b2f2c2.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "RODRIGO APARECIDO LOPES",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/355346f1bd8b9e1f44eb1bd764e0aa0b.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "RODRIGO APARECIDO LOPES",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/4c07fb73c707c5aacb36774d248ccd00.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "RODRIGO APARECIDO LOPES",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/a68fc925da8986abe76891bcfb9e6d6e.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2025-09-18",
+   "formato": "periodo",
+   "data_registro": "2025-09-18",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/3fd8ba6554708ccd490978ecf195475f.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2025-09-18",
+   "formato": "periodo",
+   "data_registro": "2025-09-18",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310260/7286638a14d741a04ff78bb62a9f72be.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310260/89c1701fb7b221e2655303f66c24320e.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/d84d13e8237540589ed4306b881d33a7.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/5f00b011d06ee4e8c85702ce22f11655.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/ab6b56676a30934a700b2ae932e5310b.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-05-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/868202a0c686a6fc2ea186c977474b87.pdf",
+   "secretario": "ANA BEATRIZ SASSERON",
+   "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-05-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -197,5 +381,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/eb2bba85ba07b3cdb544fd4d4e8f9694.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/f1c052760284bf95d64c6fdea9049886.pdf"
  ],
- "atualizado_em": "2026-12-15T15:52"
+ "atualizado_em": "2026-12-15T18:23",
+ "versao_leitor": 2
 }

@@ -153,6 +153,16 @@
    "data_consulta": "2025-02-14"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/a803bb7c0e3a09a9be1d3124abeb748c.pdf",
+   "secretario": "MIKIO TAKAYAMA",
+   "prefeito": "RUBENS JOSE BELAO",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-03-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/460fb6e0cf1c26c95378328668cebdf2.pdf",
@@ -177,12 +187,172 @@
    "data_consulta": "2025-02-14"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355490/de9549484393a440c194779393383036.pdf",
+   "secretario": "MIKIO TAKAYAMA",
+   "prefeito": "RUBENS JOSE BELAO",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/be10b56c2e1ae3b73ca08f5fd9e3f934.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2025-05-07",
+   "formato": "exercicio",
+   "data_registro": "2025-05-07"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/fce8348eee2bcfffd79e231efb4f770e.pdf",
    "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
    "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
    "data_consulta": "2025-05-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/41d2dee9ff1fa74f951891208ce5dac6.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2025-09-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/e48abf0ac187790ce3063afef81d40fa.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2025-09-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/646281966cfaef6560a518eae843a306.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/77bf183e30324faee7ad993aabafb4c6.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355490/c053974b7b34638bb64f882a013f8894.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355490/5d16feb7d39529d77699623a534ad8eb.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/cbcb4be36a2cdbca14a1f5a4c82f56d4.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/88f71b2987c73d544b8fe0e6529a150a.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/2db861db0294d94a78d14cabaa1d53da.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/c4ee42265e84551fab65ce34a90eb94e.pdf",
+   "secretario": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "prefeito": "FLAVIO LUIZ RENDA DE OLIVEIRA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -223,5 +393,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/edcd29d2bc9b80ff3cfcf11abc07eb3a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355490/fce8348eee2bcfffd79e231efb4f770e.pdf"
  ],
- "atualizado_em": "2026-12-15T16:46"
+ "atualizado_em": "2026-12-15T19:00",
+ "versao_leitor": 2
 }

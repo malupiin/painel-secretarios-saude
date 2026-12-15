@@ -33,6 +33,16 @@
    "data_consulta": "2023-08-22"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355470/025fa569b3fa71cb635bf303497bd11e.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2023-08-22",
+   "formato": "periodo",
+   "data_registro": "2023-08-22"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-09-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/eda21bc24b8465f9822c53d35945af23.pdf",
@@ -71,6 +81,26 @@
    "secretario": "KARINA FERNANDA TURY TEDESCHI",
    "prefeito": "RENE JOSE BLUMER",
    "data_consulta": "2023-08-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/50a309b0c38ada7b7ef2eb0e8cbad6d8.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2023-08-28",
+   "formato": "periodo",
+   "data_registro": "2023-08-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/a0727e040220365f583a53d27d312d66.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2023-08-28",
+   "formato": "periodo",
+   "data_registro": "2023-08-28"
   },
   {
    "documento": "RAG 2023",
@@ -167,6 +197,188 @@
    "secretario": "KARINA FERNANDA TURY TEDESCHI",
    "prefeito": "RENE JOSE BLUMER",
    "data_consulta": "2024-07-22"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/210e844b2863bad145c4317b6e595a71.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355470/e3d8f2080c11739e0d71b2089242153f.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355470/51f5a8db4f49c7df83530f82f21a71e2.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/1ee9f48171d23a4d0b10502cd70fb20c.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355470/5dfbfd9b5c44ef6c271758abf0619f97.pdf",
+   "secretario": "KARINA FERNANDA TURY TEDESCHI",
+   "prefeito": "RENE JOSE BLUMER",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/3f2256a7c1034824357f8eaa4508333e.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2025-10-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/f4e8a0df022754d3eef3d0045566b79e.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2025-10-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/4bc6a272dfbd1509a010a27bffd9bb60.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2025-10-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/d7a6ccb7b65b668839e6a89d66f34aba.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2025-10-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/7574ef8808fd0c3da04f25477f8f7c83.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355470/0ef73a5d274d3cc83df2df529be5e43d.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/2812e38af19c52962f74f7c4d33de517.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2026-06-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/8b8a15b0f15e60d64bd503fb62c768c8.pdf",
+   "secretario": "KATIANE PECEGUINI DIAS",
+   "prefeito": "ARI RODOLFO BUZATO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -208,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/f4e8a0df022754d3eef3d0045566b79e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/faf44a489be9ce06b4f2d4e9825b5b4d.pdf"
  ],
- "atualizado_em": "2026-12-15T15:50"
+ "atualizado_em": "2026-12-15T18:26",
+ "versao_leitor": 2
 }

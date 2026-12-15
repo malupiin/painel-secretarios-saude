@@ -105,6 +105,16 @@
    "data_consulta": "2023-02-28"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/510e94bf33edfbc8e6b2873ddc7e461b.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2023-02-28",
+   "formato": "periodo",
+   "data_registro": "2023-02-28"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355570/1e7bfa2e5739bfbcdd751301d1a0d33f.pdf",
@@ -127,6 +137,152 @@
    "secretario": "MATHEUS FERREIRA PESSOA",
    "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355570/b4f93b3bc82f23aafc9a6a3b2249a32f.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/aeb76b5c7221039aabb1e78e1707d649.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2025-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/6e4de02be75ceea5a8ae83ab8fbeb9a8.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/12459f525f3636fd078be1bc7560b72f.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/45cc55b299d3f09bbf02a58add2ce334.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/9b685be669ea77af537463076924c890.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355570/5c8a741cb2b85948ba168494563a68b1.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355570/404b81cd294be26859eba62a0bdc9ec9.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/24550ac5cbebcf59948487af9c28be6b.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/e3be2af5e21c42433b9a6bd76ae09e58.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/016cc8a1b0a269e32a5e5a82f1522512.pdf",
+   "secretario": "MATHEUS FERREIRA PESSOA",
+   "prefeito": "KENDREA ALVES PAPILE CAVAT¿O",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -159,5 +315,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/e3be2af5e21c42433b9a6bd76ae09e58.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355570/f5bffcf2839a48633206a7d9694db78d.pdf"
  ],
- "atualizado_em": "2026-12-15T17:40"
+ "atualizado_em": "2026-12-15T19:24",
+ "versao_leitor": 2
 }

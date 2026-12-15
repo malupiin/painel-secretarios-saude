@@ -111,6 +111,20 @@
    "secretario": "MARCUS PENSUTI",
    "prefeito": "RAFAEL PIOVEZAN",
    "data_consulta": "2024-11-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354580/434df5e685f959348b85e5a138f832bb.pdf",
+   "secretario": "MARCUS PENSUTI",
+   "prefeito": "RAFAEL PIOVEZAN",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -130,5 +144,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354580/d40ac4bf8cf2d24b84a383bac3f0cff1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354580/fb1e89b586d15d6336d04c6e5357d63a.pdf"
  ],
- "atualizado_em": "2026-12-15T15:52"
+ "atualizado_em": "2026-12-15T18:25",
+ "versao_leitor": 2
 }

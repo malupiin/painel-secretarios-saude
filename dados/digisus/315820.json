@@ -129,6 +129,16 @@
    "data_consulta": "2024-09-03"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/432aebe14e6a58ead64c1ddb228531f2.pdf",
+   "secretario": "NATALIA OLIVEIRA DE ARAUJO",
+   "prefeito": "MARIA APARECIDA GODINHO",
+   "data_consulta": "2024-10-29",
+   "formato": "exercicio",
+   "data_registro": "2024-10-29"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/f02a47b17eb6dba8a21923416e35e498.pdf",
@@ -137,12 +147,192 @@
    "data_consulta": "2024-12-10"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/7d045dcdcf0d295f8954454352e3e8a4.pdf",
+   "secretario": "NATALIA OLIVEIRA DE ARAUJO",
+   "prefeito": "MARIA APARECIDA GODINHO",
+   "data_consulta": "2024-12-10",
+   "formato": "periodo",
+   "data_registro": "2024-12-10"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315820/36d4318cb634d1b2a7ea48c2d8bceaf4.pdf",
    "secretario": "NATALIA OLIVEIRA DE ARAUJO",
    "prefeito": "MARIA APARECIDA GODINHO",
    "data_consulta": "2025-01-20"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315820/bfa4d3b1fd2d67f5d5bf5c58e67bdde1.pdf",
+   "secretario": "NATALIA OLIVEIRA DE ARAUJO",
+   "prefeito": "MARIA APARECIDA GODINHO",
+   "data_consulta": "2025-01-20",
+   "formato": "periodo",
+   "data_registro": "2025-01-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/21a1279fef8de5764ce17e5851f96508.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/ad7d72eaf3b148915b099e1fcf667974.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/9bcce322094810b79cd6a7cdfef0025c.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/2d99737747c02602921d5391d4e9211f.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/b6e7bb16623dc6737bb6a3e8937f15e5.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315820/d04956b32453ef7a0d94029be5a8978c.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/4b4530c406fea509de46e54dd95cb061.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315820/df0a6b5bc1f387452cfcc1a66c51d1da.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/b3c9ba5fa459cf1033e341aed60b1638.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-10-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/5160224e127abc42c73cc068168d1431.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-10-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/aecb1a36e62a975261ea1281ef45b030.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-10-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/bda87d6153de7f5340360148eea9eed9.pdf",
+   "secretario": "MARIA APARECIDA GODINHO",
+   "prefeito": "ELIAS SILVEIRA GODINHO",
+   "data_consulta": "2026-10-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -180,5 +370,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/f02a47b17eb6dba8a21923416e35e498.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315820/fbe30d80414769e052e87ed70c8732e5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:06"
+ "atualizado_em": "2026-12-15T19:12",
+ "versao_leitor": 2
 }

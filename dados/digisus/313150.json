@@ -65,6 +65,16 @@
    "data_consulta": "2023-03-29"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/88db22ce71b64265afa4025378c86619.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
+   "data_consulta": "2023-03-29",
+   "formato": "periodo",
+   "data_registro": "2023-03-29"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-04-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/744e4cf0988d48e9218638bc4e6cd1ae.pdf",
@@ -111,6 +121,16 @@
    "secretario": "SUELEN CRISTINA MOREIRA",
    "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
    "data_consulta": "2024-03-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313150/a6713a950f9094f7f50413b38b4b8232.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
+   "data_consulta": "2024-04-02",
+   "formato": "exercicio",
+   "data_registro": "2024-04-02"
   },
   {
    "documento": "RAG 2024",
@@ -175,6 +195,104 @@
    "secretario": "SUELEN CRISTINA MOREIRA",
    "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/0a2cf5f9acab303fc34a489343fe3b9c.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "JOSÉ DIAS DE MELO",
+   "data_consulta": "2026-01-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/8663c1bfa1de790cda956640c965de4e.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "JOSÉ DIAS DE MELO",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/49514af411684440714553ac1c2b8f78.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "JOSÉ DIAS DE MELO",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/93bd7692e5c98405d4f7f975882415f2.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/443517f149cdd69ddf6a1f26acb19a9b.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313150/3281d1897d3ac1932a149f3ed78ced23.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313150/7150f30a2e0c2ddef5542ae624d1fec1.pdf",
+   "secretario": "SUELEN CRISTINA MOREIRA",
+   "prefeito": "ELDER CASSIO DE SOUZA OLIVA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -210,5 +328,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/fe114addde8f58d34cf697b926dade53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313150/ffcf5beef31314d034baadb457b81391.pdf"
  ],
- "atualizado_em": "2026-12-15T16:56"
+ "atualizado_em": "2026-12-15T19:04",
+ "versao_leitor": 2
 }

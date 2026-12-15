@@ -41,6 +41,16 @@
    "data_consulta": "2023-03-06"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350270/29ccc5e53431f6c29d4ffc7478d4cecb.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2023-03-06",
+   "formato": "periodo",
+   "data_registro": "2023-03-06"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-08-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/17db302667cf3f2bdd64e29ff4b2100c.pdf",
@@ -161,12 +171,116 @@
    "data_consulta": "2025-06-08"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350270/08bfe1106400bae861c90e710c5f3056.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-06-08"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/1998191bf9137556226d14027990b131.pdf",
    "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
    "prefeito": "SERGIO VICTOR BORGES BARBOSA",
    "data_consulta": "2025-06-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/032d5d5b0c56298cbf9b2b2a66c14eab.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-06-15",
+   "formato": "periodo",
+   "data_registro": "2025-06-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/3324f0fd4d48e8293ffc43e2558103ac.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-10-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/8e814224812e6288306b0f1d442a21d9.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-10-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/3a54499a1d2ca32dd956ae7cf0b85ccb.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-12-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-03",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/e65dae7aacc1a22cc880c66bc9a02c69.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-12-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-03",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350270/8c007ecbcbab57257858621bbaaf2035.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-08",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350270/55787621618bf406eba81c2a23eebb2f.pdf",
+   "secretario": "ROSANA HAICK VITORASSI DIAS BATISTA",
+   "prefeito": "SERGIO VICTOR BORGES BARBOSA",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-08",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -201,5 +315,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/e724a40439eeb62a2bd0696b824f4312.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350270/fc8ae0d22ea098767385fccd54ebc305.pdf"
  ],
- "atualizado_em": "2026-12-15T16:27"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

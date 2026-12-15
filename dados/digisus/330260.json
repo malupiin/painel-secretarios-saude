@@ -1,12 +1,472 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/5d19b5d73f125baeb02144280cb9574c.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/e33155d922fed9d7ce8106a60f7287a7.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/4cdd24573f7a69605f4dbf8b8102d65b.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/941b5561ab78a36b46e34b0616ae8d3f.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/8e6c72912885347629bd40c6d0cd5b4b.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/4dd8fdc0df1ac19bb04e7c792147425a.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/2398cf4049bc47929ce7dcb7b9f231b9.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/f6088ee76ef519f675bf01ea768ddc16.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/7fa069985857194e2d1e7e623e28a39c.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-09-11",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/385790026e08eb4b3a4d47c0086befe4.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-09-11",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/14d8fd649bc49fdef46eaffdcfba6a1d.pdf",
+   "secretario": "NAIAN ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/0f0a6baba8e0d5a89364a394b3c9a4f5.pdf",
+   "secretario": "NAIAN ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/fcd33d4c5206ca7d8427c1f18b3c70be.pdf",
+   "secretario": "NAIAN ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-12-23",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/fd3047063d0372667a46d3313f292bbe.pdf",
+   "secretario": "NAIAN ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-12-23",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/2ea0730971b05da966c0a38524498197.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-05-07",
+   "formato": "periodo",
+   "data_registro": "2025-05-07"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/47d3d6b4dee044d3f8e505ead840857c.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-05-07",
+   "formato": "periodo",
+   "data_registro": "2025-05-07"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/5bf8c10c267740ca4cfa7feec076df87.pdf",
    "secretario": "LUCAS DA SILVA VENITO",
    "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
    "data_consulta": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/8c0b8456e15ab4f9b9216b40290a5972.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2025-05-29",
+   "formato": "exercicio",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/0c82808ddd89bdc16f7ab796fab8fb06.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/82c04e8424fa665a4f92fa83460f4b41.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/4353b4924c5a2effb543b4f2252b7a03.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/4277ab5bd3166db7dce539212fdcbd86.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/f812238c3d7d75e91c607511ddb36cba.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/494797004c5763626830c48340c4f627.pdf",
+   "secretario": "SANDRA CASTELO BRANCO GOMES",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/8c40669f4179d21649d3155e9449f3eb.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-27",
+   "formato": "periodo",
+   "data_registro": "2025-06-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/c3474ee95d6ab4046f150d7246e786bb.pdf",
+   "secretario": "MAIR ARAUJO BICHARA",
+   "prefeito": "ALAN CAMPOS DA COSTA",
+   "data_consulta": "2025-06-27",
+   "formato": "periodo",
+   "data_registro": "2025-06-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/6376d068c630c64688345f2025d74df1.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/9fcdd6f722cb22c2fc107a764286a6b4.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/6dcfae9bc7f26fd1b4bdc5c80af7e05c.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/d34b5dcf262c7522e2437b8576b9136b.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/0807260b9322b16bb8235d5f36b55dec.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/45b8cc7ebc93d5a307449088996548a7.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330260/ababe6899821fd6bfb96a71e17242832.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/66d0634d9adef6bcfa9f1b03c624f72a.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/a0e7193af6dffe4361305d62c927df83.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/2ce7217f5546f0fe219b32ba01172b83.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-06-01",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/efe0d10dc5a94b625bba5afb58e88127.pdf",
+   "secretario": "LUCAS DA SILVA VENITO",
+   "prefeito": "LUIZ CLAUDIO DE SOUZA RIBEIRO",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-06-01",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -48,5 +508,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/e33155d922fed9d7ce8106a60f7287a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330260/efe0d10dc5a94b625bba5afb58e88127.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:14",
+ "versao_leitor": 2
 }

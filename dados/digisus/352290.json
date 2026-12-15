@@ -191,6 +191,48 @@
    "secretario": "PAULO SERGIO PICHELLI",
    "prefeito": "ANTONIO ALVARO DE SOUZA",
    "data_consulta": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352290/84bdf832178cf8cd8deb8623fb8b8c09.pdf",
+   "secretario": "MARIANA APARECIDA FINEZ LANZA",
+   "prefeito": "MARIA CLELIA VIARO PICHELLI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352290/776bca9fdb99d3421ecb04e83bdf5a5c.pdf",
+   "secretario": "MARIANA APARECIDA FINEZ LANZA",
+   "prefeito": "MARIA CLELIA VIARO PICHELLI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352290/211df2e04f6205edd46a605380a09327.pdf",
+   "secretario": "MARIANA APARECIDA FINEZ LANZA",
+   "prefeito": "MARIA CLELIA VIARO PICHELLI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -222,5 +264,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352290/c4f886ef55352719445d9f08485a34c1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352290/f3c112503cf92fc3be0e35f55e722be7.pdf"
  ],
- "atualizado_em": "2026-12-15T16:37"
+ "atualizado_em": "2026-12-15T18:54",
+ "versao_leitor": 2
 }

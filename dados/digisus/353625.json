@@ -146,11 +146,175 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/a20be6c8014f287d8f8667edaa763106.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2025-04-23",
+   "formato": "exercicio",
+   "data_registro": "2025-04-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-05-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/40ef900b9750ac997efa01ec820855c6.pdf",
    "secretario": "MARLI DONIZETE DA SILVA",
    "prefeito": "OCLAIR BARAO BENTO",
    "data_consulta": "2025-04-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/fb060ef8997f06d2d11153f92a22b828.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "ROSINEI APARECIDA SILVESTRINI DOS SANTOS",
+   "data_consulta": "2025-08-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/86b75fb81fd552e9f9b2f7f477783b3e.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "ROSINEI APARECIDA SILVESTRINI DOS SANTOS",
+   "data_consulta": "2025-08-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/03be614ff33f722064e6ea3ad4830adc.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-09-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/dbe15950b204a81755841cffddef434e.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-09-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353625/a6ce1b4c918b52392626fe8885a87688.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-09-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353625/c9cfc3be9d186e66f28efe42739606c6.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-09-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/b8890720eeaaa03e654e8e276852027a.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/664708a2216d9ac0e1ab069bb5725a11.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/1489e95485aacf05bb8ab642ff22defd.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/f67ff98b662abbfa00edd60e4739c672.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/eba93e388c052ab7404ce54a55410bc1.pdf",
+   "secretario": "MARLI DONIZETE DA SILVA",
+   "prefeito": "OCLAIR BARAO BENTO",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -186,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/fb060ef8997f06d2d11153f92a22b828.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353625/fe6a99c228ed201f6a42fb0abb5e0a81.pdf"
  ],
- "atualizado_em": "2026-12-15T17:30"
+ "atualizado_em": "2026-12-15T19:35",
+ "versao_leitor": 2
 }

@@ -49,6 +49,16 @@
    "data_consulta": "2023-04-27"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/648e6b3e40c1d4253b118fabae650091.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "ROGERIO LINS WANDERLEY",
+   "data_consulta": "2023-04-27",
+   "formato": "periodo",
+   "data_registro": "2023-04-27"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-05-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353440/11b754c713ea158ef1157e859463b767.pdf",
@@ -209,6 +219,56 @@
    "data_consulta": "2024-08-06"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/ba4a61ad32e9b16b21fc4195d3e550cc.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "GERSON DIAS PESSOA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/6760138e65e50c4e226fd9fa62393308.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "GERSON DIAS PESSOA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353440/d1cd022985906850f16684253f124942.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "GERSON DIAS PESSOA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/5e43df18cc0cf5362e1c9a1fe7f24921.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "GERSON DIAS PESSOA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353440/bd13bc989f0c05d15ee15d67bd9c9ddf.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "GERSON DIAS PESSOA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/f3e4c2f07c9720dcdf04e942cd12af9a.pdf",
@@ -223,6 +283,20 @@
    "secretario": "FERNANDO MACHADO OLIVEIRA",
    "prefeito": "ROGERIO LINS WANDERLEY",
    "data_consulta": "2025-03-11"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/0188e80e4605ec02e7b45c296f7ebd6c.pdf",
+   "secretario": "FERNANDO MACHADO OLIVEIRA",
+   "prefeito": "GERSON DIAS PESSOA",
+   "data_consulta": "2026-01-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -262,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/f3e4c2f07c9720dcdf04e942cd12af9a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/f51cf422e22c14feeaef5c487688203c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:45"
+ "atualizado_em": "2026-12-15T18:22",
+ "versao_leitor": 2
 }

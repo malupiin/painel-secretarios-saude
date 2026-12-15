@@ -25,6 +25,16 @@
    "data_consulta": "2023-03-28"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311580/e432b3e01c953cef9bd195620402032e.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2023-03-28",
+   "formato": "periodo",
+   "data_registro": "2023-03-28"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-07-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/2dfbff6627a2a612347597092f34fff6.pdf",
@@ -97,12 +107,32 @@
    "data_consulta": "2024-06-17"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/ac8c10132cc73531bf95e4afc5ff8e87.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/0120413b116f33eacfb4e4d88fb4a4c5.pdf",
    "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
    "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
    "data_consulta": "2024-10-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/fda0e08ed9514f3808a3ff07186ab3fc.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
   },
   {
    "documento": "3º RDQA 2024",
@@ -135,6 +165,146 @@
    "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
    "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
    "data_consulta": "2025-06-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/2e67527c13dd260472ece56f6589778e.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/82b4c5115cc7b1ef93b473af0a50d2b0.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/58c87285a44fbd81a05593692d4b3dc4.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/34154b9bb2a939b5afe445629053e8d9.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311580/e2df9cdd292eba0adc4320f1e6360d72.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311580/a4ac75daa1bb4ba616db699420eadd30.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/a66f52aa60859adfc81d2d42a4f02420.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/84bf2f0c6f8e314cfddf63ab5a00fa4f.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/e67ad5635dac83e8e9dbc7d9c2447f20.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/46dc57f0ba5dc18d7a1bfe5898c3434b.pdf",
+   "secretario": "DALILA GARCIA OLIVEIRA TAMEIRAO",
+   "prefeito": "OSCAR LUIS FELDNER DE BARROS ARAUJO CUNHA",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -169,5 +339,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/fda0e08ed9514f3808a3ff07186ab3fc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311580/ff7870f7ed59d0362a11861829dca62c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:04"
+ "atualizado_em": "2026-12-15T18:32",
+ "versao_leitor": 2
 }

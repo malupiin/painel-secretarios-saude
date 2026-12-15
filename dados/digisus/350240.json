@@ -167,6 +167,106 @@
    "secretario": "MARIO HENRIQUE MACHADO",
    "prefeito": "ADAILTON CESAR MENOSSI",
    "data_consulta": "2025-05-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/07b1369993686c421a3c92e90a550efb.pdf",
+   "secretario": "MARIO HENRIQUE MACHADO",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2025-05-10",
+   "formato": "exercicio",
+   "data_registro": "2025-05-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/dbd4b20f126d04b75cb341e3b4b0a54b.pdf",
+   "secretario": "MARIO HENRIQUE MACHADO",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2025-05-10",
+   "formato": "periodo",
+   "data_registro": "2025-05-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/770402704080b3e6afb39363934a6dba.pdf",
+   "secretario": "MARIO HENRIQUE MACHADO",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2025-05-10",
+   "formato": "periodo",
+   "data_registro": "2025-05-10"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/74fac9beac19a4bb15f803adb718aef6.pdf",
+   "secretario": "MARIO HENRIQUE MACHADO",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350240/7b92f39a0f540abc5068009add6b04f5.pdf",
+   "secretario": "MARIO HENRIQUE MACHADO",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350240/9c8a7570d6bc6de7948ef7c02da1c557.pdf",
+   "secretario": "MARIO HENRIQUE MACHADO",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/aa72ba16578f04a94907205470ddb072.pdf",
+   "secretario": "ARACELI CRISTINA COLNAGO MALACRIDA",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2026-12-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/11fe151cea34bafef4d8085075a4aa28.pdf",
+   "secretario": "ARACELI CRISTINA COLNAGO MALACRIDA",
+   "prefeito": "ADAILTON CESAR MENOSSI",
+   "data_consulta": "2026-12-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -200,5 +300,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/e3a6c2b7f6af53c166f2bfe3247d814e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/eeb1e9bcce3316c031e428f41630448d.pdf"
  ],
- "atualizado_em": "2026-12-15T15:40"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

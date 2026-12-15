@@ -63,6 +63,120 @@
    "secretario": "MARIA HELENA ZAN",
    "prefeito": "AMARILDO DUZI MORAES",
    "data_consulta": "2025-02-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355640/924ad5c1d5a1284887dcdde5fa61fa59.pdf",
+   "secretario": "MARIA HELENA ZAN",
+   "prefeito": "AMARILDO DUZI MORAES",
+   "data_consulta": "2025-02-17",
+   "formato": "exercicio",
+   "data_registro": "2025-02-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/f5064cd41161d8ae0a35dc3de3eb72ad.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2025-04-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/f039be9740f12607d220ba4638752866.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2025-04-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/5ebfa7f18ccc5a5b70b852227ade3a04.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/5a261fb3a28240fbb1d623fdc1b7d37c.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/57baf4c0d0dedb472a35e405a244692d.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2026-02-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/11637e289da9f7ff16e6f16d3bc97035.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2026-02-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355640/1fbddd0c53c143fac67c8da9865d26a2.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355640/68c2688e8490e5e29bc573e9ff729d60.pdf",
+   "secretario": "MARIO OLINTO MERLIN MODOLO",
+   "prefeito": "CELSO LUIS RIBEIRO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -84,5 +198,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/f039be9740f12607d220ba4638752866.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/f5064cd41161d8ae0a35dc3de3eb72ad.pdf"
  ],
- "atualizado_em": "2026-12-15T17:41"
+ "atualizado_em": "2026-12-15T19:24",
+ "versao_leitor": 2
 }

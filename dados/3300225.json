@@ -1,0 +1,48 @@
+{
+ "municipio": "Areal",
+ "uf": "RJ",
+ "ibge": "3300225",
+ "diarios": 892,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-07",
+ "periodos": [
+  {
+   "nome": "Gilmara Garcia Rocha",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-13",
+   "ultima_assinatura": "2026-09-18",
+   "n_publicacoes": 26,
+   "dias_com_assinatura": 18,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3300225/2023-01-13/8cce6d6283b2ceac2ef1a778083dea410bba59b0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3300225/2026-09-18/2a5c769995f6b520075ee116d64c70a8e07d3945.pdf",
+   "data_entrada": "2023-01-13",
+   "data_saida": "2026-09-18",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-13",
+     "trecho": " CIS-CS/RJ, CNPJ: 02.571.718/0001-63 – Contrato de Rateio Exercício 2023. Gilmara Garcia Rocha Secretária de Saúde Matrícula 131.815 Praça Duque de Caxi",
+     "url": "https://data.queridodiario.ok.org.br/3300225/2023-01-13/8cce6d6283b2ceac2ef1a778083dea410bba59b0.pdf"
+    },
+    {
+     "data": "2026-09-18",
+     "trecho": " da Secretaria Municipal de Saúde de Areal, os seguintes servidores: I - Gilmara Garcia Rocha - Secretária Municipal de Saúde; II - Thaisa Otero Freitas - Coorde",
+     "url": "https://data.queridodiario.ok.org.br/3300225/2026-09-18/2a5c769995f6b520075ee116d64c70a8e07d3945.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-15",
+  "gerado_em": "2026-12-15T21:14"
+ }
+}

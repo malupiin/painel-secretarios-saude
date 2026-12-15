@@ -65,6 +65,16 @@
    "data_consulta": "2023-03-21"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316810/97384cade810aae226b115655daa8f98.pdf",
+   "secretario": "RICARDO DE SOUZA LUIZ",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2023-03-21",
+   "formato": "periodo",
+   "data_registro": "2023-03-21"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2023-08-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/b5f83e0c205ed952fa0975531c609318.pdf",
@@ -225,6 +235,26 @@
    "data_consulta": "2025-04-14"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316810/0f78b577c7c89a13acb4975d73b84d4c.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-04-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316810/b659951420dafe554f7b8db1069b643d.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-04-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-14"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-08",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/5845e08e55f5bf156887613fd3de6477.pdf",
@@ -239,6 +269,124 @@
    "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
    "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
    "data_consulta": "2025-04-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/26d6cede7392e505d7b471ff8c2400ed.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/5c75c696848eaa6ec71a9e3edec38adc.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/65e34d7544b828f94c178eb2d824c370.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-09-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/6a5065f272d323ce96164e06408f961d.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-09-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/494a41542bb38fe7c4d9473a01438013.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/5d80a5456fd3c98be3da1d3eed1e7729.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/20ac659646100646b6ba9976bd3baecb.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2026-03-13",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/8543e62abcaca78da03a9e42a3b12e7b.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2026-03-13",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/491e79c3d8ed43bebb50a19813af4597.pdf",
+   "secretario": "CAMILA AUXILIADORA BORGES SANTOS",
+   "prefeito": "MAURA ASSUN¿¿O DE MELO PONTES",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -285,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/e8bef1d516cdb00e50d5c807c680e5bc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316810/fbe87e19f02fa2554ae9a9d147ab9a16.pdf"
  ],
- "atualizado_em": "2026-12-15T17:12"
+ "atualizado_em": "2026-12-15T19:11",
+ "versao_leitor": 2
 }

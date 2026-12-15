@@ -143,6 +143,158 @@
    "secretario": "EVA DO CARMO BERNABE DA SILVA",
    "prefeito": "GILMAR DE SOUZA BORGES",
    "data_consulta": "2024-04-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/cdc4fb72de05bdf2fffb238325f525b1.pdf",
+   "secretario": "EVA DO CARMO BERNABE DA SILVA",
+   "prefeito": "GILMAR DE SOUZA BORGES",
+   "data_consulta": "2024-04-30",
+   "formato": "periodo",
+   "data_registro": "2024-04-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320220/261907592021b039e454fad7533ecf66.pdf",
+   "secretario": "EVA DO CARMO BERNABE DA SILVA",
+   "prefeito": "GILMAR DE SOUZA BORGES",
+   "data_consulta": "2024-04-30",
+   "formato": "periodo",
+   "data_registro": "2024-04-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/7d83f22ea5146eeba8df92cde152422b.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/364e4c7d627116b82c95a7fd45188c2e.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/7b7722428aaf01f799506765f02c6e29.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/be79361c8ad4e65cfae9ddc6c2b0b01a.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/28bfad718ad573e76700f44b8c7b07d0.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320220/c366701578247bbe6599fc8122316811.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/e5fcc576c19ec47c8926493bb8131b3f.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320220/a7917a33ed5fb527da142ad3c7787d7a.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/49475a3f4dfd258359c174e3b18cd7c7.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2026-08-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/eb91c1cd9e24c3da3d72b3f120f2df4c.pdf",
+   "secretario": "FERNANDO GUSTAVO DA VITORIA",
+   "prefeito": "ELEAZAR FERREIRA LOPES",
+   "data_consulta": "2026-08-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +329,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/f98d8e6fdbf5212cff0c58f9785be1ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/fa2ae4a6da65a8d38eddfdb0f1a2f544.pdf"
  ],
- "atualizado_em": "2026-12-15T17:12"
+ "atualizado_em": "2026-12-15T19:18",
+ "versao_leitor": 2
 }

@@ -191,6 +191,120 @@
    "secretario": "GERMANO ZANFORLIM DE ARAUJO",
    "prefeito": "CELSO COTA NETO",
    "data_consulta": "2025-02-12"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/c1f9c1665b720566f535f6d6f750e264.pdf",
+   "secretario": "GERMANO ZANFORLIM DE ARAUJO",
+   "prefeito": "CELSO COTA NETO",
+   "data_consulta": "2025-02-12",
+   "formato": "exercicio",
+   "data_registro": "2025-02-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/5f782de44ad905f62148353a713cd867.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/68d6edc3c5f3b84fe7fe3c8fe7a9b64b.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/2dbbb8d2c70993a402ac708f04d976dd.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2025-10-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/dbb38fb1d06b3f21cdce846ccff7bf95.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2025-10-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314000/eac39e74098db36d79477bcd37d55206.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/8dc46900f86c10639b2f03916a06a4d3.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/64bb2e08c43bfd1d1a1a0f02509aac5e.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/2b05f07ab4aeb1a42e540f315b1363f8.pdf",
+   "secretario": "MARILENE ROMAO GONCALVES",
+   "prefeito": "JULIANO VASCONCELOS GONCALVES",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +342,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/f956681cd82e458e5e3f3437a912edb1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/ff4045ddfbed8554e037878a17421270.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:35",
+ "versao_leitor": 2
 }

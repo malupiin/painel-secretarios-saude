@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/49d4ba7c6247c8c3cfafb017fe5a374a.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2022-08-24",
+   "formato": "periodo",
+   "data_registro": "2022-08-24"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-08",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/8c047caf56c61b53bb67afbe957ae7f1.pdf",
@@ -121,6 +131,16 @@
    "data_consulta": "2024-06-25"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/6adba4f26efeade60fdfe5aac26f24fc.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2024-06-25",
+   "formato": "exercicio",
+   "data_registro": "2024-06-25"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-03-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/9f7b3666f71865a906defbeaa79ffe78.pdf",
@@ -151,6 +171,162 @@
    "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
    "prefeito": "MANOEL DA COSTA LIMA",
    "data_consulta": "2025-03-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310820/ed863fb5254bdbffc52f88bcb212eb17.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2025-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-03-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/6c7ec71947362d96cae90660e6dc91f1.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2025-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-03-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/fa94d99537a4f73c127493d6d23fc3ee.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2025-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-03-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/aecafa519330e8080cbbe359aa746eae.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/9abaa7265d18ab0b1c3b82c04b9d0188.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/b671d25fd4540f98c06843b2a2d1ab73.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310820/7d0cf14b8c246831440b8700785dca69.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/381c57efc21391834bcd41322ae2437c.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310820/8e17f3fc502bc756205c7e3d7815ee92.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/aa4bb9a7414b443c3a229090360ac507.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-07-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/01ed3fd3c4ff248a0f01f6e2fb1eee77.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-07-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/b4023f3f299c710a62313ff6ad514a02.pdf",
+   "secretario": "NILVESIA APARECIDA LUIZ BRANDAO",
+   "prefeito": "MANOEL DA COSTA LIMA",
+   "data_consulta": "2026-10-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -188,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/e195bdf0c73edac4a288b3699180c643.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310820/fa94d99537a4f73c127493d6d23fc3ee.pdf"
  ],
- "atualizado_em": "2026-12-15T16:48"
+ "atualizado_em": "2026-12-15T18:58",
+ "versao_leitor": 2
 }

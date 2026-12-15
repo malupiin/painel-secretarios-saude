@@ -137,12 +137,32 @@
    "data_consulta": "2024-04-09"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/2fafe3eba162e349d6eef4672c907f3b.pdf",
+   "secretario": "PATRICIA MARQUES MORASQUI",
+   "prefeito": "WILSON FERNANDES PIRES FILHO",
+   "data_consulta": "2024-05-20",
+   "formato": "exercicio",
+   "data_registro": "2024-05-20"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/feb2bc5d772ffdfb9afb3e7d2b6d194a.pdf",
    "secretario": "PATRICIA MARQUES MORASQUI",
    "prefeito": "WILSON FERNANDES PIRES FILHO",
    "data_consulta": "2024-09-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/bc2be4c3c97445dda4e071efe639514d.pdf",
+   "secretario": "PATRICIA MARQUES MORASQUI",
+   "prefeito": "WILSON FERNANDES PIRES FILHO",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
   },
   {
    "documento": "RAG 2024",
@@ -183,6 +203,170 @@
    "secretario": "RENAN RAMOS URIZZI",
    "prefeito": "JOSE ALBERTO GIMENEZ",
    "data_consulta": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/acf7c47e056bb83db87115a99e2c507b.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/5f7f8d264535c91fe96fca3527c9b0f0.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/4218e1598287fdb12d0ca263bafcf60a.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/2074c1319db798a4f710651cba9ac8c5.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/fd0d790dc60c25a5ca91accbd7d971fc.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355170/6b1926259e95d6555b82a50469b9a1cf.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355170/bc0f41835ef155aaec21afd4fc4c06cb.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/ee491844f1651662ac4f6a048d4b1867.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/aa55a6d01aa5c67ab6019ab0cd1115b4.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/e8175a41dfc5a5576ddc436c36fdf1b2.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/553682646c2fb79d17b5aab4e7b94e96.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/ad2ae6e3229d0e946833727733475566.pdf",
+   "secretario": "RENAN RAMOS URIZZI",
+   "prefeito": "JOSE ALBERTO GIMENEZ",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -224,5 +408,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/fd0d790dc60c25a5ca91accbd7d971fc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/feb2bc5d772ffdfb9afb3e7d2b6d194a.pdf"
  ],
- "atualizado_em": "2026-12-15T17:39"
+ "atualizado_em": "2026-12-15T19:23",
+ "versao_leitor": 2
 }

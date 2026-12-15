@@ -41,6 +41,16 @@
    "data_consulta": "2023-01-11"
   },
   {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/ce1145cd3cd97e6bf53788900be3be47.pdf",
+   "secretario": "CARLA SANTOS DA SILVA RODRIGUES",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2023-01-11",
+   "formato": "exercicio",
+   "data_registro": "2023-01-11"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2024-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310390/2fcb253f7fde878943e478e413ed92b0.pdf",
@@ -105,6 +115,16 @@
    "data_consulta": "2024-01-22"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/b771f976fd3babf405ccd13a2ada3126.pdf",
+   "secretario": "BRUNO CESAR DA CUNHA",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2024-02-08",
+   "formato": "exercicio",
+   "data_registro": "2024-02-08"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-11-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/c8723e01914a14a1da4b0602a9b0d161.pdf",
@@ -143,6 +163,132 @@
    "secretario": "CARLA SANTOS DA SILVA RODRIGUES",
    "prefeito": "GERALDO MAGELA DA SILVA",
    "data_consulta": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/64835531f0a8a09728cdd4f3dd823499.pdf",
+   "secretario": "CARLA SANTOS DA SILVA RODRIGUES",
+   "prefeito": "FRANCISCO CLEBER VIEIRA DE AQUINO",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/c3eb34be470dd97b8b1c619e07b82866.pdf",
+   "secretario": "CARLA SANTOS DA SILVA RODRIGUES",
+   "prefeito": "FRANCISCO CLEBER VIEIRA DE AQUINO",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/514b3a00136f5cb2bcf81ea609fdb572.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/e65e49bbba1e41ca8129cacb65a7c996.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/b713b5643b9106136ca003dc418d82f6.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310390/397dec2406990ef4724f23ad4c60c18c.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310390/99c9dec04b0d31720dd22d1c54983a02.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/a81c017e055871ec2d5db0a67cddf8bb.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/06978f5e2a34b161088030e1739960c8.pdf",
+   "secretario": "DANIELA COELHO RICARDO",
+   "prefeito": "GERALDO MAGELA DA SILVA",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -176,5 +322,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/e65e49bbba1e41ca8129cacb65a7c996.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/fb0a6cd8b10feb54d6d1d563c73b3917.pdf"
  ],
- "atualizado_em": "2026-12-15T15:08"
+ "atualizado_em": "2026-12-15T17:55",
+ "versao_leitor": 2
 }

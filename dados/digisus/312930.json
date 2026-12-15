@@ -65,6 +65,16 @@
    "data_consulta": "2023-09-25"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/b85c2725941edd8d11316c1e405913a4.pdf",
+   "secretario": "GIZELLE GONCALVES MOREIRA PINTO",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2024-01-22",
+   "formato": "exercicio",
+   "data_registro": "2024-01-22"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312930/51967a5d08583ab508e11d6a8b6f617a.pdf",
@@ -143,6 +153,170 @@
    "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
    "prefeito": "JOSE PEREIRA VIANA",
    "data_consulta": "2025-06-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/5064a3fcce50baf6220f34cf7dcb8947.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2025-06-20",
+   "formato": "periodo",
+   "data_registro": "2025-06-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/502d4553959e025e1a470974ee0b9db1.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE CARLOS DE BARROS",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/7ce4b8851479ee3fa04e27c8b6c484da.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE CARLOS DE BARROS",
+   "data_consulta": "2025-09-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/ab74b0e8bc1a4ca232ac8c5bde31bcea.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE CARLOS DE BARROS",
+   "data_consulta": "2026-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312930/c89b86c0bd5cc4192f7d5fb42af04073.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/2becb313833e92ad8fe38df7617990da.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE CARLOS DE BARROS",
+   "data_consulta": "2026-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312930/c94f7479e58708ad0904299efb143d27.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/f4fb1eb36d08e5c2e60119a9a84004d1.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-05-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/c6345d6ad6b7a8e2d7209119cd667441.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-06-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/4c2f99dc59ff69151578a1293a92559f.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-06-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/1ac006e8783a6b5e431221c5b4fb0619.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/691ecad334f6a6d46871a35be8e27c43.pdf",
+   "secretario": "DEUVANE RODRIGUES DE OLIVEIRA",
+   "prefeito": "JOSE PEREIRA VIANA",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -178,5 +352,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/f037139b1c2ec7bf9d88fd644e47e568.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312930/f4fb1eb36d08e5c2e60119a9a84004d1.pdf"
  ],
- "atualizado_em": "2026-12-15T16:01"
+ "atualizado_em": "2026-12-15T18:30",
+ "versao_leitor": 2
 }

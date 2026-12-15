@@ -63,6 +63,30 @@
    "secretario": "MICHELLY APARECIDA MUNHOZ DE SOUZA",
    "prefeito": "MARCIO ROGERIO RODRIGUES DOS SANTOS",
    "data_consulta": "2024-02-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353250/e3117b3f339318021ea485d7499d55d5.pdf",
+   "secretario": "MICHELLY APARECIDA MUNHOZ DE SOUZA",
+   "prefeito": "MARCIO ROGERIO RODRIGUES DOS SANTOS",
+   "data_consulta": "2025-02-04",
+   "formato": "exercicio",
+   "data_registro": "2025-02-04"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353250/f7a83f229f4a90280a7318696874c95e.pdf",
+   "secretario": "JOAO PAULO POSSEBON JUNIOR",
+   "prefeito": "NORIVAL DONIZETI ROSSALI",
+   "data_consulta": "2026-06-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -77,5 +101,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353250/b817a782c099a34df0a67776d36134ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353250/fe66bd6279fe868423665c45335c20f1.pdf"
  ],
- "atualizado_em": "2026-12-15T16:38"
+ "atualizado_em": "2026-12-15T18:51",
+ "versao_leitor": 2
 }

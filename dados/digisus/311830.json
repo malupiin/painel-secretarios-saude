@@ -89,6 +89,16 @@
    "data_consulta": "2023-12-04"
   },
   {
+   "documento": "RAG 2023",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311830/da8d037a61fe06b214ba37c49441fb29.pdf",
+   "secretario": "JANICE BATISTA OLIVEIRA",
+   "prefeito": "MARIO MARCUS LEÃO DUTRA",
+   "data_consulta": "2023-12-04",
+   "formato": "periodo",
+   "data_registro": "2023-12-04"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-12-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/585ad115b5f099e0439918310bf48899.pdf",
@@ -121,12 +131,32 @@
    "data_consulta": "2024-02-28"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/ec63e786037a5efc8ee64e9fd35061e6.pdf",
+   "secretario": "JANICE BATISTA OLIVEIRA",
+   "prefeito": "MARIO MARCUS LEÃO DUTRA",
+   "data_consulta": "2024-09-25",
+   "formato": "periodo",
+   "data_registro": "2024-09-25"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-01-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/7ad3ab88fce501fabfb19b5cce78873c.pdf",
    "secretario": "JANICE BATISTA OLIVEIRA",
    "prefeito": "MARIO MARCUS LEÃO DUTRA",
    "data_consulta": "2024-12-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/c397ad7de9731e2692607551194eb8b2.pdf",
+   "secretario": "JANICE BATISTA OLIVEIRA",
+   "prefeito": "MARIO MARCUS LEÃO DUTRA",
+   "data_consulta": "2024-12-27",
+   "formato": "periodo",
+   "data_registro": "2024-12-27"
   },
   {
    "documento": "3º RDQA 2024",
@@ -137,6 +167,16 @@
    "data_consulta": "2025-02-19"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/6d0491a26b23dab5549b1772bec95144.pdf",
+   "secretario": "JANICE BATISTA OLIVEIRA",
+   "prefeito": "MARIO MARCUS LEÃO DUTRA",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311830/eec1c99c1e6eaa8cc79ed35da0fdef1b.pdf",
@@ -145,12 +185,136 @@
    "data_consulta": "2025-03-28"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311830/53333e10ee94206495a8ffb3db288a9b.pdf",
+   "secretario": "JANICE BATISTA OLIVEIRA",
+   "prefeito": "MARIO MARCUS LEÃO DUTRA",
+   "data_consulta": "2025-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-03-28"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/5439397b054ccfbe8c486198ed3e39de.pdf",
    "secretario": "CARLOS ALEXANDRE DE SOUZA BOMTEMPO",
    "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
    "data_consulta": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/216d95a735ea0dc73be1ba3ac4cf08e0.pdf",
+   "secretario": "CARLOS ALEXANDRE DE SOUZA BOMTEMPO",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/b351427e23b4ccebf22cbaf2f88ae1d1.pdf",
+   "secretario": "CARLOS ALEXANDRE DE SOUZA BOMTEMPO",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/84b6ec0dcff68cba7547b432a4d1a008.pdf",
+   "secretario": "CARLOS ALEXANDRE DE SOUZA BOMTEMPO",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/76fa871769b442068b30b5adf85e7cd1.pdf",
+   "secretario": "DANILO VINICIUS BARROS RESENDE",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/acff5a3b6623a554d9e3aef4c348b24c.pdf",
+   "secretario": "DANILO VINICIUS BARROS RESENDE",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/442cef7683d82461ba578b5a187ec584.pdf",
+   "secretario": "DANILO VINICIUS BARROS RESENDE",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311830/658cf77a4f1f256b0afbe57a0b54371d.pdf",
+   "secretario": "DANILO VINICIUS BARROS RESENDE",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/9dc3720a6e8c8e256a807b0aa9d75960.pdf",
+   "secretario": "RODRIGO SOUZA SANTOS",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2026-05-31",
+   "formato": "periodo",
+   "data_registro": "2026-05-31",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-05-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/a842b7b82f35c6fa291dc7a22571db87.pdf",
+   "secretario": "RODRIGO SOUZA SANTOS",
+   "prefeito": "LEANDRO TADEU MURTA DOS REIS CHAGAS",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -188,5 +352,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/c397ad7de9731e2692607551194eb8b2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311830/ec63e786037a5efc8ee64e9fd35061e6.pdf"
  ],
- "atualizado_em": "2026-12-15T15:14"
+ "atualizado_em": "2026-12-15T17:58",
+ "versao_leitor": 2
 }

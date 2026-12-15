@@ -17,6 +17,16 @@
    "data_consulta": "2023-01-03"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/833b50438cea58650bd92390a7fd8bcc.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2023-01-03",
+   "formato": "periodo",
+   "data_registro": "2023-01-03"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-01-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/76b8f262657bdf6fa3fe4aa2cca81482.pdf",
@@ -97,6 +107,26 @@
    "data_consulta": "2024-01-09"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/402accc522710c3e7c5760874d4522df.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2024-04-29",
+   "formato": "periodo",
+   "data_registro": "2024-04-29"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/7b95f3a0657e8f137bddcee44cf9ee6b.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2024-10-10",
+   "formato": "periodo",
+   "data_registro": "2024-10-10"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/14ac01756f701ff39ce366167875d93f.pdf",
@@ -105,12 +135,102 @@
    "data_consulta": "2025-01-27"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/b99266fccafc2952030c3e399ec0426f.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2025-01-27",
+   "formato": "periodo",
+   "data_registro": "2025-01-27"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310470/c02be4c34ec060f6aeff88ab83037c03.pdf",
    "secretario": "JOSE ELIESIO BISPO DE AMARAL",
    "prefeito": "GILSON BOTELHO BASTOS",
    "data_consulta": "2025-04-02"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310470/9469bae9709b37fc5b39bf08b4a553fd.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/770f4eba35d0c8ac76c155312f2829d0.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "TARIK BARBOSA",
+   "data_consulta": "2025-08-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/b21fd1a07b29085b575cc537db34c9cc.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "TARIK BARBOSA",
+   "data_consulta": "2025-08-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/a8dbec89eea61a40d2b230f821b7faac.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "TARIK BARBOSA",
+   "data_consulta": "2025-08-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/04d74526a3d22b788291dd0eb3428ddc.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-11-03",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/4034646cd89091881cdb446e53746591.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-11-03",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
   },
   {
    "documento": "RAG 2025",
@@ -127,6 +247,62 @@
    "secretario": "no ano de 2025: José Eliésio Bispo do Amaral",
    "prefeito": "",
    "data_consulta": "2026-04-21"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/3aed4d55b149e789a27b72b79205f14e.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2026-08-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/18317c6b8f428bb4d988d331e1c5c9be.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2026-08-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/d9b9f074023e2d9dc8c116696644a4bb.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/13baef4519f8c4a7368d4afb0485bf98.pdf",
+   "secretario": "JOSE ELIESIO BISPO DE AMARAL",
+   "prefeito": "GILSON BOTELHO BASTOS",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -161,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/e3a3334e249bc814be50bb599959e03d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310470/f91e466a9a690c2ab94ffca810a9fd8b.pdf"
  ],
- "atualizado_em": "2026-12-15T15:52"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

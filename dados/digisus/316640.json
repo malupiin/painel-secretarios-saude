@@ -95,6 +95,76 @@
    "secretario": "FRANCISCA DE PAULA DA COSTA MOREIRA",
    "prefeito": "MARCO ANTONIO MANSUR MOREIRA",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316640/f69065e88c3ca6ef0f98da918ed3c8b1.pdf",
+   "secretario": "FRANCISCA DE PAULA DA COSTA MOREIRA",
+   "prefeito": "EDUARDO ARANTES CARVALHO",
+   "data_consulta": "2026-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316640/8acf964b9a74e139e0f56f57b8cc1621.pdf",
+   "secretario": "FRANCISCA DE PAULA DA COSTA MOREIRA",
+   "prefeito": "EDUARDO ARANTES CARVALHO",
+   "data_consulta": "2026-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316640/46f073f2d9d3c83518ad6c4764c36b55.pdf",
+   "secretario": "FRANCISCA DE PAULA DA COSTA MOREIRA",
+   "prefeito": "EDUARDO ARANTES CARVALHO",
+   "data_consulta": "2026-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316640/3dbe3e0e2310c49a00657852459b4b7b.pdf",
+   "secretario": "FRANCISCA DE PAULA DA COSTA MOREIRA",
+   "prefeito": "EDUARDO ARANTES CARVALHO",
+   "data_consulta": "2026-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316640/56aa6fa6700e35b254432abfe6118701.pdf",
+   "secretario": "FRANCISCA DE PAULA DA COSTA MOREIRA",
+   "prefeito": "EDUARDO ARANTES CARVALHO",
+   "data_consulta": "2026-06-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -116,5 +186,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316640/e2f73feddaf0ae301d98f75725d82c99.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316640/f69065e88c3ca6ef0f98da918ed3c8b1.pdf"
  ],
- "atualizado_em": "2026-12-15T16:18"
+ "atualizado_em": "2026-12-15T18:41",
+ "versao_leitor": 2
 }

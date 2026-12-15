@@ -71,6 +71,118 @@
    "secretario": "GUILHERME CELESTINO RAMOS LEMES",
    "prefeito": "DIOGÉNES TIMO SILVA",
    "data_consulta": "2025-02-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/12cc5aef577da745d9deef66665d85e1.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/e89a1288924780d2bdbcc5c208b48de4.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/c648744afccedba9aa997b9439a093ce.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/f743d33beb8f23684c93e70a4f1f86f9.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/cd040e5d06428568e55d8974497c62dc.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/e5ae849d9b5cc0dbeebc6ee35270f0d8.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317160/566e04155afbb922efe8dba03b511fe6.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317160/9558e5f1b73af915a237e37c6f16d614.pdf",
+   "secretario": "ALCEU SIQUEIRA NETO",
+   "prefeito": "AVERALDO MOREIRA MARTINS",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -92,5 +204,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/e89a1288924780d2bdbcc5c208b48de4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/f743d33beb8f23684c93e70a4f1f86f9.pdf"
  ],
- "atualizado_em": "2026-12-15T17:11"
+ "atualizado_em": "2026-12-15T19:17",
+ "versao_leitor": 2
 }

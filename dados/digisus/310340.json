@@ -41,6 +41,40 @@
    "data_consulta": "2023-03-16"
   },
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/87a6ccc1ea24ea1828e02ddf2a219e7b.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2023-10-17",
+   "formato": "periodo",
+   "data_registro": "2023-10-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/4208a5c8e51a2dc070cb50760d463738.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2023-10-17",
+   "formato": "periodo",
+   "data_registro": "2023-10-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/c063f739f9023b15760cd4fbf38c391c.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310340/9af90fd8f6877e73afa786c0181cda81.pdf",
@@ -49,12 +83,102 @@
    "data_consulta": "2024-03-05"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/f3b1d57fed0aac77cd5b4f6572c1ca5b.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/bf37821cba939c7e8bf78f7e60098c0b.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310340/888d8c275d2633bada4767c927ad5d27.pdf",
    "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
    "prefeito": "TADEU BARBOSA DE OLIVEIRA",
    "data_consulta": "2025-03-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/ea9a82f3f91fb4d56420364c3cac2046.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310340/6841e00926f28bef3bcaf183e004e073.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/71e68b282bccbe2cd1fa1a0404ff4a3c.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/53e7c4480dd1951e35fe2cd5dd0fd6a9.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310340/863521b78b9dd57e4848b5638e94976f.pdf",
+   "secretario": "ISRAEL FRANCISCO ORNELAS DA SILVA",
+   "prefeito": "TADEU BARBOSA DE OLIVEIRA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -76,5 +200,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/ea9a82f3f91fb4d56420364c3cac2046.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310340/f3b1d57fed0aac77cd5b4f6572c1ca5b.pdf"
  ],
- "atualizado_em": "2026-12-15T15:56"
+ "atualizado_em": "2026-12-15T18:27",
+ "versao_leitor": 2
 }

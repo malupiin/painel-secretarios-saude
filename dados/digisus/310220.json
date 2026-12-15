@@ -167,6 +167,128 @@
    "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
    "prefeito": "GERALDO FELICIO JUNIOR",
    "data_consulta": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/fbdaad77cb56a393d69764e8f5eb8722.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/cb74d16934825920a7e8dbe111f94837.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-11-22",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/6ec2901d53917678e21264ac64d75e26.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-11-22",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/4868f2c01776dd2c7275f89a0a95fd58.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/6df88e9f6e2641673263cfa2f5305bf5.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310220/6994844e4ddd88f2b53555416156d066.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310220/f7b332453e713211d214fbb102673c66.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/a94705802e97a4339430b477dbab66b4.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/569e7bf910bdcc97c81785f9d5d5eb49.pdf",
+   "secretario": "VANESSA HERINGER DE OLIVEIRA FELICIO",
+   "prefeito": "GERALDO FELICIO JUNIOR",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-28",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -201,5 +323,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/fa006f880e5ff3d52178f444ffaefe41.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310220/fbdaad77cb56a393d69764e8f5eb8722.pdf"
  ],
- "atualizado_em": "2026-12-15T16:47"
+ "atualizado_em": "2026-12-15T18:57",
+ "versao_leitor": 2
 }

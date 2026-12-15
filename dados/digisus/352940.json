@@ -159,6 +159,120 @@
    "secretario": "ELIENE DE PAULA PINTO",
    "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
    "data_consulta": "2025-04-28"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352940/e7f36b7f707383d8167179563aa97c15.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2025-04-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/f21a54c27ec4cba73537efc769407c22.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/12547963e9e8daa66d848ccf8f93eed7.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/2ec1744a102091d8a36e4c02ba290307.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/f5272eb15f50e248e1d22e58f6642e28.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/437a28efc51849727d79dadd6e0cb55a.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/8c8b78d004ae002a0e945da30106c239.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/39255af61da302ecf253a7e6282c2da4.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/2c29c82a76d027ce29ec27f3184454fa.pdf",
+   "secretario": "ELIENE DE PAULA PINTO",
+   "prefeito": "FRANCISCO MARCELO DE OLIVEIRA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -192,5 +306,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/f21a54c27ec4cba73537efc769407c22.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352940/f5272eb15f50e248e1d22e58f6642e28.pdf"
  ],
- "atualizado_em": "2026-12-15T15:48"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

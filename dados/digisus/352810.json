@@ -49,6 +49,16 @@
    "data_consulta": "2023-02-09"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/75d85509ada6d5d543977166ef510bb7.pdf",
+   "secretario": "JULIO CESAR ARAUJO DA SILVA",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2023-02-09",
+   "formato": "periodo",
+   "data_registro": "2023-02-09"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352810/0b40e9a77e46c398dbe586df93e8ea51.pdf",
@@ -151,6 +161,110 @@
    "secretario": "RODRIGO MONTEZANO",
    "prefeito": "ACACIO TARDOQUE FERREIRA",
    "data_consulta": "2025-01-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352810/e1e719ac7b13b7907f688eeab925e8b2.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352810/d7179a7ee384b6e6e0ccc5d1ece031cf.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/76ef587e9471f9ea75adc43b74a22067.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/2ef73a4f468ccad6180002da153213fa.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/e5289d75fb71dffe9e02d70642fa1d19.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352810/071e4c7070124d3248644f940b1363fe.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352810/08a9306640039d00fdd2e1ca5d29316e.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/7377dfd0b34736ec0cf94d2adde190fb.pdf",
+   "secretario": "RODRIGO MONTEZANO",
+   "prefeito": "ACACIO TARDOQUE FERREIRA",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2026-03-10",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -183,5 +297,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/d593bd97a5aa625c5666ec1ead6db697.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/e5289d75fb71dffe9e02d70642fa1d19.pdf"
  ],
- "atualizado_em": "2026-12-15T16:37"
+ "atualizado_em": "2026-12-15T18:51",
+ "versao_leitor": 2
 }

@@ -57,6 +57,16 @@
    "data_consulta": "2023-03-10"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313110/0b2ea09c26ceeee35c1a24fee65c6bd0.pdf",
+   "secretario": "MAYANA DE SOUZA PERACIO",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2023-03-10",
+   "formato": "periodo",
+   "data_registro": "2023-03-10"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-08-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/a42b911cf15d09803efa04c8d555e35c.pdf",
@@ -159,6 +169,160 @@
    "secretario": "LUIZ DA COSTA EVANGELISTA",
    "prefeito": "EMERSOMM DANEZZI",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/cb6c7fe84c63ba4a7a4b0a1579bd3d7e.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2025-12-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/cd10ea9f387628a0ca60f24cbb65f46d.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2025-12-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/7e9b5ed9f89ddef34ab12f8c09ef78d8.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/683f0054a38152aa0d7a942dd084ef75.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/480f1654575df9e86e9841798271d32e.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/b46b61f4a5d3a47144ba83563219da26.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313110/f3d2b8897e88fca50fb4ef17f69a3d69.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/b282d760c226fa3251f3db83c65c5843.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/ac13c1630c87ef6bd09d4e473749cb02.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/7b6d6ae218adb2eda7fb8fa0be9f7b4d.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-11-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/9e96d4f1d06649ce80980f138beb43bd.pdf",
+   "secretario": "LUIZ DA COSTA EVANGELISTA",
+   "prefeito": "EMERSOMM DANEZZI",
+   "data_consulta": "2026-11-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -195,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/dd1d12bfdcece4dbd1af1be3ebe01ffc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313110/eae4c328d88f0fba92b718d92662cafc.pdf"
  ],
- "atualizado_em": "2026-12-15T15:18"
+ "atualizado_em": "2026-12-15T18:01",
+ "versao_leitor": 2
 }

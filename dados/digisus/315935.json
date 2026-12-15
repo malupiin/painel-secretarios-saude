@@ -129,12 +129,78 @@
    "data_consulta": "2024-04-26"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315935/cbbdf62232ec9b515beaafa23dc7d048.pdf",
+   "secretario": "JOSE MARIA DIONIZIO",
+   "prefeito": "ADEMILSON LUCAS FERNANDES",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315935/60f2b3ceedf7414dfbc9985ec0c0d8da.pdf",
+   "secretario": "MARIA DOS ANJOS DE OLIVEIRA GUIMARAES",
+   "prefeito": "ZANIA FARIA SILVA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315935/b8df03d1b1703a9c971554355d201d2c.pdf",
    "secretario": "JOSE MARIA DIONIZIO",
    "prefeito": "ADEMILSON LUCAS FERNANDES",
    "data_consulta": "2025-05-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315935/d1eb4e70d69d11b6c8346b8e5708f72e.pdf",
+   "secretario": "MARIA DOS ANJOS DE OLIVEIRA GUIMARAES",
+   "prefeito": "ZANIA FARIA SILVA",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315935/1572de93749d4067ae5986c5696674a2.pdf",
+   "secretario": "MARIA DOS ANJOS DE OLIVEIRA GUIMARAES",
+   "prefeito": "ZANIA FARIA SILVA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315935/ea37a8e04fe0666f5e4de6c5bea1f322.pdf",
+   "secretario": "BRUNA MARQUES DE SOUSA BARBOSA",
+   "prefeito": "ZANIA FARIA SILVA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -161,5 +227,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315935/ea37a8e04fe0666f5e4de6c5bea1f322.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315935/f2cdc12ba23fd63aba32970a1db0b71f.pdf"
  ],
- "atualizado_em": "2026-12-15T16:13"
+ "atualizado_em": "2026-12-15T18:37",
+ "versao_leitor": 2
 }

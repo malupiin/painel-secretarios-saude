@@ -33,6 +33,16 @@
    "data_consulta": "2023-04-03"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/3fc0f26ebf2875de4b1cec8afcef14bc.pdf",
+   "secretario": "CELSO DO AMARAL",
+   "prefeito": "AFONSO RAIMUNDO DE SOUZA",
+   "data_consulta": "2023-04-03",
+   "formato": "periodo",
+   "data_registro": "2023-04-03"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-08-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/1b46020959ccdf10c989d46c1d1195d7.pdf",
@@ -130,6 +140,16 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2024-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/0c4ef926172ff770748586ab53a5391a.pdf",
+   "secretario": "MAYSA MONTEIRO ROSA",
+   "prefeito": "AFONSO RAIMUNDO DE SOUZA",
+   "data_consulta": "2024-10-03",
+   "formato": "exercicio",
+   "data_registro": "2024-10-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2024-10-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/809bd6994d6b06ccc29ce1d18742527e.pdf",
    "secretario": "MAYSA MONTEIRO ROSA",
@@ -145,12 +165,32 @@
    "data_consulta": "2024-10-04"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/88d4d76a622a90a3dc99842f0900a4e3.pdf",
+   "secretario": "MAYSA MONTEIRO ROSA",
+   "prefeito": "AFONSO RAIMUNDO DE SOUZA",
+   "data_consulta": "2024-10-04",
+   "formato": "periodo",
+   "data_registro": "2024-10-04"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-12-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/28eb096c0ccd018ebb669cb2e2018a01.pdf",
    "secretario": "MAYSA MONTEIRO ROSA",
    "prefeito": "AFONSO RAIMUNDO DE SOUZA",
    "data_consulta": "2024-10-10"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/adb294982ba610eef3f652e00df5162f.pdf",
+   "secretario": "MAYSA MONTEIRO ROSA",
+   "prefeito": "AFONSO RAIMUNDO DE SOUZA",
+   "data_consulta": "2024-11-04",
+   "formato": "exercicio",
+   "data_registro": "2024-11-04"
   },
   {
    "documento": "RAG 2024",
@@ -167,6 +207,188 @@
    "secretario": "MAYSA MONTEIRO ROSA",
    "prefeito": "AFONSO RAIMUNDO DE SOUZA",
    "data_consulta": "2025-03-16"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/6b7cd58965a685cf6507bd10dee62adf.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2025-08-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/46558641230c9cf9dd930c96163f4110.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2025-08-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/c5a78001aa9bec0604b10045efc065f8.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/b0f4307014b423ecf933fce5441bedcc.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/f0ffbb22ff4730e63fbe47abbdd370aa.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/01b79735c3dddf8b105726673a158cd9.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/27a8c171917fe3cf9a663c8aa9edee84.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310830/a2b463fa6d82d3422de7d8e0a612a1b6.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310830/cf0e0f7a0b5f35ba8399f4c7e4fb3120.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310830/a4eb247945c21874f0c8e09a31243aee.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/53bf8d11194b595d5333e64f32bdcd39.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/edf00cff08737eceb71e7ff45c42e30e.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/6486099486ff4f4e22c1b29c85ac2e94.pdf",
+   "secretario": "SILVIO MONTEIRO DE CARVALHO NETO",
+   "prefeito": "TATIANA PIRES PEREIRA COBRA",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -209,5 +431,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/f953c425cdc32cd5dba783761b2b7ea4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/fd58e522bcd97dcfc31742f6cc48b362.pdf"
  ],
- "atualizado_em": "2026-12-15T15:09"
+ "atualizado_em": "2026-12-15T17:56",
+ "versao_leitor": 2
 }

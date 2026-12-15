@@ -183,6 +183,122 @@
    "secretario": "DENILSON SANTA ROSA",
    "prefeito": "MARCELINO CARLOS DIAS BORBA",
    "data_consulta": "2024-09-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/93269b051ea682df2e7a75563c75b755.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/7f9fd3964859d061ea94ace0fffaebca.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/6507291c8b35815c66078516303e8a76.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/ae3955478c84adb21ecd1f34547fffff.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330452/22e0ad83c432a29536ca7ba8a08d5768.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-06-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330452/760f48c7316d338b07b971dfa6cfb7d4.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-06-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/8389f380cd6940dc3c06bb26e90bc423.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/d7fdcb85aaeaf99f61ddc8e54c7167e3.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/2a0b394bacd67c0515099f5fceb681e9.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/6300c20bd63763017321a0db1fefdc1a.pdf",
+   "secretario": "FABIO ALEXANDRE SIMOES LEITE",
+   "prefeito": "CARLOS AUGUSTO CARVALHO BALTHAZAR",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -220,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/f941c746859d1b4251077f38cd26f683.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330452/fa61bfbdc0ca46bf8f1e03d7cbc039d0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:48",
+ "versao_leitor": 2
 }

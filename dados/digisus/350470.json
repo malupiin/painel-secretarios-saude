@@ -33,6 +33,26 @@
    "data_consulta": "2023-05-29"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/9823a9151d2fce0db4501d21f76105a0.pdf",
+   "secretario": "SELMA BAZILIO",
+   "prefeito": "BENEDITO JACKSON BALANCIERI",
+   "data_consulta": "2023-05-29",
+   "formato": "periodo",
+   "data_registro": "2023-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/a6add66c2a81bfb24acd72fa472fa4f6.pdf",
+   "secretario": "SELMA BAZILIO",
+   "prefeito": "BENEDITO JACKSON BALANCIERI",
+   "data_consulta": "2023-05-29",
+   "formato": "periodo",
+   "data_registro": "2023-05-29"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-08-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/eeffcdeeb9e67e2e05af10c480561593.pdf",
@@ -63,6 +83,16 @@
    "secretario": "SELMA BAZILIO",
    "prefeito": "BENEDITO JACKSON BALANCIERI",
    "data_consulta": "2023-05-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/a5f8fdf0eb8334fa64be8f28c998fc60.pdf",
+   "secretario": "SELMA BAZILIO",
+   "prefeito": "BENEDITO JACKSON BALANCIERI",
+   "data_consulta": "2023-05-30",
+   "formato": "periodo",
+   "data_registro": "2023-05-30"
   },
   {
    "documento": "1º RDQA 2023",
@@ -135,6 +165,60 @@
    "secretario": "SELMA BAZILIO",
    "prefeito": "BENEDITO JACKSON BALANCIERI",
    "data_consulta": "2024-06-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/5ed9aab5b0532e7676e34321adbf4948.pdf",
+   "secretario": "CILMARA BASILIO",
+   "prefeito": "JOSE MARCIO RIGOTTO",
+   "data_consulta": "2025-05-07",
+   "formato": "periodo",
+   "data_registro": "2025-05-07"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350470/e1b42aee540302352c2c1843da32841f.pdf",
+   "secretario": "CILMARA BASILIO",
+   "prefeito": "JOSE MARCIO RIGOTTO",
+   "data_consulta": "2025-05-13",
+   "formato": "periodo",
+   "data_registro": "2025-05-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350470/e2cef54c85d47fd9ed0eb76766abe4dc.pdf",
+   "secretario": "CILMARA BASILIO",
+   "prefeito": "JOSE MARCIO RIGOTTO",
+   "data_consulta": "2025-05-13",
+   "formato": "periodo",
+   "data_registro": "2025-05-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/caba663c580cebfa56623c14323e6aff.pdf",
+   "secretario": "CILMARA BASILIO",
+   "prefeito": "JOSE MARCIO RIGOTTO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/1f9c1ae1b73019c9ea5a0725c539449a.pdf",
+   "secretario": "CILMARA BASILIO",
+   "prefeito": "JOSE MARCIO RIGOTTO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -164,5 +248,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/caba663c580cebfa56623c14323e6aff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350470/eeffcdeeb9e67e2e05af10c480561593.pdf"
  ],
- "atualizado_em": "2026-12-15T16:28"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

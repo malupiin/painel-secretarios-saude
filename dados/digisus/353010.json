@@ -119,6 +119,118 @@
    "secretario": "VINICIUS MORENO DA CUNHA",
    "prefeito": "ADEMIRO OLEGARIO DOS SANTOS",
    "data_consulta": "2025-03-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353010/43484c2357833c823ab9c5f81622d000.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353010/1d4b6953a42fa320a84449eacae69690.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353010/9f3951a221a4ebc040ecd321f59e8760.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-26",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/55b86a4712dd4a24fd6688bfbd534884.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/31eef4e2736c78e97299f070fdc6a1cd.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/9dd7bfa1c9a00374a1ce11bdef2a422f.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/10a1ee4599b5a26533ce09fd27f08eb9.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/34d8fd316bbaf0615421089dd16a3aa3.pdf",
+   "secretario": "ANNA CAROLINA FERREIRA LEITE BORNELLI",
+   "prefeito": "EDERSON PANTALEAO DE SOUZA",
+   "data_consulta": "2026-07-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -146,5 +258,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/d27e0a20f197b3bb6b4adbf334c2652c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/e65c88c077e94d152ee4cfb83086c952.pdf"
  ],
- "atualizado_em": "2026-12-15T15:49"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

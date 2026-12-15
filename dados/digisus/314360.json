@@ -119,6 +119,118 @@
    "secretario": "ROBERTO PEREIRA",
    "prefeito": "MARCIO TULIO LEITE ROCHA",
    "data_consulta": "2025-01-02"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/d08d1c38d8a7b8bae6866f0a22ce600a.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/8390a6aa7ef8eb9e34ff03ff30a9faeb.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/01ee0ab4931c5b0b6e8a836fae02902f.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/081574f6b7fe1eb614ffae14038ef2e1.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/de447f0fef22d0b3663961b004b05e70.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/4fe5b75b584f5413a849347017077101.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314360/09ac5fba15910e2e0fe9c335c56d6049.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314360/bd1bd68754eb6c10fa89d8e1d2379ca4.pdf",
+   "secretario": "ROBERTO PEREIRA",
+   "prefeito": "MARCIO TULIO LEITE ROCHA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -146,5 +258,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/de447f0fef22d0b3663961b004b05e70.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314360/e3a8b4200437b695fc0dd84b18dfcec8.pdf"
  ],
- "atualizado_em": "2026-12-15T17:04"
+ "atualizado_em": "2026-12-15T19:06",
+ "versao_leitor": 2
 }

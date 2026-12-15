@@ -47,6 +47,20 @@
    "secretario": "VINICIUS DE PAULA GONZAGA",
    "prefeito": "JOSE DONIZETE ALMEIDA MAIA",
    "data_consulta": "2025-05-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313540/d69165654a2a430f63065fbe007a5bf3.pdf",
+   "secretario": "VINICIUS DE PAULA GONZAGA",
+   "prefeito": "JOSE DONIZETE ALMEIDA MAIA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -58,5 +72,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313540/5af3d4be8cbc4c2f9af0eefe905141e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313540/bff15371c139ff2de291620482d5ed05.pdf"
  ],
- "atualizado_em": "2026-12-15T15:19"
+ "atualizado_em": "2026-12-15T18:01",
+ "versao_leitor": 2
 }

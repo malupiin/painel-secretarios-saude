@@ -25,6 +25,16 @@
    "data_consulta": "2023-01-03"
   },
   {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/dc47205ccb258210a1364ad45e6f279c.pdf",
+   "secretario": "MARCELLE NAYDA PIRES PEIXOTO",
+   "prefeito": "GLAUCO BARBOSA HOFFMAN KAIZER",
+   "data_consulta": "2023-01-11",
+   "formato": "exercicio",
+   "data_registro": "2023-01-11"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-10-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/a8bdf6f72a09273ef08cab2378f0602a.pdf",
@@ -79,6 +89,76 @@
    "secretario": "MARIA BETANIA PESSOA DE PAIVA",
    "prefeito": "GLAUCO BARBOSA HOFFMAN KAIZER",
    "data_consulta": "2025-03-31"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/aa3ca813535b481558a7d21744b25fa2.pdf",
+   "secretario": "MARIA BETANIA PESSOA DE PAIVA",
+   "prefeito": "CARLOS DE FRANÇA VILELA",
+   "data_consulta": "2025-08-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/110311aefe426c2e850f03b48476d49a.pdf",
+   "secretario": "MARIA BETANIA PESSOA DE PAIVA",
+   "prefeito": "GLAUCO BARBOSA HOFFMAN KAIZER",
+   "data_consulta": "2025-12-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-10",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330414/5fe9334f503c00bb180ea31c58c38634.pdf",
+   "secretario": "MARIA BETANIA PESSOA DE PAIVA",
+   "prefeito": "GLAUCO BARBOSA HOFFMAN KAIZER",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/dac39e6202097f85926d30f1eef4646e.pdf",
+   "secretario": "MARIA BETANIA PESSOA DE PAIVA",
+   "prefeito": "GLAUCO BARBOSA HOFFMAN KAIZER",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/5ad22050cb4017f182429d79c12da5b5.pdf",
+   "secretario": "MARIA BETANIA PESSOA DE PAIVA",
+   "prefeito": "GLAUCO BARBOSA HOFFMAN KAIZER",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-07-13",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -99,5 +179,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/dac39e6202097f85926d30f1eef4646e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330414/dc47205ccb258210a1364ad45e6f279c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:19"
+ "atualizado_em": "2026-12-15T19:15",
+ "versao_leitor": 2
 }

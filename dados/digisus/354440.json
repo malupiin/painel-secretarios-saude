@@ -17,6 +17,16 @@
    "data_consulta": "2023-03-21"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354440/a4d4cd29af0c2f7f8b2baf92fc7d8949.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2023-03-21",
+   "formato": "periodo",
+   "data_registro": "2023-03-21"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2023-03-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/50194d9a85f06e70ac3cfe1165c8bf0b.pdf",
@@ -129,12 +139,158 @@
    "data_consulta": "2024-03-26"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/27683de678ff38797b38c7869c79b31f.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2025-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/b32273f3238be1eb54c58f2fde0ab354.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2025-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/3dc6bf7742e34b09da79cb3d4a85dbdc.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354440/ded9a143bad7d5885081f79aa4397aee.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/0dc5188da344f7903da4092f11affdae.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/79adb0e840c3ee85c3ce4a02eef3171a.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-06-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354440/dbfa958772c15a9eb9e9284d40b9bb8c.pdf",
    "secretario": "TIAGO VINICIUS SANTIAGO",
    "prefeito": "JULIO CESAR FELISMINO",
    "data_consulta": "2025-06-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354440/7e248d80c13a347141ea9fec7c6fe830.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354440/b4439dba50bee6d20314e4ae73068bb4.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/5f7e82181afadafd73e9175f55a38f43.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/c31467fe34726636c624f93b482ade37.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/b5a815b4f32679de1ac4376d38be1a10.pdf",
+   "secretario": "TIAGO VINICIUS SANTIAGO",
+   "prefeito": "JULIO CESAR FELISMINO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -168,5 +324,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/e7eae9ad53b46b6ef1654b1ec4b43734.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354440/f5ddd085bc129ed35020d909b495b589.pdf"
  ],
- "atualizado_em": "2026-12-15T15:53"
+ "atualizado_em": "2026-12-15T18:20",
+ "versao_leitor": 2
 }

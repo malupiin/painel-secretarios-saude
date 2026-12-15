@@ -17,6 +17,26 @@
    "data_consulta": "2022-09-12"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/2ff2454e09695ffd636c8065282c054a.pdf",
+   "secretario": "JULIANO DA SILVA FRANCA",
+   "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
+   "data_consulta": "2022-09-12",
+   "formato": "periodo",
+   "data_registro": "2022-09-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/db2841085a3574f29b198d8bfc708806.pdf",
+   "secretario": "JULIANO DA SILVA FRANCA",
+   "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
+   "data_consulta": "2022-09-12",
+   "formato": "periodo",
+   "data_registro": "2022-09-12"
+  },
+  {
    "documento": "2º RDQA 2023",
    "emissao": "2023-10-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/975a2bd0425f681485ecfa4fa8bdaa34.pdf",
@@ -113,6 +133,16 @@
    "data_consulta": "2024-03-04"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/795dbba701440063bfe7754c8462e609.pdf",
+   "secretario": "ADRIANA DE MARQUE MULLER",
+   "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
+   "data_consulta": "2024-03-04",
+   "formato": "exercicio",
+   "data_registro": "2024-03-04"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330310/4fe80add9501ea624e5042cab31bd238.pdf",
@@ -167,6 +197,110 @@
    "secretario": "ADRIANA DE MARQUE MULLER",
    "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
    "data_consulta": "2025-01-07"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330310/4c94fc41ddcd1503622c579e4e3b39d4.pdf",
+   "secretario": "IVAN GLORIA DE SOUZA",
+   "prefeito": "FABRICIO LIMA COUTINHO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330310/a0228242cb6604e0528c38c338343ffd.pdf",
+   "secretario": "IVAN GLORIA DE SOUZA",
+   "prefeito": "FABRICIO LIMA COUTINHO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/4382d480d6e049354a4749b6baaeac6e.pdf",
+   "secretario": "NATALIA DA SILVEIRA VERISSIMO",
+   "prefeito": "FABRICIO LIMA COUTINHO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/b0be215cabd26bff8e48cc636898eda2.pdf",
+   "secretario": "NATALIA DA SILVEIRA VERISSIMO",
+   "prefeito": "FABRICIO LIMA COUTINHO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/65921aa1fd503a3dc6eced757c610891.pdf",
+   "secretario": "NATALIA DA SILVEIRA VERISSIMO",
+   "prefeito": "MARCOS ANTONIO DA SILVA TOLEDO",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-10-14",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/cb057208a6f451ab6ab8add8118f7809.pdf",
+   "secretario": "NATALIA DA SILVEIRA VERISSIMO",
+   "prefeito": "MARCOS ANTONIO DA SILVA TOLEDO",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-10-14",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/53144cdec0670eeb5e63e34ca7d0c26c.pdf",
+   "secretario": "NATALIA DA SILVEIRA VERISSIMO",
+   "prefeito": "MARCOS ANTONIO DA SILVA TOLEDO",
+   "data_consulta": "2026-07-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/a8e8ae15b024ed3ea443318f71680914.pdf",
+   "secretario": "NATALIA DA SILVEIRA VERISSIMO",
+   "prefeito": "MARCOS ANTONIO DA SILVA TOLEDO",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-05-21",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -203,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/dbfab443432808cda3e3235fdf2b0652.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/fce21095f7d7621a9d2b9a92b8fa9027.pdf"
  ],
- "atualizado_em": "2026-12-15T15:36"
+ "atualizado_em": "2026-12-15T18:15",
+ "versao_leitor": 2
 }

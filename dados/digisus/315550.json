@@ -129,12 +129,32 @@
    "data_consulta": "2024-03-13"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/e8451db79eb0f350709140c7134037fe.pdf",
+   "secretario": "MARCIA ELAINE SILVA",
+   "prefeito": "VALDEMIR DIOGENES DA SILVA",
+   "data_consulta": "2024-05-13",
+   "formato": "exercicio",
+   "data_registro": "2024-05-13"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-06-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/035f085a308c576bc69dfdd51f30defe.pdf",
    "secretario": "MARCIA ELAINE SILVA",
    "prefeito": "VALDEMIR DIOGENES DA SILVA",
    "data_consulta": "2024-06-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/15b78bcf3a8a79d0b3cba4633b11cbde.pdf",
+   "secretario": "MARCIA ELAINE SILVA",
+   "prefeito": "VALDEMIR DIOGENES DA SILVA",
+   "data_consulta": "2024-06-18",
+   "formato": "periodo",
+   "data_registro": "2024-06-18"
   },
   {
    "documento": "2º RDQA 2024",
@@ -145,12 +165,154 @@
    "data_consulta": "2024-10-28"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/3fa1b7033f795d9ae670e4ceff6c104a.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/423bea789b6038da0dcef43f4424e847.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-06-04",
+   "formato": "periodo",
+   "data_registro": "2025-06-04"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-06-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315550/a409b3f3b62153d8a20d30fb0d1cfaf6.pdf",
    "secretario": "MARCIA ELAINE SILVA",
    "prefeito": "VALDEMIR DIOGENES DA SILVA",
    "data_consulta": "2025-06-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315550/b26ecb4feade08ec823ac44b809f2bd6.pdf",
+   "secretario": "MARCIA ELAINE SILVA",
+   "prefeito": "VALDEMIR DIOGENES DA SILVA",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315550/ebf51489bded5ca082fbef7e41ed1ae8.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315550/c6f53ecc675c2de3f4b7b6af0a74d494.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/0f79fe0baf8d73f1465e0e4d32d9f903.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/6dabbff6a84efa842721fd5669c25cad.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/0850e81d42c4978fdccaf9c6df4b1abc.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-10-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/c9c4d3336d5ec65f07643457a70b7a7f.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2025-10-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/49e1a8d414d3f885c5274c87ebc97fe0.pdf",
+   "secretario": "VALTER NISIO ANDRADE JUNIOR",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2026-06-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/df7188a6ef32d64ae297e2d820a944ff.pdf",
+   "secretario": "MARCIA ALESANDRA TEMPORIM RODRIGUES JORDAO",
+   "prefeito": "ALVIMAR ADRIANO ALVES",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -187,5 +349,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/e8451db79eb0f350709140c7134037fe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/ef2f5010c64a48d3f9188783ff305880.pdf"
  ],
- "atualizado_em": "2026-12-15T16:17"
+ "atualizado_em": "2026-12-15T18:41",
+ "versao_leitor": 2
 }

@@ -145,6 +145,16 @@
    "data_consulta": "2024-10-21"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/5ae988284a15cac94df7a794aecb8f74.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "MARCO AURELIO DOS SANTOS NEVES",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/6a4e2d4a058f0f7b872d1ca3e6fbf5c2.pdf",
@@ -167,6 +177,168 @@
    "secretario": "DIOGO ALVES FERNANDES",
    "prefeito": "MARCO AURELIO DOS SANTOS NEVES",
    "data_consulta": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351060/36d8d2fb8c13cf459eb7290e2b258776.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "MARCO AURELIO DOS SANTOS NEVES",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/0a85000529b5721142b7b196d7376b79.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/b39c8e94f31e40c29b11dbacb3ba732f.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/8270f66b5c1444ebc47c2d4acf717c21.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/073d39b610136ae461e4467b2269c99b.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/91fefdab3ce545e3854d45e40e37cf73.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/864a4f378bb205f4c747df71cd5247e9.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351060/8bcd0c03c96aee153b4dac1b5e6408ec.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351060/f7385864fdaa1371765bec87012be236.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/ee86947f1ea217f43040eba45e298941.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/6058b6c3a892782dc9c1423cd926e5c9.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/df63bd8129ccfce017905af4896b52a3.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/69a9b49f87470e719f4ed72ea0e7da5d.pdf",
+   "secretario": "DIOGO ALVES FERNANDES",
+   "prefeito": "JOSE ROBERTO DA SILVA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -206,5 +378,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/ee6cbf8be296e83478c5600d7c2a50dc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/ee86947f1ea217f43040eba45e298941.pdf"
  ],
- "atualizado_em": "2026-12-15T15:41"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

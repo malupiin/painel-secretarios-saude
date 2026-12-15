@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352430/3919c0ec8127fc1231d2e2155cf7a036.pdf",
+   "secretario": "ANDRE LUIZ DOMINGUES",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2023-01-19",
+   "formato": "periodo",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352430/487d9d98c131cbe9043ba5a3565608fd.pdf",
+   "secretario": "ANDRE LUIZ DOMINGUES",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2023-01-27",
+   "formato": "periodo",
+   "data_registro": "2023-01-27"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352430/ece9b1e83a8ba50ce969634dc668f5d6.pdf",
@@ -25,6 +45,16 @@
    "data_consulta": "2023-03-07"
   },
   {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352430/83070f0f128d1bb2ba5a3107936e83b8.pdf",
+   "secretario": "ANDRE LUIZ DOMINGUES",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2023-03-07",
+   "formato": "periodo",
+   "data_registro": "2023-03-07"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2025-03-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352430/d4481a609c09e6dd5adf64921b8a10af.pdf",
@@ -39,6 +69,62 @@
    "secretario": "ANDRE LUIZ DOMINGUES",
    "prefeito": "EMERSON RODRIGO CAMARGO",
    "data_consulta": "2024-09-16"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352430/3f6f1e241ef6725143b3519933c55ae9.pdf",
+   "secretario": "SERGIO APARECIDO RAMOS",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352430/9fe5c4a8a906d369f15a4cf1be050d84.pdf",
+   "secretario": "SERGIO APARECIDO RAMOS",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352430/5415ebbecd7d8dfb1de62ed2ef048700.pdf",
+   "secretario": "DIEGO CASSIO RAFAEL BRAULINO NOGUEIRA",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352430/581dde110767552ae57bdfa975e681af.pdf",
+   "secretario": "DIEGO CASSIO RAFAEL BRAULINO NOGUEIRA",
+   "prefeito": "EMERSON RODRIGO CAMARGO",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -55,5 +141,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352430/487d9d98c131cbe9043ba5a3565608fd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352430/83070f0f128d1bb2ba5a3107936e83b8.pdf"
  ],
- "atualizado_em": "2026-12-15T16:35"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

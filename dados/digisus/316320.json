@@ -65,6 +65,56 @@
    "data_consulta": "2023-12-18"
   },
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/53a36526837859448332fb39b97cc6d9.pdf",
+   "secretario": "CELIANDRO DE PAULA SILVERIO",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2023-12-18",
+   "formato": "periodo",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/2a0636f757ab7de77f363965829e750d.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2024-09-23",
+   "formato": "periodo",
+   "data_registro": "2024-09-23"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/1fb185d5ad3b069986ee2bd452d54780.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2024-09-23",
+   "formato": "periodo",
+   "data_registro": "2024-09-23"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316320/f87dab48b4d63f87550d97e6e3c6d9f4.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2024-10-10",
+   "formato": "periodo",
+   "data_registro": "2024-10-10"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316320/94b340d97fa055c8beb6f50a896ab2e0.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2024-10-10",
+   "formato": "periodo",
+   "data_registro": "2024-10-10"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/04013902afefebcdf43c61beb492f880.pdf",
@@ -73,12 +123,56 @@
    "data_consulta": "2025-03-24"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/c34a6d7c6399c24029c3456ca5149e54.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316320/edf909fb1b6eacf814612b21948312ff.pdf",
    "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
    "prefeito": "PAULO SERGIO DA SILVA",
    "data_consulta": "2025-04-29"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/0adb03a9b6f6a6171e45b6a0e01b82a4.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/8910590d5d96cfdc376d35d386d3e079.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2025-05-30",
+   "formato": "periodo",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316320/e53d67413f7a156a9b0c80d33e90fcbd.pdf",
+   "secretario": "ALINI VIVIANI PEREIRA DA SILVA",
+   "prefeito": "PAULO SERGIO DA SILVA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -102,5 +196,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/c1c067c993cd417ed5610416034f8f40.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/c34a6d7c6399c24029c3456ca5149e54.pdf"
  ],
- "atualizado_em": "2026-12-15T17:08"
+ "atualizado_em": "2026-12-15T19:15",
+ "versao_leitor": 2
 }

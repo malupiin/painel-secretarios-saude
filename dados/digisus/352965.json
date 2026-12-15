@@ -127,6 +127,86 @@
    "secretario": "DOUGLAS CESAR LIMA BORTOLO",
    "prefeito": "JOSE CARLOS DA SILVA",
    "data_consulta": "2024-02-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352965/5b5d37da93214c6e8b9397b32d9e4bb3.pdf",
+   "secretario": "DOUGLAS CESAR LIMA BORTOLO",
+   "prefeito": "JOSE CARLOS DA SILVA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352965/8a3091ef7d16da6bad07277cfbb1aa1e.pdf",
+   "secretario": "ALEX ROCHA PIMENTEL",
+   "prefeito": "ALEX ROCHA PIMENTEL",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/c0f563f647295cca954603031c06fdba.pdf",
+   "secretario": "THAIS NOVAIS OLIMPIO",
+   "prefeito": "ALEX ROCHA PIMENTEL",
+   "data_consulta": "2026-06-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/bd2708a748c4bd07a9c82381e21a9b54.pdf",
+   "secretario": "THAIS NOVAIS OLIMPIO",
+   "prefeito": "ALEX ROCHA PIMENTEL",
+   "data_consulta": "2026-06-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/6fdd331f52a71bc9f5e6d024af1e14ea.pdf",
+   "secretario": "ALEX ROCHA PIMENTEL",
+   "prefeito": "ALEX ROCHA PIMENTEL",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/4116ec36376976bd7c7298990605d4d6.pdf",
+   "secretario": "ALEX ROCHA PIMENTEL",
+   "prefeito": "ALEX ROCHA PIMENTEL",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -153,5 +233,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/c0f563f647295cca954603031c06fdba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/c415e8400c6d0c1a496f900a823ca5ab.pdf"
  ],
- "atualizado_em": "2026-12-15T16:36"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

@@ -1,12 +1,416 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/a1abc66fc6b8288f010518fcd3c186bc.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-02-23",
+   "formato": "periodo",
+   "data_registro": "2024-02-23"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/a47e944b9c6ba3308f2dd9a04e2281eb.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-02-23",
+   "formato": "periodo",
+   "data_registro": "2024-02-23"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/e8e6b32fb1a11301400a9903cf93bd04.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/9b4f5a11d4429f8f22fa99ae345a55bb.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/5c1b5a566046c13e14e2c5c40f0bdc9f.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/52d49b339165cea4a2c3e5a4f8c857ac.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316110/5340ef3fe53d69fab5010a887b525e1c.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-03-27",
+   "formato": "periodo",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/03d42596ea20158c9cb69558d2252eb4.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/0aa0bce6cad8562b4071939f7f758188.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-09-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316110/2abc563ab221e83b0cfa1b2192267b1a.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-06-13",
+   "formato": "periodo",
+   "data_registro": "2024-06-13"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/aa1121f6737e74b311a0086ba9d23f88.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/9f3d882f2288ef226a501d881ebbccce.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2025-05-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/2f8f127bb34ae13cd7ec9fe06b6e1191.pdf",
    "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
    "prefeito": "MIGUEL PAULO SOUZA FILHO",
    "data_consulta": "2024-08-14"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/e016dc13a993d24405f472a999978d69.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-08-14",
+   "formato": "periodo",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/1860ef8c59a57a98d2c8f17c69fc31a8.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2024-08-14",
+   "formato": "periodo",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/8dcc895c976d0531aad65a1e3a0c9bbe.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316110/f2ac9c0bdab3cd2090e5f776c4eff06b.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/c9a49974a47c5da07c9e39a0f3f07182.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316110/dc3cf6c5f0e7f3d32f9a57d97c779768.pdf",
+   "secretario": "LUCAS MAQUIEL DE ALMEIDA PARAISO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/fde9974be5d7c83599e725a9bc80baf7.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "EVANILSO APARECIDO CARNEIRO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/9054f2658229da1568e317a2bc830600.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "EVANILSO APARECIDO CARNEIRO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/1e20ca3db3283e65af175559bffed8f7.pdf",
+   "secretario": "WALDERIZ VIEIRA LEITAO",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/1b936eb100b1aaaf27a40d0dd262f895.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "EVANILSO APARECIDO CARNEIRO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-05",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/31b648a7760fdff6c76e1c2178f2e5c6.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "EVANILSO APARECIDO CARNEIRO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-05",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/002ba794b2f2a48149b94bca316e9a98.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/4965af0783cac3b9efe6f194abb631d5.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316110/3f2f00fd5e1a18bd2085b8d6d93da4dc.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316110/484f7ed0ec9ea69fd1b2f4053ceb8d4c.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/73a388affeb4e851bdd3f364044f8656.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/2e4655adcfc485c523c57ff1c3f85c98.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/f52e435d795060ddd32e97ae8710208e.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/41c6334f4d9d3be03869d901a5def7e9.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/af753bf41778350842fe5f0cc9c863d0.pdf",
+   "secretario": "ANDRESSA VIEIRA RODRIGUES",
+   "prefeito": "MIGUEL PAULO SOUZA FILHO",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -44,5 +448,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/f52e435d795060ddd32e97ae8710208e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316110/fde9974be5d7c83599e725a9bc80baf7.pdf"
  ],
- "atualizado_em": "2026-12-15T15:28"
+ "atualizado_em": "2026-12-15T18:09",
+ "versao_leitor": 2
 }

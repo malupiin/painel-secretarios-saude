@@ -137,6 +137,26 @@
    "data_consulta": "2024-10-30"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/ea03fa1205f1ddfd7acc24d06c633cfe.pdf",
+   "secretario": "LILIANE RODRIGUES FERREIRA",
+   "prefeito": "ELANE LUIZ ALVES",
+   "data_consulta": "2024-10-30",
+   "formato": "periodo",
+   "data_registro": "2024-10-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/fcf29b2fd3fcbe568da26421fd49081e.pdf",
+   "secretario": "LILIANE RODRIGUES FERREIRA",
+   "prefeito": "ELANE LUIZ ALVES",
+   "data_consulta": "2024-10-30",
+   "formato": "periodo",
+   "data_registro": "2024-10-30"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310650/5bf5d92d5ccb67a61b5ef20599c3d676.pdf",
@@ -159,6 +179,76 @@
    "secretario": "LILIANE RODRIGUES FERREIRA",
    "prefeito": "ELANE LUIZ ALVES",
    "data_consulta": "2025-03-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/54fe55950bb3c80e56109f353797b850.pdf",
+   "secretario": "LILIANE RODRIGUES FERREIRA",
+   "prefeito": "LÁZARO PEREIRA NEVES",
+   "data_consulta": "2025-08-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/2ecc03d4d160c37876fb257845d3cfa5.pdf",
+   "secretario": "LILIANE RODRIGUES FERREIRA",
+   "prefeito": "LÁZARO PEREIRA NEVES",
+   "data_consulta": "2025-08-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310650/b6cb821ff16360193ac7347323419c70.pdf",
+   "secretario": "CRISTIANO OLIVEIRA COELHO",
+   "prefeito": "ELANE LUIZ ALVES",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310650/c821ffe299f1302998a2109063a14178.pdf",
+   "secretario": "CRISTIANO OLIVEIRA COELHO",
+   "prefeito": "ELANE LUIZ ALVES",
+   "data_consulta": "2026-03-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/91f09ed40c41fe730879fed818b1bf5f.pdf",
+   "secretario": "CRISTIANO OLIVEIRA COELHO",
+   "prefeito": "ELANE LUIZ ALVES",
+   "data_consulta": "2026-11-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -190,5 +280,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/ea03fa1205f1ddfd7acc24d06c633cfe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/fcf29b2fd3fcbe568da26421fd49081e.pdf"
  ],
- "atualizado_em": "2026-12-15T15:57"
+ "atualizado_em": "2026-12-15T18:28",
+ "versao_leitor": 2
 }

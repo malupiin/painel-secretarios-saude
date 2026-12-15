@@ -161,6 +161,16 @@
    "data_consulta": "2024-11-05"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/c79efd5635d699d3d979b9834ddfcdea.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "GOMIDES FERRAZ NETO",
+   "data_consulta": "2024-12-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-19"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355535/56dc46a13456a0a1c3ead7fb3b47768a.pdf",
@@ -169,12 +179,144 @@
    "data_consulta": "2025-03-24"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355535/40acb44ff2bb210e03b355eb89ef3937.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "GOMIDES FERRAZ NETO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/5eb5092a81b5e29b5b50d5341cf4a46f.pdf",
    "secretario": "MARIANA AMORIM DE OLIVEIRA",
    "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
    "data_consulta": "2025-06-16"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/0cd13fdf99976e3b4376479aac31d6bc.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/ed6cbc95c82c52528d763b2bee8c96cf.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2025-10-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/c1a7ef023f27fc1ff0a5d15d7d1476d5.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2025-10-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/cda9e1d824cf5ce32245a35096f576d0.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2026-02-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/bfb7942d2b3aaac0e6373e7421dd71eb.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2026-02-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355535/bc2f77f4592b5a53f0377e1a267adc09.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2026-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355535/cc6589c6797d5b973867d85257ae9552.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2026-03-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/fdcd832d8ee1cfac38b3339391184e20.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/aaa87ce38660d7873368fee7906afcb3.pdf",
+   "secretario": "MARIANA AMORIM DE OLIVEIRA",
+   "prefeito": "VANDERLEI RODRIGUES DA CRUZ",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -212,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/fbeab2ce7d45ce240b6bc8dfa4b33f71.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355535/fdcd832d8ee1cfac38b3339391184e20.pdf"
  ],
- "atualizado_em": "2026-12-15T16:45"
+ "atualizado_em": "2026-12-15T18:56",
+ "versao_leitor": 2
 }

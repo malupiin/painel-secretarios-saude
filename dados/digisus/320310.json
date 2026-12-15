@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/f5571af47ccecabae6c6de3cccf66320.pdf",
+   "secretario": "SANDRA REGINA LUPIM SANTOS",
+   "prefeito": "SERGIO FARIAS FONSECA",
+   "data_consulta": "2022-06-30",
+   "formato": "periodo",
+   "data_registro": "2022-06-30"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-04-12",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/e068fc74dc78f7d1aa855ecab5ada743.pdf",
@@ -89,6 +99,16 @@
    "data_consulta": "2024-07-17"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/710f2880fbe2f1d39bfd5da7a0fd48d6.pdf",
+   "secretario": "SANDRA REGINA LUPIM SANTOS",
+   "prefeito": "SERGIO FARIAS FONSECA",
+   "data_consulta": "2024-07-17",
+   "formato": "periodo",
+   "data_registro": "2024-07-17"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/b4589ac0a5f80ef5994b99c678192c61.pdf",
@@ -103,6 +123,238 @@
    "secretario": "SANDRA REGINA LUPIM SANTOS",
    "prefeito": "SERGIO FARIAS FONSECA",
    "data_consulta": "2025-02-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/dc3a98c6486ed9941ca6e5558bc5667b.pdf",
+   "secretario": "SANDRA REGINA LUPIM SANTOS",
+   "prefeito": "SERGIO FARIAS FONSECA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320310/f3bcc47801a0ced201afce1bd88698a0.pdf",
+   "secretario": "SANDRA REGINA LUPIM SANTOS",
+   "prefeito": "SERGIO FARIAS FONSECA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/37a0339a9b7b628e52b4842da2a249fa.pdf",
+   "secretario": "SANDRA REGINA LUPIM SANTOS",
+   "prefeito": "SERGIO FARIAS FONSECA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320310/8c6758d21fccaa517ecf1e5aedc029e0.pdf",
+   "secretario": "SANDRA REGINA LUPIM SANTOS",
+   "prefeito": "SERGIO FARIAS FONSECA",
+   "data_consulta": "2025-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/3ed8d663d37d8ac575451a9ace029114.pdf",
+   "secretario": "AMANDA DA SILVA",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/e2b09ea2ae13cc50d0949cab8796974a.pdf",
+   "secretario": "AMANDA DA SILVA",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2025-12-31",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/74d3a1e0d4cffeb7297620374cc44c4f.pdf",
+   "secretario": "AMANDA DA SILVA",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2025-12-31",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/03337518adfa8afedf0aca9c1c168af8.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320310/78e067e46ed412355a02da6936b32650.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/41308870dc893750762cddffca7a9563.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320310/e4f186bf33ea1bed7b608b8993401038.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/c749b0e0f679fec5b3e39beaef1778a6.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/91a72ac76fbcab25175f9c7365747981.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/4854e9e519bd21d583ab124f72245982.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/d2a088a9d4a206f4f34f1a87fd54b4ff.pdf",
+   "secretario": "AMANDA DA SILVA BENEVENUTO",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/58e878b5409d024598d0250460b4072a.pdf",
+   "secretario": "ISIS SPALA VIANA BINOTI",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/24bcbd0ad46738832588dcf589a56d73.pdf",
+   "secretario": "ISIS SPALA VIANA BINOTI",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/f8bfc269ee169d2365c7e3c8ec65747d.pdf",
+   "secretario": "ISIS SPALA VIANA BINOTI",
+   "prefeito": "JOSE VALERIO BINOTI NETTO",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -140,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/f8bfc269ee169d2365c7e3c8ec65747d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320310/ffcc701540dfffe7ff867b1bec1b4745.pdf"
  ],
- "atualizado_em": "2026-12-15T16:22"
+ "atualizado_em": "2026-12-15T18:43",
+ "versao_leitor": 2
 }

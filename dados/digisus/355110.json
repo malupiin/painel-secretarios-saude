@@ -41,6 +41,34 @@
    "data_consulta": "2024-10-30"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/0c9c2887e0caf930a679d3ade2cb0545.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/f938073252b0fc12c1a724f0de99d17c.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2025-05-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/f3743fee2b8668090886b316771c1c24.pdf",
@@ -191,6 +219,90 @@
    "secretario": "MARCOS PAULO MACHADO",
    "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
    "data_consulta": "2025-05-18"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/0cae9ca96e2c5a535d66963b73db151d.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/96b3f2aa2e89c291579a3201bc1f9c23.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/52a76ef0f81ed5586a896110f5099af6.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2026-02-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355110/ac14ade954c3b0788e743a79d8d578b1.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/07b5809e790ff61a048a639293f1a025.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2026-02-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355110/5f808e2eefaac1c4d8dd142c616c2a1c.pdf",
+   "secretario": "MARCOS PAULO MACHADO",
+   "prefeito": "GUSTAVO DE SOUZA BARROS VIEIRA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -227,5 +339,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/f3743fee2b8668090886b316771c1c24.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355110/f938073252b0fc12c1a724f0de99d17c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:55"
+ "atualizado_em": "2026-12-15T18:21",
+ "versao_leitor": 2
 }

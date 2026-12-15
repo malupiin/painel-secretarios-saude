@@ -151,6 +151,104 @@
    "secretario": "ELAINE CRISTINA TONI XAVIER",
    "prefeito": "HUMBERTO ZANINOTO MALDONADO",
    "data_consulta": "2025-03-25"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352750/a4f3f4e8fda48a1aa73aabc09470e495.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352750/c68216af3c255126eb5dbfdbdad69436.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352750/61cc4cfd7d20204606da848c4ca88f3b.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352750/5db932ad68c5ba9e1eafcd35ace61e20.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352750/85e40c63fd6aa45cd86e395b0edb9d43.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352750/89e3ae80bdfce24959291d1d68d65b83.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352750/4bd82519feb982d7ab29cc410eb3c515.pdf",
+   "secretario": "ELAINE CRISTINA TONI XAVIER",
+   "prefeito": "ADEMIR MANTOVANELLI",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -181,5 +279,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352750/cd6290d7aff832b2233a5c62202a2d9a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352750/e3b4bd372560deb7335ef6b52d68dfa2.pdf"
  ],
- "atualizado_em": "2026-12-15T16:38"
+ "atualizado_em": "2026-12-15T18:54",
+ "versao_leitor": 2
 }

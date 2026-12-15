@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-02-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/9ff83ca59534ffff1eb95381df0472a5.pdf",
+   "secretario": "ROBERTA DE OLIVEIRA MENDES",
+   "prefeito": "LEANDRO LUIZ DE OLIVEIRA",
+   "data_consulta": "2022-05-12",
+   "formato": "exercicio",
+   "data_registro": "2022-05-12"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-02-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/704186fe877f71f80e77e40b31cfe427.pdf",
@@ -161,12 +171,164 @@
    "data_consulta": "2025-02-04"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313140/ba3277debefbe00a03db8784e654203e.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2025-04-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-21"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313140/8875a43c0c20f5b5fbc7fd39c978c686.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2025-04-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-21"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313140/b9cc0d8aa53e650275973bd5a16d9752.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2025-04-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-21"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/8e7ca5bafef22d47205f18d3f0545df1.pdf",
    "secretario": "CAMILA MENDES COSTA",
    "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
    "data_consulta": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/af599fc9b7f61d2d75cf402bc94ea879.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/a4c3e7c7be6d9928b882e9573ccfe314.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/d4d8e15d3097aa627779139e2b9fdd9e.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/82b79253c6d7f204bd9018af95882551.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/602f0cd166c899880ad8241ffa848324.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/29f38a2be7a4281f5295fdccd7fee68e.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/203a106fd2dc2569d10ee6cc3286dbad.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/a5b1558cbab678ea01664b452067d683.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/d1919e586024abe0155960a3e00b3936.pdf",
+   "secretario": "CAMILA MENDES COSTA",
+   "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -205,5 +367,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/e0a344e6fa30d57bca10a35348dc46ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/eee49e9ffd76ca01f8d59c24e30cae6e.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:36",
+ "versao_leitor": 2
 }

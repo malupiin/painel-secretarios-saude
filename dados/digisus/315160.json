@@ -183,6 +183,124 @@
    "secretario": "ANDRE LUIZ DE MORAIS PARULA",
    "prefeito": "ANTONIO LUIZ BOTELHO",
    "data_consulta": "2025-04-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/795bf1e495f6876dc4cefd037eb8200e.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/64ea0001af44431321b5db3c32eb418a.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/f2fafd714d227e0d948e5bfc02ab5811.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315160/aa9f8644af5bcffdb88943cf7a238571.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2025-10-02",
+   "formato": "periodo",
+   "data_registro": "2025-10-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315160/3da17252a4036e0e4e6771b7e4bc7b72.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2025-10-02",
+   "formato": "periodo",
+   "data_registro": "2025-10-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/cc56838002a74816a0dbd0d091ae8364.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/b033312faf1dc1e5b648047188f09d10.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/08cf40453291b374628a353da747bed6.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2026-07-22",
+   "formato": "periodo",
+   "data_registro": "2026-07-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/66762de661e3f40e952cd165143533ed.pdf",
+   "secretario": "ANDRE LUIZ DE MORAIS PARULA",
+   "prefeito": "ANTONIO LUIZ BOTELHO",
+   "data_consulta": "2026-07-22",
+   "formato": "periodo",
+   "data_registro": "2026-07-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -219,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/f2258317be83988626d8735decc66b83.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/f2fafd714d227e0d948e5bfc02ab5811.pdf"
  ],
- "atualizado_em": "2026-12-15T15:24"
+ "atualizado_em": "2026-12-15T18:08",
+ "versao_leitor": 2
 }

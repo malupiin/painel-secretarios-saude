@@ -151,6 +151,152 @@
    "secretario": "LUIS AUGUSTO DA SILVA",
    "prefeito": "VALDIR DA COSTA LOPES",
    "data_consulta": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/30867c17eb75fa5c330b2a15c9f4fddf.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/0f0103499fc2236c7ad2dd3e3be4eb50.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/2504b34dc293b73a6a2fecbc36e14b5c.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/b50a8011e08069d77e79f1e6a01dcc3e.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/3e54d34eb4af27e6b92fc1e61a977f4e.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312340/5eb57fdb3ffe259d0cdcf8da1ad36732.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/14ba82b0999340e5943bb40736146e92.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312340/562ffbf9f36564e1555fd8a48ed8311e.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/0d6677a91de14ec07ccdfe7b2241aa6b.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/3c64c255bdad1f3fe673406397ca3b47.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/9f2637fe6af52a328a54250c6cec91b3.pdf",
+   "secretario": "LUIS AUGUSTO DA SILVA",
+   "prefeito": "VALDIR DA COSTA LOPES",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/f738e609a6bb725770fc2d7515360cc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312340/ffdd315236970f67baafaaad85ddcb6c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:03"
+ "atualizado_em": "2026-12-15T18:32",
+ "versao_leitor": 2
 }

@@ -33,6 +33,16 @@
    "data_consulta": "2022-12-13"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/c175f627a2143eca89e35ba97f699b5f.pdf",
+   "secretario": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "prefeito": "PAULO ELIAS RODRIGUES",
+   "data_consulta": "2022-12-13",
+   "formato": "periodo",
+   "data_registro": "2022-12-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-03-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/79f82e68e51f3b5c36e5784dcec48a46.pdf",
@@ -191,6 +201,156 @@
    "secretario": "RENATA DINIZ FERREIRA RODRIGUES",
    "prefeito": "PAULO ELIAS RODRIGUES",
    "data_consulta": "2025-02-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/3e22af22c23e5a2ccad3796b3b90e8dd.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2025-05-23",
+   "formato": "periodo",
+   "data_registro": "2025-05-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/bc5bbeefebba4e2fe81645d72d11600f.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/9d2c22e8a87c20ca31d8ca56bcaa26c9.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313810/880b044504623ec5b5d7d6a45063094a.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2025-12-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-17",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313810/9d4788cbf207005fb2eeb4d6e699da80.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2025-12-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-17",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/9655e6bbac48ef6edd06db9418fdf87d.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/01bc74849a66fee5165b283201201813.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/78b664df8dfc0a1ddd597430cb47abc9.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2026-04-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-17",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/81a6876481bc402393ecbe894b570a90.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2026-04-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-17",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/19e47f12a83b8ede843537f1c5fd7d00.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/5193ebf49bf04eac8d4b13d9d118efb7.pdf",
+   "secretario": "LORENA RODRIGUES ROCHA RIBEIRO",
+   "prefeito": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -231,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/efea7049073637250c54cb2e77bd5371.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/fddb89ace380cfa6b2b87f3a68ad204f.pdf"
  ],
- "atualizado_em": "2026-12-15T16:04"
+ "atualizado_em": "2026-12-15T18:32",
+ "versao_leitor": 2
 }

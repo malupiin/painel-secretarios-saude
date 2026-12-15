@@ -97,12 +97,232 @@
    "data_consulta": "2024-02-03"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/6a2c93b1c740e889038964db5e84ab20.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "VICENTE WAGNER GUIMARAES PEREIRA",
+   "data_consulta": "2024-05-21",
+   "formato": "exercicio",
+   "data_registro": "2024-05-21"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-03-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/80b49ac70bd43bc934e60348ba470b06.pdf",
    "secretario": "JOSE FERNANDO PINTO",
    "prefeito": "VICENTE WAGNER GUIMARAES PEREIRA",
    "data_consulta": "2024-09-28"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/c286587a2e10aa62ab0a001f02d0db5e.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "VICENTE WAGNER GUIMARAES PEREIRA",
+   "data_consulta": "2025-11-23",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315260/554ed33a251ddf9e03a362f92b4a5f8e.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "VICENTE WAGNER GUIMARAES PEREIRA",
+   "data_consulta": "2025-10-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/cdfb343c40cc2e54d4b7a0c0368fa0f3.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "VICENTE WAGNER GUIMARAES PEREIRA",
+   "data_consulta": "2025-11-23",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315260/02b56c01ba9443a17247b2a6f329cb0c.pdf",
+   "secretario": "JOSE FERNANDO PINTO",
+   "prefeito": "VICENTE WAGNER GUIMARAES PEREIRA",
+   "data_consulta": "2025-10-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/225ec6382b95119f510a37182a9ef31c.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/59071c057d266f3f0e61299486c4e81a.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/ca1a07c120c94d0716a1b55ae1e981bf.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/560ab97ce213acf3b129bd4428f44ba9.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2025-11-24",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/6ede34b3fec2a1009ee018ae56bfa57f.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315260/131abd19710ce5855c1a3913f432f3c8.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/ba75f3430f134d7cbc1af7362c0478ef.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315260/dd528c96dd0fe3ca174eae6f3cd94fe7.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/9d5a2ee80436f875e08692bb21a91340.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/3b0669749db7aa9891f748b8c0e3f346.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/2e1a2ef58de2d8e065bfd927fa227fae.pdf",
+   "secretario": "MARCIO ALEXANDRE",
+   "prefeito": "RAULYSSON MAGELLA MANCILHA JUNIOR",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -136,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/ca1a07c120c94d0716a1b55ae1e981bf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/cdfb343c40cc2e54d4b7a0c0368fa0f3.pdf"
  ],
- "atualizado_em": "2026-12-15T17:04"
+ "atualizado_em": "2026-12-15T19:11",
+ "versao_leitor": 2
 }

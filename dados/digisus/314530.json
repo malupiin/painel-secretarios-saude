@@ -137,6 +137,16 @@
    "data_consulta": "2024-11-12"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/5465b0ccc486d64784093c818ee10c5f.pdf",
+   "secretario": "ERIDIANE ALVES DOS SANTOS",
+   "prefeito": "MILTON COELHO DE OLIVEIRA",
+   "data_consulta": "2024-11-12",
+   "formato": "periodo",
+   "data_registro": "2024-11-12"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/b64e8738e12822672503da4fcde7ae2e.pdf",
@@ -145,12 +155,144 @@
    "data_consulta": "2025-02-25"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/40a2d2ece7ca16a73a879dd70cf1dd04.pdf",
+   "secretario": "ERIDIANE ALVES DOS SANTOS",
+   "prefeito": "MILTON COELHO DE OLIVEIRA",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314530/0a7811906252da6cff1fd498fce863c9.pdf",
    "secretario": "ERIDIANE ALVES DOS SANTOS",
    "prefeito": "MILTON COELHO DE OLIVEIRA",
    "data_consulta": "2025-05-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314530/c8714143e65ed205145ce86543622759.pdf",
+   "secretario": "ERIDIANE ALVES DOS SANTOS",
+   "prefeito": "MILTON COELHO DE OLIVEIRA",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/941792617e4216d3243c5b70951ada23.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/832f6f92de8c2f4760c7c499d4f726e5.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/6e5a446a4fa70f721dca5ebb272d8abc.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2026-01-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/78f637c5b77989f6a3e563152990ef88.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2026-01-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314530/8f2bbc0803b8b2547bb4ac8eb84b7d4c.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/b1857f82eecef2cb30bd29121ba2d660.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/fa51810ff952a0747014a3597543d188.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/e78e8920d503115ee488bf30e351acb2.pdf",
+   "secretario": "JOSE CARLOS BARBOSA SILVA",
+   "prefeito": "VIVIANE BARBOSA PENA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +327,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/e78e8920d503115ee488bf30e351acb2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314530/fa51810ff952a0747014a3597543d188.pdf"
  ],
- "atualizado_em": "2026-12-15T16:13"
+ "atualizado_em": "2026-12-15T18:39",
+ "versao_leitor": 2
 }

@@ -143,6 +143,94 @@
    "secretario": "LEANDRO BRITO DE ANDRADE",
    "prefeito": "ADEMIR COSTA GOBIRA",
    "data_consulta": "2025-02-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/c9021d265c21ed25ca34aea43c873572.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/98d1e43a99b7e634284eaf84ed0ade00.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/582c7014f5c7d6e189a471903eb406c5.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/0392cb0cabc035498d2e330b6afe4566.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310170/eaebe1907de5c02689455424f24109e7.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310170/5cd6d5aca4a4fa2c5e70610a04af9cb3.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/bcc9711e3a9ca9f6e9c4bc384465972e.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/97a1415e0d3f693a0ec9dc59dce74900.pdf",
+   "secretario": "JEILZA MOREIRA DA CRUZ BARRETO",
+   "prefeito": "EDUARDO OLIVEIRA BRASILEIRO",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -173,5 +261,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/f22d1ad0d6c3bda77a78b026b1dc8fdc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/feafa8c57ec33f57381cc2500650eefb.pdf"
  ],
- "atualizado_em": "2026-12-15T15:07"
+ "atualizado_em": "2026-12-15T17:55",
+ "versao_leitor": 2
 }

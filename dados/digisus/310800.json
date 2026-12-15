@@ -255,6 +255,142 @@
    "secretario": "POLIANA SILVEIRA",
    "prefeito": "LUIZ CLAUDIO DA MATA",
    "data_consulta": "2025-04-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/4afc45ed79b5115c756fb0021663676b.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2025-04-29",
+   "formato": "exercicio",
+   "data_registro": "2025-04-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/29bcaf2fbc785d80c59b536b61f1c244.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/4bfe0646170509775ff22f43902e6460.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/920ad0b1dbf4e5a69e04106e43d217a4.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310800/d3b9bece40e7b5c8d14e3370f7b07374.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310800/200feb6e5e0ed55c6dfc0ef35e41b8e4.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/ca2c075a4aa2f6f00971b66a9d335c7f.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310800/74e98de80689007c5d5a8af0ee455d12.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/05938f6ce16155845c55592614b49310.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-09-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/41cc04a19ee96dc4b115a32869db3c34.pdf",
+   "secretario": "POLIANA SILVEIRA",
+   "prefeito": "LUIZ CLAUDIO DA MATA",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -301,5 +437,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/eba9745311e599052acafb729838b8a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310800/fe68ee447c0b9def63289d98a84c8275.pdf"
  ],
- "atualizado_em": "2026-12-15T15:58"
+ "atualizado_em": "2026-12-15T18:28",
+ "versao_leitor": 2
 }

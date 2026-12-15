@@ -137,6 +137,16 @@
    "data_consulta": "2024-05-23"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/024b32db9dca47d742ee733e7a02f6c6.pdf",
+   "secretario": "CASSIA MARIA DOS SANTOS",
+   "prefeito": "LUIZ ANTONIO DE SOUSA",
+   "data_consulta": "2024-05-23",
+   "formato": "exercicio",
+   "data_registro": "2024-05-23"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/b653a4e938241deda99706a832e910a0.pdf",
@@ -159,6 +169,136 @@
    "secretario": "CASSIA MARIA DOS SANTOS",
    "prefeito": "LUIZ ANTONIO DE SOUSA",
    "data_consulta": "2024-06-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/4379c4324c67cec8fa10a592802beba4.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/fbb13e12b073e36f228b9049a70f5bfd.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/0bff556ba1fbfe702917e85affede8cf.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/34ad57015a1de4ed0dc8913bc08ffa04.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/e8b3cd6c3ddeaed59bf11d76fde769af.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/019a1655aea1cd483e37c27761fb2417.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311560/b47656ca726c4fa820f13dd2fdff0f4d.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-09-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311560/9402d00fa98e49e08006a7d45eae81c8.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-09-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/78ff5b798f453855d83755d5219168b1.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/20f5efcf00c822f79b7ffef10e303e56.pdf",
+   "secretario": "HELDER GONCALVES RIOS DE ANDRADE",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/bbed38ee7030bacbebdeb80c8559acba.pdf",
+   "secretario": "BRENDA GONCALVES VIEIRA",
+   "prefeito": "JOSE ROSA FILHO",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -195,5 +335,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/fb12d2d6af8b7f40927dfc54358c74f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/fbb13e12b073e36f228b9049a70f5bfd.pdf"
  ],
- "atualizado_em": "2026-12-15T15:56"
+ "atualizado_em": "2026-12-15T18:26",
+ "versao_leitor": 2
 }

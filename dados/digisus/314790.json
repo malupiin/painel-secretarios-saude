@@ -97,6 +97,16 @@
    "data_consulta": "2024-03-04"
   },
   {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314790/959c4d746e59a7312a9ead73841cbe54.pdf",
+   "secretario": "THIAGO AGNELO DE SOUZA SALUM",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2024-03-04",
+   "formato": "periodo",
+   "data_registro": "2024-03-04"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-05-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/a0e66f8e179b10d713048865f692e4a0.pdf",
@@ -113,6 +123,16 @@
    "data_consulta": "2024-05-18"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/4a53bf63532ee1ebf0420f9988b3e6f3.pdf",
+   "secretario": "THIAGO AGNELO DE SOUZA SALUM",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2024-09-15",
+   "formato": "periodo",
+   "data_registro": "2024-09-15"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/87ac62173c3545e69b23d99edc461b8b.pdf",
@@ -121,12 +141,182 @@
    "data_consulta": "2025-02-04"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/180d449640704aa2643f312203591067.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2025-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-02-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314790/07ea1af646b4c3f87856a4feb22855c6.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/392f3c670fe7464e1e447b6484087017.pdf",
    "secretario": "RANDAL DE OLIVEIRA VARGAS",
    "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
    "data_consulta": "2025-05-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/ddea62f0c0759c334db2a310e30fbbc1.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/a6129fcb2dcaf552c5f1af5c9e6003e3.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "CARLOS RENATO LIMA REIS",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/28ec64159b555201e0970a7a543882cf.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "CARLOS RENATO LIMA REIS",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/8569f7e51a4959ebeaaa8360a2a94b5f.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-09-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/25fc0a0e3f9a5d1589d777c848012c32.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-09-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314790/495b096646b6a5ebd0c6a3fe9c47f441.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314790/708b054e380e7c7e6ca024c313b4766c.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/282bd9ab8dd172662b7ff08a51456371.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "MAURICIO ANTONIO DA SILVA",
+   "data_consulta": "2026-04-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-25",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/9373ea97582a485ce5a49f77d776e5e2.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "MAURICIO ANTONIO DA SILVA",
+   "data_consulta": "2026-04-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/c96757d816f38ec929c304c52936f463.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "MAURICIO ANTONIO DA SILVA",
+   "data_consulta": "2026-04-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-25",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/24cd38931baed0a289489214bab95210.pdf",
+   "secretario": "RANDAL DE OLIVEIRA VARGAS",
+   "prefeito": "MAURICIO ANTONIO DA SILVA",
+   "data_consulta": "2026-04-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -162,5 +352,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/e62538f57abdc67455d2f82c463e2ed4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/ed8c14741661c87ba2afa79cdfd671fb.pdf"
  ],
- "atualizado_em": "2026-12-15T17:03"
+ "atualizado_em": "2026-12-15T19:10",
+ "versao_leitor": 2
 }

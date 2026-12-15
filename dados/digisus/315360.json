@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/1a66ee7824f186a75ef0f401caf06aea.pdf",
+   "secretario": "JOSE EVANGELISTA SANTOS",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2022-08-11",
+   "formato": "exercicio",
+   "data_registro": "2022-08-11"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315360/2959bb00058d88d5855f819bcd1fbe97.pdf",
@@ -105,6 +115,16 @@
    "data_consulta": "2024-05-24"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/d842355cd3ed3a68760adeab8e58d65b.pdf",
+   "secretario": "JOSE EVANGELISTA SANTOS",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2024-06-04",
+   "formato": "exercicio",
+   "data_registro": "2024-06-04"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-02-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/a7930d75181a995573cd7587aef665a0.pdf",
@@ -143,6 +163,82 @@
    "secretario": "EMILIANE ALVES FRANCA",
    "prefeito": "JOCIMAR C¿SAR BRAND¿O",
    "data_consulta": "2024-09-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/e59c4824f055a9d5e815e66190f2da6a.pdf",
+   "secretario": "EMILIANE ALVES FRANCA",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2025-04-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-01"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/36daa4c2b1686d8b3638a4cf1ac0f910.pdf",
+   "secretario": "EMILIANE ALVES FRANCA",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2025-04-09",
+   "formato": "periodo",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/47ce35923f98ce018b457fb07dc177c0.pdf",
+   "secretario": "EMILIANE ALVES FRANCA",
+   "prefeito": "JOSÉ ROBERTO FILHO",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315360/4a7df6df9e1935abd2085b5f651e4b64.pdf",
+   "secretario": "EMILIANE ALVES FRANCA",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315360/773e6796fae3e74d358444dabc0b33d0.pdf",
+   "secretario": "EMILIANE ALVES FRANCA",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/9df048445e877f75379f4f88a61426f8.pdf",
+   "secretario": "EMILIANE ALVES FRANCA",
+   "prefeito": "JOCIMAR C¿SAR BRAND¿O",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -173,5 +269,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/e59c4824f055a9d5e815e66190f2da6a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/e85ba6360a2f7ea0304714276ef495ce.pdf"
  ],
- "atualizado_em": "2026-12-15T15:26"
+ "atualizado_em": "2026-12-15T18:08",
+ "versao_leitor": 2
 }

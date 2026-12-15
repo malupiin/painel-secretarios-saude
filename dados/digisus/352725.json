@@ -145,12 +145,122 @@
    "data_consulta": "2024-06-11"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/20e3535559acedefa4f481d24b41d7c2.pdf",
+   "secretario": "TAIS CRISTINA BORGES DO PRADO",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2024-06-19",
+   "formato": "exercicio",
+   "data_registro": "2024-06-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/e1b63495add6a5eedfc58121b4bf7b67.pdf",
+   "secretario": "TAIS CRISTINA BORGES DO PRADO",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-02-07",
+   "formato": "exercicio",
+   "data_registro": "2025-02-07"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352725/1a79dd7d432f9c054788559c7dc564eb.pdf",
+   "secretario": "TAIS CRISTINA BORGES DO PRADO",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352725/cc9a67b3b2df15c0f3a6b3f9283a1ca7.pdf",
+   "secretario": "TAIS CRISTINA BORGES DO PRADO",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-02-13"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352725/adff3b815323ac34828ab20778b4a5b4.pdf",
    "secretario": "TAIS CRISTINA BORGES DO PRADO",
    "prefeito": "ODECIO RODRIGUES DA SILVA",
    "data_consulta": "2025-03-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/83bbdc13f58dac64d1db957579926e04.pdf",
+   "secretario": "FERNANDO CRISTIANO LAVECCHIA",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/043ce7e7218eb76306931257d1661ec7.pdf",
+   "secretario": "FERNANDO CRISTIANO LAVECCHIA",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/621544755f894ecfd65c6787dc0ce283.pdf",
+   "secretario": "FERNANDO CRISTIANO LAVECCHIA",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/4e74df84659bae85fa4a6dfa37611202.pdf",
+   "secretario": "FERNANDO CRISTIANO LAVECCHIA",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/ceda108b3adf7dd004f9d498a5b864da.pdf",
+   "secretario": "FERNANDO CRISTIANO LAVECCHIA",
+   "prefeito": "ODECIO RODRIGUES DA SILVA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -183,5 +293,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/e27760697fe090124c5d9b45bce77901.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352725/f2b33614f02a45f667bbed3817af0b33.pdf"
  ],
- "atualizado_em": "2026-12-15T15:43"
+ "atualizado_em": "2026-12-15T18:20",
+ "versao_leitor": 2
 }

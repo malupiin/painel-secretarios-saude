@@ -33,6 +33,16 @@
    "data_consulta": "2023-03-30"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353630/7181e20fb39c4980600471b0505915ef.pdf",
+   "secretario": "ADRIANE MITIKO SAITA",
+   "prefeito": "JOSÉ MAURO BARCELLOS",
+   "data_consulta": "2023-03-30",
+   "formato": "periodo",
+   "data_registro": "2023-03-30"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-12-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/4769d9d391013fb8c15e90204879590a.pdf",
@@ -207,6 +217,160 @@
    "secretario": "FABIANA LOPES DE FIGUEIREDO",
    "prefeito": "JOSÉ MAURO BARCELLOS",
    "data_consulta": "2025-01-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/edd7ec375f623d2fa0217409025bbcd0.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-07-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/1b83794751e7b7413f51f416b6e60d3b.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-07-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/a9cde0e0decf70ec6d9d8d4278f47791.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-11-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/48baf3a35fa2569dd9e322edc96e9486.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-11-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353630/6ffbf9b3849aaf8978aba12d7ca4857d.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353630/9a887e246f32894a8ced26ff21afc3a2.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353630/bb0059b7bf50bfffce1a66b4a652a628.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/b8df12a0c1de81222ac4fc8c2816ac8a.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/e3888713625e6185f0c1c28135f0db58.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/41159b0b81f077a123431fb2f384a35e.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/7dd53057fcb0539fb1c6eae6c088d067.pdf",
+   "secretario": "FABIANA LOPES DE FIGUEIREDO",
+   "prefeito": "MARIO MARCELO CARRARO BERTELLI",
+   "data_consulta": "2026-08-12",
+   "formato": "periodo",
+   "data_registro": "2026-08-12",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -249,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/eab7ec7e291603fb8e9932da1030cbda.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/edd7ec375f623d2fa0217409025bbcd0.pdf"
  ],
- "atualizado_em": "2026-12-15T17:33"
+ "atualizado_em": "2026-12-15T19:21",
+ "versao_leitor": 2
 }

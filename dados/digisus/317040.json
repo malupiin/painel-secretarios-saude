@@ -119,6 +119,86 @@
    "secretario": "DENISE APARECIDA DE OLIVEIRA",
    "prefeito": "JOSÉ GOMES BRANQUINHO",
    "data_consulta": "2025-03-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317040/ee87136163c4f50a4448e3888255d5b5.pdf",
+   "secretario": "DENISE APARECIDA DE OLIVEIRA",
+   "prefeito": "JOSÉ GOMES BRANQUINHO",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317040/e42ec2cb764b5754c128ab193a3ba0e8.pdf",
+   "secretario": "JOSE JULIANO ESPINDULA",
+   "prefeito": "THIAGO MARTINS RODRIGUES",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317040/97a83d5a59cc46e0319a618edaada9da.pdf",
+   "secretario": "JOSE JULIANO ESPINDULA",
+   "prefeito": "THIAGO MARTINS RODRIGUES",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317040/7595e443a94455c717ce4e6e7791bf76.pdf",
+   "secretario": "JOSE JULIANO ESPINDULA",
+   "prefeito": "THIAGO MARTINS RODRIGUES",
+   "data_consulta": "2026-02-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317040/f84de0ccb102a56e582bea6480278b42.pdf",
+   "secretario": "JOSE JULIANO ESPINDULA",
+   "prefeito": "THIAGO MARTINS RODRIGUES",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317040/a74fa6d315119008c64da7f9c83d1cef.pdf",
+   "secretario": "JOSE JULIANO ESPINDULA",
+   "prefeito": "THIAGO MARTINS RODRIGUES",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -144,5 +224,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317040/e42ec2cb764b5754c128ab193a3ba0e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317040/ee87136163c4f50a4448e3888255d5b5.pdf"
  ],
- "atualizado_em": "2026-12-15T15:33"
+ "atualizado_em": "2026-12-15T18:09",
+ "versao_leitor": 2
 }

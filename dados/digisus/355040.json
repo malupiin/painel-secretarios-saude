@@ -49,6 +49,36 @@
    "data_consulta": "2023-05-27"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/928f0770b43b1bf40243e17b79cc918a.pdf",
+   "secretario": "GIULIANO GIOCONDO GHIROTTI ANTONELLI",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "data_consulta": "2023-05-27",
+   "formato": "periodo",
+   "data_registro": "2023-05-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/bad5ca1197e5a3aa69a136b5847a12fc.pdf",
+   "secretario": "GIULIANO GIOCONDO GHIROTTI ANTONELLI",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "data_consulta": "2023-05-27",
+   "formato": "periodo",
+   "data_registro": "2023-05-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/7b623e9daa0d40613b8daa51a94e6dbe.pdf",
+   "secretario": "GIULIANO GIOCONDO GHIROTTI ANTONELLI",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "data_consulta": "2023-05-27",
+   "formato": "periodo",
+   "data_registro": "2023-05-27"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-03-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/fce337342e0fd022ab0ffb594213e65d.pdf",
@@ -129,6 +159,36 @@
    "data_consulta": "2024-03-29"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/a36af66235464e40a429d8019ff3c253.pdf",
+   "secretario": "LEANDRO CARNEIRO SANCHES",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "data_consulta": "2024-10-25",
+   "formato": "exercicio",
+   "data_registro": "2024-10-25"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/ac624fe1f422c8563b7d75eb820280a5.pdf",
+   "secretario": "LEANDRO CARNEIRO SANCHES",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "data_consulta": "2024-10-25",
+   "formato": "exercicio",
+   "data_registro": "2024-10-25"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/413364292055c84d99db4fddc7ae4c37.pdf",
+   "secretario": "LEANDRO CARNEIRO SANCHES",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "data_consulta": "2024-10-30",
+   "formato": "exercicio",
+   "data_registro": "2024-10-30"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355040/8c295ef0a961347a1b81f54be3177c48.pdf",
@@ -151,6 +211,62 @@
    "secretario": "LEANDRO CARNEIRO SANCHES",
    "prefeito": "THIAGO SILVERIO DA SILVA",
    "data_consulta": "2025-03-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/94791fc7e5b3deee9e0e96eb1d90e5c2.pdf",
+   "secretario": "MARCELO PINTO DE CARVALHO",
+   "prefeito": "MARCELO PINTO DE CARVALHO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/5a8c3a7096f048e4fbfe3881d48d341e.pdf",
+   "secretario": "MARCELO PINTO DE CARVALHO",
+   "prefeito": "MARCELO PINTO DE CARVALHO",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/98d602571016ee588604ef67f93f11da.pdf",
+   "secretario": "MARCELO PINTO DE CARVALHO",
+   "prefeito": "MARCELO PINTO DE CARVALHO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355040/f4880cd05d45f918038ee7658fdcfa89.pdf",
+   "secretario": "MARCELO PINTO DE CARVALHO",
+   "prefeito": "MARCELO PINTO DE CARVALHO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -184,5 +300,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/e0db734834b28ce1059f606a496e3d96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/fce337342e0fd022ab0ffb594213e65d.pdf"
  ],
- "atualizado_em": "2026-12-15T15:49"
+ "atualizado_em": "2026-12-15T18:25",
+ "versao_leitor": 2
 }

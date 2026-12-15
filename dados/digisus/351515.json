@@ -129,12 +129,188 @@
    "data_consulta": "2024-01-24"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/98d8f4e95250f83438e6f85682e68b38.pdf",
+   "secretario": "JOSIANE CAMARGO",
+   "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/9d684f9b8bbf3a5c918bb83597115167.pdf",
+   "secretario": "JOSIANE CAMARGO",
+   "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
+   "data_consulta": "2024-10-15",
+   "formato": "periodo",
+   "data_registro": "2024-10-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/4e98d77c56113384bbba7a8b301687a3.pdf",
+   "secretario": "JOSIANE CAMARGO",
+   "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
+   "data_consulta": "2024-10-15",
+   "formato": "periodo",
+   "data_registro": "2024-10-15"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/65529c1531ec2f037155062cf6200222.pdf",
+   "secretario": "JOSIANE CAMARGO",
+   "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
+   "data_consulta": "2025-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-01-21"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-05-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351515/d9123abaedc10bca8237e6eb7bcda7b0.pdf",
    "secretario": "JOSIANE CAMARGO",
    "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
    "data_consulta": "2025-02-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351515/e2a3244caf4e60ad2b1740c70c16bc03.pdf",
+   "secretario": "JOSIANE CAMARGO",
+   "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
+   "data_consulta": "2025-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/40ff6e758f241c7ca665ee9fc8da3518.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2025-10-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/9c29f00c25b8f8711230d8d9fba1b1ba.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2025-10-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/32970a9de9e2fe3c9faa4965a3ef0422.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/6a9751eb923125eb6a798a48dfea48a9.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/7c1cb61c7896f1f1f529523fa472bbaf.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351515/c5bfc76b12f4913125f421603145bc8d.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/1796bcdae8b60e443d20db551280bdeb.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351515/1fa07ad4d883124a693b3f1bfec35bbe.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/64e3a2c4c643d2aab9bc32b26c275be0.pdf",
+   "secretario": "RENAN MANHABUSQUI PACIFICO",
+   "prefeito": "PEDRO FRANCO DE OLIVEIRA",
+   "data_consulta": "2026-10-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -170,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/e5d613c16850600945cd1fda0acf41bc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/f56bbaacc370d273dd14bf512b28f0cb.pdf"
  ],
- "atualizado_em": "2026-12-15T15:44"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

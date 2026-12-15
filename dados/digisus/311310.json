@@ -167,6 +167,120 @@
    "secretario": "JOSIMAR GOMES DUTRA",
    "prefeito": "F¿BIO HENRIQUES DUTRA",
    "data_consulta": "2024-11-26"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/68a26463fa28fc18cfe81d33497d0724.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "F¿BIO HENRIQUES DUTRA",
+   "data_consulta": "2024-11-26",
+   "formato": "exercicio",
+   "data_registro": "2024-11-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/9175a121081ea66326355bb2f3776c17.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "F¿BIO HENRIQUES DUTRA",
+   "data_consulta": "2025-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/4d6f1b1783d6ba2fa3cd1069749d5748.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "F¿BIO HENRIQUES DUTRA",
+   "data_consulta": "2025-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/c30682733ba2a087d062297303b5d008.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "MARCOS BELLAVINHA",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/ad93e57cf8474e242f1c937f9592fd93.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "MARCOS BELLAVINHA",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/160a559960999befcd6df412d4ff8ffb.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "MARCOS BELLAVINHA",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/086837c2c6e7ba92b57135b05910cd7f.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "MARCOS BELLAVINHA",
+   "data_consulta": "2026-01-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311310/ff7c97623379663c43db812e5e16a92a.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "F¿BIO HENRIQUES DUTRA",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311310/d5f176fd2ee6afa81a511e4a7e28ec0b.pdf",
+   "secretario": "JOSIMAR GOMES DUTRA",
+   "prefeito": "F¿BIO HENRIQUES DUTRA",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -201,5 +315,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/ec8e8654c3ad8cd80a8f8b519db77c0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311310/fbb9814adea94f89f8d7957f442ef2d0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:50"
+ "atualizado_em": "2026-12-15T18:59",
+ "versao_leitor": 2
 }

@@ -49,6 +49,16 @@
    "data_consulta": "2024-03-25"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354320/90b885bae2e17bc51f86c005559cd881.pdf",
+   "secretario": "DORALICE DE CARVALHO LOPES",
+   "prefeito": "SALMA APARECIDA MEROTO BEFFA",
+   "data_consulta": "2025-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-03-19"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/5f2c7fe3305bd11f8784d12dbbab7970.pdf",
@@ -63,6 +73,30 @@
    "secretario": "MARTA MIGUEL RORATO",
    "prefeito": "ELIANA MARIA RORATO MANSO",
    "data_consulta": "2025-06-09"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/a5a2cbbe87c2ab7154b4de387653b114.pdf",
+   "secretario": "MARTA MIGUEL RORATO",
+   "prefeito": "ELIANA MARIA RORATO MANSO",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/7f35cd8b190da1d18a66df97ca2cae71.pdf",
+   "secretario": "MARTA MIGUEL RORATO",
+   "prefeito": "ELIANA MARIA RORATO MANSO",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -78,5 +112,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/a5a2cbbe87c2ab7154b4de387653b114.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/eb2e05eb734de5fc5d4521b1b82a880f.pdf"
  ],
- "atualizado_em": "2026-12-15T15:47"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

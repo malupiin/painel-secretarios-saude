@@ -159,6 +159,114 @@
    "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
    "prefeito": "ARILDO OSMAR DE MORO",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351330/23962a790af9d7094c72168e573e076d.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "ARILDO OSMAR DE MORO",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/0c7009e7b67792310fdebcb3740b0a88.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "JOSÉ ROBERTO CIRINO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/45bcf78b6d113a3439faeb5ccb72a902.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "JOSÉ ROBERTO CIRINO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/b1348ba3dceb9b03da5d291075ad657f.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "ARILDO OSMAR DE MORO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/c89467c282213b6d5cc5d6f281cc54da.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "ARILDO OSMAR DE MORO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/c00fa697f903de7e7b932910a905e54b.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "ARILDO OSMAR DE MORO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/121f55dd50b47b6771679bf67635717b.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "ARILDO OSMAR DE MORO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351330/9ea6e4001906fd157aed016971a460f5.pdf",
+   "secretario": "CINTHIA LUCELIA DE OLIVEIRA DOS ANJOS",
+   "prefeito": "ARILDO OSMAR DE MORO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +299,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/f817bf5e8fa5810f9d67478380e1d7f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351330/fcaacf045ac7b66af37db271055004e1.pdf"
  ],
- "atualizado_em": "2026-12-15T15:39"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

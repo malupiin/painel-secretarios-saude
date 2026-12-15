@@ -65,6 +65,16 @@
    "data_consulta": "2023-03-28"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/e263cbf4303a94ed5491e2dd4e32011d.pdf",
+   "secretario": "MAURO BERTOLANI JUNIOR",
+   "prefeito": "DIEGO AUGUSTO BERTI CINTO",
+   "data_consulta": "2023-03-28",
+   "formato": "periodo",
+   "data_registro": "2023-03-28"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/5c45b321dbdfeef9ecc52899c0795af8.pdf",
@@ -143,6 +153,76 @@
    "secretario": "MAURO BERTOLANI JUNIOR",
    "prefeito": "DIEGO AUGUSTO BERTI CINTO",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/dc0e1051b727c593649cc58c6df6882a.pdf",
+   "secretario": "MAURO BERTOLANI JUNIOR",
+   "prefeito": "JOSE CARLOS GERDULLO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/a9874ba7c78404bcdc7890b25c85b842.pdf",
+   "secretario": "MAURO BERTOLANI JUNIOR",
+   "prefeito": "JOSE CARLOS GERDULLO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/eb778af9b9216f9593fd9adfc5d8c95c.pdf",
+   "secretario": "MAURO BERTOLANI JUNIOR",
+   "prefeito": "DIEGO AUGUSTO BERTI CINTO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/3cbf12f408c398cdc913dca8090978fe.pdf",
+   "secretario": "MAURO BERTOLANI JUNIOR",
+   "prefeito": "DIEGO AUGUSTO BERTI CINTO",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351140/34a47729a521f2eff3bd1ce3ad11c353.pdf",
+   "secretario": "OTAVIO DE CARVALHO ANGSTMANN",
+   "prefeito": "DIEGO AUGUSTO BERTI CINTO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -171,5 +251,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/e263cbf4303a94ed5491e2dd4e32011d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/eb778af9b9216f9593fd9adfc5d8c95c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:41"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

@@ -63,6 +63,82 @@
    "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
    "prefeito": "PAULO RICARDO BEOLCHI DE LUCAS",
    "data_consulta": "2024-01-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351130/eaded7811c6c493b7c45cad2ed00ed78.pdf",
+   "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
+   "prefeito": "PAULO RICARDO BEOLCHI DE LUCAS",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351130/09b57ba2f0e20699a927e3b07ea97afa.pdf",
+   "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
+   "prefeito": "IRINEO BEOLCHI JUNIOR",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/008edf4e5ebdbf2c46911f19615160b0.pdf",
+   "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
+   "prefeito": "IRINEO BEOLCHI JUNIOR",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/1ca5637b756a252c4ff08d271b3521d1.pdf",
+   "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
+   "prefeito": "IRINEO BEOLCHI JUNIOR",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/94b2e66a27319ea52efe4b6ab703319f.pdf",
+   "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
+   "prefeito": "IRINEO BEOLCHI JUNIOR",
+   "data_consulta": "2026-10-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/71487837379a7770f07f94517333e13e.pdf",
+   "secretario": "BEATRIZ JODAS GONCALVES DE MELO",
+   "prefeito": "IRINEO BEOLCHI JUNIOR",
+   "data_consulta": "2026-10-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -81,5 +157,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/b7c21611804e6fcae8bf4128394715e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/eba7347e8df1ff32c863d646d8441320.pdf"
  ],
- "atualizado_em": "2026-12-15T17:24"
+ "atualizado_em": "2026-12-15T19:17",
+ "versao_leitor": 2
 }

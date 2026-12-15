@@ -113,6 +113,16 @@
    "data_consulta": "2024-07-15"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/6cabc7d0e0b1e21713b66106356ddf1b.pdf",
+   "secretario": "GISELI ROSALINO DIAS TOZZI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/03321637312ecc9cf4237d192d8ac3ec.pdf",
@@ -151,6 +161,102 @@
    "secretario": "GISELI ROSALINO DIAS TOZZI",
    "prefeito": "AUGUSTO ASTORI FERREIRA",
    "data_consulta": "2024-11-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/b672b840a1f5a6bf4f349fdccf10b55b.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/a027a48a7850dbddaea6965cf24dc20f.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/06537d8d86203f86aa237e5ff237872c.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2025-07-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-01"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/ae67ca48b93fd2e451cb3727e0e45e54.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2025-07-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-01"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/5879560bf16afb910b2d0098582cc1e9.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "GEDER CAMATA",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/ee74c0aa6b8fc485de89cce1d775ec78.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "GEDER CAMATA",
+   "data_consulta": "2025-07-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320335/7dc2fc7a633047d8b13e37beaf7fa511.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320335/02726f8a829c7a7d31ce586dd64b65d3.pdf",
+   "secretario": "ALCIONE BOLDRINI MONECHI",
+   "prefeito": "AUGUSTO ASTORI FERREIRA",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -183,5 +289,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/ee74c0aa6b8fc485de89cce1d775ec78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/f9130fd0b775c2f0429fa9905c7d1e49.pdf"
  ],
- "atualizado_em": "2026-12-15T16:20"
+ "atualizado_em": "2026-12-15T18:41",
+ "versao_leitor": 2
 }

@@ -143,6 +143,118 @@
    "secretario": "RICARDO FAVERO MINOSSO",
    "prefeito": "ELMIR KALIL ABI CHEDID",
    "data_consulta": "2025-03-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/d133e1a72bc5a9d63e14f3abe1c8747f.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/239adce7a4c40bd2f38fb57762bb7107.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/6df2c347e0e983a013355c53740e1a14.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/cdce1ba37052041e199dd181c7e9669b.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/bd1974f32e4458be482ed9043977e4bb.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355160/a6a73895fcecbb8e8bc55e9535782995.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/954d8bd2e415d686bc72081394066d63.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355160/56b894e7adb851984f41baa6b0667684.pdf",
+   "secretario": "RICARDO FAVERO MINOSSO",
+   "prefeito": "ELMIR KALIL ABI CHEDID",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -173,5 +285,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/e222e87b5c1d001948fcdd6ee0b7bf62.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355160/ede45d35b727cce4f630d4bcfbafe3b4.pdf"
  ],
- "atualizado_em": "2026-12-15T17:35"
+ "atualizado_em": "2026-12-15T19:38",
+ "versao_leitor": 2
 }

@@ -1,12 +1,78 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/dd0d709d00c92bc4642808dc145f0c65.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/acc207b12b3da8a78c2e65346ab1e0ba.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2022-04-30",
+   "periodo_ref": [
+    "2022-01-01",
+    "2022-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/79220f2c9bd4db66b839cf8d82089438.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2022-08-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/5b74df22a914796a052467028cab08ce.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2022-08-31",
+   "periodo_ref": [
+    "2022-05-01",
+    "2022-08-31"
+   ]
+  },
+  {
    "documento": "2º RDQA 2023",
    "emissao": "2023-11-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/04cf35ab9dbcbeafddd7958c0e9df6c0.pdf",
    "secretario": "VIVIANE ELEN SILVA FERREIRA",
    "prefeito": "MARCIO ANT¿NIO PINHEIRO",
    "data_consulta": "2023-10-30"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/c47af3f7d1d36fe6c3fd2d0c675a6540.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2023-10-30",
+   "formato": "periodo",
+   "data_registro": "2023-10-30"
   },
   {
    "documento": "RAG 2023",
@@ -41,12 +107,226 @@
    "data_consulta": "2024-02-02"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312300/42fc86a047fe4d9f52d56807baaa7f94.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2024-07-30",
+   "formato": "periodo",
+   "data_registro": "2024-07-30"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312300/e28005d6c8934797301bda6c5b1718d6.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2024-07-30",
+   "formato": "periodo",
+   "data_registro": "2024-07-30"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/0545965777459fe87a5fb8c18cf98b8e.pdf",
+   "secretario": "VIVIANE ELEN SILVA FERREIRA",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2024-07-30",
+   "formato": "periodo",
+   "data_registro": "2024-07-30"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-06-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312300/75abeca60a7b4ab1d2dcc7fbd205869d.pdf",
    "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
    "prefeito": "MARCIO ANT¿NIO PINHEIRO",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/087f3086b34748b89da94274622ef793.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/676440fba321f1893e27b0bcb93672de.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/54768a61be29d631c47dba9ae6e1fe53.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2025-06-11",
+   "formato": "periodo",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/2e649483ab96e45f9666bbd34b38a1c5.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2025-06-11",
+   "formato": "periodo",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/e1c8fef1159508decc06b953b69f6300.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2025-06-11",
+   "formato": "periodo",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/1166f88d9690aab280cb1f71a64db973.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/adf02ad5d7fc9898c3c08391d75f21e2.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/c1b8dc262b886bd1d5608a36341bd318.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312300/6129eb23fc360e39ee0aa634ce2bc69d.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/83fa4db61457dffdb62b08ba7448ee85.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312300/64bea2029f7dd42edab904acaa8fc88c.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312300/d7cbd0020a07d7bed23b09a0305c9f96.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/9a742031b516fa452d89895875d70233.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-06",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/e802e69485c2ad3764ac9a1a57760087.pdf",
+   "secretario": "TAMIRIS DIANA ARRUDA DA SILVA GONCALVES",
+   "prefeito": "MARCIO ANT¿NIO PINHEIRO",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-06",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -79,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/e1c8fef1159508decc06b953b69f6300.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312300/e802e69485c2ad3764ac9a1a57760087.pdf"
  ],
- "atualizado_em": "2026-12-15T15:14"
+ "atualizado_em": "2026-12-15T18:00",
+ "versao_leitor": 2
 }

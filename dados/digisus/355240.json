@@ -1,12 +1,32 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/9cb0184b5876ee62f68cd9f915d4053c.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2022-05-04",
+   "formato": "exercicio",
+   "data_registro": "2022-05-04"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2025-06-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/0447dc5ac5292591df12b5446a2e6408.pdf",
    "secretario": "CARLOS EDUARDO VICENTE",
    "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
    "data_consulta": "2022-09-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/f2017c181d99cbd4b4b0430e27019de5.pdf",
+   "secretario": "CARLOS EDUARDO VICENTE",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2022-09-12",
+   "formato": "periodo",
+   "data_registro": "2022-09-12"
   },
   {
    "documento": "3º RDQA 2022",
@@ -105,12 +125,62 @@
    "data_consulta": "2024-05-26"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/60ad85c0a33dc6e115a163fcba679647.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2024-05-26",
+   "formato": "exercicio",
+   "data_registro": "2024-05-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/62ca098e737f369642e2f020afbdacd9.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2024-05-26",
+   "formato": "exercicio",
+   "data_registro": "2024-05-26"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/0897d41f09c1dfa81eeae1f6f035d1c4.pdf",
    "secretario": "RAFAEL VIRGINELLI",
    "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
    "data_consulta": "2024-11-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/6aba00e2ff2f7d2df104800f5816e13b.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2024-11-19",
+   "formato": "exercicio",
+   "data_registro": "2024-11-19"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/4ee0d67f0f756151cbdf5169d6eed73e.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/c67634b1c31d8f5a94977fa45f62a9bc.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
   },
   {
    "documento": "RAG 2024",
@@ -121,12 +191,80 @@
    "data_consulta": "2025-03-19"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355240/dc8918f8e7d3a2cff221441f847ebf8f.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
+   "data_consulta": "2025-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-03-19"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/20210b07ce472a19cae94a6482f971eb.pdf",
    "secretario": "RAFAEL VIRGINELLI",
    "prefeito": "HENRIQUE STEIN SCIASCIO",
    "data_consulta": "2025-05-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355240/ce9caace25c422dbe9f0263607181bc6.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "HENRIQUE STEIN SCIASCIO",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355240/ba100d935047447b60539139911273e0.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "HENRIQUE STEIN SCIASCIO",
+   "data_consulta": "2025-05-26",
+   "formato": "periodo",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/028b05ed4b10d4d0ea68c99ec44951fc.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "HENRIQUE STEIN SCIASCIO",
+   "data_consulta": "2025-06-27",
+   "formato": "periodo",
+   "data_registro": "2025-06-27"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/9c39bb187421a040f30ea4768a6cd2e9.pdf",
+   "secretario": "RAFAEL VIRGINELLI",
+   "prefeito": "HENRIQUE STEIN SCIASCIO",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/c35079200cad8932baf8c9e5b2cf4180.pdf",
+   "secretario": "FREDERICO MACHADO DE ALMEIDA",
+   "prefeito": "HENRIQUE STEIN SCIASCIO",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -160,5 +298,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/cf67fb7f0e580bba73f43baf58036f14.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/f2017c181d99cbd4b4b0430e27019de5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:35"
+ "atualizado_em": "2026-12-15T19:38",
+ "versao_leitor": 2
 }

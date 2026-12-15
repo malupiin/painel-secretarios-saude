@@ -113,6 +113,16 @@
    "data_consulta": "2024-01-23"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/af11f70805c71588d218326fe36b0ded.pdf",
+   "secretario": "JOSE APARECIDO VIEIRA PINTO",
+   "prefeito": "CLAUDINEI ALVES DOS SANTOS",
+   "data_consulta": "2024-04-29",
+   "formato": "exercicio",
+   "data_registro": "2024-04-29"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-09-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/a1562cbd1578f2e31ccb52a4dc13f714.pdf",
@@ -143,6 +153,90 @@
    "secretario": "EGIDIO MALAGOLI NETO",
    "prefeito": "CLAUDINEI ALVES DOS SANTOS",
    "data_consulta": "2025-03-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/1fbd24adee6c95d076954ccc9265c36d.pdf",
+   "secretario": "EGIDIO MALAGOLI NETO",
+   "prefeito": "HUGO DO PRADO SANTOS",
+   "data_consulta": "2025-07-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/09251d5b3a54ee1778a36ca82473a13f.pdf",
+   "secretario": "SOLENY OLIVEIRA PEREIRA",
+   "prefeito": "HUGO DO PRADO SANTOS",
+   "data_consulta": "2025-07-28",
+   "formato": "periodo",
+   "data_registro": "2025-07-28",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/fe6612b31c7d0bf2f5708d6e6c3cdd3f.pdf",
+   "secretario": "SOLENY OLIVEIRA PEREIRA",
+   "prefeito": "HUGO DO PRADO SANTOS",
+   "data_consulta": "2025-07-28",
+   "formato": "periodo",
+   "data_registro": "2025-07-28",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351500/8ef74dd7646cd3fdde10122ae3ed8ebc.pdf",
+   "secretario": "ERIVANDA BATISTA DE HOLANDA",
+   "prefeito": "HUGO DO PRADO SANTOS",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/f2769de81650451b6417e983f7cb5b7e.pdf",
+   "secretario": "ERIVANDA BATISTA DE HOLANDA",
+   "prefeito": "HUGO DO PRADO SANTOS",
+   "data_consulta": "2026-05-31",
+   "formato": "periodo",
+   "data_registro": "2026-05-31",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-05-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/fffb0c81ae277f7cc55889a270341660.pdf",
+   "secretario": "ERIVANDA BATISTA DE HOLANDA",
+   "prefeito": "HUGO DO PRADO SANTOS",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -172,5 +266,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/fe6612b31c7d0bf2f5708d6e6c3cdd3f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351500/fffb0c81ae277f7cc55889a270341660.pdf"
  ],
- "atualizado_em": "2026-12-15T17:24"
+ "atualizado_em": "2026-12-15T19:29",
+ "versao_leitor": 2
 }

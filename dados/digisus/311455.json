@@ -97,6 +97,34 @@
    "data_consulta": "2024-09-30"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/b465f2b8df96cf1150ace503747bda6b.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/e1ba58439f80242acfa5cd8930da8b44.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-06-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/5a7866e59a475ea3ac6b62cb813e6792.pdf",
@@ -159,6 +187,90 @@
    "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
    "prefeito": "WILLIAN MARTINS MAIA",
    "data_consulta": "2025-06-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/7f23129b1852ad321fbc97d4aab05aa5.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/09654193a31d1b20aca4337b0d9d0701.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/72f1e620bbd5b61868a8be228b9e3f94.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/b3917f2609a712c12f72cc27151f2ca6.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311455/868df82bc64e5b264ff6e52741e5d37f.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311455/9d63bf0758c97f1ecf63b5d1a0af8e32.pdf",
+   "secretario": "LUCIANA APARECIDA CARDOZO LOQUETTE",
+   "prefeito": "WILLIAN MARTINS MAIA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/e70992d95f8d21b3d677528564f41464.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311455/fb4778f88dbdb97500cdd0568abd35fb.pdf"
  ],
- "atualizado_em": "2026-12-15T16:03"
+ "atualizado_em": "2026-12-15T18:31",
+ "versao_leitor": 2
 }

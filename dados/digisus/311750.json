@@ -49,6 +49,16 @@
    "data_consulta": "2023-03-17"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311750/8fdc175ff4aab2a406f75e6fcb3d134a.pdf",
+   "secretario": "MARIZELIA FERREIRA RADICCHI",
+   "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
+   "data_consulta": "2023-03-17",
+   "formato": "periodo",
+   "data_registro": "2023-03-17"
+  },
+  {
    "documento": "2º RDQA 2023",
    "emissao": "2023-10-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/63e4dc80721379e7a96246d4bb7ac848.pdf",
@@ -151,6 +161,208 @@
    "secretario": "GERALDO MAGELA MINELLI",
    "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
    "data_consulta": "2024-09-16"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/fb9e82f0e3ab7fb5b67c7438fd4806aa.pdf",
+   "secretario": "GERALDO MAGELA MINELLI",
+   "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
+   "data_consulta": "2024-09-17",
+   "formato": "periodo",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/d6b69c53bcbc7a88b1d1ee17b20e5674.pdf",
+   "secretario": "GERALDO MAGELA MINELLI",
+   "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
+   "data_consulta": "2024-09-17",
+   "formato": "periodo",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311750/91aa629c7a4d4ab2b4f9a831398c5e54.pdf",
+   "secretario": "GERALDO MAGELA MINELLI",
+   "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311750/a0d4f5a558274038a614b42f161caa29.pdf",
+   "secretario": "GERALDO MAGELA MINELLI",
+   "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/db93b6ecbdc9980bae5549111b36f2d0.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/3f3a7ecdc02181d16d759fcb02314ae7.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/a63d701990e1506591a5c5c55c7f781b.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/7d91eca1d44ba83e7ef1b26f6f0db7bd.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/03ff4af4abc9f5d6b58c4e579cec8aca.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/477b5a60501f36d3463303952c98015b.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311750/e4bb4c9b7b94eee2c1ce0dd23d3487a0.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/7779cdb6c9fbe6b0e10625452545f783.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/8f406d144e37a05d8ce451e73bd2e913.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/bb222754b9b61c0b7446989da5dffe46.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-06-09",
+   "formato": "periodo",
+   "data_registro": "2026-06-09",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/12ad2e371d17eecfce8198984476d5fd.pdf",
+   "secretario": "THAMIRES CRISTINA PERDIGAO RODRIGUES",
+   "prefeito": "OTACILIO NETO COSTA MATTOS",
+   "data_consulta": "2026-06-09",
+   "formato": "periodo",
+   "data_registro": "2026-06-09",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -190,5 +402,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/ec9fc2449c9943edb1eecacf9083ab87.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/fb9e82f0e3ab7fb5b67c7438fd4806aa.pdf"
  ],
- "atualizado_em": "2026-12-15T16:54"
+ "atualizado_em": "2026-12-15T19:00",
+ "versao_leitor": 2
 }

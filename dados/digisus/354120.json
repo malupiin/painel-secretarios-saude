@@ -81,6 +81,26 @@
    "data_consulta": "2024-03-12"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/2b953c065940714cbe4e6d8bf14c4f7e.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "REGINALDO LUIZ ERNESTO CARDILO",
+   "data_consulta": "2024-06-18",
+   "formato": "exercicio",
+   "data_registro": "2024-06-18"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/f2d8b81c44a2e0f5cfe827f00fef30aa.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "REGINALDO LUIZ ERNESTO CARDILO",
+   "data_consulta": "2024-06-18",
+   "formato": "exercicio",
+   "data_registro": "2024-06-18"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/775ace19e6303a523b8dc486ab343e76.pdf",
@@ -122,11 +142,161 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/29866ebe4cda0a3e7b1ed4ad0fb9d101.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2025-06-10",
+   "formato": "exercicio",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/df7b6a904590e23075696fc1142d4c06.pdf",
    "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
    "prefeito": "CLEBERSON DUARTE DE SOUZA",
    "data_consulta": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/b7d350f703dee06b4cd5a3bb1f570e09.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/28fdca3c2a2379f3f6ed96a9b5aab66b.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/4a366b601abf758d40d861a8e1bb2fad.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-01-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/cd989b0e0a56260f07989dd4705adef5.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-01-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354120/0fed13e1c0dc36132f1857412002027b.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354120/e27de3d7907dc4529fff799c2acda1ae.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/403e3708974d93a3bfcae2518fa83928.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/090140296c98dc616af6d34461f71296.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/440c4b85551ad893b33e29dacc473ff8.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/30a0311b42c0b6ff2f93c964d19b2f63.pdf",
+   "secretario": "CLAUDIA MICHELE PUCCI ALEXANDRE",
+   "prefeito": "CLEBERSON DUARTE DE SOUZA",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -160,5 +330,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/ebfea2a5ec6ffcee23bd35adeac2045d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354120/f2d8b81c44a2e0f5cfe827f00fef30aa.pdf"
  ],
- "atualizado_em": "2026-12-15T16:42"
+ "atualizado_em": "2026-12-15T18:57",
+ "versao_leitor": 2
 }

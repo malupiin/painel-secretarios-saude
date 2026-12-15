@@ -207,6 +207,118 @@
    "secretario": "EMILAINE PEREIRA CUSTODIO",
    "prefeito": "NORIVAL FRANCISCO DE LIMA",
    "data_consulta": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/d4f01950e071dfb85901ca4a459da1c9.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/66d25dd82cf225a7dd935ced4e95c482.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2025-09-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/0de249260060ec9ff2786b9f830eb17d.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/c0223437ee655e3f5e351e46541f5f91.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313375/14174a5b24de9f303ca2112723b22b5f.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-10-13",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313375/b75537872d6f721587ac8054bd1d2055.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-10-13",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/fd8e2c6e96602744ae20cb06bbbdfdce.pdf",
+   "secretario": "EMILAINE PEREIRA CUSTODIO",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/a703e92e4cc2111bf2c501a28165b320.pdf",
+   "secretario": "JOSIANE COSTA VINHAS PIMENTA",
+   "prefeito": "NORIVAL FRANCISCO DE LIMA",
+   "data_consulta": "2026-11-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -245,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/f1529ef495979b9957c481413bac0441.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313375/fd8e2c6e96602744ae20cb06bbbdfdce.pdf"
  ],
- "atualizado_em": "2026-12-15T16:09"
+ "atualizado_em": "2026-12-15T18:36",
+ "versao_leitor": 2
 }

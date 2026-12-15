@@ -73,6 +73,16 @@
    "data_consulta": "2023-06-02"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/ff8766bfa3378d0b9fb53a03085b8af3.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2023-06-02",
+   "formato": "periodo",
+   "data_registro": "2023-06-02"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-09-12",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/a866b2ab0779d641120a387ee7a3583f.pdf",
@@ -145,6 +155,26 @@
    "data_consulta": "2024-03-13"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/292d80926d9b280b524c47a0fab0c048.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2024-03-13",
+   "formato": "exercicio",
+   "data_registro": "2024-03-13"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/5b19a3f4b448b29e1bd48a0661ecaa91.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2024-03-13",
+   "formato": "exercicio",
+   "data_registro": "2024-03-13"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-03-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/6a90e55b35ee52b4d085a80e0b8afa29.pdf",
@@ -167,6 +197,128 @@
    "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
    "prefeito": "FABIANO DE MELLO BELENTANI",
    "data_consulta": "2025-03-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/afd971583517791392cc86d424318290.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2025-06-02",
+   "formato": "exercicio",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/24c63ea63252286b7cb3e6fbc4e4f346.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/cdf7b03f5b11e6b214716fc97ab52dd0.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-09-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/78051ea6eba89169741eb94e2fd472ba.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-09-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353350/c272bf7a8f43e50163a5d4e4272fbdd9.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353350/20614eec82293d93545e8b5125e541c9.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/14300d16a8fdf18ac243ee2b4bf9fe34.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/b8f95343ed24e679feda9668c6952dfd.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2026-04-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/0f5cf4568c16c784558b65ba70bc4c66.pdf",
+   "secretario": "AMARILIS BIASI DE TOLEDO PIZA",
+   "prefeito": "FABIANO DE MELLO BELENTANI",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -204,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/fc13579a6c077b13c08e832440037f23.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353350/ff8766bfa3378d0b9fb53a03085b8af3.pdf"
  ],
- "atualizado_em": "2026-12-15T15:50"
+ "atualizado_em": "2026-12-15T18:18",
+ "versao_leitor": 2
 }

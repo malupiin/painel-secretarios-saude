@@ -191,6 +191,124 @@
    "secretario": "ALEXANDRE CORREA DE FARIA",
    "prefeito": "JULLIANO LACERDA LINO",
    "data_consulta": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/cd0f7cb93ac19fcf09a9903c7b84ad5a.pdf",
+   "secretario": "ALEXANDRE CORREA DE FARIA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/827f26373961bf16cad748c876116df3.pdf",
+   "secretario": "ALEXANDRE CORREA DE FARIA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/e75b17be72612556b8ed8160d5927167.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/3b4dbdd1a2490e89169e6d03994b99fd.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314970/03b218afeb64427237c20cbbad665ccc.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314970/61abdd357a0e67e4a5d4970daca4f5fc.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/af348bdfbe4a11bf272e42f5b24fa9fc.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/4190f8907900067f5f906ac7e5015b69.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-05-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/0803b59a7114555ed63b1f4784b80013.pdf",
+   "secretario": "JAIRO MOREIRA MOTA",
+   "prefeito": "JULLIANO LACERDA LINO",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -228,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/e75b17be72612556b8ed8160d5927167.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/f4e150115315480c7bb5bee59959525e.pdf"
  ],
- "atualizado_em": "2026-12-15T16:10"
+ "atualizado_em": "2026-12-15T18:35",
+ "versao_leitor": 2
 }

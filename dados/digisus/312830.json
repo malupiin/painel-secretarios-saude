@@ -175,6 +175,152 @@
    "secretario": "PAULO MARCOS TEIXEIRA",
    "prefeito": "LAÉRCIO CINTRA NOGUEIRA",
    "data_consulta": "2025-03-12"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312830/f2c5c400685f006ab7656fd959b63f52.pdf",
+   "secretario": "PAULO MARCOS TEIXEIRA",
+   "prefeito": "LAÉRCIO CINTRA NOGUEIRA",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312830/89d0673cc7c0f7e4e392f3bce0de9356.pdf",
+   "secretario": "PAULO MARCOS TEIXEIRA",
+   "prefeito": "LAÉRCIO CINTRA NOGUEIRA",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/bc9d55b4b679a9251a56393f668f20cf.pdf",
+   "secretario": "ADILSON DE IORIO FREITAS",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-01-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/9a82219d44431583fe1bbd9cc7b10576.pdf",
+   "secretario": "ADILSON DE IORIO FREITAS",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-01-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/30b1753f9c82d4321bd026e35409fd26.pdf",
+   "secretario": "ADILSON DE IORIO FREITAS",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/8c9ff227477e60401ec7f034dd1fd6eb.pdf",
+   "secretario": "ADILSON DE IORIO FREITAS",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/4d23d8ccedccd4620bb209009c201fea.pdf",
+   "secretario": "ADILSON DE IORIO FREITAS",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/3a93602be176f6f3d5073cf1f6fd9990.pdf",
+   "secretario": "ADILSON DE IORIO FREITAS",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/4444ab7f90e64af4a07ae327be82cd32.pdf",
+   "secretario": "CARMEN ELENA DA SILVA",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/7cca0a7bf20b9858db200df5bdb59e74.pdf",
+   "secretario": "CARMEN ELENA DA SILVA",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/10e915ad5d641dda03f18e05ff1d4fcb.pdf",
+   "secretario": "CARMEN ELENA DA SILVA",
+   "prefeito": "JOAO CARLOS MINCHILLO",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -212,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/cd08e3711d9d76b174ef6a18d43df6ac.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/f0bfbd66271374974b07b769e39a79a8.pdf"
  ],
- "atualizado_em": "2026-12-15T15:17"
+ "atualizado_em": "2026-12-15T18:00",
+ "versao_leitor": 2
 }

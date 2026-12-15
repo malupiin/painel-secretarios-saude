@@ -138,11 +138,203 @@
   },
   {
    "documento": "RAG 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315190/4f73aa16a4ba3af27035f34948289550.pdf",
+   "secretario": "DANTES FLORENCIO",
+   "prefeito": "ERNANE JOSE DE MACEDO",
+   "data_consulta": "2025-03-06",
+   "formato": "exercicio",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "RAG 2024",
    "emissao": "2025-05-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315190/53e5028943f7dab55d93e07ed0cfaece.pdf",
    "secretario": "DANTES FLORENCIO",
    "prefeito": "ERNANE JOSE DE MACEDO",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/06e2bc475e4451fd4de89b77823f2440.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2025-07-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/a826c240dd11d7b9028f52b0241c0d42.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2025-07-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/e15ff5808cfe29a3df5ab4d5a99f5fba.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2025-11-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/570f388554d8484e5c7a07eae1db5520.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2025-11-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/49347bc0cecbee640c9fedad0daafdf1.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/0af2338dfd4cf84913ff5f33d7dda1a4.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/cf9c1d6f81bd68aa06dcf19612adfb93.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315190/9b8af099a650f460dd38617f2bc190a6.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315190/bf30c57ac8f0c4af4d1465d51c0c4faa.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/174b19c760a8d1b517662d38a052892d.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/829ad53645b3f4e15ae4ee8720e30b88.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-07-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/fa39d6b57c497a90358ab6ec61eb3e54.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-11-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/b8650cf26bc382577863b34121210457.pdf",
+   "secretario": "JONATHAS GERRY DE OLIVEIRA DURCO",
+   "prefeito": "EDERSON DOMINGOS DIONIS",
+   "data_consulta": "2026-11-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -179,5 +371,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/fa39d6b57c497a90358ab6ec61eb3e54.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315190/ff8c59eccc4000b18eed7fe1a475eae6.pdf"
  ],
- "atualizado_em": "2026-12-15T16:16"
+ "atualizado_em": "2026-12-15T18:40",
+ "versao_leitor": 2
 }

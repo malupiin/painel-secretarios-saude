@@ -97,6 +97,16 @@
    "data_consulta": "2024-05-29"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/4fde3e8d5f11ce08b5b3d1c461c4dbf5.pdf",
+   "secretario": "GUACIRA NOBREGA BARBI",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2024-05-29",
+   "formato": "exercicio",
+   "data_registro": "2024-05-29"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/fa666608f7f4406035f75242a58bbd60.pdf",
@@ -113,12 +123,182 @@
    "data_consulta": "2025-02-25"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/7713ea2529ad79c9807e8525db11d4bb.pdf",
+   "secretario": "MARCELO GONCALVES JESUS",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352210/a65ddfd224f32a7f1c54fe85bb6fa8c3.pdf",
+   "secretario": "MARCELO GONCALVES JESUS",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/2436b4f72f3d56e1384e25a55747fff5.pdf",
    "secretario": "MARCELO GONCALVES JESUS",
    "prefeito": "TIAGO RODRIGUES CERVANTES",
    "data_consulta": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/81e1c651b61a076c6fc741cfd18d52ad.pdf",
+   "secretario": "MARCELO GONCALVES JESUS",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/6a0fe575f77e72d07b7949ad71a66dd2.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/da24dd6610e3204f2c41d405b46e6f1d.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/514036f399973aa2bac06b62c318ce41.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/619d7efb898ab1e1b67bdf3497ff17d4.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352210/415c005842923578dd9430806ee62790.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352210/e446511d5a1bf46e7219e9fde4631ada.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/2b808612f014d6bbf0cdd371f09d5847.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/7c77e439b90d805efea7f1716cf88251.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/4f68320a388548a6aa537be450d70292.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/928dbe7e0d453b580de2af6c031b7800.pdf",
+   "secretario": "FABIO CRIVELLARI MIRANDA",
+   "prefeito": "TIAGO RODRIGUES CERVANTES",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -152,5 +332,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/e4bcab861cf6aab56265d7842a8f82dc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352210/fa666608f7f4406035f75242a58bbd60.pdf"
  ],
- "atualizado_em": "2026-12-15T16:35"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

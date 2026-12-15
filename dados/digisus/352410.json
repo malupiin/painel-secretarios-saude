@@ -183,6 +183,124 @@
    "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
    "prefeito": "LUIZ ANTONIO DE ARAUJO",
    "data_consulta": "2025-04-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352410/affa87a49a83af225935164217f9ecd1.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "LUIZ ANTONIO DE ARAUJO",
+   "data_consulta": "2025-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352410/2159d13c0514acca5f31dad3739072aa.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "LUIZ ANTONIO DE ARAUJO",
+   "data_consulta": "2025-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/fafab90833462c565bd6f1aba2f343f7.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "ADRIANA QUIREZA JACOB LIMA MACHADO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/9fba1cd8ea1f76994f7195b360790dc2.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "ADRIANA QUIREZA JACOB LIMA MACHADO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/3816307a3b0c1561589e7e2c1bad59e6.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "ADRIANA QUIREZA JACOB LIMA MACHADO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/5bfc66bce2ea357aab108a5e0b0cc57b.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "ADRIANA QUIREZA JACOB LIMA MACHADO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-08-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/7e3dd2f015e801772ff33e10e6fd6fb9.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "ADRIANA QUIREZA JACOB LIMA MACHADO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-08-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/d0534f86093cee4cf6d3e41542dc3905.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "LUIZ ANTONIO DE ARAUJO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2026-03-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/9a766759a38582fec75677f03ab10386.pdf",
+   "secretario": "RAQUEL DE PAULA SOUZA REZENDE",
+   "prefeito": "LUIZ ANTONIO DE ARAUJO",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-28",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -219,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/f52a137e51b6565048afa6903f0f846e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352410/fafab90833462c565bd6f1aba2f343f7.pdf"
  ],
- "atualizado_em": "2026-12-15T15:47"
+ "atualizado_em": "2026-12-15T18:17",
+ "versao_leitor": 2
 }

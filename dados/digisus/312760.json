@@ -159,6 +159,118 @@
    "secretario": "MARIA LUIZA DE OLIVEIRA NUNES PIQUI",
    "prefeito": "ANTONIO VICENTE DE SOUZA",
    "data_consulta": "2025-02-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/e53bb77f54a4611a821fc4068f7acc3f.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/b98594fef1b232ae19938890076bcbd3.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/adac54189adec1e9cd56af3da8e9864a.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/b19e9bf4c6d567c0e86582630352d206.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/39b359c955ca04363c2fe634facf13ca.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/1800fac49bfa2ad74a72d75266b28400.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312760/948aae8c7ce2aaad075cb3d8b48dd9a0.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312760/295573283b1cf89f2a1c1ba04cbf9baf.pdf",
+   "secretario": "EVANIR DE OLIVEIRA NUNES PIQUI",
+   "prefeito": "ALBERIS DE OLIVEIRA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/e7b718e26fbe9e5e465446fac79b557b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312760/ebb23cb8f0b0419499f9e82fc3387409.pdf"
  ],
- "atualizado_em": "2026-12-15T15:17"
+ "atualizado_em": "2026-12-15T18:00",
+ "versao_leitor": 2
 }

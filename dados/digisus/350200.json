@@ -25,6 +25,30 @@
    "data_consulta": "2024-06-26"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350200/ded4828980f6f0a9f54164cd5136037f.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "PAULO HENRIQUE FRANCESCHINI",
+   "data_consulta": "2024-06-26",
+   "formato": "periodo",
+   "data_registro": "2024-06-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/ebf60ebadfd640d13aa64a4de0b558de.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "SILVANA MARCIA PERIN CAMPBELL PENNA",
+   "data_consulta": "2026-01-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-06-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350200/9666ee9a83d30c47d49795d9ed568b02.pdf",
@@ -39,6 +63,78 @@
    "secretario": "GRAZIELE DE OLIVEIRA BESSA",
    "prefeito": "PAULO HENRIQUE FRANCESCHINI",
    "data_consulta": "2025-06-22"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/e604dc6164841feda9bf53301da67e86.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "PAULO HENRIQUE FRANCESCHINI",
+   "data_consulta": "2025-06-22",
+   "formato": "periodo",
+   "data_registro": "2025-06-22"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/f06a97ada17cd6dd6e885827d42b4d75.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "PAULO HENRIQUE FRANCESCHINI",
+   "data_consulta": "2025-06-22",
+   "formato": "periodo",
+   "data_registro": "2025-06-22"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/8809b515829eac0f1e971f296034040c.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "PAULO HENRIQUE FRANCESCHINI",
+   "data_consulta": "2025-06-22",
+   "formato": "periodo",
+   "data_registro": "2025-06-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/269708bed10d907d75ac6a32fdb4a0da.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "SILVANA MARCIA PERIN CAMPBELL PENNA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/024988b4fe750e1a5fb78da2da5d07e4.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "SILVANA MARCIA PERIN CAMPBELL PENNA",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350200/1737ba90cdd7eabb483d66d2e974bc48.pdf",
+   "secretario": "GRAZIELE DE OLIVEIRA BESSA",
+   "prefeito": "SILVANA MARCIA PERIN CAMPBELL PENNA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -56,5 +152,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/ebf60ebadfd640d13aa64a4de0b558de.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350200/f06a97ada17cd6dd6e885827d42b4d75.pdf"
  ],
- "atualizado_em": "2026-12-15T16:30"
+ "atualizado_em": "2026-12-15T18:49",
+ "versao_leitor": 2
 }

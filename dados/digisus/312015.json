@@ -65,6 +65,16 @@
    "data_consulta": "2023-03-27"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312015/7c7a62d736d1cf0c8dd5d3dc67282c9d.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2023-03-27",
+   "formato": "periodo",
+   "data_registro": "2023-03-27"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-05-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/2579843d8961d528a7c6b7173a1d92dc.pdf",
@@ -105,6 +115,16 @@
    "data_consulta": "2024-04-01"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312015/ae3affc89362b4ef9c21730a3ab3c0f8.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2024-04-17",
+   "formato": "periodo",
+   "data_registro": "2024-04-17"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-05-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/27586bfcc16a6c4537ca4b1af467db74.pdf",
@@ -122,6 +142,16 @@
   },
   {
    "documento": "2º RDQA 2024",
+   "emissao": "2025-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/e78a6b65db6fd420371c95077384b692.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2024-05-27",
+   "formato": "exercicio",
+   "data_registro": "2024-05-27"
+  },
+  {
+   "documento": "2º RDQA 2024",
    "emissao": "2025-04-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/3878a8c67b02ca9e678beb82d596e5a6.pdf",
    "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
@@ -135,6 +165,160 @@
    "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
    "prefeito": "RONALDO COSTA FARIAS",
    "data_consulta": "2024-12-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/e74e54be62bec7380a27bcefd57c9a17.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/0de6fb33e80f7b06eef237c4f4804904.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/e7a01b3f91ee06e4cb748df16c033861.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2025-11-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/a2434ae86de7528f7d33dd7d8f26e7bc.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2025-11-02",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/e6fe3fb45e6a04d1fd067b85e79c942c.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312015/1509aa02855d50d0585523abe78d54a7.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/d0e2fc061a69387029a157034795f2a6.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312015/6ba9d9cd58f6ea6cc387743e9d00d27c.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/daa93da6fa54d43d9c9073b2029504a2.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-08-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/018ed88776f80e9e015c5b63dc55f5a9.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-08-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/10b43fa920e14358777bb3ac17dda454.pdf",
+   "secretario": "LUCIONE FREITAS CAPISTRANO FARIAS",
+   "prefeito": "RONALDO COSTA FARIAS",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -170,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/e78a6b65db6fd420371c95077384b692.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312015/e7a01b3f91ee06e4cb748df16c033861.pdf"
  ],
- "atualizado_em": "2026-12-15T16:05"
+ "atualizado_em": "2026-12-15T18:33",
+ "versao_leitor": 2
 }

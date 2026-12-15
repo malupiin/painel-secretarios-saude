@@ -159,6 +159,130 @@
    "secretario": "AURELIO MARCIO BATISTA",
    "prefeito": "JIMMY DUTRA GOULART",
    "data_consulta": "2025-03-19"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312690/7ca3610adccf93755ad88a5edde3ec47.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312690/22618eed1e8a962dc94fda7a872c741c.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/20099ad86b19b7782a0455e67ed13f7a.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/959b5fe97ab6748f13e7f53b2d483b2d.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/72d5a3b3c8f6daf1b011b6516286afd1.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JOSÉ GERALDO DE MATTOS BICALHO",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/83f288d05a8c42a6ccf0a24caa992486.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JOSÉ GERALDO DE MATTOS BICALHO",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/7cf680f90a6b63601ec5fd458713b31c.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2025-11-05",
+   "formato": "periodo",
+   "data_registro": "2025-11-05",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/4b3f2ca6b0e8bb1df4657d45fb7b061b.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2025-11-05",
+   "formato": "periodo",
+   "data_registro": "2025-11-05",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/ce5a90af98b08d9590967536495a0d26.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/8cdefa5bb672e8b4b919f5f34b6f6071.pdf",
+   "secretario": "AURELIO MARCIO BATISTA",
+   "prefeito": "JIMMY DUTRA GOULART",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -193,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/d76b846d8d2c07fedbd12c81a0a3ac2f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312690/fc0cea10ea4b9468801fffc4c065236d.pdf"
  ],
- "atualizado_em": "2026-12-15T16:00"
+ "atualizado_em": "2026-12-15T18:29",
+ "versao_leitor": 2
 }

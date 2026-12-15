@@ -81,6 +81,26 @@
    "data_consulta": "2024-01-30"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/2a4bd8683285c033ad91efd19be12507.pdf",
+   "secretario": "RODRIGO AUGUSTO ROCHA VIEIRA",
+   "prefeito": "MOACIR MARTINS DA COSTA JUNIOR",
+   "data_consulta": "2024-01-31",
+   "formato": "periodo",
+   "data_registro": "2024-01-31"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/a9102e06d500d6cf3cc8b01c7565f1ee.pdf",
+   "secretario": "RODRIGO AUGUSTO ROCHA VIEIRA",
+   "prefeito": "MOACIR MARTINS DA COSTA JUNIOR",
+   "data_consulta": "2024-01-31",
+   "formato": "periodo",
+   "data_registro": "2024-01-31"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/bb857a85d6d35ea7ce935a8dd4d6cb01.pdf",
@@ -95,6 +115,96 @@
    "secretario": "RODRIGO AUGUSTO ROCHA VIEIRA",
    "prefeito": "MOACIR MARTINS DA COSTA JUNIOR",
    "data_consulta": "2024-02-23"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/62bee589d9d8e949bfcf9053f6200a0a.pdf",
+   "secretario": "ANDRE ALEXANDRE DA SILVA MOTTA",
+   "prefeito": "MOACIR MARTINS DA COSTA JUNIOR",
+   "data_consulta": "2025-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-03-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/68a957662483fc916106f457141eb783.pdf",
+   "secretario": "ANDRE ALEXANDRE DA SILVA MOTTA",
+   "prefeito": "TULIO MARTINS RAPOSO",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/c32e9e5771a3de6e6273df0074293e62.pdf",
+   "secretario": "ANDRE ALEXANDRE DA SILVA MOTTA",
+   "prefeito": "TULIO MARTINS RAPOSO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/8da153afdf8011e43a736fed8d210058.pdf",
+   "secretario": "MARLA DE SOUZA GUIMARAES NEVES",
+   "prefeito": "TULIO MARTINS RAPOSO",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/ac88b51160186f923473d16f33686360.pdf",
+   "secretario": "MARLA DE SOUZA GUIMARAES NEVES",
+   "prefeito": "TULIO MARTINS RAPOSO",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/51cae69c894abcf4963dbed16b69ad9f.pdf",
+   "secretario": "MARLA DE SOUZA GUIMARAES NEVES",
+   "prefeito": "TULIO MARTINS RAPOSO",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/68689d5e3992958b8187f8b54a44521a.pdf",
+   "secretario": "MARLA DE SOUZA GUIMARAES NEVES",
+   "prefeito": "TULIO MARTINS RAPOSO",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -120,5 +230,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/cd29189d70f560974a3381a5cba0223f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/d5536b8adc239d54ba1050f80d5f53a6.pdf"
  ],
- "atualizado_em": "2026-12-15T16:15"
+ "atualizado_em": "2026-12-15T18:38",
+ "versao_leitor": 2
 }

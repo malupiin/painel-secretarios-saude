@@ -7,6 +7,130 @@
    "secretario": "THIAGO DONIZETTE SILVA",
    "prefeito": "LUZIMAR DE MOURA BENFICA",
    "data_consulta": "2024-06-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310720/36655284c414984e409a60f0201fa67e.pdf",
+   "secretario": "THIAGO DONIZETTE SILVA",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2024-09-25",
+   "formato": "periodo",
+   "data_registro": "2024-09-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310720/ad93c1e87b75641f8984c4e3ada49ec5.pdf",
+   "secretario": "THIAGO DONIZETTE SILVA",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2024-09-25",
+   "formato": "periodo",
+   "data_registro": "2024-09-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/eaeea315516b7ab323f13b23445cc7c7.pdf",
+   "secretario": "THIAGO DONIZETTE SILVA",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2024-12-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/637b37d26d55c1ae68f5910984316f18.pdf",
+   "secretario": "THIAGO DONIZETTE SILVA",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2024-12-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310720/3db6ae839893fb095e1a3f8f05fb73e8.pdf",
+   "secretario": "GLAUCIA SUELEN VANI ALVES",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/ac25a71dc1374683f55164c709ab5eb9.pdf",
+   "secretario": "GLAUCIA SUELEN VANI ALVES",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/f38ad27d013340baede9b7568db9f37d.pdf",
+   "secretario": "GLAUCIA SUELEN VANI ALVES",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2026-05-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/4a3335ec777da115692dfbe1ac048d55.pdf",
+   "secretario": "GLAUCIA SUELEN VANI ALVES",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2026-05-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/953db2a738c2b9686f0eb01aee3a8eb2.pdf",
+   "secretario": "GLAUCIA SUELEN VANI ALVES",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/97def116ca11aa62b3954e4072b9f4c6.pdf",
+   "secretario": "GLAUCIA SUELEN VANI ALVES",
+   "prefeito": "LUZIMAR DE MOURA BENFICA",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -22,5 +146,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/eaeea315516b7ab323f13b23445cc7c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/f38ad27d013340baede9b7568db9f37d.pdf"
  ],
- "atualizado_em": "2026-12-15T15:58"
+ "atualizado_em": "2026-12-15T18:28",
+ "versao_leitor": 2
 }

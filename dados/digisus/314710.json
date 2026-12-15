@@ -97,6 +97,16 @@
    "data_consulta": "2024-02-21"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/0ab3d61e4c17fc445f888712e45f0437.pdf",
+   "secretario": "WAGNER MAGESTY SILVEIRA",
+   "prefeito": "ELIAS DINIZ",
+   "data_consulta": "2024-02-21",
+   "formato": "periodo",
+   "data_registro": "2024-02-21"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314710/ba5b617ba93b3a0faa0f318aa55d11e9.pdf",
@@ -119,6 +129,16 @@
    "secretario": "WAGNER MAGESTY SILVEIRA",
    "prefeito": "ELIAS DINIZ",
    "data_consulta": "2024-05-16"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314710/ebdbf56e6475d683d85c26b1fd8c6761.pdf",
+   "secretario": "WAGNER MAGESTY SILVEIRA",
+   "prefeito": "ELIAS DINIZ",
+   "data_consulta": "2024-05-16",
+   "formato": "periodo",
+   "data_registro": "2024-05-16"
   },
   {
    "documento": "1º RDQA 2024",
@@ -151,6 +171,132 @@
    "secretario": "ANA CLARA TELES MEYTRE",
    "prefeito": "ELIAS DINIZ",
    "data_consulta": "2024-09-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/7c75d77ff74f1d1ae3d075a3f7aece87.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/ad25650a2390628da664cc101877598a.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/15aa70555c2a2553617efb96667ce0da.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2025-08-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/2ffbebd68157ce34476b367ad9ddd308.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314710/dd41c194cee3c4d7cda0e924dd001b37.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/8b4447d4f92b8e0bad845b02280d3259.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314710/c90c4bdb4efef5beec41a403e4c63bbb.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314710/9f11ac65e44f0b1ab8489bff40b01b6a.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/bd2dea51f6bafbd415124052e7c2ccb9.pdf",
+   "secretario": "GILBERTO DENOZIRO VALADARES DA SILVA",
+   "prefeito": "INACIO FRANCO",
+   "data_consulta": "2026-08-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -185,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/f62b4a9fa70daafe290c6dcfc09171e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/fdeb8bcafbd8f0cf283514dc99a2093c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:03"
+ "atualizado_em": "2026-12-15T19:10",
+ "versao_leitor": 2
 }

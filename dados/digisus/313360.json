@@ -191,6 +191,102 @@
    "secretario": "TATIANE APARECIDA PIRES DO PRADO",
    "prefeito": "DANIEL PEREIRA DO COUTO",
    "data_consulta": "2025-03-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/7e013852e18c84e6327dc7ee6707faf9.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/45ef1ad81e64f65eccc3aa4a81942b4f.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/f7c2af9e7407f270d354dd0b09eafbd2.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/85141c04bdfef68d77c774a5802cfbab.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2025-06-16",
+   "formato": "periodo",
+   "data_registro": "2025-06-16"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/a5984a78c9691de62cd833aaeef7dd81.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313360/299e2ecdb1b49c35eecd1b7b0d4f45f7.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/b3f72bbbd270549fd7dd2e5b69f3d752.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313360/c7981bf0f83326df3472df3c8a5552d8.pdf",
+   "secretario": "TATIANE APARECIDA PIRES DO PRADO",
+   "prefeito": "DANIEL PEREIRA DO COUTO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -227,5 +323,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/fa5cdf95504db36b438ea388b5bd2c33.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313360/fe4a0d150413c0f770bd81271ea868a4.pdf"
  ],
- "atualizado_em": "2026-12-15T16:02"
+ "atualizado_em": "2026-12-15T18:31",
+ "versao_leitor": 2
 }

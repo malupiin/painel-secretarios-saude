@@ -159,6 +159,236 @@
    "secretario": "FAUSTO FRANCISCO VIEIRA",
    "prefeito": "WANDERLEI LEMES SANTOS",
    "data_consulta": "2024-06-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310010/4c3b72634a36b46ccab228ba9cac22d8.pdf",
+   "secretario": "FAUSTO FRANCISCO VIEIRA",
+   "prefeito": "WANDERLEI LEMES SANTOS",
+   "data_consulta": "2024-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-08-20"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310010/7765f4788ef173e1bceb235a717a93c4.pdf",
+   "secretario": "FAUSTO FRANCISCO VIEIRA",
+   "prefeito": "WANDERLEI LEMES SANTOS",
+   "data_consulta": "2024-08-20",
+   "formato": "periodo",
+   "data_registro": "2024-08-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/431af2497b5fb486b01111710e8d9fa2.pdf",
+   "secretario": "FAUSTO FRANCISCO VIEIRA",
+   "prefeito": "WANDERLEI LEMES SANTOS",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/086e53e338ae7c21a3dde5756da35afa.pdf",
+   "secretario": "FAUSTO FRANCISCO VIEIRA",
+   "prefeito": "WANDERLEI LEMES SANTOS",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/e7785a152151731cddb1c3b17428cfbf.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/f02daea028194cc3189061e63269aaa2.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/b6877e1739243cd23ea95991561a8677.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/9e39180ff9b4246e5eceeb7f0e841e75.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/230a3959b3850f26eea6203d155c6828.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/1119d1e3bd1cc9bcdc8fd78c3c8ab4e3.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/3f93c7fe385591a80b98adcb502075ae.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/5cda8db08342f4294c25edc5018fe761.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/3874df01f2bcebd1a16b545cd039d5f9.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/de0cd8134cfcdb5f5517682411496849.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310010/1213a5190bfc9e617ae7b08c42a2379f.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310010/21dd1107fc6d0942583bfd9c3143ea89.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/79f63974820ac0633513a44a13b5011b.pdf",
+   "secretario": "SARA CANEDO ROCHA E SILVA",
+   "prefeito": "CIRO LUIZ DA SILVA JUNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2026-03-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -200,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/f7364f06fc0988f4c144e836e787e5c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310010/fe0427adae81aaefd3aa67b904ca31b9.pdf"
  ],
- "atualizado_em": "2026-12-15T15:07"
+ "atualizado_em": "2026-12-15T17:55",
+ "versao_leitor": 2
 }

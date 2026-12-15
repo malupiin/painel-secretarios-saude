@@ -297,6 +297,46 @@
    "data_consulta": "2025-01-29"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354380/bddc8e839752834f3e6bb6a5d8b8ea56.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2025-01-29",
+   "formato": "periodo",
+   "data_registro": "2025-01-29"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354380/b66c457336ac1a796669b6207a9c7078.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2025-01-29",
+   "formato": "periodo",
+   "data_registro": "2025-01-29"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354380/a4fa5a727461e58f3ed741e4dd959d13.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2025-01-29",
+   "formato": "periodo",
+   "data_registro": "2025-01-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/eb02ff664d59f81592daa214a812c292.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2025-01-29",
+   "formato": "periodo",
+   "data_registro": "2025-01-29"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-01-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/38df63a59641a112d07e1cd4175cd9c5.pdf",
@@ -311,6 +351,68 @@
    "secretario": "JOCILANDRA MELISA VELASQUES LEAL YAMASSAKI",
    "prefeito": "JOSE FERREIRA DE OLIVEIRA NETO",
    "data_consulta": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354380/ffc338d81c89eae373dc56c1e80c02ed.pdf",
+   "secretario": "JOCILANDRA MELISA VELASQUES LEAL YAMASSAKI",
+   "prefeito": "JOSE FERREIRA DE OLIVEIRA NETO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/a1e547d7fc48dbd321e8873646d1c985.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2025-01-31",
+   "formato": "periodo",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/24371b80822b9304bd5c1ba477786a4b.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/07d80274e22eae07b919fac5aab4035a.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2026-07-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/e40c34a0236df9c83c5ae73cf30c2128.pdf",
+   "secretario": "AMANDA CARIS PICCOLO",
+   "prefeito": "GRAZIELA DE LIMA TOME TREVISAN",
+   "data_consulta": "2026-10-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -363,5 +465,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/f7823bd11b19d5408bff822a4ae518d0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/f9cbcfef4afe80990dfc3571aa831919.pdf"
  ],
- "atualizado_em": "2026-12-15T15:47"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

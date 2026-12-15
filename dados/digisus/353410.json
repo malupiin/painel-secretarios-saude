@@ -17,6 +17,16 @@
    "data_consulta": "2023-03-15"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/92c8607cf7a66ebe3e98ef85bc732f33.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2023-03-15",
+   "formato": "periodo",
+   "data_registro": "2023-03-15"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/19f38cb6b470ae12dec2b1a288c80832.pdf",
@@ -55,6 +65,16 @@
    "secretario": "THIAGO PARRA LABIGALINI",
    "prefeito": "GERALDO MATHEUS MORIS",
    "data_consulta": "2023-03-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/b88ca6ce698eddef88a54906ea334522.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2023-03-22",
+   "formato": "periodo",
+   "data_registro": "2023-03-22"
   },
   {
    "documento": "RAG 2022",
@@ -175,6 +195,146 @@
    "secretario": "THIAGO PARRA LABIGALINI",
    "prefeito": "GERALDO MATHEUS MORIS",
    "data_consulta": "2024-10-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/ee7916c402b3b386a62261f124387705.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/5303487a96dbf961c6aff2bf7db8abaa.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2025-12-31",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/5050827650b516743b7d15eea2c4d0a3.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/9dbc50ab8244bdf70dc9eda1518efe33.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-02-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353410/2d94aa46f399b26afd9a27ff8b667983.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353410/54f51ce0ef9e30820ba34c4f846941fa.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/d17cc750a7a2a6a77dd1beb2b874e0f5.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-05-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/5656ad225f5450a02c28d0dcdedbc718.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-05-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/01cfbbf6715f2c6f11b7341b074348cd.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-08-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/380f4cb0d31b0c026de85fdfeeec8171.pdf",
+   "secretario": "THIAGO PARRA LABIGALINI",
+   "prefeito": "GERALDO MATHEUS MORIS",
+   "data_consulta": "2026-08-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -213,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/f1ae79f681b372bdb1374eb70ead24ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353410/f85c94c39de38cc904cd5e0b779f8fef.pdf"
  ],
- "atualizado_em": "2026-12-15T17:33"
+ "atualizado_em": "2026-12-15T19:21",
+ "versao_leitor": 2
 }

@@ -154,6 +154,16 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/90dd37ce0ad090e567cdcd37b9ba6fef.pdf",
+   "secretario": "LUCIANA FERNANDES MARTINS DE ASSIS",
+   "prefeito": "DALTON SOARES SILVA",
+   "data_consulta": "2024-05-31",
+   "formato": "exercicio",
+   "data_registro": "2024-05-31"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-06-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/e93546634fdf19cee1e82eb8362e03cc.pdf",
    "secretario": "LUCIANA FERNANDES MARTINS DE ASSIS",
@@ -193,12 +203,252 @@
    "data_consulta": "2024-09-27"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/68548db95d0cf37978eb293abb276f77.pdf",
+   "secretario": "LUCIANA FERNANDES MARTINS DE ASSIS",
+   "prefeito": "DALTON SOARES SILVA",
+   "data_consulta": "2024-09-27",
+   "formato": "exercicio",
+   "data_registro": "2024-09-27"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/dfee47acf718cfe45b74cc3531176260.pdf",
    "secretario": "LUCIANA FERNANDES MARTINS DE ASSIS",
    "prefeito": "DALTON SOARES SILVA",
    "data_consulta": "2024-10-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/93ceb0d8d29204107ca59d653755d83a.pdf",
+   "secretario": "IVONE MARIA DOS SANTOS",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2025-08-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/f79457bd6c10f343365a7dfe5f0f1595.pdf",
+   "secretario": "IVONE MARIA DOS SANTOS",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2025-08-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/79bf6cfc67f4bd872ffb9564aacad68d.pdf",
+   "secretario": "IVONE MARIA DOS SANTOS",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/7d968484729f6c1849cd2282959a1a73.pdf",
+   "secretario": "IVONE MARIA DOS SANTOS",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/003eaad4e08ec3bee42138a35d3d9c09.pdf",
+   "secretario": "IVONE MARIA DOS SANTOS",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2025-08-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/728c4f168948dbdf9860a9502265b069.pdf",
+   "secretario": "IVONE MARIA DOS SANTOS",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2025-08-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/6048e16b3cdbc113fce4805d946ef902.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/c99843dd29635f2489739d296a46ac06.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/1fa005087318afd90a6fdae6d198718f.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/eb1084008c99dc1e12377f7a5fb60ca9.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/ddc14cb2cf8ffbd982655d7af9e9b728.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/61f1efa6aac76d600f30b15becd86bca.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/587a75678765ff7c60cc4a6671338185.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315850/172a11b204323d8b3b298073538bfa88.pdf",
+   "secretario": "KENIA FERNANDES DE ALMEIDA",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/ada2b52338a74c209187adb3cd9e54d0.pdf",
+   "secretario": "VANESSA APARECIDA GOMES TAMEIRAO",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/3cd5d1eb41e423a4409654699d4d5a35.pdf",
+   "secretario": "VANESSA APARECIDA GOMES TAMEIRAO",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/92f79af89d5f864cd6781d5352b72abb.pdf",
+   "secretario": "VANESSA APARECIDA GOMES TAMEIRAO",
+   "prefeito": "MARCOS HENRIQUE GOMES TAMEIRAO",
+   "data_consulta": "2026-12-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -247,5 +497,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/f3adf51dc32a6a6af60145b5f7fbca32.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/f79457bd6c10f343365a7dfe5f0f1595.pdf"
  ],
- "atualizado_em": "2026-12-15T15:29"
+ "atualizado_em": "2026-12-15T18:07",
+ "versao_leitor": 2
 }

@@ -1,6 +1,36 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/245029a3690e1e1b3d677f3dd34a7560.pdf",
+   "secretario": "MICHELLE RIBEIRO CICONELI",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2022-08-03",
+   "formato": "periodo",
+   "data_registro": "2022-08-03"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/0bcbf2689d1f6bcff2ee35e6a6fa70e3.pdf",
+   "secretario": "MICHELLE RIBEIRO CICONELI",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2022-09-13",
+   "formato": "periodo",
+   "data_registro": "2022-09-13"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/845a4ef2035a404fe323b10d2820fba6.pdf",
+   "secretario": "MICHELLE RIBEIRO CICONELI",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2022-09-13",
+   "formato": "periodo",
+   "data_registro": "2022-09-13"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-04-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/8d16acfe3d8c2e6c58957e343ab8f042.pdf",
@@ -17,12 +47,42 @@
    "data_consulta": "2023-03-16"
   },
   {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/8a69a549680b67ab9e20ab3973bd01a0.pdf",
+   "secretario": "ERICA LUZIA MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2023-03-16",
+   "formato": "periodo",
+   "data_registro": "2023-03-16"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312500/3bbe058b5ac8b47eb400cecdf41d1b99.pdf",
+   "secretario": "ERICA LUZIA MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2023-03-16",
+   "formato": "periodo",
+   "data_registro": "2023-03-16"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2025-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/69742e6b3fbe716773f987e530ec1434.pdf",
    "secretario": "ERICA LUZIA MENDES",
    "prefeito": "JOSÉ MARIA NOVATO",
    "data_consulta": "2023-07-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/550e8957304246f67fbe85767fd6c7e0.pdf",
+   "secretario": "ERICA LUZIA MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2023-07-13",
+   "formato": "periodo",
+   "data_registro": "2023-07-13"
   },
   {
    "documento": "3º RDQA 2023",
@@ -49,12 +109,72 @@
    "data_consulta": "2024-03-22"
   },
   {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/64fb8032c29b8b36e5894b9cdab7c646.pdf",
+   "secretario": "ERICA LUZIA MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2024-03-22",
+   "formato": "periodo",
+   "data_registro": "2024-03-22"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/f25f5eb027b4a3b369c08f273729446b.pdf",
+   "secretario": "ERICA LUZIA MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2024-03-22",
+   "formato": "periodo",
+   "data_registro": "2024-03-22"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312500/196cec1a366961c9d6d14c18137d63d1.pdf",
+   "secretario": "ERICA LUZIA MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2024-03-22",
+   "formato": "periodo",
+   "data_registro": "2024-03-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/bff1751321773d81e140ef995670fb9b.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2025-03-18",
+   "formato": "exercicio",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/03f523b1b006ed24442b09bfbaf06c15.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2025-03-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/b96f232c7cd9beac4eee925f275d9ced.pdf",
    "secretario": "ROSIMARA CONSTANTINO MENDES",
    "prefeito": "JOSÉ MARIA NOVATO",
    "data_consulta": "2025-03-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/ae46e9700a069e0edbdb2d0c3cba4fa4.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
   },
   {
    "documento": "3º RDQA 2024",
@@ -71,6 +191,194 @@
    "secretario": "ROSIMARA CONSTANTINO MENDES",
    "prefeito": "JOSÉ MARIA NOVATO",
    "data_consulta": "2025-03-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/90e37321cc2b640ba76c04833570c6ba.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312500/43479bf0d1e91005287b05a18110e63d.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/bbcfdad6e7b29f5d5e4a5317c92ab118.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/f2d8452df4c42fd0e5d994cb3c530a54.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "JOSÉ MARIA NOVATO",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/b26bbf010d69cc59f47b610ad4b5e2ed.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/7c4eaa3ec365b55edcc29f122dc6f214.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/9ab1011897a274ff9d8ff2db9a96b7f9.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/dfc5604cc06102726d1ea17bd25d20f2.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312500/4ecaad8d3cf0f8864bc3470618da1a54.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312500/ae011b588e9c5fea82a0a67c012d79c0.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/91ec7b75f7e7ac498892e30bb18b17e3.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/0b6fa53cba2af8bed4c68426d3950cae.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/ff0cad809a72bc029f0f52b2cfebb94c.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-09-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/941ea2da6a7f7304241969aa4d698c70.pdf",
+   "secretario": "ROSIMARA CONSTANTINO MENDES",
+   "prefeito": "CARLOS MARIANO FERREIRA",
+   "data_consulta": "2026-09-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -110,5 +418,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/f2d8452df4c42fd0e5d994cb3c530a54.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/ff0cad809a72bc029f0f52b2cfebb94c.pdf"
  ],
- "atualizado_em": "2026-12-15T16:54"
+ "atualizado_em": "2026-12-15T19:03",
+ "versao_leitor": 2
 }

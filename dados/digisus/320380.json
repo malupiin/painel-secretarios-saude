@@ -81,6 +81,36 @@
    "data_consulta": "2023-12-18"
   },
   {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/918f03a4939cc23ee2cf62f1f150b47d.pdf",
+   "secretario": "MARCIO COSTA RIBEIRO",
+   "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/7641e92e0fd31da943263b43fb997628.pdf",
+   "secretario": "MARCIO COSTA RIBEIRO",
+   "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/d94ce62e5803fb8f7739155eeee7d03e.pdf",
+   "secretario": "MARCIO COSTA RIBEIRO",
+   "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320380/c18c1a2f5132f0594ee36586001e40e0.pdf",
@@ -97,12 +127,184 @@
    "data_consulta": "2024-02-28"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/607dc3b44493d2fdbde32d4562ec02e3.pdf",
+   "secretario": "MARCIO COSTA RIBEIRO",
+   "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-12-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/1019c1e73aa6cc6967bbd794b0f7f7fa.pdf",
+   "secretario": "MARCIO COSTA RIBEIRO",
+   "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
+   "data_consulta": "2024-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-03-20"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320380/e5e9794b2ae0b945a235630b7c265e1f.pdf",
    "secretario": "MARCIO COSTA RIBEIRO",
    "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
    "data_consulta": "2024-09-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/8841a81278b086707482d641b98d1306.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/cf1d94d1589145c4df1b0f40886ddaee.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2025-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/fa37b3123b410b197b2f314123923e2d.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/c591e038c0e26ecb58a9e676ae215544.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/dc3ccdcc1d818f174157de6de916acb0.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-10-21",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/40cc2e21293622d92ac3e761e238d546.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-10-21",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320380/f5d6a6b67c4fb706b8c1a33d68b65f4d.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320380/43669f1848512731ec67f9d2d2a9ffd7.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/38fc71d3d37201f5f2a2868fabd9cdb0.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/778d3f6feee707ae6d5175aa27ddd5f9.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/ca1ec8c9829fb6303960b980058d835b.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-05-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/e954bc0834d61be209ab2b2e253deaaa.pdf",
+   "secretario": "JOSE MARCOS DE CASTRO",
+   "prefeito": "SERGIO LUIZ ANEQUIM",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-05-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -137,5 +339,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/e954bc0834d61be209ab2b2e253deaaa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/fa37b3123b410b197b2f314123923e2d.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:13",
+ "versao_leitor": 2
 }

@@ -87,6 +87,94 @@
    "secretario": "JULIANE PELICARI BINOTTO",
    "prefeito": "CLAUDEMIR APARECIDO BORGES",
    "data_consulta": "2023-11-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352670/a360a1c84c3a6f08cc9ef0264ed177a4.pdf",
+   "secretario": "JULIANE PELICARI BINOTTO",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2023-12-18",
+   "formato": "periodo",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352670/dbad2cf7f93c65aea476645795ad85ae.pdf",
+   "secretario": "LISETE CRISTINA GANEO KINOCK",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/72e49e2bdbf1439f52240496efd0a1df.pdf",
+   "secretario": "JULIANE PELICARI BINOTTO",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/8ada5480a2892fa0374494ec6da6da70.pdf",
+   "secretario": "LISETE CRISTINA GANEO KINOCK",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/7eee78ecd41da5962d6d17d519b320f7.pdf",
+   "secretario": "LISETE CRISTINA GANEO KINOCK",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352670/16d79928546baed18a83d68cb530c74a.pdf",
+   "secretario": "LISETE CRISTINA GANEO KINOCK",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2025-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-03-18"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352670/c87ca5d178f10212e3feb6c99f9d2ae2.pdf",
+   "secretario": "LISETE CRISTINA GANEO KINOCK",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/9282c24e5011d3f3c5a68fb3a0cb31d0.pdf",
+   "secretario": "LISETE CRISTINA GANEO KINOCK",
+   "prefeito": "CLAUDEMIR APARECIDO BORGES",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -110,5 +198,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/d3b91929852abffea6349baa4984b636.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/df607461d02cbcb28843175957d8a4f0.pdf"
  ],
- "atualizado_em": "2026-12-15T16:35"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

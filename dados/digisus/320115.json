@@ -121,6 +121,16 @@
    "data_consulta": "2024-05-20"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/fb634f48edef035dab136ec2fd57c1ac.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2024-09-04",
+   "formato": "exercicio",
+   "data_registro": "2024-09-04"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-12",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/5b07a37e9f99eca66fa90437c0e6931b.pdf",
@@ -129,12 +139,172 @@
    "data_consulta": "2025-02-19"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320115/504031cd13ce65bde2921bbb717258b7.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/24e42dcd64a783548577fe1c21106014.pdf",
    "secretario": "BRUNA TEIXEIRA DE SOUSA",
    "prefeito": "LEVI MARQUES DE SOUZA",
    "data_consulta": "2025-04-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/638dcf35ce1a94563dd1f8740cf39de9.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2025-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/160d51365406014fa2624077b69a1488.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/d03ffc05e193cbba2d413982b82c97d8.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2025-10-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/a5d9c513f51e33b6d85f73dfc15716f2.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/ebc85c9e2323548bb8730060ecf4973a.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320115/ae233e86badd28aef4c0c9560700ff6d.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320115/665db86fe8dd9fa85ab341894ecd1efd.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/927e298034c87b3ad229f0922ac0ef06.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/7a0fd41a1780f6aa1166f08678b82988.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/24a0214a29627a8bce902898d8320582.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/6cfd81ccc92b52ab8fa89bb04ff9b5df.pdf",
+   "secretario": "BRUNA TEIXEIRA DE SOUSA",
+   "prefeito": "LEVI MARQUES DE SOUZA",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -169,5 +339,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/ebc85c9e2323548bb8730060ecf4973a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320115/fb634f48edef035dab136ec2fd57c1ac.pdf"
  ],
- "atualizado_em": "2026-12-15T16:19"
+ "atualizado_em": "2026-12-15T18:41",
+ "versao_leitor": 2
 }

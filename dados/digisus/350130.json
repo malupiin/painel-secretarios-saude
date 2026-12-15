@@ -9,6 +9,16 @@
    "data_consulta": "2022-09-01"
   },
   {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/d89226464c8718829db91745a983e472.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2022-09-01",
+   "formato": "periodo",
+   "data_registro": "2022-09-01"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-06-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/fb23b498dce5050740fe858146c344b0.pdf",
@@ -23,6 +33,16 @@
    "secretario": "NEIDE MARIA DE CASTILHO",
    "prefeito": "ROGER FERNANDES GASQUES",
    "data_consulta": "2023-02-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/8d6ba8b67d8a91878a76bbd70f206eb1.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2023-02-10",
+   "formato": "periodo",
+   "data_registro": "2023-02-10"
   },
   {
    "documento": "RAG 2022",
@@ -55,6 +75,16 @@
    "secretario": "NEIDE MARIA DE CASTILHO",
    "prefeito": "ROGER FERNANDES GASQUES",
    "data_consulta": "2023-06-23"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/43c03f10770e29a716e126863eec1394.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2023-06-23",
+   "formato": "periodo",
+   "data_registro": "2023-06-23"
   },
   {
    "documento": "2º RDQA 2023",
@@ -199,6 +229,166 @@
    "secretario": "NEIDE MARIA DE CASTILHO",
    "prefeito": "ROGER FERNANDES GASQUES",
    "data_consulta": "2025-02-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/f9064bf2daf9f80fcbce73499e9bc0f6.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/61d8b7d5b2f98ce9d46558d5894a9108.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/433e85283622086f71d5e6638f321bbc.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "JOSÉ CARLOS CABRERA PARRA",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/3e2120d80365742e3f49b433157e52a3.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "JOSÉ CARLOS CABRERA PARRA",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/90daff70d96cc21b3bd668c5a86eadc5.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "JOSÉ CARLOS CABRERA PARRA",
+   "data_consulta": "2025-07-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-25",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/10b1837d3c8e17a7f5d0cfc504c299e3.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "JOSÉ CARLOS CABRERA PARRA",
+   "data_consulta": "2025-07-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-25",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350130/2aa53e98f3930487109bb7d9b982c399.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350130/ceed9fa2172109215c5ac891280baadb.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/747c08e4e1e2ce5026162dcd94b4ca90.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/16467b8680af3324eefa37ad0eb75ec9.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/a6e3b86bb64b941753ff2824b4c49bce.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2026-10-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/235d2071c20a9efa1f93a05155b0ca6e.pdf",
+   "secretario": "NEIDE MARIA DE CASTILHO",
+   "prefeito": "ROGER FERNANDES GASQUES",
+   "data_consulta": "2026-10-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -243,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/f9064bf2daf9f80fcbce73499e9bc0f6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350130/fb23b498dce5050740fe858146c344b0.pdf"
  ],
- "atualizado_em": "2026-12-15T17:19"
+ "atualizado_em": "2026-12-15T19:26",
+ "versao_leitor": 2
 }

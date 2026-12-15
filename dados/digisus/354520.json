@@ -10,6 +10,16 @@
   },
   {
    "documento": "1º RDQA 2022",
+   "emissao": "2023-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/cabb5022d61de8ed294ca68c65424782.pdf",
+   "secretario": "MARCIO CONRADO",
+   "prefeito": "LAERTE SONSIN J¿NIOR",
+   "data_consulta": "2023-03-06",
+   "formato": "exercicio",
+   "data_registro": "2023-03-06"
+  },
+  {
+   "documento": "1º RDQA 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/7d76f5b2f170c54a1672249f68fe90f6.pdf",
    "secretario": "MARCIO CONRADO",
@@ -39,6 +49,26 @@
    "secretario": "MARCIO CONRADO",
    "prefeito": "LAERTE SONSIN J¿NIOR",
    "data_consulta": "2023-03-09"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354520/8b8290736d6a404804a47fec97f8f6e3.pdf",
+   "secretario": "MARCIO CONRADO",
+   "prefeito": "LAERTE SONSIN J¿NIOR",
+   "data_consulta": "2023-03-09",
+   "formato": "periodo",
+   "data_registro": "2023-03-09"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354520/55d6a46862a6c845303f180399a35f3b.pdf",
+   "secretario": "MARCIO CONRADO",
+   "prefeito": "LAERTE SONSIN J¿NIOR",
+   "data_consulta": "2023-03-09",
+   "formato": "periodo",
+   "data_registro": "2023-03-09"
   },
   {
    "documento": "1º RDQA 2023",
@@ -127,6 +157,86 @@
    "secretario": "MARCIA VIEIRA FERNANDES BATISTA",
    "prefeito": "LAERTE SONSIN J¿NIOR",
    "data_consulta": "2025-03-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/07be77fd3f7522acb2c6a825f2a5b3c2.pdf",
+   "secretario": "FERNANDO AMANCIO DE CAMARGO",
+   "prefeito": "JOSE GERALDO GARCIA",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/8333160ca036e06a046e2e867793ed93.pdf",
+   "secretario": "FERNANDO AMANCIO DE CAMARGO",
+   "prefeito": "JOSE GERALDO GARCIA",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/8d7f2792b4aeffba2337d96910b5021c.pdf",
+   "secretario": "FERNANDO AMANCIO DE CAMARGO",
+   "prefeito": "JOSE GERALDO GARCIA",
+   "data_consulta": "2026-01-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354520/10bd4b4be2850a3b1f332e0fe3a0fe86.pdf",
+   "secretario": "FERNANDO AMANCIO DE CAMARGO",
+   "prefeito": "JOSE GERALDO GARCIA",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354520/691caa85074603d150ec92862a361585.pdf",
+   "secretario": "FERNANDO AMANCIO DE CAMARGO",
+   "prefeito": "JOSE GERALDO GARCIA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354520/5d89f055ce524bb91a70fd54e7e4d582.pdf",
+   "secretario": "FERNANDO AMANCIO DE CAMARGO",
+   "prefeito": "JOSE GERALDO GARCIA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -156,5 +266,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/cabb5022d61de8ed294ca68c65424782.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/f19a71ba6fef3e07418fe9fe3baf84e8.pdf"
  ],
- "atualizado_em": "2026-12-15T15:48"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

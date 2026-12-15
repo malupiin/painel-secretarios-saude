@@ -2,6 +2,16 @@
  "retratos": [
   {
    "documento": "1º RDQA 2022",
+   "emissao": "2023-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/3563d57fc0d7eb683474af295aa67864.pdf",
+   "secretario": "YOHANA CATHARINE ALBRECHT MIRANDA",
+   "prefeito": "THIAGO GIATTI ASSIS",
+   "data_consulta": "2022-06-01",
+   "formato": "exercicio",
+   "data_registro": "2022-06-01"
+  },
+  {
+   "documento": "1º RDQA 2022",
    "emissao": "2024-02-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/2271c054863e2ee3786bc79b8ca1ac70.pdf",
    "secretario": "YOHANA CATHARINE ALBRECHT MIRANDA",
@@ -31,6 +41,16 @@
    "secretario": "ELIANE REGINA QUEIROZ PIAI",
    "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
    "data_consulta": "2023-02-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353180/bf36d0219d159717d814125631709e45.pdf",
+   "secretario": "ELIANE REGINA QUEIROZ PIAI",
+   "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
+   "data_consulta": "2023-02-07",
+   "formato": "periodo",
+   "data_registro": "2023-02-07"
   },
   {
    "documento": "3º RDQA 2022",
@@ -129,6 +149,26 @@
    "data_consulta": "2024-05-28"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/5cf09a284f541e18f8d17ffba69cfcbc.pdf",
+   "secretario": "ELIANE REGINA QUEIROZ PIAI",
+   "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
+   "data_consulta": "2024-05-28",
+   "formato": "exercicio",
+   "data_registro": "2024-05-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/bea22e2c340f69fa06034ce610e8a624.pdf",
+   "secretario": "ELIANE REGINA QUEIROZ PIAI",
+   "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
+   "data_consulta": "2024-09-27",
+   "formato": "exercicio",
+   "data_registro": "2024-09-27"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-04-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/43a55f47c7ca225134a64c0a0832d92c.pdf",
@@ -143,6 +183,178 @@
    "secretario": "ELIANE REGINA QUEIROZ PIAI",
    "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
    "data_consulta": "2025-02-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353180/33577ed4597b7b1e5a27f01144bb8e89.pdf",
+   "secretario": "ELIANE REGINA QUEIROZ PIAI",
+   "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
+   "data_consulta": "2025-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353180/95eb9192da7d59caecb4616865253321.pdf",
+   "secretario": "ELIANE REGINA QUEIROZ PIAI",
+   "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
+   "data_consulta": "2025-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/9693aefa3e4f5a95c8c4b21f930a4a0b.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/4750fe87273636a19f5354ceda562c88.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/83ea56956cb56ca19d236d6bcad4c591.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/b2df9d70db0a698531d1bf26758fb3a7.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-04-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-03"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/4e66b62ab201cfcc876dfc442aeec6fc.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-10-07",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/9c529b277e91853689a27ba57d2f0b94.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-10-07",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/c9ff711ea7b07c5346b0e72b416e9d02.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-10-07",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353180/ab8240e2d3b86f6093cc2290e9f96d05.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353180/aa2ce3ae657a6f9f4676057a1e590626.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353180/071142ea5e8667df899edd6353dc54dd.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/51e3d3db4b7cd392d9d88da80d9863c4.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/135c33d6e1befc4f270be7d40c705d5a.pdf",
+   "secretario": "WAGNER TEGON",
+   "prefeito": "MURILO ANTONIO DE SOUSA RINALDO",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -183,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/d7e8cdf5353a0a30a6508687c22a3e82.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/d8ae2851ab065f6d957c24f730b952c8.pdf"
  ],
- "atualizado_em": "2026-12-15T15:44"
+ "atualizado_em": "2026-12-15T18:21",
+ "versao_leitor": 2
 }

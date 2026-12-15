@@ -33,12 +33,118 @@
    "data_consulta": "2024-02-19"
   },
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/6a188b3e3cbbb67a48dc8a12cbf009c0.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2024-04-05",
+   "formato": "periodo",
+   "data_registro": "2024-04-05"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315510/44d19fd415b27d1204929434fe2e4cc5.pdf",
    "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
    "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
    "data_consulta": "2025-02-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315510/c4f576e244df82facc12d8a5415a8393.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315510/cc36c692139cb33907c74e2fff3bf6cb.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/1fab4e891a6a346887512cba5d58161a.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2025-12-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/f2346a555e2262621de38815e77762b1.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-01-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/756b8685ff883508b3c5349c7e0ddf24.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/95f8dda02c2638d8757dda5748afe4b4.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2025-12-07",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315510/828f26d7a762ab9bc2e02390c59161e2.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315510/742e68667bc44bfad22b35d29ac33b18.pdf",
+   "secretario": "CHRISTIAN DANNE SANTOS NASCIMENTO",
+   "prefeito": "ADIMILSON ANTUNES DE ALMEIDA",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -57,5 +163,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/95f8dda02c2638d8757dda5748afe4b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315510/f2346a555e2262621de38815e77762b1.pdf"
  ],
- "atualizado_em": "2026-12-15T15:27"
+ "atualizado_em": "2026-12-15T18:06",
+ "versao_leitor": 2
 }

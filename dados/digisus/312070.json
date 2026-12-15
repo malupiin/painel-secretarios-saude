@@ -127,6 +127,156 @@
    "secretario": "NUBIA APARECIDA MEDEIROS",
    "prefeito": "AGNALDO FERREIRA DA SILVA",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312070/e609df3fda1684a77198d00d7846775a.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/cc72873274e3ae805d7b927270a84010.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/6f0dd1287b7a97dc9d2f4576dd67f0e6.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312070/cd6ab17a090673b94e1847d2711c6af2.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312070/0b6fb0d17c522a0fce3e3ce79980bb21.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312070/eddea0c0ba2a84957b69ecdcc1f9d864.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312070/a4af60f3035eb3072be41d7f084a27e8.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312070/c0b77211aad30423cb89c94291734fee.pdf",
+   "secretario": "NUBIA APARECIDA MEDEIROS",
+   "prefeito": "AGNALDO FERREIRA DA SILVA",
+   "data_consulta": "2025-05-22",
+   "formato": "periodo",
+   "data_registro": "2025-05-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/fa31397383e956356c4bb3bf64eaa890.pdf",
+   "secretario": "FERNANDO ALVARENGA FERREIRA",
+   "prefeito": "ANTONIO CORTES DE ALMEIDA",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/b374040a4674068639047ab10f77a89c.pdf",
+   "secretario": "FERNANDO ALVARENGA FERREIRA",
+   "prefeito": "ANTONIO CORTES DE ALMEIDA",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/092f9b22044448fbc20979d639b92913.pdf",
+   "secretario": "FERNANDO ALVARENGA FERREIRA",
+   "prefeito": "ANTONIO CORTES DE ALMEIDA",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/d36a4f8264652077b031b1288c170936.pdf",
+   "secretario": "FERNANDO ALVARENGA FERREIRA",
+   "prefeito": "ANTONIO CORTES DE ALMEIDA",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/6ad8019dc0f866abd5ccac64b8a101ac.pdf",
+   "secretario": "FERNANDO ALVARENGA FERREIRA",
+   "prefeito": "ANTONIO CORTES DE ALMEIDA",
+   "data_consulta": "2026-07-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -160,5 +310,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/e4e5d69a2ebef400eae32dcd9839cd65.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312070/fa31397383e956356c4bb3bf64eaa890.pdf"
  ],
- "atualizado_em": "2026-12-15T15:57"
+ "atualizado_em": "2026-12-15T18:27",
+ "versao_leitor": 2
 }

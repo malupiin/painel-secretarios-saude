@@ -97,6 +97,26 @@
    "data_consulta": "2024-08-07"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/ff8753585b9cccdfebc74a0779745c1b.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "UELIKSON BOONE",
+   "data_consulta": "2024-08-07",
+   "formato": "periodo",
+   "data_registro": "2024-08-07"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/672e9cd9638223ae5459c2147da4355b.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "UELIKSON BOONE",
+   "data_consulta": "2024-11-27",
+   "formato": "periodo",
+   "data_registro": "2024-11-27"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-03-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/78a1d998583a801b7df5136c412ce744.pdf",
@@ -105,12 +125,158 @@
    "data_consulta": "2025-01-20"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/71917e0c8ace7edecdde1883fcc1665e.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "UELIKSON BOONE",
+   "data_consulta": "2025-01-20",
+   "formato": "periodo",
+   "data_registro": "2025-01-20"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-03-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320515/5d92c1981109dd39089e9b66f0fe0c9b.pdf",
    "secretario": "ELAINE MARIA TRANCOSO",
    "prefeito": "UELIKSON BOONE",
    "data_consulta": "2025-03-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320515/bc1ca5e30dca1dc5f62c15e4ecbbff2c.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "UELIKSON BOONE",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/b819fafdcbb23c1419bfbda92ccf8b77.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/b6afcb87996eb25192b08e77297233b1.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/7ccb0961b8ff2522b62472d2e1e70968.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/fd85ddc2e40510d26b4d32d4b4e58f4b.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/41e45a4ab2d44f796f5dfa3dc6d0a4f9.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320515/74fae5d6a940ec285c5fb0e3d68c20c3.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/6c2724290059860727bb3d39f8875729.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320515/186cbb2ec8e4e3f2a4537d8bbb290a37.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/6441aee048e97c46581ccf65170367db.pdf",
+   "secretario": "ELAINE MARIA TRANCOSO",
+   "prefeito": "JOAO TRANCOSO",
+   "data_consulta": "2026-07-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -142,5 +308,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/fe5532cd8885002608f2072e8c055882.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/ff8753585b9cccdfebc74a0779745c1b.pdf"
  ],
- "atualizado_em": "2026-12-15T17:16"
+ "atualizado_em": "2026-12-15T19:13",
+ "versao_leitor": 2
 }

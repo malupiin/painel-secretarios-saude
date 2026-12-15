@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/8023d788cf3be05e815541ec5a0f0e2f.pdf",
+   "secretario": "PAULA RUSALEN GONCALVES",
+   "prefeito": "WALDOMIRO ANTONIO SGOBI",
+   "data_consulta": "2023-03-29",
+   "formato": "exercicio",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/e4e09e198dcf6b2d4bd06658f97a2bb4.pdf",
+   "secretario": "PAULA RUSALEN GONCALVES",
+   "prefeito": "WALDOMIRO ANTONIO SGOBI",
+   "data_consulta": "2023-03-29",
+   "formato": "exercicio",
+   "data_registro": "2023-03-29"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2024-03-26",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/8cd80220377fb148b4c76512618015ca.pdf",
@@ -31,6 +51,118 @@
    "secretario": "SOLANGE CRUZ FRESCHI SOBRINHO",
    "prefeito": "WALDOMIRO ANTONIO SGOBI",
    "data_consulta": "2025-02-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/e1a2d82ff8dfaffee1395b49ee6b2df9.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/49a798c3136f3659313a0c9f53c2fd8c.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/6e2932783a1345157353e08e93d36ca4.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/caff80114e78a034939ce6af0b3cc8b9.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/bfc77ba0edc9785021834f504786fa00.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/d1a9bc73acfe63c28d78fa20aac86e8f.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/a581a95341bdf5a8c3b9bb3391bbf18a.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/248804769ebf4bcae61ffe2670b27195.pdf",
+   "secretario": "GRASIELA BERTOZZI",
+   "prefeito": "OSVALTE JOSE BOVONI",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -49,5 +181,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/d1a9bc73acfe63c28d78fa20aac86e8f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/e1a2d82ff8dfaffee1395b49ee6b2df9.pdf"
  ],
- "atualizado_em": "2026-12-15T15:49"
+ "atualizado_em": "2026-12-15T18:23",
+ "versao_leitor": 2
 }

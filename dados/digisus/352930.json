@@ -145,6 +145,16 @@
    "data_consulta": "2024-02-20"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/dcd50bc22c801b64adae591e91dcf67a.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2024-04-11",
+   "formato": "exercicio",
+   "data_registro": "2024-04-11"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-10-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/ab1d53b0b92af3c2c2021bcec7af5901.pdf",
@@ -175,6 +185,136 @@
    "secretario": "ORIVALDO ADEMIR REGUIN",
    "prefeito": "APARECIDO FERRARI",
    "data_consulta": "2025-03-10"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352930/a94e6815b07a6138aab7c4454cc3c3b0.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-03-20"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352930/c6de2a8692833389e7f2ba5f456f1452.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-03-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/302b808a2049b08841d5bc3fba2dec96.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/673fb4661f3159aba065fa1df5e7e056.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/8911aa2c65372afaa328b30a8115348b.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/5a093de7c8a22ede1cc0cf849c55e962.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-05-15",
+   "formato": "periodo",
+   "data_registro": "2025-05-15"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/ea76f3292514cc90999e7dbc9d3cc190.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-09-19",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/423acaab31aae85ac296ff732819665d.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2025-09-19",
+   "formato": "periodo",
+   "data_registro": "2025-09-19",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/d531d39c3e2b261c9f1a5a447ac7565e.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2026-03-31",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/1f9d3023a2f401f75a208cc3797353ec.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2026-03-31",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-05-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/571ca156b44b43d60d6ec69709a883c0.pdf",
+   "secretario": "ORIVALDO ADEMIR REGUIN",
+   "prefeito": "APARECIDO FERRARI",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-07-02",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -213,5 +353,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/ea76f3292514cc90999e7dbc9d3cc190.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352930/f4e7e08e459fa3189c8fd7f254fc226c.pdf"
  ],
- "atualizado_em": "2026-12-15T15:46"
+ "atualizado_em": "2026-12-15T18:21",
+ "versao_leitor": 2
 }

@@ -127,6 +127,74 @@
    "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
    "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
    "data_consulta": "2025-01-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/5c138557f93bb983f3b5a30f963e16ed.pdf",
+   "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
+   "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/7be7e14be936ff9e712e70a7a1e02ba2.pdf",
+   "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
+   "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/fcc7ac9842cf5d73465222d49cde886d.pdf",
+   "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
+   "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313520/ba2a58ad29ea3c1b55030625bc749d02.pdf",
+   "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
+   "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
+   "data_consulta": "2025-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-02"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/426cfa72017eba41a57d50d7b51edddc.pdf",
+   "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
+   "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
+   "data_consulta": "2026-06-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/132f2c7fedde23251461f0ec8d601000.pdf",
+   "secretario": "LUCIENE DE ALMEIDA SOUSA DAMACENO",
+   "prefeito": "MAURICIO ALMEIDA DO NASCIMENTO",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-06-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -153,5 +221,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/f3fb33db24a88673b245c77687bd5dec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313520/fcc7ac9842cf5d73465222d49cde886d.pdf"
  ],
- "atualizado_em": "2026-12-15T16:57"
+ "atualizado_em": "2026-12-15T19:05",
+ "versao_leitor": 2
 }

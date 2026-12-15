@@ -9,6 +9,16 @@
    "data_consulta": "2022-09-05"
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/cb818d6dce3a74e7eb2a661bbf8d1a0a.pdf",
+   "secretario": "MARINA DE FATIMA DE OLIVEIRA",
+   "prefeito": "JESUS ADIB ABI CHEDID",
+   "data_consulta": "2022-09-05",
+   "formato": "exercicio",
+   "data_registro": "2022-09-05"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-03-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/d4b7264d19f0d780ed18a5b41767d77e.pdf",
@@ -23,6 +33,16 @@
    "secretario": "MARINA DE FATIMA DE OLIVEIRA",
    "prefeito": "JESUS ADIB ABI CHEDID",
    "data_consulta": "2022-10-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/3805b8d047c82910db5f234d9cd44264.pdf",
+   "secretario": "MARINA DE FATIMA DE OLIVEIRA",
+   "prefeito": "JESUS ADIB ABI CHEDID",
+   "data_consulta": "2022-10-26",
+   "formato": "periodo",
+   "data_registro": "2022-10-26"
   },
   {
    "documento": "3º RDQA 2022",
@@ -145,6 +165,16 @@
    "data_consulta": "2024-07-02"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/c91094d7ea4bd14b1bc18cb35d6601ad.pdf",
+   "secretario": "SEBASTIAO GONCALVES DE GODOY",
+   "prefeito": "AMAURI SODRE DA SILVA",
+   "data_consulta": "2024-07-02",
+   "formato": "exercicio",
+   "data_registro": "2024-07-02"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-12-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/034026d72c01a7220f98cfa400486936.pdf",
@@ -183,6 +213,114 @@
    "secretario": "ROSICLEIA BENDER FERREIRA FRANCHI",
    "prefeito": "AMAURI SODRE DA SILVA",
    "data_consulta": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/108fba261b90ceed1dd1f73e05fb03c6.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2025-06-11",
+   "formato": "exercicio",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/af06f865676f414bc8628b08642dcb5c.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/aec3b05b5391ddd4b802499e7a048e3f.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/0ce977cf497f25934617de1d3872239a.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350760/04a97863f075791bd8fa907265f4bdd9.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350760/6e74663e5c799bdb23af8ac76c6aa8e8.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/10ece26b8e7b7ae978212f1825d18e66.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/94248eb6bedcf24dea5065d3358ee505.pdf",
+   "secretario": "CARMEM SILVIA GUARIENTE",
+   "prefeito": "EDMIR JOSE ABI CHEDID",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -221,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/d4b7264d19f0d780ed18a5b41767d77e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/eec07d8b6719ef54c83c6ab70f5b4a20.pdf"
  ],
- "atualizado_em": "2026-12-15T16:32"
+ "atualizado_em": "2026-12-15T18:50",
+ "versao_leitor": 2
 }

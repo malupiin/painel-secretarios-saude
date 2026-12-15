@@ -17,6 +17,26 @@
    "data_consulta": "2023-04-02"
   },
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-01-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/4ce35fd312b757d82d6a77f274059560.pdf",
+   "secretario": "ISRAEL SERGIO PAULO DI IORIO",
+   "prefeito": "RENATO INACIO GONÇALVES",
+   "data_consulta": "2023-04-02",
+   "formato": "exercicio",
+   "data_registro": "2023-04-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/c2d787607325cf0aaa6693a4cc58923e.pdf",
+   "secretario": "ISRAEL SERGIO PAULO DI IORIO",
+   "prefeito": "RENATO INACIO GONÇALVES",
+   "data_consulta": "2023-04-02",
+   "formato": "periodo",
+   "data_registro": "2023-04-02"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2025-01-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351660/509d116df99264cb4b459938f79e8def.pdf",
@@ -103,6 +123,132 @@
    "secretario": "ISRAEL SERGIO PAULO DI IORIO",
    "prefeito": "RENATO INACIO GONÇALVES",
    "data_consulta": "2025-01-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/c3d900b781056185185c7a9490815aa9.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/ed2e5be5557df94a27180ac3e14b6418.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/97ad9fe573d79608056bc5fbb05e5c12.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/776b20b99079605fd97c467a5693783f.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/0c6518146dc2c4a3f01a1767b836d1e7.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2025-10-28",
+   "formato": "periodo",
+   "data_registro": "2025-10-28",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351660/05debca9cb4b166fda2f3d1d8fa7e4a3.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351660/fa0eef7cab8c31a94876c7a341442a62.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/12b8e8e1e443e5b69d44b7f67b17e890.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/5a3b6583a7f396dd04aa7b39cfd95e1d.pdf",
+   "secretario": "JULIANA DE ALMEIDA CANOLA BARALDI",
+   "prefeito": "JOSE SILVINO ZANIBONI JUNIOR",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -131,5 +277,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/e3c62ea526087a09e423288fb1303d85.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/ed2e5be5557df94a27180ac3e14b6418.pdf"
  ],
- "atualizado_em": "2026-12-15T16:32"
+ "atualizado_em": "2026-12-15T18:48",
+ "versao_leitor": 2
 }

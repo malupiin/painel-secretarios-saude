@@ -33,6 +33,26 @@
    "data_consulta": "2023-03-07"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312570/e7ad2606e22b2a83a2eac81feb9cddc5.pdf",
+   "secretario": "MILTON GERALDO DA SILVA",
+   "prefeito": "VANDERLI DE CARVALHO BARBOSA",
+   "data_consulta": "2023-03-07",
+   "formato": "periodo",
+   "data_registro": "2023-03-07"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312570/619cd29d6f3e70fac08b865750e975cd.pdf",
+   "secretario": "MILTON GERALDO DA SILVA",
+   "prefeito": "VANDERLI DE CARVALHO BARBOSA",
+   "data_consulta": "2023-03-07",
+   "formato": "periodo",
+   "data_registro": "2023-03-07"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-07-31",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/f82a8246250f357f708b3267a03b4073.pdf",
@@ -154,6 +174,16 @@
   },
   {
    "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/cabacf21fa3006106dbbc90c1ee7c20c.pdf",
+   "secretario": "DEIVISON HENRIQUE DOS SANTOS",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
    "emissao": "2025-06-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/7960f9e3c65932eaf23f3f4446059a83.pdf",
    "secretario": "DEIVISON HENRIQUE DOS SANTOS",
@@ -191,6 +221,138 @@
    "secretario": "MILTON GERALDO DA SILVA",
    "prefeito": "VANDERLI DE CARVALHO BARBOSA",
    "data_consulta": "2025-03-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/4c05489b03adc56adb30b3a9ed9c488b.pdf",
+   "secretario": "DEIVISON HENRIQUE DOS SANTOS",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/682fdf16e407f08a84e2d6bf16195ec5.pdf",
+   "secretario": "DEIVISON HENRIQUE DOS SANTOS",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/a5ca30d80ebaba3a7902f908b53777c6.pdf",
+   "secretario": "DEIVISON HENRIQUE DOS SANTOS",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-09-20",
+   "formato": "periodo",
+   "data_registro": "2025-09-20",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/9ceea5652a96598b8a4e9f23fde2fc5d.pdf",
+   "secretario": "DEIVISON HENRIQUE DOS SANTOS",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-09-20",
+   "formato": "periodo",
+   "data_registro": "2025-09-20",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312570/5575ac72fd3d8d6fab910ddc877ebce9.pdf",
+   "secretario": "ALINE KARLA DE SOUZA LUCENA",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-10-17",
+   "formato": "periodo",
+   "data_registro": "2025-10-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312570/3265142a7a68fca81aef72b8ef631d5b.pdf",
+   "secretario": "ALINE KARLA DE SOUZA LUCENA",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2025-10-17",
+   "formato": "periodo",
+   "data_registro": "2025-10-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/4e588bcb7efb976bd28ce3dc8b7b27dd.pdf",
+   "secretario": "ALINE KARLA DE SOUZA LUCENA",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-14",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/8612fcea4818870487e970944743e009.pdf",
+   "secretario": "ALINE KARLA DE SOUZA LUCENA",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-14",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/bdbf14cebb25bc24fb670700421502b2.pdf",
+   "secretario": "ALINE KARLA DE SOUZA LUCENA",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/72ea10d295a44df3ee02bc4bbe116a1a.pdf",
+   "secretario": "ALINE KARLA DE SOUZA LUCENA",
+   "prefeito": "CONCEICAO DE FATIMA BERNADINO LEITE",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -232,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/e8b3ca8b8f6d57ad3dd6ed24f52101e6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312570/f82a8246250f357f708b3267a03b4073.pdf"
  ],
- "atualizado_em": "2026-12-15T16:07"
+ "atualizado_em": "2026-12-15T18:34",
+ "versao_leitor": 2
 }

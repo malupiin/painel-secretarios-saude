@@ -1,6 +1,26 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/0193347b6d20237c2b8a8faad0de6417.pdf",
+   "secretario": "SANDRA BANIN GAIDO",
+   "prefeito": "IVAN CLEBER VICENSOTTI",
+   "data_consulta": "2022-05-18",
+   "formato": "periodo",
+   "data_registro": "2022-05-18"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/f1ad16924f6a2a6fa6b01f35b3e6d15e.pdf",
+   "secretario": "VILMA ZACHARIAS SIA",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2022-09-06",
+   "formato": "periodo",
+   "data_registro": "2022-09-06"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/2120d66519a5abbac2ad57937dc78471.pdf",
@@ -31,6 +51,16 @@
    "secretario": "ANGELA PULZ DELGADO",
    "prefeito": "LUCAS SIA RISSATO",
    "data_consulta": "2023-01-18"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/3e4f089a2cf24a7c57013543af680ba8.pdf",
+   "secretario": "ANGELA PULZ DELGADO",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2023-01-18",
+   "formato": "periodo",
+   "data_registro": "2023-01-18"
   },
   {
    "documento": "1º RDQA 2023",
@@ -82,6 +112,16 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/ce2d0b9a793d70c4116d527612479229.pdf",
+   "secretario": "AMARILDO BOER",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2024-02-02",
+   "formato": "exercicio",
+   "data_registro": "2024-02-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-05-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/7f9cf98d813a5b7038330e0e67e120b6.pdf",
    "secretario": "AMARILDO BOER",
@@ -103,6 +143,20 @@
    "secretario": "AMARILDO BOER",
    "prefeito": "LUCAS SIA RISSATO",
    "data_consulta": "2024-02-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/8ffe259b4421aae348489b2b38ee5d91.pdf",
+   "secretario": "ANGELA PULZ DELGADO",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
   },
   {
    "documento": "2º RDQA 2024",
@@ -151,6 +205,62 @@
    "secretario": "ANGELA PULZ DELGADO",
    "prefeito": "LUCAS SIA RISSATO",
    "data_consulta": "2025-06-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/3228367466a3e1e1db532aebdfc97d66.pdf",
+   "secretario": "DAIANE CRISTINA MELO",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/de4e25b8d378009cef96e57e0f4ab6b7.pdf",
+   "secretario": "DAIANE CRISTINA MELO",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2025-10-15",
+   "formato": "periodo",
+   "data_registro": "2025-10-15",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350380/a137f40558218fb1cd4732f31059cf07.pdf",
+   "secretario": "DAIANE CRISTINA MELO",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350380/9e08fbc6c692a7a35cccd711d1790467.pdf",
+   "secretario": "DAIANE CRISTINA MELO",
+   "prefeito": "LUCAS SIA RISSATO",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -183,5 +293,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/f1ad16924f6a2a6fa6b01f35b3e6d15e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/f4c33fdca8657847e69fef2b42580c3b.pdf"
  ],
- "atualizado_em": "2026-12-15T15:36"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

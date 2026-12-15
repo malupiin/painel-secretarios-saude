@@ -121,12 +121,32 @@
    "data_consulta": "2024-06-24"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/7e3da9438a48a753b75e836fdc9d660d.pdf",
+   "secretario": "JOSIMARA MARANGONHA LAMEIRA",
+   "prefeito": "EDIMILSON SANTO ELIZIARIO",
+   "data_consulta": "2024-06-24",
+   "formato": "exercicio",
+   "data_registro": "2024-06-24"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-05-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/58d0a44a3b89fcf12e0a593b3c7debd2.pdf",
    "secretario": "JOSIMARA MARANGONHA LAMEIRA",
    "prefeito": "EDIMILSON SANTO ELIZIARIO",
    "data_consulta": "2024-08-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/a53ec14d231b7ab487fdbdc295c4db3d.pdf",
+   "secretario": "JOSIMARA MARANGONHA LAMEIRA",
+   "prefeito": "EDIMILSON SANTO ELIZIARIO",
+   "data_consulta": "2024-08-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-02"
   },
   {
    "documento": "3º RDQA 2024",
@@ -143,6 +163,126 @@
    "secretario": "JOSIMARA MARANGONHA LAMEIRA",
    "prefeito": "EDIMILSON SANTO ELIZIARIO",
    "data_consulta": "2024-11-25"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/1088f6535a7a779b81a2866502ddd120.pdf",
+   "secretario": "JOSIMARA MARANGONHA LAMEIRA",
+   "prefeito": "EDIMILSON SANTO ELIZIARIO",
+   "data_consulta": "2024-11-25",
+   "formato": "periodo",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320435/3230e99048ee6ca35b4893740183e174.pdf",
+   "secretario": "JOSIMARA MARANGONHA LAMEIRA",
+   "prefeito": "EDIMILSON SANTO ELIZIARIO",
+   "data_consulta": "2024-11-25",
+   "formato": "periodo",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/488f73d3a7b2b2bf668c8858314d17bd.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/c85e7aabccca2bed3b5b5b07bbbf66bb.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320435/6622ab19f5fafe3ff78c0f8191693202.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/78fba2b6f5a05f5d638b2b561fbf967e.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/2b4791530bd08eea4d29b84cef18e321.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/292fd3a9f1a16007b8a9448666cdfadb.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2025-12-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-04",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/d3b63bc5b3ac29f2f2040550ee68b230.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/22ef0f207284d510b1348bb85b329fb7.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-06-10",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/d6812554724240de48ea807ce3465bdd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/d972b627651f00dc900b226698a92866.pdf"
  ],
- "atualizado_em": "2026-12-15T15:34"
+ "atualizado_em": "2026-12-15T18:14",
+ "versao_leitor": 2
 }

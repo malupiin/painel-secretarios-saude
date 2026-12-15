@@ -1,0 +1,48 @@
+{
+ "municipio": "São João da Barra",
+ "uf": "RJ",
+ "ibge": "3305000",
+ "diarios": 693,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-05-23",
+ "periodos": [
+  {
+   "nome": "Arleny Valdes Arias",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2025-05-23",
+   "n_publicacoes": 1927,
+   "dias_com_assinatura": 403,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305000/2023-01-03/fa19b9093893daff8b86ae390cae91c01a339600.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305000/2025-05-23/4a4e61a9c1a6ba1ee111d6ea071adbb52d0fa946.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2025-05-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": " a 30/04/2023 Processo nº 6612/2022 São João da Barra, 31 de dezembro de 2022 Arleny Valdés Arias Secretária Municipal de Saúde *Publicado por omissão EXTRATO DO QUIN",
+     "url": "https://data.queridodiario.ok.org.br/3305000/2023-01-03/fa19b9093893daff8b86ae390cae91c01a339600.pdf"
+    },
+    {
+     "data": "2025-05-23",
+     "trecho": " inciso II, da Lei Federal 14.133/2021. São João da Barra, 16 de abril de 2025 Arleny Valdes Arias Secretária Municipal de Saúde Flávio Raposo Neves Turismo e Lazer I",
+     "url": "https://data.queridodiario.ok.org.br/3305000/2025-05-23/4a4e61a9c1a6ba1ee111d6ea071adbb52d0fa946.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-15",
+  "gerado_em": "2026-12-15T21:26"
+ }
+}

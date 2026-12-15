@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/afc35d84d974c688904712b477cb3eeb.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2022-09-14",
+   "formato": "periodo",
+   "data_registro": "2022-09-14"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-02-13",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/2292041cf3269b3257d2d38f13f27853.pdf",
@@ -39,6 +49,16 @@
    "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
    "prefeito": "CELSO PIRANI PASSOS",
    "data_consulta": "2023-02-06"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/10989a3b4723ae148f8576a61547a716.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2023-02-06",
+   "formato": "periodo",
+   "data_registro": "2023-02-06"
   },
   {
    "documento": "1º RDQA 2023",
@@ -90,11 +110,31 @@
   },
   {
    "documento": "1º RDQA 2024",
+   "emissao": "2024-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/8c1dd10423e61ba067399570c7c17c45.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2024-05-16",
+   "formato": "exercicio",
+   "data_registro": "2024-05-16"
+  },
+  {
+   "documento": "1º RDQA 2024",
    "emissao": "2024-07-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/7eacb75e85dfc714ef5d4e11da5d6760.pdf",
    "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
    "prefeito": "CELSO PIRANI PASSOS",
    "data_consulta": "2024-05-16"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/03ddde5008f065fc76df14bad5689abe.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2024-07-01",
+   "formato": "exercicio",
+   "data_registro": "2024-07-01"
   },
   {
    "documento": "3º RDQA 2024",
@@ -143,6 +183,114 @@
    "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
    "prefeito": "CELSO PIRANI PASSOS",
    "data_consulta": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/2b5251fc1520c7dd93716a3b27e270bd.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/270d1b23f5181e524b74ae7f16c340aa.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-10-14",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350080/878a4179afa772b618889f834d5a5b0e.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350080/6cc3eaa83710d7ac1d1bd92449e2cd57.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/ebede66a04363caec44369a4215b25d9.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2026-03-03",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/cb8ca72ab5ad56b2a9cfefa7829d42de.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2026-03-03",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/d0a181b1c02384b4a5a8ea9b583ad7e9.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-05-21",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/bfdc5fa9d1855d06b9a5a27bfd35f0bd.pdf",
+   "secretario": "ROSEMEIRE SEVERINO LELI DILLIO",
+   "prefeito": "CELSO PIRANI PASSOS",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-05-21",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -177,5 +325,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/db9730138c894a0f40189a1788d1f582.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350080/ebede66a04363caec44369a4215b25d9.pdf"
  ],
- "atualizado_em": "2026-12-15T15:38"
+ "atualizado_em": "2026-12-15T18:16",
+ "versao_leitor": 2
 }

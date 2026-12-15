@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/5c96fc9705172c0bed3ff14d868986b7.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "JOSE RESENDE NOGUEIRA",
+   "data_consulta": "2022-05-31",
+   "formato": "exercicio",
+   "data_registro": "2022-05-31"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2023-08-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/8801dbcd81c448c1f8a0a472de30a533.pdf",
@@ -137,6 +147,34 @@
    "data_consulta": "2024-09-30"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315940/4c6e44362d5727e28ea8618b5fc65a94.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315940/ee77d34933ea6e3931921ba11651ab77.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-28",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/57bcc3ee24cc3a14e20b210c77bbdef7.pdf",
@@ -159,6 +197,198 @@
    "secretario": "ALEXANDRE FONSECA DE PAULA",
    "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
    "data_consulta": "2025-03-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/da1596e318b47e596f90cc2d20eb441c.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/efbec9c3fdf204ad1b1ca4de03b1f358.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/3cd7eb5228ee087055ade551ae915116.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-05-29",
+   "formato": "exercicio",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/723e0dcbdebf1d0b3680bf838b0716f1.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/15aedb7f7072c45ea440c34da5082565.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/e9944d672c8100c1c03eb7ee9c3cd16f.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315940/89696314a40e44819d0240de0d9b96fe.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315940/8cd74e9d4769ff39468a6e0a37219a09.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/7e21bf8dc702f0a621d3129bde089e3f.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315940/ee602203ccfa04c63b379af40a69a53a.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/24a8c0b9b335eee3da190c628f81f3af.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/fcd246b380e2a807c2792781fb010f9d.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-05-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/54015c0c0a0a45eaddae05f79c656646.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/8e83cc5c940dd03ee6267948aa5913f4.pdf",
+   "secretario": "ALEXANDRE FONSECA DE PAULA",
+   "prefeito": "LEANDRO EDUARDO FONSECA PAULA",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -200,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/f7c53fafd78da262b0c4870dba81a779.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315940/fcd246b380e2a807c2792781fb010f9d.pdf"
  ],
- "atualizado_em": "2026-12-15T16:16"
+ "atualizado_em": "2026-12-15T18:39",
+ "versao_leitor": 2
 }

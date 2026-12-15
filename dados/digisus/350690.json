@@ -33,6 +33,16 @@
    "data_consulta": "2023-03-30"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350690/e33147207423b886d76cffb0de46ce68.pdf",
+   "secretario": "PATRICIA DOS SANTOS TORRES",
+   "prefeito": "CLAUDECIO JOSE EBURNEO",
+   "data_consulta": "2023-03-30",
+   "formato": "periodo",
+   "data_registro": "2023-03-30"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2024-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/25bff26140a62f67c381c623942256f4.pdf",
@@ -47,6 +57,16 @@
    "secretario": "PATRICIA DOS SANTOS TORRES",
    "prefeito": "CLAUDECIO JOSE EBURNEO",
    "data_consulta": "2023-03-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/364a5d4ffa3f6f61b06f63f0624df7f6.pdf",
+   "secretario": "PATRICIA DOS SANTOS TORRES",
+   "prefeito": "CLAUDECIO JOSE EBURNEO",
+   "data_consulta": "2023-03-31",
+   "formato": "periodo",
+   "data_registro": "2023-03-31"
   },
   {
    "documento": "2º RDQA 2022",
@@ -87,6 +107,26 @@
    "secretario": "PATRICIA DOS SANTOS TORRES",
    "prefeito": "CLAUDECIO JOSE EBURNEO",
    "data_consulta": "2023-04-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/91d023471ce6c49450cfca057dd4e0a7.pdf",
+   "secretario": "PATRICIA DOS SANTOS TORRES",
+   "prefeito": "CLAUDECIO JOSE EBURNEO",
+   "data_consulta": "2023-04-05",
+   "formato": "periodo",
+   "data_registro": "2023-04-05"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/8f2df3cb854e364b8dcacb672a8af7aa.pdf",
+   "secretario": "PATRICIA DOS SANTOS TORRES",
+   "prefeito": "CLAUDECIO JOSE EBURNEO",
+   "data_consulta": "2023-04-05",
+   "formato": "periodo",
+   "data_registro": "2023-04-05"
   },
   {
    "documento": "1º RDQA 2023",
@@ -215,6 +255,82 @@
    "secretario": "CLAUDECIO JOSE EBURNEO",
    "prefeito": "CLAUDECIO JOSE EBURNEO",
    "data_consulta": "2025-03-03"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350690/c5a0380b6b51ce73f6674754b1b9432b.pdf",
+   "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
+   "prefeito": "EUGENIO CARLOS ALVES",
+   "data_consulta": "2025-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-03-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/a4bf0b3768da9214266bfc10aad6b304.pdf",
+   "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
+   "prefeito": "EUGENIO CARLOS ALVES",
+   "data_consulta": "2025-04-09",
+   "formato": "periodo",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/2191dc208515f1669ab11cf76c0657ce.pdf",
+   "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
+   "prefeito": "EUGENIO CARLOS ALVES",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/1a7eb11145a1f2336e5100f040afef91.pdf",
+   "secretario": "GILZA DE CASSIA CORREA",
+   "prefeito": "EUGENIO CARLOS ALVES",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/95e6cbb9e08b2f1870195888a4f8019a.pdf",
+   "secretario": "GILZA DE CASSIA CORREA",
+   "prefeito": "EUGENIO CARLOS ALVES",
+   "data_consulta": "2026-11-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/48a1a660d37747c3ef160d7c5a8f26ba.pdf",
+   "secretario": "GILZA DE CASSIA CORREA",
+   "prefeito": "EUGENIO CARLOS ALVES",
+   "data_consulta": "2026-11-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -256,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/f3de05a43edb541af71449635b6d169e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350690/f5ecb13dfa866800f5e199072a5eedfe.pdf"
  ],
- "atualizado_em": "2026-12-15T16:29"
+ "atualizado_em": "2026-12-15T18:46",
+ "versao_leitor": 2
 }

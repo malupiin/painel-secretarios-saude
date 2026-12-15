@@ -175,6 +175,118 @@
    "secretario": "TANIA CRISTINA COELHO DE SOUZA",
    "prefeito": "TIAGO MAGNO DE OLIVEIRA",
    "data_consulta": "2025-02-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/fba83fcb3cb09a4ae8e4d710374d22b5.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/58726249f17126a50c82f79b84c4be38.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/e44a0fcfca23aa66d9568720048666f4.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/89efad1293fae88c7d1d8be10d505847.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/2b804abf83e45dd5eddc74f01b3752de.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/1e9a05212482c915c2c73848fcfc4b3d.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352630/983a5c4f2602c594657399085d11fa2d.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352630/26017dccba24d7be18e4dd5cfb535504.pdf",
+   "secretario": "TANIA CRISTINA COELHO DE SOUZA",
+   "prefeito": "JOSE GUILHERME CORREA GOMES",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -209,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/edcbafe5e48e0f620965276f00932a36.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352630/fba83fcb3cb09a4ae8e4d710374d22b5.pdf"
  ],
- "atualizado_em": "2026-12-15T15:46"
+ "atualizado_em": "2026-12-15T18:21",
+ "versao_leitor": 2
 }

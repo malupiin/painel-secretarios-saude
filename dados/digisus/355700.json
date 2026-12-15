@@ -9,6 +9,16 @@
    "data_consulta": "2022-10-23"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/3230423bf3a7913a09e5e86278ee9a9c.pdf",
+   "secretario": "IZILDA MARIS CHIOZZOTTO DE MORAES",
+   "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
+   "data_consulta": "2022-10-23",
+   "formato": "periodo",
+   "data_registro": "2022-10-23"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-04-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/7b1369158b9aeb7eb5b8ae02902eca2a.pdf",
@@ -25,6 +35,16 @@
    "data_consulta": "2023-03-03"
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/fba88bf7b10381548811f23134ebe90b.pdf",
+   "secretario": "IZILDA MARIS CHIOZZOTTO DE MORAES",
+   "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
+   "data_consulta": "2023-03-03",
+   "formato": "periodo",
+   "data_registro": "2023-03-03"
+  },
+  {
    "documento": "RAG 2022",
    "emissao": "2023-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355700/918ee383881d18336f1d7c74a145a31f.pdf",
@@ -39,6 +59,16 @@
    "secretario": "IZILDA MARIS CHIOZZOTTO DE MORAES",
    "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
    "data_consulta": "2023-03-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355700/be67d6de12ec138b49a8554152811e83.pdf",
+   "secretario": "IZILDA MARIS CHIOZZOTTO DE MORAES",
+   "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
+   "data_consulta": "2023-03-27",
+   "formato": "periodo",
+   "data_registro": "2023-03-27"
   },
   {
    "documento": "1º RDQA 2023",
@@ -71,6 +101,92 @@
    "secretario": "IZILDA MARIS CHIOZZOTTO DE MORAES",
    "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
    "data_consulta": "2024-03-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/007d98e9a026a24ff6dd6731c50afe1f.pdf",
+   "secretario": "CLAUDIO MASANOBU TERASAKA",
+   "prefeito": "WEBER MAGANHATO JUNIOR",
+   "data_consulta": "2025-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-02-04"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/61d5fe299944729cbeb7fa7dd36dc621.pdf",
+   "secretario": "AMANDA ARRUDA FERRAZ DE CAMPOS HENSEL",
+   "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
+   "data_consulta": "2025-02-28",
+   "formato": "periodo",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355700/0a8aeb3c2f428da1398a381d7665c156.pdf",
+   "secretario": "AMANDA ARRUDA FERRAZ DE CAMPOS HENSEL",
+   "prefeito": "FABIOLA ALVES DA SILVA PEDRICO",
+   "data_consulta": "2025-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-03-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/ff791069a3c5d6ea486b3f697d6d793e.pdf",
+   "secretario": "ROBERTSON MAGALHAES JORDAO",
+   "prefeito": "WEBER MAGANHATO JUNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/58dc93b23555e6cd42cebee370fc52fc.pdf",
+   "secretario": "ROBERTSON MAGALHAES JORDAO",
+   "prefeito": "WEBER MAGANHATO JUNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355700/bc7b19034df473d127a291cc32af034f.pdf",
+   "secretario": "ROBERTSON MAGALHAES JORDAO",
+   "prefeito": "WEBER MAGANHATO JUNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355700/7ca7338449a510b19c08ba9dbe6a2ebf.pdf",
+   "secretario": "ROBERTSON MAGALHAES JORDAO",
+   "prefeito": "WEBER MAGANHATO JUNIOR",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -94,5 +210,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/fba88bf7b10381548811f23134ebe90b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355700/ff791069a3c5d6ea486b3f697d6d793e.pdf"
  ],
- "atualizado_em": "2026-12-15T17:41"
+ "atualizado_em": "2026-12-15T19:24",
+ "versao_leitor": 2
 }

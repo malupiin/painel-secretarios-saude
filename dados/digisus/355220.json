@@ -41,6 +41,16 @@
    "data_consulta": "2023-03-24"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355220/7b927e5b83a9713416df65225c9e517a.pdf",
+   "secretario": "CLAUDIO POMPEO CHAGAS DIAS",
+   "prefeito": "RODRIGO MAGANHATO",
+   "data_consulta": "2023-03-24",
+   "formato": "periodo",
+   "data_registro": "2023-03-24"
+  },
+  {
    "documento": "1º RDQA 2022",
    "emissao": "2023-12-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/111c9caccd0a0214c72803214e53e521.pdf",
@@ -111,6 +121,26 @@
    "secretario": "CLAUDIO POMPEO CHAGAS DIAS",
    "prefeito": "RODRIGO MAGANHATO",
    "data_consulta": "2023-04-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/e2b56fb68cf3344dbb8ce08849c013a3.pdf",
+   "secretario": "VINICIUS TADEU SATTIN RODRIGUES",
+   "prefeito": "RODRIGO MAGANHATO",
+   "data_consulta": "2023-04-11",
+   "formato": "periodo",
+   "data_registro": "2023-04-11"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/b6bb796449456a2c663ebf63d7a8044f.pdf",
+   "secretario": "CLAUDIO POMPEO CHAGAS DIAS",
+   "prefeito": "RODRIGO MAGANHATO",
+   "data_consulta": "2023-04-11",
+   "formato": "periodo",
+   "data_registro": "2023-04-11"
   },
   {
    "documento": "1º RDQA 2023",
@@ -215,6 +245,90 @@
    "secretario": "CLAUDIO POMPEO CHAGAS DIAS",
    "prefeito": "RODRIGO MAGANHATO",
    "data_consulta": "2025-05-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/15a2b93785e0542509beaea83940688a.pdf",
+   "secretario": "MAGNO SAUTER FERREIRA DE ANDRADE JUNIOR",
+   "prefeito": "RODRIGO MAGANHATO",
+   "data_consulta": "2025-10-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/040f8a17c2fc3fc340f75082a608179d.pdf",
+   "secretario": "JOAO PEDRO ARRUDA FRALETTI MIGUEL",
+   "prefeito": "FERNANDO MARTINS DA COSTA NETO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355220/e307aec7375ef37343f39747523ab861.pdf",
+   "secretario": "JOAO PEDRO ARRUDA FRALETTI MIGUEL",
+   "prefeito": "FERNANDO MARTINS DA COSTA NETO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/e35375c4c03f51c70fbbf0f6387c004a.pdf",
+   "secretario": "JOAO PEDRO ARRUDA FRALETTI MIGUEL",
+   "prefeito": "FERNANDO MARTINS DA COSTA NETO",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/2066f06e5e466bda275614d882378c81.pdf",
+   "secretario": "JOAO PEDRO ARRUDA FRALETTI MIGUEL",
+   "prefeito": "FERNANDO MARTINS DA COSTA NETO",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/3f37502f46193bff030dd8af99a60553.pdf",
+   "secretario": "JOAO PEDRO ARRUDA FRALETTI MIGUEL",
+   "prefeito": "FERNANDO MARTINS DA COSTA NETO",
+   "data_consulta": "2026-11-27",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -237,6 +351,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/2066f06e5e466bda275614d882378c81.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/22aa909d1e19562c978a780ef4b4cb32.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/33ceacbd1166ae1573cd8b0d08acaa27.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/3f37502f46193bff030dd8af99a60553.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/69f67bb11d02d0d3428abb119386e209.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/700a599f4eecf38ce5da8f37af2ce5e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/8199a2f9153b09af9ce75128440700e4.pdf",
@@ -254,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/f5659c7299df622ce912c24b600aa984.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355220/f7775130fcff6269b7032fd180643cc8.pdf"
  ],
- "atualizado_em": "2026-12-15T16:44"
+ "atualizado_em": "2026-12-15T18:54",
+ "versao_leitor": 2
 }

@@ -191,6 +191,110 @@
    "secretario": "MARIA EDUARDA DE CARVALHO",
    "prefeito": "JOSE ANTONIO FERREIRA",
    "data_consulta": "2024-06-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/fcd04c62b00d75faa8b3456403a37f4a.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/c8e2b1ffd3baef967b6878462b13da48.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/0f6258498e53fe4ea7888f1f97dc0a8c.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/34c7d60ca8b3a6646173d3a57bf856c0.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/400adf568a52096a458d0f076e55cc6a.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/fd437a700977a444d47ed0b1b84dc273.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311710/de84fcbc8c331491aac3626648a1a921.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311710/23af758651142ad41ab9888431519c88.pdf",
+   "secretario": "MARIA EDUARDA DE CARVALHO",
+   "prefeito": "JOSE ANTONIO FERREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -227,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/fcd04c62b00d75faa8b3456403a37f4a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/fd437a700977a444d47ed0b1b84dc273.pdf"
  ],
- "atualizado_em": "2026-12-15T15:56"
+ "atualizado_em": "2026-12-15T18:27",
+ "versao_leitor": 2
 }

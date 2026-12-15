@@ -159,6 +159,114 @@
    "secretario": "DANIEL GONCALVES",
    "prefeito": "MARCOS BUZETTO",
    "data_consulta": "2025-04-28"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354400/f9913636545f763c9a479005eda27c80.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-04-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/719503795e219ef7f3062b7f70f21116.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/39d515c1b6dccbe112018c60a3941fce.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-12-08",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/a3fe32cac5887b2c171100263c3357ad.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-12-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/87d1dd33c1781ce52599d747d97f2146.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-12-05",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/4044c7dfdff8ea46a030227aed592f3a.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-12-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-05",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/05e0693a5404db2da7a491694614435d.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2025-12-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-05",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354400/53d820b822b30c413d83b10444347aaf.pdf",
+   "secretario": "DANIEL GONCALVES",
+   "prefeito": "MARCOS BUZETTO",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -191,5 +299,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/ec1795fb3785971f0ca7b5c17d59787a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/fb934ba23c25cee10eb8b7f05704f7fe.pdf"
  ],
- "atualizado_em": "2026-12-15T16:41"
+ "atualizado_em": "2026-12-15T18:53",
+ "versao_leitor": 2
 }

@@ -41,6 +41,16 @@
    "data_consulta": "2023-02-22"
   },
   {
+   "documento": "RAG 2022",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313580/fcd129da2e41695e387b054e32454391.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2023-04-04",
+   "formato": "periodo",
+   "data_registro": "2023-04-04"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-11-12",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/b12152c5c7a9a68f7ddad1a23361a4c9.pdf",
@@ -79,6 +89,16 @@
    "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
    "prefeito": "NILO BARBUDA SOUTO",
    "data_consulta": "2023-10-23"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/03cc23d327725f97bd0a1e5489ab75dd.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2023-10-23",
+   "formato": "periodo",
+   "data_registro": "2023-10-23"
   },
   {
    "documento": "3º RDQA 2023",
@@ -175,6 +195,156 @@
    "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
    "prefeito": "NILO BARBUDA SOUTO",
    "data_consulta": "2024-11-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/6ec7f745990af7fe3d42821ccd95f9dd.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/76c368cecb44e4977979fd489d5597ba.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/0b52cda59d46ffc7f463a44f648a284c.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/fe2021e0c03d8a80c4c8630c222baab9.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/e34b4fd97e7146674cd9e48653d4a582.pdf",
+   "secretario": "FRANCISCO DE OLIVEIRA CARVALHO",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/ece37f2cfb0c4b479e39ef5a52def06e.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/66d5c68aa97208d9eb454b059557f2c3.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313580/1f51e7ad1bfd8d2d6dda2392bebdec7a.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313580/4551f3c8d78d01068f8fbae1adcd7eeb.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/16e25c103f70457d28df87d97ee0ce3c.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2026-03-25",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/3ace954a82e0145af6c26943582a278a.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2026-03-25",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -214,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/ece37f2cfb0c4b479e39ef5a52def06e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/fe2021e0c03d8a80c4c8630c222baab9.pdf"
  ],
- "atualizado_em": "2026-12-15T16:58"
+ "atualizado_em": "2026-12-15T19:05",
+ "versao_leitor": 2
 }

@@ -1,6 +1,20 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/d53780aeb09b250ce95ca294c1267ad7.pdf",
+   "secretario": "ALTAIR FRANCISCO SILVA",
+   "prefeito": "RAFAEL LIMA FERNANDES",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2025-06-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/132890f3ae4962756298e4bfa1127470.pdf",
@@ -153,6 +167,26 @@
    "data_consulta": "2025-06-12"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350070/d060498e10fb33309bf4ecd4f3602dd9.pdf",
+   "secretario": "NUBIA HELOISA DORCE MARIA",
+   "prefeito": "FERNANDO OCTAVIANI",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350070/8a7eeca0698180a66900263157b8ead7.pdf",
+   "secretario": "NUBIA HELOISA DORCE MARIA",
+   "prefeito": "FERNANDO OCTAVIANI",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-06-18",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/bab0d09b7d393ffc7ac953aced706589.pdf",
@@ -183,6 +217,62 @@
    "secretario": "NUBIA HELOISA DORCE MARIA",
    "prefeito": "FERNANDO OCTAVIANI",
    "data_consulta": "2025-06-16"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/74c72cab43174a33f1090ab610945047.pdf",
+   "secretario": "ALTAIR FRANCISCO SILVA",
+   "prefeito": "RAFAEL LIMA FERNANDES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350070/217ca0af03b536cc069af31ed028184c.pdf",
+   "secretario": "ALTAIR FRANCISCO SILVA",
+   "prefeito": "RAFAEL LIMA FERNANDES",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350070/5a79bd6a738365125c42f76d2712a3af.pdf",
+   "secretario": "ALTAIR FRANCISCO SILVA",
+   "prefeito": "RAFAEL LIMA FERNANDES",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-09-30",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/86a2055e5392649bdadcd1ebea5f849f.pdf",
+   "secretario": "ALTAIR FRANCISCO SILVA",
+   "prefeito": "RAFAEL LIMA FERNANDES",
+   "data_consulta": "2026-02-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -217,5 +307,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/f4323f86622c3039c246e75a131aa69e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350070/f941fe91c50ee20fe4a2942f2fb95a42.pdf"
  ],
- "atualizado_em": "2026-12-15T17:19"
+ "atualizado_em": "2026-12-15T19:25",
+ "versao_leitor": 2
 }

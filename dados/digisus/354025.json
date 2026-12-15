@@ -167,6 +167,128 @@
    "secretario": "ROSANGELA HONORATO GATTO",
    "prefeito": "SISINIO DE OLIVEIRA LEAO",
    "data_consulta": "2025-02-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354025/3c7009dfd30cb27d93ca18e5291598d0.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2025-02-26",
+   "formato": "exercicio",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/267dfb27da3feca8e7b99634c275b11f.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/ab12e374236be10a436403dc7dc76c17.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/4c58b00f14da29834a43a334f27f54dc.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/c8c02e017f2bdefb44978d10c035a86d.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/d36912b904e576fe5f065ebaf507b753.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/fb0a2044a274a616e956b01190ac92b0.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354025/d0dce2a08a2289c07734e3672e46b576.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354025/9a3573762f0007d4771f4d3b7e7fedf5.pdf",
+   "secretario": "ROSANGELA HONORATO GATTO",
+   "prefeito": "SISINIO DE OLIVEIRA LEAO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -201,5 +323,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/fb0a2044a274a616e956b01190ac92b0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354025/fc47d9e68566363af256f9f22ff76a20.pdf"
  ],
- "atualizado_em": "2026-12-15T15:50"
+ "atualizado_em": "2026-12-15T18:24",
+ "versao_leitor": 2
 }

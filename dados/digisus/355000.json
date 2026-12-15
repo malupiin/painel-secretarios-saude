@@ -65,6 +65,16 @@
    "data_consulta": "2023-04-17"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/622e3700503a58b7f3739874611569e3.pdf",
+   "secretario": "ANA SILVIA DE CARVALHO FERREIRA",
+   "prefeito": "ANA LUCIA BILARD SICHERLE",
+   "data_consulta": "2023-04-17",
+   "formato": "periodo",
+   "data_registro": "2023-04-17"
+  },
+  {
    "documento": "1º RDQA 2023",
    "emissao": "2024-02-08",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/1a0035394fbc7df45e5791b72329815b.pdf",
@@ -153,6 +163,26 @@
    "data_consulta": "2024-05-14"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/db7be700ae239414f878eac9e0dff6f2.pdf",
+   "secretario": "LISBETH CRISTINA DE MENDONCA LOPES ALMEIDA",
+   "prefeito": "ANA LUCIA BILARD SICHERLE",
+   "data_consulta": "2024-05-14",
+   "formato": "exercicio",
+   "data_registro": "2024-05-14"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/7306b7c8d031f25ba5e3a9ad51d4be26.pdf",
+   "secretario": "LISBETH CRISTINA DE MENDONCA LOPES ALMEIDA",
+   "prefeito": "ANA LUCIA BILARD SICHERLE",
+   "data_consulta": "2024-05-14",
+   "formato": "exercicio",
+   "data_registro": "2024-05-14"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-02-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/2f96098be1b7efe1eb4e86aeb28fcd70.pdf",
@@ -191,6 +221,124 @@
    "secretario": "LISBETH CRISTINA DE MENDONCA LOPES ALMEIDA",
    "prefeito": "ANA LUCIA BILARD SICHERLE",
    "data_consulta": "2024-05-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355000/825670fc0c1ace9388f10505f443e6fe.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2025-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-02-17"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355000/39535d853be4f563ddba21e765276b1c.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2025-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-02-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/7e7a49ce9e6dc5e9e31c8a335df85ac8.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/895b13a5deef88b651293097ca5f9113.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/3875864a7d7ee33765c8fe3fb29cf29e.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/59acc6f4ed579b5c906a7e9a153a03ad.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/05cf44f96edb2db929a2c127bb32c9de.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/d450b97b3f7073dd05c5b7f43de37d04.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/8a684d0cb6333dca226ea8ea324a5ded.pdf",
+   "secretario": "ADINEIDE SIQUEIRA DA SILVA PEDROSO",
+   "prefeito": "ALEX EUZEBIO TORRES",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -231,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/fc86da6fdb5d4944dde2e41546cb5ca4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/fdefd57d6097dd3c1ace78e49a7de254.pdf"
  ],
- "atualizado_em": "2026-12-15T17:35"
+ "atualizado_em": "2026-12-15T19:38",
+ "versao_leitor": 2
 }

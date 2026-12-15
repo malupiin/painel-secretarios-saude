@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/0a869083363251b5d1029e733e6d8a66.pdf",
+   "secretario": "SHIRLENE DE CASSIA MACHADO PETRUCELI TEIXEIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2022-05-31",
+   "formato": "exercicio",
+   "data_registro": "2022-05-31"
+  },
+  {
    "documento": "2º RDQA 2022",
    "emissao": "2023-01-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/77779546c69ca03fe1ea9d5278d68cba.pdf",
@@ -167,6 +177,132 @@
    "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
    "prefeito": "JULIANO PHILIPE SERAFIM SOARES",
    "data_consulta": "2025-04-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/eedecbb0b5fb23466596940ebabccec5.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2025-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/e8e71616255681421265946580fab5f4.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2025-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/c75075ca7f9d7036297604cd2cfbf601.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2025-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-06",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/56ffa6c676c6a79c2eada61f8f3a3ba1.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2025-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-06",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/c67ccb6f9980845aa61eb64f732fe6f1.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2025-07-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-07",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/2c8f702f21490f44358d84dcdd25eaba.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "WELLERSON VALÉRIO MOREIRA",
+   "data_consulta": "2025-07-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-07",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/b82266f0bd635584f08a36620aa55c7b.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "JULIANO PHILIPE SERAFIM SOARES",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/a2ea32496496819097b305db071edae9.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "JULIANO PHILIPE SERAFIM SOARES",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/c7db9bb4926ed187fc08451a8e240623.pdf",
+   "secretario": "ELIAS JOSE DE FREITAS FERREIRA",
+   "prefeito": "JULIANO PHILIPE SERAFIM SOARES",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -174,6 +310,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/27c998d6e0dce017c96ae4976b907b3d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/4c67f4ee7961bf110ea33ef5170b820d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/74db30241e370ba487533a4cf06c7fc8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/a2ea32496496819097b305db071edae9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/b82266f0bd635584f08a36620aa55c7b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/c80a0ccba6bc8f0d61ee59ef5a1b8dc9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316165/f8f8f67a9fde826b00ece4d10c564f8c.pdf",
@@ -201,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/ebadd137552e8be8093b6d24751eb5f7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316165/eedecbb0b5fb23466596940ebabccec5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:08"
+ "atualizado_em": "2026-12-15T19:14",
+ "versao_leitor": 2
 }

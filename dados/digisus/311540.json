@@ -121,6 +121,16 @@
    "data_consulta": "2024-11-25"
   },
   {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/e4a729648aa0b82240db98bd63e7fd09.pdf",
+   "secretario": "ALISSON LOBO NEIVA",
+   "prefeito": "PAULO LADISLAU BATISTA",
+   "data_consulta": "2024-11-25",
+   "formato": "periodo",
+   "data_registro": "2024-11-25"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/141b8f089808db870b19fe531d871be6.pdf",
@@ -159,6 +169,58 @@
    "secretario": "ALISSON LOBO NEIVA",
    "prefeito": "PAULO LADISLAU BATISTA",
    "data_consulta": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311540/37ab57db6a2c558b203345c3a69e03e7.pdf",
+   "secretario": "ALISSON LOBO NEIVA",
+   "prefeito": "PAULO LADISLAU BATISTA",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311540/ea2e21e6f7736c6636a4e036488167ce.pdf",
+   "secretario": "MARCOS DE SOUZA SILVA",
+   "prefeito": "PAULO LADISLAU BATISTA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311540/17a82a329f120deb55a1711d9a8366c7.pdf",
+   "secretario": "MARCOS DE SOUZA SILVA",
+   "prefeito": "PAULO LADISLAU BATISTA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/1473ee20b035345b4281fdef8631281e.pdf",
+   "secretario": "MARCOS DE SOUZA SILVA",
+   "prefeito": "PAULO LADISLAU BATISTA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -188,5 +250,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/d7aba8444a1d50e4ffdc4715e8e0e678.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/e4a729648aa0b82240db98bd63e7fd09.pdf"
  ],
- "atualizado_em": "2026-12-15T16:53"
+ "atualizado_em": "2026-12-15T19:00",
+ "versao_leitor": 2
 }

@@ -129,6 +129,26 @@
    "data_consulta": "2024-12-11"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315200/bf3f2f066a407a6427c84cb85d537500.pdf",
+   "secretario": "FERNANDA GUIMARAES CORDEIRO",
+   "prefeito": "OZEAS DA SILVA CAMPOS",
+   "data_consulta": "2024-12-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/433975909f425c10fd0a616f0a171134.pdf",
+   "secretario": "FERNANDA GUIMARAES CORDEIRO",
+   "prefeito": "OZEAS DA SILVA CAMPOS",
+   "data_consulta": "2024-12-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-17"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2025-06-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/ef020a92ec8d248549096775c3f0489c.pdf",
@@ -137,12 +157,214 @@
    "data_consulta": "2024-12-27"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/6e2d1158939b5697b213cdc44a76d6b7.pdf",
+   "secretario": "FERNANDA GUIMARAES CORDEIRO",
+   "prefeito": "OZEAS DA SILVA CAMPOS",
+   "data_consulta": "2024-12-27",
+   "formato": "periodo",
+   "data_registro": "2024-12-27"
+  },
+  {
    "documento": "3º RDQA 2024",
    "emissao": "2025-06-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/2ddcca863c3b6e1e15eaf5561359d081.pdf",
    "secretario": "FERNANDA GUIMARAES CORDEIRO",
    "prefeito": "OZEAS DA SILVA CAMPOS",
    "data_consulta": "2025-01-16"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/5a4146c6213710283e69bfc2342de2cd.pdf",
+   "secretario": "FERNANDA GUIMARAES CORDEIRO",
+   "prefeito": "OZEAS DA SILVA CAMPOS",
+   "data_consulta": "2025-01-16",
+   "formato": "periodo",
+   "data_registro": "2025-01-16"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/acb456e06137eb1832f8b78788d4c541.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/6941239be51b48f61b1c33db111782d6.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/70fd096cfcad7bb96da3fdae7688f0df.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/279229d5de1f88b48aa39cbd5e7aaeaf.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/9e1f2bb822e2a9e93d24ed11892ae3b9.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/49f022232427a7be5c89a152aa454b32.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/44e28601ae8ba84d789c337707ed3b50.pdf",
+   "secretario": "LEANDRO DE JESUS SANTOS BANDEIRA",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2025-10-27",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/ddd9789ccdee130f2cf0c592f1244577.pdf",
+   "secretario": "VITOR EMANUEL SOUSA SANTOS",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315200/76b25425fc5e29958dce9c03efd0f7ac.pdf",
+   "secretario": "VITOR EMANUEL SOUSA SANTOS",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/058366ec6dbfd2defcb05fce960785c0.pdf",
+   "secretario": "VITOR EMANUEL SOUSA SANTOS",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/8d55eab59f375e1a80d8b72b22416bc9.pdf",
+   "secretario": "VITOR EMANUEL SOUSA SANTOS",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2026-05-13",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/1fbaa574b2eabbeb545a4b1febc3f12c.pdf",
+   "secretario": "VITOR EMANUEL SOUSA SANTOS",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2026-08-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/8a4aecf5fa9aa0b44fed3bd0fe97aa52.pdf",
+   "secretario": "VITOR EMANUEL SOUSA SANTOS",
+   "prefeito": "KENEDY WALLAFY SOUZA DE OLIVEIRA",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -182,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/ddd9789ccdee130f2cf0c592f1244577.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315200/ef020a92ec8d248549096775c3f0489c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:04"
+ "atualizado_em": "2026-12-15T19:11",
+ "versao_leitor": 2
 }

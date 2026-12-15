@@ -137,6 +137,26 @@
    "data_consulta": "2024-01-22"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/6b4bf3260bcf29d39b35478a32b94e01.pdf",
+   "secretario": "HENRIQUE ANGELO CUNHA DELAGE",
+   "prefeito": "WALDYR M¿NACO FILHO",
+   "data_consulta": "2024-05-14",
+   "formato": "exercicio",
+   "data_registro": "2024-05-14"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/bcc0e80ae95de06299091ebdf61441fc.pdf",
+   "secretario": "HENRIQUE ANGELO CUNHA DELAGE",
+   "prefeito": "WALDYR M¿NACO FILHO",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2024-11-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/5a03ce4960e3ac2270cdf873bd113d2b.pdf",
@@ -161,6 +181,26 @@
    "data_consulta": "2025-03-21"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355440/180be765d51ed0d79a32e03afefe986d.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2025-04-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355440/8416e34902a4ed10b99820f5793c7029.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2025-04-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-27"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/fab255dbe97eaaf93d72bf39001d6d6a.pdf",
@@ -175,6 +215,132 @@
    "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
    "prefeito": "ROGERIO RAFAEL FURLINI",
    "data_consulta": "2025-05-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/de36aa138f0d6185376378d39221bba7.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/6c94f200b7849eac2e613915b1581962.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/9cb9bc6cf5ffbb01f261a167627baec2.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/5488d9fdcc52876438634fafc3706b02.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/f37bb71d40c44d465ded20cb06612161.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/5b5ca6eb7d795a11be144783bb4f776e.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/56385ecf67f554c779a32b6194affb5e.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/b54df517f21b970fd80bd007b4204876.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/9664535e7f1c3384eeefcb9613ac0ea7.pdf",
+   "secretario": "CLAUDIA MARIA ANGELOTTI CORREA NEVES",
+   "prefeito": "ROGERIO RAFAEL FURLINI",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -214,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/f37bb71d40c44d465ded20cb06612161.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/fab255dbe97eaaf93d72bf39001d6d6a.pdf"
  ],
- "atualizado_em": "2026-12-15T17:36"
+ "atualizado_em": "2026-12-15T19:39",
+ "versao_leitor": 2
 }

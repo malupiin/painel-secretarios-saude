@@ -71,6 +71,110 @@
    "secretario": "ROGERIO RIBEIRO ANDRADE",
    "prefeito": "VALMIR MORAIS DE SÁ",
    "data_consulta": "2025-02-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/f2191cd753c59ee5371fa6781b0ad5de.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314795/d9d5ba966756890a944930c949768c36.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/8dd058d9b58a94808999eedddb934637.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/8ee1d702081520c7fa836f3f9a2c9e63.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/8f11eac30c8015d32d252f43ecc4b537.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/924c443d382910e7050172060ea5bf07.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/23208ec7c6946250c0a48438d8e78782.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/4b53c66f692f69c427449cf9067a6a1c.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314795/b3b0bf981287d0382bbb81c0f7b15d00.pdf",
+   "secretario": "ROGERIO RIBEIRO ANDRADE",
+   "prefeito": "VALMIR MORAIS DE SÁ",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/173b18ca1c7698c5c6efa46eb2d7f81b.pdf",
+   "secretario": "SANDRO ALEX PEREIRA DOS SANTOS",
+   "prefeito": "ELIVALDO VERSIANI DE SOUZA",
+   "data_consulta": "2026-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -94,5 +198,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/d401d03bbd696e4b04ada391da188816.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314795/f2191cd753c59ee5371fa6781b0ad5de.pdf"
  ],
- "atualizado_em": "2026-12-15T17:05"
+ "atualizado_em": "2026-12-15T19:06",
+ "versao_leitor": 2
 }

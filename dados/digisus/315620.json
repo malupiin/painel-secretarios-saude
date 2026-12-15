@@ -119,6 +119,110 @@
    "secretario": "ANDREA LIMA KNOP",
    "prefeito": "CRISTIANO CORREA COLETTA",
    "data_consulta": "2025-03-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/4d7e370a0c9b30c8e599a64cb36f3014.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/775394e65c3bb6d7ebe6329f26e76498.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/77d13555349471a624c40de58d8eef82.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2025-09-28",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/15a28296eab37e26c775cfb9998595ac.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2025-09-28",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/1c0e27acca524a107122880e2f03504f.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315620/09b8b0900bf657f9a06e03cc755e3e28.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/be263f4d835b1bdefb8314b7cff60ea9.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315620/5cf02de9c14631ddf1d4722c578bc0a1.pdf",
+   "secretario": "ANDREA LIMA KNOP",
+   "prefeito": "CRISTIANO CORREA COLETTA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -146,5 +250,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/b44e6bd9fde7e8048377e978d75fb01e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315620/be263f4d835b1bdefb8314b7cff60ea9.pdf"
  ],
- "atualizado_em": "2026-12-15T16:15"
+ "atualizado_em": "2026-12-15T18:39",
+ "versao_leitor": 2
 }

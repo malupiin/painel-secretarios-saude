@@ -167,6 +167,62 @@
    "secretario": "FERNANDO LUIZ PIRINO ZANETTI",
    "prefeito": "P¿TALA GON¿ALVES LACERDA",
    "data_consulta": "2025-03-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/b7d417b158775251d2ed06097f8a9ac1.pdf",
+   "secretario": "IOLANDA KOBA DE MOURA",
+   "prefeito": "YAN LOPES DE ALMEIDA",
+   "data_consulta": "2026-01-27",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/3e1021568765ec71beaf950208c376ce.pdf",
+   "secretario": "IOLANDA KOBA DE MOURA",
+   "prefeito": "YAN LOPES DE ALMEIDA",
+   "data_consulta": "2026-01-27",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/febc9195c15cff45c9471d31e0ead316.pdf",
+   "secretario": "IOLANDA KOBA DE MOURA",
+   "prefeito": "YAN LOPES DE ALMEIDA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350850/53f1773569b98f7bd68e118cb49db089.pdf",
+   "secretario": "IOLANDA KOBA DE MOURA",
+   "prefeito": "YAN LOPES DE ALMEIDA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -196,5 +252,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/f15010eb70b6bad2df6fe671953a0dba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/febc9195c15cff45c9471d31e0ead316.pdf"
  ],
- "atualizado_em": "2026-12-15T17:23"
+ "atualizado_em": "2026-12-15T19:17",
+ "versao_leitor": 2
 }

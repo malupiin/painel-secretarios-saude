@@ -1,6 +1,16 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-08-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/270b300b5074aeedf7892aa76ba85f33.pdf",
+   "secretario": "DANILA APARECIDA BOTELHO BARONI",
+   "prefeito": "MARCIO HAMILTON CASTREQUINI BORGES",
+   "data_consulta": "2022-06-07",
+   "formato": "exercicio",
+   "data_registro": "2022-06-07"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/7d098a5aaefe9302bee3cb5eb47909ab.pdf",
@@ -137,6 +147,16 @@
    "data_consulta": "2024-04-11"
   },
   {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/dc4fab92528deb977f2e9b744fcb9e7a.pdf",
+   "secretario": "ANA PAULA DE CARVALHO MARQUES SILVA",
+   "prefeito": "PRISCILLA FERNANDA COBACHO DO PRADO",
+   "data_consulta": "2024-04-11",
+   "formato": "exercicio",
+   "data_registro": "2024-04-11"
+  },
+  {
    "documento": "RAG 2024",
    "emissao": "2025-04-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353000/4d60d77d2528db55b655461735623106.pdf",
@@ -175,6 +195,160 @@
    "secretario": "ELTON ALONSO BORGES",
    "prefeito": "GLEICE APARECIDA CASTREQUINI",
    "data_consulta": "2025-06-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/5cf692eb8156393f572e38d8b3e949f0.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2025-09-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/9bfdc7172bfd90ffc17aaa2226cb9ed4.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2025-09-21",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/3e04fbf08bfb2cedaac451177b78f6d3.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/040ad065927d0a029a3425fa2ab372d2.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/9e2f148a5c6562527425863a594f76f4.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353000/29c0fbeb1b320b656f80ac6f207b8e93.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353000/0a60cc5cbd7444c89866e0247df7493f.pdf",
+   "secretario": "ELTON ALONSO BORGES",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/cd6fedd80bb861f05caf6a97a7cceb4d.pdf",
+   "secretario": "ANA PAULA DE CARVALHO MARQUES SILVA",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/fcceb252aaab0d114dc1955c1fc9b6cd.pdf",
+   "secretario": "ANA PAULA DE CARVALHO MARQUES SILVA",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/7b90f4510dc07a902f5b59f73273dd16.pdf",
+   "secretario": "ANA PAULA DE CARVALHO MARQUES SILVA",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2026-09-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/c4436f97740b1a476466231184cb9d38.pdf",
+   "secretario": "ANA PAULA DE CARVALHO MARQUES SILVA",
+   "prefeito": "GLEICE APARECIDA CASTREQUINI",
+   "data_consulta": "2026-09-06",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -214,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/fcceb252aaab0d114dc1955c1fc9b6cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/fda849cf11db71373aee6e010ac7571b.pdf"
  ],
- "atualizado_em": "2026-12-15T15:47"
+ "atualizado_em": "2026-12-15T18:22",
+ "versao_leitor": 2
 }
