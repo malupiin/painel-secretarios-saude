@@ -1,0 +1,80 @@
+{
+ "municipio": "Uberaba",
+ "uf": "MG",
+ "ibge": "3170107",
+ "diarios": 878,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-11",
+ "periodos": [
+  {
+   "nome": "Valdilene Rocha Costa Alves",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-24",
+   "ultima_assinatura": "2026-12-11",
+   "n_publicacoes": 2427,
+   "dias_com_assinatura": 653,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3170107/2023-03-24/ba2887b269e378d1c85c1b18876c9f8bd0211f4d.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3170107/2026-12-11/96729fa78270b2c2bf89896bae342ce6a7ba7746.pdf",
+   "data_entrada": "2023-03-24",
+   "data_saida": "2026-12-11",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-03-24",
+     "trecho": "ba, 24 de março de 2023. ELISA GONÇALVES DE ARAÚJO Prefeita Municipal VALDILENE ROCHA COSTA ALVES Secretária de Saúde BEETHOVEN DE OLIVEIRA Secretário de Go",
+     "url": "https://data.queridodiario.ok.org.br/3170107/2023-03-24/ba2887b269e378d1c85c1b18876c9f8bd0211f4d.pdf"
+    },
+    {
+     "data": "2026-12-11",
+     "trecho": " 11 de dezembro de 2026. ELISA GONÇALVES DE ARAUJO Prefeita Municipal VALDILENE ROCHA COSTA ALVES Secretária de Saúde CAIO PRESOTTO Secretário de Governo ER",
+     "url": "https://data.queridodiario.ok.org.br/3170107/2026-12-11/96729fa78270b2c2bf89896bae342ce6a7ba7746.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Setimo Boscolo Neto",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2023-03-13",
+   "n_publicacoes": 108,
+   "dias_com_assinatura": 21,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3170107/2023-01-02/44f7635262df943a7eb9b653ad77fd03d290e4a0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3170107/2023-03-13/81c48741ae0c2154a0b15ca12d4fcf6a21c139cf.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2023-03-13",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "EIRA Secretário de Governo ECLAIR GONÇALVES GOMES Secretária de Administração SÉTIMO BOSCOLO NETO Secretário de Saúde .......................................",
+     "url": "https://data.queridodiario.ok.org.br/3170107/2023-01-02/44f7635262df943a7eb9b653ad77fd03d290e4a0.pdf"
+    },
+    {
+     "data": "2023-03-13",
+     "trecho": " de fevereiro de 2023. 12 Porta-voz nº 2187 - Uberaba, 13 de Março de 2023 SETIMO BOSCOLO NETO Secretário Municipal de Saúde Decreto 151/2021 (Autoridade Competent",
+     "url": "https://data.queridodiario.ok.org.br/3170107/2023-03-13/81c48741ae0c2154a0b15ca12d4fcf6a21c139cf.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T10:12"
+ }
+}

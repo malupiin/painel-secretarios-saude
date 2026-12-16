@@ -1,0 +1,25 @@
+{
+ "municipio": "Onça de Pitangui",
+ "uf": "MG",
+ "ibge": "3145802",
+ "diarios": 948,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-11",
+ "periodos": [],
+ "atos": [
+  {
+   "data": "2024-12-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Servidora Ana Flávia Aparecida Araújo",
+   "trecho": "cisos VI e IX da Lei Orgânica Municipal, RESOLVE: Art. 1º - Exonerar a Servidora Ana Flávia Aparecida Araújo, do cargo de Secretária Municipal de Saúde, ficando-lhe assegurados todos os direitos, vantagens e deveres do cargo até a ",
+   "url": "https://data.queridodiario.ok.org.br/3145802/2024-12-31/6b0ae3cdea83821984895543d687ca73794c5c64.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T10:06"
+ }
+}

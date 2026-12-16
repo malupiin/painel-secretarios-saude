@@ -1,0 +1,258 @@
+{
+ "municipio": "Angra Dos Reis",
+ "uf": "RJ",
+ "ibge": "3300100",
+ "diarios": 823,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-09-29",
+ "periodos": [
+  {
+   "nome": "Marcos Santos Rocha",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-02-04",
+   "ultima_assinatura": "2026-09-29",
+   "n_publicacoes": 593,
+   "dias_com_assinatura": 98,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3300100/2026-02-04/a5ce70df39429623205f2d16ac2cbd2cde5c72f2.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3300100/2026-09-29/5f8e752fd1c42a636951d0e6966fbf415757f696.pdf",
+   "data_entrada": "2026-01-29",
+   "data_saida": "2026-09-29",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (29/01/2026)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " Art. 87, Inciso IX, da Lei Orgânica do Município; RESOLVE: NOMEAR MARCOS SANTOS ROCHA, matrícula 5754, para o Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2026. REGISTRE-SE, PUBL",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/3300100/2026-01-29/87a43c5dac4899ac93005be489b8b99f535c91f1.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-02-04",
+     "trecho": " Defesa Civil AURÉLIO GONÇALVES MARQUES Secretário de Relações Institucionais MARCOS SANTOS ROCHA Secretário de Saúde DOUGLAS FERREIRA BARBOSA Secretário de",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2026-02-04/a5ce70df39429623205f2d16ac2cbd2cde5c72f2.pdf"
+    },
+    {
+     "data": "2026-09-29",
+     "trecho": " Defesa Civil AURÉLIO GONÇALVES MARQUES Secretário de Relações Institucionais MARCOS SANTOS ROCHA Secretário de Saúde DOUGLAS FERREIRA BARBOSA Secretário de",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2026-09-29/5f8e752fd1c42a636951d0e6966fbf415757f696.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Jenaina Ferreira Bertucio",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-01-22",
+   "ultima_assinatura": "2026-01-23",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3300100/2026-01-22/5bbdc52a9742c4af05ff63a11caaa61b6c285882.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3300100/2026-01-23/eeea0ef6a2b7ce75d19af2271f903af0a2c039bb.pdf",
+   "data_entrada": "2026-01-22",
+   "data_saida": "2026-01-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (29/01/2026)",
+   "observacao": "Substituição temporária (férias/licença) de Rodrigo Cardoso Ramos",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": " Art. 87, Inciso IX, da Lei Orgânica do Município; RESOLVE: EXONERAR JENAINA FERREIRA BERTUCIO, matrícu- la 17027, da interinidade, do Cargo em Comissão de Secretária Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2026. REGISTRE-SE, PUBL",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/3300100/2026-01-29/87a43c5dac4899ac93005be489b8b99f535c91f1.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-01-22",
+     "trecho": "a Civil AURÉLIO GONÇALVES MARQUES Secretário de Relações Institucionais JENAINA FERREIRA BERTUCIO Secretária de Saúde - Interina DOUGLAS FERREIRA BARBOSA Se",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2026-01-22/5bbdc52a9742c4af05ff63a11caaa61b6c285882.pdf"
+    },
+    {
+     "data": "2026-01-23",
+     "trecho": "a Civil AURÉLIO GONÇALVES MARQUES Secretário de Relações Institucionais JENAINA FERREIRA BERTUCIO Secretária de Saúde - Interina DOUGLAS FERREIRA BARBOSA Se",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2026-01-23/eeea0ef6a2b7ce75d19af2271f903af0a2c039bb.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Rodrigo Cardoso Ramos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-02-06",
+   "ultima_assinatura": "2026-01-30",
+   "n_publicacoes": 2839,
+   "dias_com_assinatura": 395,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3300100/2024-02-06/f365eedc6853ac76b9716d725d8520dedfb50c9b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3300100/2026-01-30/8075f6091c98fcf254858eb1c021c33dff4be02d.pdf",
+   "data_entrada": "2024-01-31",
+   "data_saida": "2026-01-20",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (31/01/2024)",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (20/01/2026)",
+   "observacao": "",
+   "ato_nomeacao": "O DE JANEIRO, no uso das atribuições legais, R E S O L V E: NOMEAR RODRIGO CARDOSO RAMOS, para o Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2024. REGISTRE-SE, PUBL",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/3300100/2024-01-31/bcc77098876b0e3d00d4474eeab09e49341cdf5b.pdf",
+   "ato_exoneracao": " Art. 87, Inciso IX, da Lei Orgânica do Município; RESOLVE: EXONERAR RODRIGO CARDOSO RAMOS, matrícula 30948, do Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 21 de janeiro de 2026. REGISTRE-SE, PUBLIQ",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/3300100/2026-01-20/b1df5a3acb9d53b70a7052062427a6c3220bd96d.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-02-06",
+     "trecho": "nvolvimento Econômico ANDREI LARA SOARES Secretário de Cultura e Patrimônio RODRIGO CARDOSO RAMOS Secretário de Saúde TIAGO MURILO SCATULINO DE SOUZA Secret",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2024-02-06/f365eedc6853ac76b9716d725d8520dedfb50c9b.pdf"
+    },
+    {
+     "data": "2026-01-30",
+     "trecho": "a dada a devida publicidade legal. ANGRA DOS REIS, 08 DE JANEIRO DE 2026. RODRIGO CARDOSO RAMOS SECRETÁRIO DE SAÚDE TERMO DE INEXIGIBILIDADE DE LICITAÇÃO ",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2026-01-30/8075f6091c98fcf254858eb1c021c33dff4be02d.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Thaísa Carneiro Bedê",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-05-12",
+   "ultima_assinatura": "2023-05-19",
+   "n_publicacoes": 19,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3300100/2023-05-12/4a01873bd64ac73685539d5717e10178289f9b00.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3300100/2023-05-19/b61f8578119161d8608f9dddf3a306616da4abf9.pdf",
+   "data_entrada": "2023-05-12",
+   "data_saida": "2023-05-19",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Glauco Fonseca de Oliveira",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-12",
+     "trecho": ". REGISTRE-SE, PUBLIQUE-SE E CUMPRA-SE ANGRA DOS REIS, 05 DE MAIO DE 2023. THAÍSA CARNEIRO BEDÊ SECRETÁRIA DE SAÚDE INTERINA PORTARIA Nº 057/2023/SSA A S",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2023-05-12/4a01873bd64ac73685539d5717e10178289f9b00.pdf"
+    },
+    {
+     "data": "2023-05-19",
+     "trecho": "s do Processo Administrativo nº 2022047405. DATA DA ASSINATURA: 09/05/2023. THAÍSA CARNEIRO BEDÊ SECRETÁRIA DE SAÚDE INTERINA EXTRATO DE TERMO ADITIVO AO C",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2023-05-19/b61f8578119161d8608f9dddf3a306616da4abf9.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Glauco Fonseca de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2024-02-02",
+   "n_publicacoes": 1029,
+   "dias_com_assinatura": 211,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3300100/2023-01-02/ecac50fc3b615930c2ff4a5c392733ea01cf9dbd.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3300100/2024-02-02/89a2e4ed57518b19a121b36141f94b51785e05e1.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2024-01-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (31/01/2024)",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "O DE JANEIRO, no uso das atribuições legais, R E S O L V E: EXONERAR, a pedido, GLAUCO FONSECA DE OLIVEIRA, matrícula 27097, do Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2024. REGISTRE-SE, PUBL",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/3300100/2024-01-31/bcc77098876b0e3d00d4474eeab09e49341cdf5b.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "imento Econômico ANDREI LARA SOARES Secretário de Cultura e Patrimônio GLAUCO FONSECA DE OLIVEIRA Secretário de Saúde TIAGO MURILO SCATULINO DE SOUZA Secret",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2023-01-02/ecac50fc3b615930c2ff4a5c392733ea01cf9dbd.pdf"
+    },
+    {
+     "data": "2024-02-02",
+     "trecho": "imento Econômico ANDREI LARA SOARES Secretário de Cultura e Patrimônio GLAUCO FONSECA DE OLIVEIRA Secretário de Saúde TIAGO MURILO SCATULINO DE SOUZA Secret",
+     "url": "https://data.queridodiario.ok.org.br/3300100/2024-02-02/89a2e4ed57518b19a121b36141f94b51785e05e1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-01-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "GLAUCO FONSECA DE OLIVEIRA",
+   "trecho": "O DE JANEIRO, no uso das atribuições legais, R E S O L V E: EXONERAR, a pedido, GLAUCO FONSECA DE OLIVEIRA, matrícula 27097, do Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2024. REGISTRE-SE, PUBL",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2024-01-31/bcc77098876b0e3d00d4474eeab09e49341cdf5b.pdf"
+  },
+  {
+   "data": "2024-01-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RODRIGO CARDOSO RAMOS",
+   "trecho": "O DE JANEIRO, no uso das atribuições legais, R E S O L V E: NOMEAR RODRIGO CARDOSO RAMOS, para o Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2024. REGISTRE-SE, PUBL",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2024-01-31/bcc77098876b0e3d00d4474eeab09e49341cdf5b.pdf"
+  },
+  {
+   "data": "2024-02-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "GLAUCO FONSECA DE OLIVEIRA",
+   "trecho": " nº 1835, de 31 de janeiro de 2024, página 04, Onde se lê: “EXONERAR, a pedido, GLAUCO FONSECA DE OLIVEIRA, matrícu- la 27097, do Cargo em Comissão de Secretário Municipal de Saúde, Sím- bolo SE, com efeitos a contar de 01 de fevereiro de 2024.” Leia-se: “EXON",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2024-02-02/89a2e4ed57518b19a121b36141f94b51785e05e1.pdf"
+  },
+  {
+   "data": "2024-02-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "GLAUCO FONSECA DE OLIVEIRA",
+   "trecho": "com efeitos a contar de 01 de fevereiro de 2024.” Leia-se: “EXONERAR, a pedido, GLAUCO FONSECA DE OLIVEIRA, matrícu- la 27097, do Cargo em Comissão de Secretário Municipal de Saúde, Sím- bolo SE, com efeitos a contar de 05 de fevereiro de 2024.” MUNICÍPIO DE A",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2024-02-02/89a2e4ed57518b19a121b36141f94b51785e05e1.pdf"
+  },
+  {
+   "data": "2024-02-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RODRIGO CARDOSO RAMOS",
+   "trecho": " nº 1835, de 31 de janeiro de 2024, página 05, Onde se lê: “NOMEAR RODRIGO CARDOSO RAMOS, para o Cargo em Comis- são de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2024.” Leia-se: “NOMEAR",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2024-02-02/89a2e4ed57518b19a121b36141f94b51785e05e1.pdf"
+  },
+  {
+   "data": "2024-02-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RODRIGO CARDOSO RAMOS",
+   "trecho": "com efeitos a contar de 01 de fevereiro de 2024.” Leia-se: “NOMEAR RODRIGO CARDOSO RAMOS, para o Cargo em Comis- são de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 05 de fevereiro de 2024.” https://www.angr",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2024-02-02/89a2e4ed57518b19a121b36141f94b51785e05e1.pdf"
+  },
+  {
+   "data": "2026-01-20",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "RODRIGO CARDOSO RAMOS",
+   "trecho": " Art. 87, Inciso IX, da Lei Orgânica do Município; RESOLVE: EXONERAR RODRIGO CARDOSO RAMOS, matrícula 30948, do Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 21 de janeiro de 2026. REGISTRE-SE, PUBLIQ",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2026-01-20/b1df5a3acb9d53b70a7052062427a6c3220bd96d.pdf"
+  },
+  {
+   "data": "2026-01-29",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "JENAINA FERREIRA BERTUCIO",
+   "trecho": " Art. 87, Inciso IX, da Lei Orgânica do Município; RESOLVE: EXONERAR JENAINA FERREIRA BERTUCIO, matrícu- la 17027, da interinidade, do Cargo em Comissão de Secretária Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2026. REGISTRE-SE, PUBL",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2026-01-29/87a43c5dac4899ac93005be489b8b99f535c91f1.pdf"
+  },
+  {
+   "data": "2026-01-29",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "MARCOS SANTOS ROCHA",
+   "trecho": " Art. 87, Inciso IX, da Lei Orgânica do Município; RESOLVE: NOMEAR MARCOS SANTOS ROCHA, matrícula 5754, para o Cargo em Comissão de Secretário Municipal de Saúde, Símbolo SE, com efeitos a contar de 01 de fevereiro de 2026. REGISTRE-SE, PUBL",
+   "url": "https://data.queridodiario.ok.org.br/3300100/2026-01-29/87a43c5dac4899ac93005be489b8b99f535c91f1.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T09:29"
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "municipio": "Juatuba",
+ "uf": "MG",
+ "ibge": "3136652",
+ "diarios": 1073,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-11",
+ "periodos": [
+  {
+   "nome": "Gustavo Lopes Machado",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-07",
+   "ultima_assinatura": "2026-12-02",
+   "n_publicacoes": 130,
+   "dias_com_assinatura": 61,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3136652/2025-01-07/434b5e6d4b78f7a6ed4cd316e6eec61c5b67e891.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3136652/2026-12-02/c8237fc5505e1374fc220c47d5b9c5ed79cb441f.pdf",
+   "data_entrada": "2025-01-07",
+   "data_saida": "2026-12-02",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-07",
+     "trecho": " Juatuba/MG, 07 de Janeiro de 2025. KELISSANDER SALIBA SANTOS Prefeito GUSTAVO LOPES MACHADO Secretário Municipal de Saúde PODER LEGISLATIVO ",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2025-01-07/434b5e6d4b78f7a6ed4cd316e6eec61c5b67e891.pdf"
+    },
+    {
+     "data": "2026-12-02",
+     "trecho": " de dezembro de 2026. KELISSANDER SALIBA SANTOS Prefeito GUSTAVO LOPES MACHADO Secretário Municipal de Saúde 8241 A execução deste Decreto co",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2026-12-02/c8237fc5505e1374fc220c47d5b9c5ed79cb441f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Diógenes da Silva Moura",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-03-14",
+   "ultima_assinatura": "2025-03-20",
+   "n_publicacoes": 2,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3136652/2025-03-14/3fe4817f81f8aacf3b3167d4fee1a9f1deac73ad.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3136652/2025-03-20/cc4fa730bd8abb143a1d338567f1d08ea8ef37e4.pdf",
+   "data_entrada": "2025-03-14",
+   "data_saida": "2025-03-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Gustavo Lopes Machado",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-03-14",
+     "trecho": " MATRÍCULA 1 Antônio César Teixeira Secretária de Infraestrutura 004829 2 Diógenes da Silva Moura Secretária de Saúde 122689 3 Eliane Saraiva Martins Procur",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2025-03-14/3fe4817f81f8aacf3b3167d4fee1a9f1deac73ad.pdf"
+    },
+    {
+     "data": "2025-03-20",
+     "trecho": " MATRÍCULA 1 Antônio César Teixeira Secretária de Infraestrutura 004829 2 Diógenes da Silva Moura Secretária de Saúde 122689 3 Eliane Saraiva Martins Procur",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2025-03-20/cc4fa730bd8abb143a1d338567f1d08ea8ef37e4.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Pedro Henrique Nunes de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-01-19",
+   "ultima_assinatura": "2024-09-11",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 11,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3136652/2024-01-19/0829ec6baea7e9a3cb693879a576bca2f8ac1f95.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3136652/2024-09-11/cd4e7d42045dfbcd3fc677aca44244a27f9fce9e.pdf",
+   "data_entrada": "2024-01-19",
+   "data_saida": "2024-09-11",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-01-19",
+     "trecho": " as disposições em contrário. Juatuba/MG, 15 de janeiro de 2024 Pedro Henrique Nunes de Oliveira Secretário Municipal de Saúde Gestor do SUS/Juatuba PROCURADORIA ",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2024-01-19/0829ec6baea7e9a3cb693879a576bca2f8ac1f95.pdf"
+    },
+    {
+     "data": "2024-09-11",
+     "trecho": " Cumpra-se e publique-se. Juatuba, 11 de setembro de 2024. Pedro Henrique Nunes de Oliveira Secretário de Saúde de Juatuba/MG Quarta-feira",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2024-09-11/cd4e7d42045dfbcd3fc677aca44244a27f9fce9e.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Magdo Helder Marques",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-05-18",
+   "ultima_assinatura": "2023-08-22",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3136652/2023-05-18/423eb8006c919ce25ae938cacfd2ca6d9e4255f6.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3136652/2023-08-22/1323cc1fcca9511bb40abe48633817a78cc60dcf.pdf",
+   "data_entrada": "2023-05-18",
+   "data_saida": "2023-08-22",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-18",
+     "trecho": "º ano de Emancipação de Juatuba. Antônio Adônis Pereira Prefeito Municipal Magdo Helder Marques Secretário Municipal de Saúde Diário Oficial Juatuba/MG, Quinta-",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2023-05-18/423eb8006c919ce25ae938cacfd2ca6d9e4255f6.pdf"
+    },
+    {
+     "data": "2023-08-22",
+     "trecho": "º ano de Emancipação de Juatu- ba. Antônio Adônis Pereira Prefeito Municipal Magdo Helder Marques Secretário Municipal de Saude Diário Ofi cial Juatuba/MG, Terça-F",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2023-08-22/1323cc1fcca9511bb40abe48633817a78cc60dcf.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Amélia Augusta da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-31",
+   "ultima_assinatura": "2023-05-09",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3136652/2023-01-31/ffb9a78a11e6d97480d5519a8c53206d2d315d7c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3136652/2023-05-09/45c2ee1ce130d0427af4b99adfcb99a94d6b142a.pdf",
+   "data_entrada": "2023-01-31",
+   "data_saida": "2023-05-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-31",
+     "trecho": "e 2023; 30º ano de Emancipação. Antônio Adônis Pereira Prefeito Municipal Amélia Augusta da Silva Secretária Municipal de Saúde Fernanda Ferreira Gomes Candido Presid",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2023-01-31/ffb9a78a11e6d97480d5519a8c53206d2d315d7c.pdf"
+    },
+    {
+     "data": "2023-05-09",
+     "trecho": "ta de sua publicação. Art. 7° - Revogando-se as disposições em contrário. Amélia Augusta da Silva Secretária Municipal de Saúde Diário Oficial Juatuba/MG, Terça-Fe",
+     "url": "https://data.queridodiario.ok.org.br/3136652/2023-05-09/45c2ee1ce130d0427af4b99adfcb99a94d6b142a.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T09:59"
+ }
+}

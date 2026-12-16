@@ -1,0 +1,48 @@
+{
+ "municipio": "Andradina",
+ "uf": "SP",
+ "ibge": "3502101",
+ "diarios": 984,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-14",
+ "periodos": [
+  {
+   "nome": "Maristela Rodrigues Marinho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-09-22",
+   "ultima_assinatura": "2026-11-24",
+   "n_publicacoes": 21,
+   "dias_com_assinatura": 20,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3502101/2023-09-22/858fc5f192a85205d1c70bc07052e1c0cdd79a1e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3502101/2026-11-24/0dec29452f09579287d4f593850630da62044bf0.pdf",
+   "data_entrada": "2023-09-22",
+   "data_saida": "2026-11-24",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-09-22",
+     "trecho": ", contribuindo com suas experiências e expectativas no SUS municipal. MARISTELA RODRIGUES MARINHO Secretária Municipal de Saúde PUBLICIDADE PUBLICIDADE 2023-09-2",
+     "url": "https://data.queridodiario.ok.org.br/3502101/2023-09-22/858fc5f192a85205d1c70bc07052e1c0cdd79a1e.pdf"
+    },
+    {
+     "data": "2026-11-24",
+     "trecho": "igor na data de sua publicação. Andradina, 24 de novembro de 2026. MARISTELA RODRIGUES MARINHO Secretária Municipal de Saúde FUNDAÇÃO EDUCACIONAL DE ANDRADINACompra",
+     "url": "https://data.queridodiario.ok.org.br/3502101/2026-11-24/0dec29452f09579287d4f593850630da62044bf0.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T10:36"
+ }
+}

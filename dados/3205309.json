@@ -1,0 +1,167 @@
+{
+ "municipio": "Vitória",
+ "uf": "ES",
+ "ibge": "3205309",
+ "diarios": 902,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-10-21",
+ "periodos": [
+  {
+   "nome": "Magda Cristina Lamborghini",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-05-17",
+   "ultima_assinatura": "2026-10-20",
+   "n_publicacoes": 1037,
+   "dias_com_assinatura": 480,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3205309/2023-05-17/d0f25ae32583a90725eb3f661f66ca4fdc52fd26.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3205309/2026-10-20/04ebbd03d5ce28099faf3405ffbd77fe753339ee.pdf",
+   "data_entrada": "2023-05-08",
+   "data_saida": "2026-10-20",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (09/05/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " do Decreto nº 10.058, de 26.08.97, R E S O L V E: Art. 1º. Nomear Magda Cristina Lamborghini para exercer o cargo comissionado de Secretário Municipal de Saúde, PC-S, em substituição ao seu titular Joanna D Arc Victoria Barros de Jaegher, ",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/3205309/2023-05-09/333bf9dc4cf4cedeb048a9b35ddc9a71c3479a1f.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-05-17",
+     "trecho": " entra em vigor na data de sua publicação. Vitória, 15 de maio de 2023 Magda Cristina Lamborghini Secretária Municipal de Saúde em exercício 12 Diário Oficial do M",
+     "url": "https://data.queridodiario.ok.org.br/3205309/2023-05-17/d0f25ae32583a90725eb3f661f66ca4fdc52fd26.pdf"
+    },
+    {
+     "data": "2026-10-20",
+     "trecho": "17 29/09/2026 17.831,00 0,00 17.831,00 Vitória, 29 de setembro de 2026 Magda Cristina Lamborghini Secretária Municipal de Saúde CENTRAL DE SERVIÇOS CEMITÉRIO BOA VIST",
+     "url": "https://data.queridodiario.ok.org.br/3205309/2026-10-20/04ebbd03d5ce28099faf3405ffbd77fe753339ee.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Thiago Gaspar Correa",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-03-07",
+   "ultima_assinatura": "2025-03-14",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3205309/2025-03-07/b15a5e92a87e0dd65e3ca0fa7032d3ba0a134cb2.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3205309/2025-03-14/5ec6bce7c02a72aa5b7544a276913595b9518648.pdf",
+   "data_entrada": "2025-03-07",
+   "data_saida": "2025-03-14",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Magda Cristina Lamborghini",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-03-07",
+     "trecho": "icial/ e portaldecompraspublicas.com.br Vitória/ES, 28 de fevereiro de 2025 Thiago Gaspar Correa Secretário Municipal de Saúde em Exercício SECRETARIA DE SAÚDE EDITA",
+     "url": "https://data.queridodiario.ok.org.br/3205309/2025-03-07/b15a5e92a87e0dd65e3ca0fa7032d3ba0a134cb2.pdf"
+    },
+    {
+     "data": "2025-03-14",
+     "trecho": "As demais informações permanecem inalteradas. Vitória, 07 de março de 2025 Thiago Gaspar Correa Secretário Municipal de Saúde em exercício SECRETARIA DE SAÚDE RETIF",
+     "url": "https://data.queridodiario.ok.org.br/3205309/2025-03-14/5ec6bce7c02a72aa5b7544a276913595b9518648.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Joanna D’arc Victoria Barros de Jaegher",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2023-05-16",
+   "n_publicacoes": 96,
+   "dias_com_assinatura": 57,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3205309/2023-01-02/101cb75dd013c2a725010ff899df54bb8102ee00.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3205309/2023-05-16/8be27a44e0b5e6bcabb5c7084b7a7f25d9edc4ee.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2023-05-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "ompetente da Central de Licitações, Compras e Contratos. Joanna D’Arc Victoria Barros de Jaegher – Secretária Municipal de Saúde. Vitória, 29 de dezembro de 2022. SEC",
+     "url": "https://data.queridodiario.ok.org.br/3205309/2023-01-02/101cb75dd013c2a725010ff899df54bb8102ee00.pdf"
+    },
+    {
+     "data": "2023-05-16",
+     "trecho": "mpetente da Central de Licitações, Compras e Contratos. Joanna D’Arc Victoria Barros De Jaegher - Secretária Municipal de Saúde. Vitória, 15 de maio de 2023. SECRETAR",
+     "url": "https://data.queridodiario.ok.org.br/3205309/2023-05-16/8be27a44e0b5e6bcabb5c7084b7a7f25d9edc4ee.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-05-09",
+   "efetivo": "2023-05-08",
+   "efetivo_fim": "2023-05-21",
+   "tipo": "nomeacao",
+   "nome": "Magda Cristina Lamborghini",
+   "trecho": " do Decreto nº 10.058, de 26.08.97, R E S O L V E: Art. 1º. Nomear Magda Cristina Lamborghini para exercer o cargo comissionado de Secretário Municipal de Saúde, PC-S, em substituição ao seu titular Joanna D Arc Victoria Barros de Jaegher, ",
+   "url": "https://data.queridodiario.ok.org.br/3205309/2023-05-09/333bf9dc4cf4cedeb048a9b35ddc9a71c3479a1f.pdf"
+  },
+  {
+   "data": "2023-05-23",
+   "efetivo": "2023-05-22",
+   "efetivo_fim": "2023-06-05",
+   "tipo": "nomeacao",
+   "nome": "Magda Cristina Lamborghini",
+   "trecho": " do Decreto nº 10.058, de 26.08.97, R E S O L V E: Art. 1º. Nomear Magda Cristina Lamborghini para exercer o cargo comissionado de Secretário Municipal de Saúde, PC-S, em substituição ao seu titular Joanna D Arc Victoria Barros de Jaegher, ",
+   "url": "https://data.queridodiario.ok.org.br/3205309/2023-05-23/ebc1dd3b3e5b486d0504be062557818298378aed.pdf"
+  },
+  {
+   "data": "2023-06-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "Magda Cristina Lamborghini",
+   "trecho": " Santo, usando da atribuição legal, D E C R E T A: Art. 1º. Designa Magda Cristina Lamborghini para responder pelo cargo comissionado de Secretária Municipal de Saúde, PC-S, a contar de 01.06.2023. Art. 2°. Este Decreto entra em vigor na data de ",
+   "url": "https://data.queridodiario.ok.org.br/3205309/2023-06-02/004e72741f839922bdcfb63368ee5de2341c9c27.pdf"
+  },
+  {
+   "data": "2023-06-14",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Magda Cristina Lamborghini",
+   "trecho": "i Orgânica do Município de Vitória, D E C R E T A: Art. 1º. Nomeia Magda Cristina Lamborghini para exercer o cargo comissionado de Secretária Municipal de Saúde, PC-S, na forma dos Arts. 117 e 118, da Lei Orgânica do Município de Vitória e ",
+   "url": "https://data.queridodiario.ok.org.br/3205309/2023-06-14/f657cbb3d8c90220792bf429d33a270204a80d11.pdf"
+  },
+  {
+   "data": "2025-12-12",
+   "efetivo": "2025-12-15",
+   "efetivo_fim": "2025-12-28",
+   "tipo": "nomeacao",
+   "nome": "Patricia Rocha Vedova Pirola",
+   "trecho": " do Decreto nº 10.058, de 26.08.97, R E S O L V E: Art. 1º. Nomear Patricia Rocha Vedova Pirola para exercer o cargo comissionado de Secretária Municipal de Saúde, PC-S, na Secretaria de Saúde, no período de 15.12.2025 a 28.12.2025, em substi",
+   "url": "https://data.queridodiario.ok.org.br/3205309/2025-12-12/8d3f36f9950bebf4b8e501f76db602640f47a59c.pdf"
+  },
+  {
+   "data": "2026-06-12",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Patricia Rocha Vedova Pirola",
+   "trecho": " do Decreto nº 10.058, de 26.08.97, R E S O L V E: Art. 1º. Nomear Patricia Rocha Vedova Pirola para exercer o cargo comissionado de Secretária Municipal de Saúde, PC-S, na Secretaria de Saúde, no dia 12.06.2026, em substituição ao seu titula",
+   "url": "https://data.queridodiario.ok.org.br/3205309/2026-06-12/9c14717ebaad10d18c040575780803a3259600b2.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T09:24"
+ }
+}

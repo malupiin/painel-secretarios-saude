@@ -1,0 +1,48 @@
+{
+ "municipio": "Mesquita",
+ "uf": "RJ",
+ "ibge": "3302858",
+ "diarios": 934,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-14",
+ "periodos": [
+  {
+   "nome": "Emerson Trindade da Costa",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-09",
+   "ultima_assinatura": "2025-05-19",
+   "n_publicacoes": 280,
+   "dias_com_assinatura": 134,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3302858/2023-01-09/805806e110a7a5273b4d53980b5c156cf6684ead.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3302858/2025-05-19/86c4b2161800dd91874257f999399c00268ec405.pdf",
+   "data_entrada": "2023-01-09",
+   "data_saida": "2025-05-19",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-09",
+     "trecho": " Vecchi, n° 120, Centro, Mesquita – RJ. Mesquita, 09 de janeiro de 2023. EMERSON TRINDADE Secretário Municipal de Saúde Gestor do Fundo Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/3302858/2023-01-09/805806e110a7a5273b4d53980b5c156cf6684ead.pdf"
+    },
+    {
+     "data": "2025-05-19",
+     "trecho": " vigor na data de sua publicação. Mesquita, 19 de maio de 2025. EMERSON TRINDADE DA COSTA Secretário Municipal de Saúde _____________________________________",
+     "url": "https://data.queridodiario.ok.org.br/3302858/2025-05-19/86c4b2161800dd91874257f999399c00268ec405.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T10:23"
+ }
+}

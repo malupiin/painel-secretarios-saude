@@ -1,0 +1,58 @@
+{
+ "municipio": "Candeias",
+ "uf": "MG",
+ "ibge": "3112000",
+ "diarios": 926,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-15",
+ "periodos": [
+  {
+   "nome": "Daniela Alves Ferreira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-29",
+   "ultima_assinatura": "2026-10-16",
+   "n_publicacoes": 71,
+   "dias_com_assinatura": 64,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3112000/2023-03-29/bed71dc298925cfa6ca553c1ca0923d6da62ac7c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3112000/2026-10-16/a58a9dfb51dfb16230c2f67644f9b64b8ba4e916.pdf",
+   "data_entrada": "2023-03-29",
+   "data_saida": "2026-10-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-03-29",
+     "trecho": "880/0001-82. Valor Total: 192.000,00 (cento e noventa e dois mil reais). Daniela Alves Ferreira - Secretária Municipal de Saúde. ____________________________________",
+     "url": "https://data.queridodiario.ok.org.br/3112000/2023-03-29/bed71dc298925cfa6ca553c1ca0923d6da62ac7c.pdf"
+    },
+    {
+     "data": "2026-10-16",
+     "trecho": "da Lei Federal nº 14.133/2021. Candeias/MG, 16 de outubro de 2026. DANIELE ALVES FERREIRA Secretária Municipal de Saúde _____________________________________",
+     "url": "https://data.queridodiario.ok.org.br/3112000/2026-10-16/a58a9dfb51dfb16230c2f67644f9b64b8ba4e916.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-06-11",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Polyane Alves",
+   "trecho": " do art. 1º da Portaria nº. 063 de 27 de janeiro de 2022, e exonera servidora efetiva do exercício de função gratificada que especifica. O Prefeito Municipal de Candeias/MG, no uso de suas atribuições que lhe confere a Lei Orgânica Municipal e, considerando a nomeação de Polyane Alves ao cargo de Secretária Municipal de Saúde, conforme Decreto nº 3770, de 5 de junho de 2024, RESOLVE: Art. 1º Suspender, a",
+   "url": "https://data.queridodiario.ok.org.br/3112000/2024-06-11/bfaa5799ce8a06db799a4c2c3be9ab4cc5803427.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T12:48"
+ }
+}
