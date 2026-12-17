@@ -1,0 +1,58 @@
+{
+ "municipio": "Marau",
+ "uf": "RS",
+ "ibge": "4311809",
+ "diarios": 956,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Douglas Kurtz",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-28",
+   "ultima_assinatura": "2026-04-30",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4311809/2023-06-28/2dac3ebb7ed6d1f316a0a00caada761d0edf22c1.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4311809/2026-04-30/18da82a234821ef28a69c05a12c0a4a2c954977d.pdf",
+   "data_entrada": "2023-06-28",
+   "data_saida": "2026-04-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-28",
+     "trecho": "vinte e sete dias do mês de junho de 2023. PUBLIQUE-SE IURA KURTZ Prefeito de Marau DOUGLAS KURTZ Secretário Municipal de Saúde ......................................",
+     "url": "https://data.queridodiario.ok.org.br/4311809/2023-06-28/2dac3ebb7ed6d1f316a0a00caada761d0edf22c1.pdf"
+    },
+    {
+     "data": "2026-04-30",
+     "trecho": "UMATO Mês 2 32.400,00 64.800,00 Total do Proponente 475.840,00 Marau, 30/04/2026. Douglas Kurtz Secretário Municipal de Saúde .......................................",
+     "url": "https://data.queridodiario.ok.org.br/4311809/2026-04-30/18da82a234821ef28a69c05a12c0a4a2c954977d.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2026-11-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NAURA BORDIGNON",
+   "trecho": "......... PORTARIA N.º 650, DE 03 DE NOVEMBRO DE 2026 – RH. NOMEIA SECRETÁRIO INTERINO NAURA BORDIGNON, Prefeita Municipal de Marau, no uso de suas atribuições legais, R E S O L V E: 1. NOMEAR a servidora Fernanda Garbin, matrícula funcional n°27480, para o cargo de Secretário Municipal de Saúde Interina durante o período de férias do titular da pasta. 2. Esta Portaria entr",
+   "url": "https://data.queridodiario.ok.org.br/4311809/2026-11-03/510b54b6c7acf1fcf87bb7681e485d67ccb0b5dc.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T08:41"
+ }
+}

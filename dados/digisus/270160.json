@@ -1,0 +1,438 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/0d81f0b092c0cb389f52bc1e71081465.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2022-12-01",
+   "formato": "exercicio",
+   "data_registro": "2022-12-01"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/9b460de3e3486192de8986ed19a66235.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2022-12-01",
+   "formato": "exercicio",
+   "data_registro": "2022-12-01"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/02b3d0728689188399406dc26cdf599d.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2022-12-01",
+   "formato": "exercicio",
+   "data_registro": "2022-12-01"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/761088f8c1f445bc5f4a0e297466ad09.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2022-12-01",
+   "formato": "exercicio",
+   "data_registro": "2022-12-01"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/54e7cea739c652708097504c1108c494.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2023-01-20",
+   "formato": "exercicio",
+   "data_registro": "2023-01-20"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/fe5f8d36dba33311ee56705ddcf9cdf1.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2023-01-20",
+   "formato": "exercicio",
+   "data_registro": "2023-01-20"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/b534448c31217008f7c5986ed44b543c.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2023-03-21",
+   "formato": "exercicio",
+   "data_registro": "2023-03-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/ab399fcd65d878ee68d6e8aedc01fed9.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2023-10-26",
+   "formato": "exercicio",
+   "data_registro": "2023-10-26"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/80ce0fb663de1c5346440c0baa6c714f.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2023-10-26",
+   "formato": "exercicio",
+   "data_registro": "2023-10-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/301d1e35123f4e022ecd91536d89d9b8.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-02-22",
+   "formato": "exercicio",
+   "data_registro": "2024-02-22"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/2caccc8f233e148e9b525398aeed7a63.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-02-22",
+   "formato": "exercicio",
+   "data_registro": "2024-02-22"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/2501d49b2f09815d9fdc9cbe98564222.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/3484a9d42746344f8dc731387892eb06.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/44b472553838f7ae4ca5caccfa7c643e.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-04-10",
+   "formato": "exercicio",
+   "data_registro": "2024-04-10"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/65edade9189542830417df7f745d5a3a.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-04-10",
+   "formato": "exercicio",
+   "data_registro": "2024-04-10"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/396f3af95ac74f38f77ef38feca967be.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-11-20",
+   "formato": "periodo",
+   "data_registro": "2024-11-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/8cef40e7a2c090426ea11c475cea8cbe.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-11-20",
+   "formato": "periodo",
+   "data_registro": "2024-11-20"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/527c5a6734580310a69ba7bde6b805b3.pdf",
+   "secretario": "JOSE ROSALVO BEZERRA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2024-11-20",
+   "formato": "periodo",
+   "data_registro": "2024-11-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/61c345e9094a1cc063f2251642f8eed3.pdf",
+   "secretario": "RAYANE SOARES DA SILVA CORREIA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/2a79f094b1fbc926926d2537da2f2a15.pdf",
+   "secretario": "RAYANE SOARES DA SILVA CORREIA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/c0148c6bf42039c88dba7f1c2b6e493b.pdf",
+   "secretario": "RAYANE SOARES DA SILVA CORREIA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2025-03-24",
+   "formato": "exercicio",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/535da000ab709f515aea6047c3984048.pdf",
+   "secretario": "RAYANE SOARES DA SILVA CORREIA",
+   "prefeito": "VINICIUS JOSE MARIANO DE LIMA",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/ab8661dd430aa887966fadf24267f4a8.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/3f61ffee92e6374270a7f4f414b4b964.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/d24ec81758822d16788b7168cdfc4c3d.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/fce31c133e940fe7989d59e20f0d03e0.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/ebe1abee3e5a21a5b04f431de73623fb.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/cfd420b0d4b51207e00a9a7c665439ba.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/94dd7b420009af354e3b389ee564ddec.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/bca97be1af120e5924fbd0af049ebf08.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/774556f0044fb7aee8091c863ef69731.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/e9b07fa68f19a52aa5816b08aba8fd99.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/d07327080a2ed049372282e84a41d41d.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/50d65e57de1d22220842f805fcb6f92a.pdf",
+   "secretario": "MILENO GONCALVES FERREIRA",
+   "prefeito": "JOSELIA MELO DE LIMA",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/2501d49b2f09815d9fdc9cbe98564222.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/3484a9d42746344f8dc731387892eb06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/535da000ab709f515aea6047c3984048.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/b534448c31217008f7c5986ed44b543c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/bca97be1af120e5924fbd0af049ebf08.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/c0148c6bf42039c88dba7f1c2b6e493b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270160/cfd420b0d4b51207e00a9a7c665439ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/02b3d0728689188399406dc26cdf599d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/0d81f0b092c0cb389f52bc1e71081465.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/2a79f094b1fbc926926d2537da2f2a15.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/2caccc8f233e148e9b525398aeed7a63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/301d1e35123f4e022ecd91536d89d9b8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/396f3af95ac74f38f77ef38feca967be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/3f61ffee92e6374270a7f4f414b4b964.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/44b472553838f7ae4ca5caccfa7c643e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/50d65e57de1d22220842f805fcb6f92a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/527c5a6734580310a69ba7bde6b805b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/54e7cea739c652708097504c1108c494.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/61c345e9094a1cc063f2251642f8eed3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/65edade9189542830417df7f745d5a3a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/761088f8c1f445bc5f4a0e297466ad09.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/774556f0044fb7aee8091c863ef69731.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/80ce0fb663de1c5346440c0baa6c714f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/8cef40e7a2c090426ea11c475cea8cbe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/94dd7b420009af354e3b389ee564ddec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/9b460de3e3486192de8986ed19a66235.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/ab399fcd65d878ee68d6e8aedc01fed9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/ab8661dd430aa887966fadf24267f4a8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/d07327080a2ed049372282e84a41d41d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/d24ec81758822d16788b7168cdfc4c3d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/e9b07fa68f19a52aa5816b08aba8fd99.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/ebe1abee3e5a21a5b04f431de73623fb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/fce31c133e940fe7989d59e20f0d03e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270160/fe5f8d36dba33311ee56705ddcf9cdf1.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T08:40"
+}

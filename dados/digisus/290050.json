@@ -1,0 +1,561 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/90059f19f01d539588549174714674a0.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2022-08-22",
+   "formato": "exercicio",
+   "data_registro": "2022-08-22"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/e0bf60b852294c4be8f34244b5229008.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2022-08-22",
+   "formato": "exercicio",
+   "data_registro": "2022-08-22"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/bb2e09de1ac53a49beb09e787af2571a.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/ced54796f2f2fd514f1270f0013161f9.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/76f46c5fe6911e9d332834536ce4ef3b.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-01-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/fcf076ffa10dbe472022fea85b7bc923.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/4d8ef00f68db9138c2b429a02e5e6223.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/62c652fc02b46e8a895ada4b3373d379.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/50b350060817bdd3cdc2381f62784f13.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-05-02",
+   "formato": "exercicio",
+   "data_registro": "2023-05-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/70fdbf63dcca49f8dbeca2688bb5d6b8.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-05-02",
+   "formato": "exercicio",
+   "data_registro": "2023-05-02"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/4b6e92afa21d0b1a88ce7b5fbae9e04f.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/d3bb6ddf0063cb7e94ed699a7444b00e.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/f4dd9f571994468978ec261cdf5456f8.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2024-03-05",
+   "formato": "exercicio",
+   "data_registro": "2024-03-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/e7507d57416d041f4a48a5a2b5d7d0ba.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2024-03-05",
+   "formato": "exercicio",
+   "data_registro": "2024-03-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/88770048ec7fbbd1e1dbea6d43264b1d.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2024-03-06",
+   "formato": "exercicio",
+   "data_registro": "2024-03-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/232d1a57c814ab671c24e5b8ebc72178.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2024-03-06",
+   "formato": "exercicio",
+   "data_registro": "2024-03-06"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/ecdc3ae78e3b6006f6e711e03bba9614.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2024-04-08",
+   "formato": "exercicio",
+   "data_registro": "2024-04-08"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/a7267680f2f6c99d1903e6767e899b89.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2024-04-08",
+   "formato": "exercicio",
+   "data_registro": "2024-04-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/9b1217c76698116fafc2278aaccbecfd.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-01-13",
+   "formato": "exercicio",
+   "data_registro": "2025-01-13"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/92ca4e3b2303140257f8d2694eaa1c94.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-01-13",
+   "formato": "exercicio",
+   "data_registro": "2025-01-13"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/6eef78ceb5a578b1f49e6439c1304e94.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-01-14",
+   "formato": "exercicio",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/123cea6e7719b467fb397be19403b48e.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-03-10",
+   "formato": "exercicio",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/ab8b4ba578a86a634e0afefe7fdeaf6c.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-03-10",
+   "formato": "exercicio",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/c6386975d956bb1cb5c7846665abd8ee.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/fe36494aeacf6f388689d00afca9b224.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/b412dd0991ef33599bfa0f7ec915d891.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-10-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/4525e84e3cc426d570c083ef3a691f04.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2025-10-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/f4b62b26ebf3afc8639d48b41669d64a.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/a3b8d6cba35054b3d4b5901998d000d7.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/239335fc65be7347265527efc2525041.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/5556e1bc117e5c3c963f8ee3151dbe67.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/2f56e6da91fa39c25999d8dbd17a0def.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/dedc949b318269600495bd3ee529ff3c.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/82929a12b2a99094e11e119439c6d270.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/44ca7d356b145ac7ab1dbdfdf8fa3926.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/d00b61f37148d0ec5fc51c9ddbd97779.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/311aeb19aea122f9668858fa4c4a26f8.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/f9eda609a61b2bb2fb259d1faf2cb424.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/4768bd2f9917276db8fff6b4ca84ca5b.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/48ac078659da4d69c3eb8c448e886f85.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/f8c85166639db18777b94a4e9fd63d13.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/e857cc5f75b315b3e9fed446397d9d1c.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/cce8cc368a5f0853406e93f001ab7ec7.pdf",
+   "secretario": "JAIRTON CARLOS OLIVEIRA VIEIRA",
+   "prefeito": "ERALDO F¿LIX DA SILVA",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/123cea6e7719b467fb397be19403b48e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/239335fc65be7347265527efc2525041.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/2f56e6da91fa39c25999d8dbd17a0def.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/311aeb19aea122f9668858fa4c4a26f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/4768bd2f9917276db8fff6b4ca84ca5b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/4d8ef00f68db9138c2b429a02e5e6223.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/5556e1bc117e5c3c963f8ee3151dbe67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/62c652fc02b46e8a895ada4b3373d379.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/ab8b4ba578a86a634e0afefe7fdeaf6c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/d00b61f37148d0ec5fc51c9ddbd97779.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/e7507d57416d041f4a48a5a2b5d7d0ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/f4dd9f571994468978ec261cdf5456f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/290050/f9eda609a61b2bb2fb259d1faf2cb424.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/232d1a57c814ab671c24e5b8ebc72178.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/44ca7d356b145ac7ab1dbdfdf8fa3926.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/4525e84e3cc426d570c083ef3a691f04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/48ac078659da4d69c3eb8c448e886f85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/4b6e92afa21d0b1a88ce7b5fbae9e04f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/50b350060817bdd3cdc2381f62784f13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/6eef78ceb5a578b1f49e6439c1304e94.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/70fdbf63dcca49f8dbeca2688bb5d6b8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/76f46c5fe6911e9d332834536ce4ef3b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/82929a12b2a99094e11e119439c6d270.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/88770048ec7fbbd1e1dbea6d43264b1d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/90059f19f01d539588549174714674a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/92ca4e3b2303140257f8d2694eaa1c94.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/9b1217c76698116fafc2278aaccbecfd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/a3b8d6cba35054b3d4b5901998d000d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/a7267680f2f6c99d1903e6767e899b89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/b412dd0991ef33599bfa0f7ec915d891.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/bb2e09de1ac53a49beb09e787af2571a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/c6386975d956bb1cb5c7846665abd8ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/cce8cc368a5f0853406e93f001ab7ec7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/ced54796f2f2fd514f1270f0013161f9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/d3bb6ddf0063cb7e94ed699a7444b00e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/dedc949b318269600495bd3ee529ff3c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/e0bf60b852294c4be8f34244b5229008.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/e857cc5f75b315b3e9fed446397d9d1c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/ecdc3ae78e3b6006f6e711e03bba9614.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/f4b62b26ebf3afc8639d48b41669d64a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/f8c85166639db18777b94a4e9fd63d13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/fcf076ffa10dbe472022fea85b7bc923.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290050/fe36494aeacf6f388689d00afca9b224.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T08:57"
+}
