@@ -1,0 +1,34 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150450/6a8469f91b9c73cc2c1f8a25c1ab7038.pdf",
+   "secretario": "ELI PAULO NUNES BRILHANTE",
+   "prefeito": "JOSE DELCICLEY PACHECO VIEGAS",
+   "data_consulta": "2025-06-05",
+   "formato": "exercicio",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150450/f538f354cfae6d8ab4b212f103f60761.pdf",
+   "secretario": "ELI PAULO NUNES BRILHANTE",
+   "prefeito": "JOSE FRANCISCO VIEGAS DIAS",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150450/6a8469f91b9c73cc2c1f8a25c1ab7038.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150450/f538f354cfae6d8ab4b212f103f60761.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:29"
+}

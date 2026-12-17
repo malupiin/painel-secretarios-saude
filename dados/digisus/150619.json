@@ -1,0 +1,85 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/ec8fe1371d290bac6150462e989abc4f.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-06-11",
+   "formato": "exercicio",
+   "data_registro": "2024-06-11"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/c5506e5e1295512906113c6873e5017b.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-06-11",
+   "formato": "exercicio",
+   "data_registro": "2024-06-11"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/c9675335ff0b52edd04fcbc839a04bd9.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-07-06",
+   "formato": "exercicio",
+   "data_registro": "2024-07-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/55f15ad91d17ff763752cd2ac9e262d1.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-07-06",
+   "formato": "exercicio",
+   "data_registro": "2024-07-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/c5831ffb629791b90f2731920a42c0cb.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-07-10",
+   "formato": "exercicio",
+   "data_registro": "2024-07-10"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/d27d20cc7a2d3c7e1381022a7cd492df.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-07-10",
+   "formato": "periodo",
+   "data_registro": "2024-07-10"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/bebf7b9f2dfef860cc9f9e0be9615c5e.pdf",
+   "secretario": "FRANCISCA SOARES SCHOMMER",
+   "prefeito": "JOSELINO PADILHA",
+   "data_consulta": "2024-07-10",
+   "formato": "periodo",
+   "data_registro": "2024-07-10"
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/55f15ad91d17ff763752cd2ac9e262d1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/bebf7b9f2dfef860cc9f9e0be9615c5e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/c5506e5e1295512906113c6873e5017b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/c5831ffb629791b90f2731920a42c0cb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/c9675335ff0b52edd04fcbc839a04bd9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/d27d20cc7a2d3c7e1381022a7cd492df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150619/ec8fe1371d290bac6150462e989abc4f.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:42"
+}

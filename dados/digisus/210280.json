@@ -1,0 +1,195 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/6a1b6ed2496352fd89611bd0a48ae797.pdf",
+   "secretario": "LEONARDO DE SOUSA COELHO",
+   "prefeito": "ERIVELTON TEIXEIRA NEVES",
+   "data_consulta": "2023-03-14",
+   "formato": "exercicio",
+   "data_registro": "2023-03-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/4b775c7996b047aa7061fb982c71ccd5.pdf",
+   "secretario": "LEONARDO DE SOUSA COELHO",
+   "prefeito": "ERIVELTON TEIXEIRA NEVES",
+   "data_consulta": "2023-03-14",
+   "formato": "periodo",
+   "data_registro": "2023-03-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/fbbbef83a76257156009d5f0450f4738.pdf",
+   "secretario": "LEONARDO DE SOUSA COELHO",
+   "prefeito": "ERIVELTON TEIXEIRA NEVES",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/240416cca0e3ac76fa7d35cc6fa3db44.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/2546ac7ab5d6e6bdaee42dbd397935ba.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/22726d578d6e0e1b00cac8b85cb346eb.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/d001494bf41e418ecdebeb203ca1a10b.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/4f5a810a15df6d84c176677ce279c5fb.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/ca8b1446fd9d7f665defd8f5faa180e2.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/1f3f3b93b7252b7cdf0725b90ef5ac69.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/ee0cb8808f250d003788ae1eb06ade5d.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/efe34edf184337f2abe0895d75d4196a.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-09-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/6bd8981399c25e8a7fc50f5841776482.pdf",
+   "secretario": "GILIARD SILVA OLIVEIRA",
+   "prefeito": "JAYME FONSECA ESPIRITO SANTO",
+   "data_consulta": "2026-09-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/4b775c7996b047aa7061fb982c71ccd5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/4f5a810a15df6d84c176677ce279c5fb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/6a1b6ed2496352fd89611bd0a48ae797.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210280/fbbbef83a76257156009d5f0450f4738.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/1f3f3b93b7252b7cdf0725b90ef5ac69.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/22726d578d6e0e1b00cac8b85cb346eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/240416cca0e3ac76fa7d35cc6fa3db44.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/2546ac7ab5d6e6bdaee42dbd397935ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/6bd8981399c25e8a7fc50f5841776482.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/ca8b1446fd9d7f665defd8f5faa180e2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/d001494bf41e418ecdebeb203ca1a10b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/ee0cb8808f250d003788ae1eb06ade5d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210280/efe34edf184337f2abe0895d75d4196a.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:37"
+}

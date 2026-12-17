@@ -1,0 +1,816 @@
+{
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/39646ae176bd6a427cc70edeecdbd66e.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2023-12-11",
+   "formato": "exercicio",
+   "data_registro": "2023-12-11"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/7dabb11dcf5dddb602b590534a7aa40c.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2023-12-11",
+   "formato": "exercicio",
+   "data_registro": "2023-12-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/e13efbcf2dcb5e4ccaf7f8a12ce78b65.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2023-12-20",
+   "formato": "exercicio",
+   "data_registro": "2023-12-20"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b9941f7d22a6a6d116c0bc03b664da3e.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2023-12-20",
+   "formato": "exercicio",
+   "data_registro": "2023-12-20"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/247e3adb701c883077fe98cccd29e331.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/f57e1fa769189710abbd1ad93e6295bb.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/a7b3e1d1ba1d29b1ed59cc767215e5f2.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/af577f5909a8cb4091485c41c4a2d90d.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/da88545e3f034c09053103c8c6b13cce.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/dd8d76b83582df3065311f26c46ead8b.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/eea15f28cda3a4d1ec014b6f63c751af.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/440ef0f0f465642b29ef1172921c9ef2.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3d0bee1ea9f7c1b840cdcf8cd1135a97.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/77f14cbe5ac0d2c5e72e01aa8dfd1913.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/be2c361cce156bceba2f43281be48c1c.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-01-29",
+   "formato": "exercicio",
+   "data_registro": "2024-01-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/27d1516c96519ba6f5766ca458343fca.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/00e0142723606fa65810c3d001b43d75.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/2f1958ca40e0d07865350ccd776f0783.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/4c73a35782889da1a2b51f910310fbca.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3a726b0d834aec912a915271cb637f97.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/12025f7ec0142496c96af0c706bbc8e0.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/40d0789cefeb1cfd181fa592c785015b.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/342a8d1a11a652e50f13c3f3cd088ca1.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/4b04c1e381bed8607a853b6b0e54f87c.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/141e14feb7cc5c17af6c035058b2e991.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/d51297653a932ef94fbb6e2af7064efc.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/e70db36924b111170301f2506ae8c9d5.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/71a400b0f4ba14306bc82b2a0c2cedc1.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b868454a666914292574a74e824274b9.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/47dc64b67646167a89186e8bd55d161d.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/278c43927d82a04b1a6e0810ea508631.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/5905f7d70f05ee0770223d55265d55e2.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/27718a7086b17b3829e7fd34ae3a8340.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3e98cb6bcc9329dc5066fbf698a7389d.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-11",
+   "formato": "exercicio",
+   "data_registro": "2025-02-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/fa646558061660b72b979fcd28524743.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/7f8a8d0708f64ec8a65bff0243dbb5dc.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b019128d0feea40ab0e346c4bada4197.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/d9b6d8b965b44c831c5f4f8ff7e9b679.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/8da303ec8828f3d66afacdba2ca18212.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/5479d74a23825eb3f04487b02eaa67b0.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/1449259e965f1de3ac60a5c6941d5a00.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3bc308217e8785d3d049eb23fd830523.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/6ee081c80b422c431f965c51760149a0.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/f1b201e6ed19d6fa2d917002eb792e3c.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/7b8114a44359c588a167cffd438f5e14.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/72ae5fc7b1fa6bbfff923349864db01f.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/90157acede31734a559eb52778526e92.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/67c5cfbe98cd8f0653e289f9400d5c4f.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/8843ae48d45d311538286eb41c7a0cb0.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/c457526e9b49186a709185afd1252f21.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/95d9ffcdaa2a9dfa7a9aec40aadc54eb.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/6af2c801db77b311ef0f78db04511c72.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/c4d5d5b0f893ebcbd2749f16569280e5.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "RAIMUNDO NONATO DE OLIVEIRA",
+   "data_consulta": "2025-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-07"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/f2ce6be47c7ecae1478ac00419dbc2de.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/fe531d1e90fab1143b48b9f4a0635d99.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/c638ec436abfea8ef6221047362b0d49.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/2246223ed1e55a0b308713bbbd8a8f63.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b2413f8595c3e4d999cec8ba99afd621.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/71c7af77d8c23852b05754b4f0a0031f.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/ff5a369f56b9c824fa49451012e6bc88.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/a58babfdb8481eabb96b3ca01b887176.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/089cfa8ed323983d49968e565db02d0c.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/026da8906f74afa74dee491a438f4d96.pdf",
+   "secretario": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2025-09-02",
+   "formato": "periodo",
+   "data_registro": "2025-09-02",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/00a51c5a4244328a3bbe606b85c89c04.pdf",
+   "secretario": "ALINE DO SOCORRO LOPES GOMES",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/376092bbb6062dcc4177a530e08a4182.pdf",
+   "secretario": "ALINE DO SOCORRO LOPES GOMES",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/688c46c11fe109097358e4e160378d61.pdf",
+   "secretario": "ALINE DO SOCORRO LOPES GOMES",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/4d6bdb57dc66993ed8f1349b6ab5bc58.pdf",
+   "secretario": "ALINE DO SOCORRO LOPES GOMES",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/328033f73fa7d349a561b640c3fe8a1a.pdf",
+   "secretario": "ALINE DO SOCORRO LOPES GOMES",
+   "prefeito": "MARIO RIBEIRO DA SILVA JUNIOR",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/026da8906f74afa74dee491a438f4d96.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/089cfa8ed323983d49968e565db02d0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/12025f7ec0142496c96af0c706bbc8e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/2246223ed1e55a0b308713bbbd8a8f63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/27718a7086b17b3829e7fd34ae3a8340.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/278c43927d82a04b1a6e0810ea508631.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/27d1516c96519ba6f5766ca458343fca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/342a8d1a11a652e50f13c3f3cd088ca1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/40d0789cefeb1cfd181fa592c785015b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/4b04c1e381bed8607a853b6b0e54f87c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/4c73a35782889da1a2b51f910310fbca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/5905f7d70f05ee0770223d55265d55e2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/a58babfdb8481eabb96b3ca01b887176.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/a7b3e1d1ba1d29b1ed59cc767215e5f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/c638ec436abfea8ef6221047362b0d49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150170/f57e1fa769189710abbd1ad93e6295bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/00a51c5a4244328a3bbe606b85c89c04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/00e0142723606fa65810c3d001b43d75.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/141e14feb7cc5c17af6c035058b2e991.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/1449259e965f1de3ac60a5c6941d5a00.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/247e3adb701c883077fe98cccd29e331.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/2f1958ca40e0d07865350ccd776f0783.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/328033f73fa7d349a561b640c3fe8a1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/376092bbb6062dcc4177a530e08a4182.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/39646ae176bd6a427cc70edeecdbd66e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3a726b0d834aec912a915271cb637f97.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3bc308217e8785d3d049eb23fd830523.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3d0bee1ea9f7c1b840cdcf8cd1135a97.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/3e98cb6bcc9329dc5066fbf698a7389d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/440ef0f0f465642b29ef1172921c9ef2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/47dc64b67646167a89186e8bd55d161d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/4d6bdb57dc66993ed8f1349b6ab5bc58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/5479d74a23825eb3f04487b02eaa67b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/67c5cfbe98cd8f0653e289f9400d5c4f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/688c46c11fe109097358e4e160378d61.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/6af2c801db77b311ef0f78db04511c72.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/6ee081c80b422c431f965c51760149a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/71a400b0f4ba14306bc82b2a0c2cedc1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/71c7af77d8c23852b05754b4f0a0031f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/72ae5fc7b1fa6bbfff923349864db01f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/77f14cbe5ac0d2c5e72e01aa8dfd1913.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/7b8114a44359c588a167cffd438f5e14.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/7dabb11dcf5dddb602b590534a7aa40c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/7f8a8d0708f64ec8a65bff0243dbb5dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/8843ae48d45d311538286eb41c7a0cb0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/8da303ec8828f3d66afacdba2ca18212.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/90157acede31734a559eb52778526e92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/95d9ffcdaa2a9dfa7a9aec40aadc54eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/af577f5909a8cb4091485c41c4a2d90d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b019128d0feea40ab0e346c4bada4197.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b2413f8595c3e4d999cec8ba99afd621.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b868454a666914292574a74e824274b9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/b9941f7d22a6a6d116c0bc03b664da3e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/be2c361cce156bceba2f43281be48c1c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/c457526e9b49186a709185afd1252f21.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/c4d5d5b0f893ebcbd2749f16569280e5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/d51297653a932ef94fbb6e2af7064efc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/d9b6d8b965b44c831c5f4f8ff7e9b679.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/da88545e3f034c09053103c8c6b13cce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/dd8d76b83582df3065311f26c46ead8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/e13efbcf2dcb5e4ccaf7f8a12ce78b65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/e70db36924b111170301f2506ae8c9d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/eea15f28cda3a4d1ec014b6f63c751af.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/f1b201e6ed19d6fa2d917002eb792e3c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/f2ce6be47c7ecae1478ac00419dbc2de.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/fa646558061660b72b979fcd28524743.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/fe531d1e90fab1143b48b9f4a0635d99.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150170/ff5a369f56b9c824fa49451012e6bc88.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:38"
+}

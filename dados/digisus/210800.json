@@ -1,0 +1,83 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210800/71e00ad69d3f451cfe388b2150b93e19.pdf",
+   "secretario": "VERA LUCIA FERREIRA COSTA MOTA",
+   "prefeito": "ENOQUE FERREIRA MOTA NETO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/a1677f184a141c933f3e2a85adcb4ee1.pdf",
+   "secretario": "VERA LUCIA FERREIRA COSTA MOTA",
+   "prefeito": "ENOQUE FERREIRA MOTA NETO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/8cfc75adfe8c84cd02d9b49ea0e00398.pdf",
+   "secretario": "VERA LUCIA FERREIRA COSTA MOTA",
+   "prefeito": "ENOQUE FERREIRA MOTA NETO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/61cfb893a23dd813fc70feb2e4383fe4.pdf",
+   "secretario": "VERA LUCIA FERREIRA COSTA MOTA",
+   "prefeito": "ENOQUE FERREIRA MOTA NETO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/e6e94907f2e4060937947edab3f6b284.pdf",
+   "secretario": "VERA LUCIA FERREIRA COSTA MOTA",
+   "prefeito": "ENOQUE FERREIRA MOTA NETO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/61cfb893a23dd813fc70feb2e4383fe4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/8cfc75adfe8c84cd02d9b49ea0e00398.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/a1677f184a141c933f3e2a85adcb4ee1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210800/e6e94907f2e4060937947edab3f6b284.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210800/71e00ad69d3f451cfe388b2150b93e19.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:19"
+}

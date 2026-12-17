@@ -1,0 +1,486 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/f0c4fee4114fb5349260bb4f48b4a413.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/0799a80761209609ba51cc323cc11f87.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/5776d123d9074a83c46f36d599e51b92.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/9a7d69489dcb6a8d9413537ec4f432d8.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-03-28",
+   "formato": "periodo",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/c39f1144ab17a5831f6cbc0d9b1a5463.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-04-03",
+   "formato": "exercicio",
+   "data_registro": "2023-04-03"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/6b54deecaaacad2e0118311abc4c60f6.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-04-03",
+   "formato": "exercicio",
+   "data_registro": "2023-04-03"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/8dace418459659f94bd5802d8b251ab5.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-09-08",
+   "formato": "exercicio",
+   "data_registro": "2023-09-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/9000ebe6c8dfac4ecdc78a4422e44e7d.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/6b7739ac6429f5d5d09c3ce6127bfafb.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/5d0175a55bbf8c234235e00278b04336.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/1c050bd45b2cd7e047ce97a1167a4c1f.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/7e567abbf38c71c2a0bc7f7d5cfd142f.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/ee8b102b412b482d2e5f1ff4f6246ad9.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/eb5ea3c6e052448412c3f55ba0735eb6.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/89161b5a1979ec5cf12d9280ccfaf468.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/366e238a65b06565648ed2e78ad71c52.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/be2f7959c987ea69ec0927f8add0498e.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-06-30",
+   "formato": "exercicio",
+   "data_registro": "2024-06-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/57cc46e528510fce36480cccf66ce407.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-07-16",
+   "formato": "exercicio",
+   "data_registro": "2024-07-16"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/914a941fd0ec658c861973e0abf9a68b.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-07-16",
+   "formato": "exercicio",
+   "data_registro": "2024-07-16"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/c350da2b6f187117c9fb7ba94c02ed6f.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-10-09",
+   "formato": "exercicio",
+   "data_registro": "2024-10-09"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/c4b598256db089e2613feb266d3555fd.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2024-10-09",
+   "formato": "exercicio",
+   "data_registro": "2024-10-09"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/b5177a873ab73d6f6dec509c96d5e9d8.pdf",
+   "secretario": "ISYS ROBERTA DA COSTA MAYNART VIEIRA",
+   "prefeito": "NICOLAS TEIXEIRA TAVARES PEREIRA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/4ec50966f200229ef3290c4316330376.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/bd5e2d38030ec9f36b0cedd6881db69f.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/20dba01f065aee9f3a709cc316244106.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-10-31",
+   "formato": "periodo",
+   "data_registro": "2025-05-31",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-05-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/91ee4a551996263eedf1c2fd822a444b.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-06-02",
+   "formato": "exercicio",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/8c1dfb864f5e74f1bc3d6023333c55bd.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/415818bba20c757ff65ba1f4b88fc270.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/6b3db4bf0a691394d0b0a67a35f017f3.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/763bae0ef13f52f733f43a0ce4c0a365.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/350374042d4d05c6584a43cdc789e668.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/0f80825d12938f288b8d06cc23c01e20.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/19217b667c2ff42c33e275904a303ce5.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/98811d450917fec55891345ac1271829.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-16",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/7d455c9aea59e3274ae14b3965376f67.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/9e5190e8106be36c66025fd517af4746.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/a2ec63faaf9da54f287d4f52af64c521.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/0e995c9df56b8260b84daaff89f08989.pdf",
+   "secretario": "MARIA JASLLINNY DE ARAUJO SANTOS",
+   "prefeito": "PAULINE DE FATIMA PEREIRA ALBUQUERQUE",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/0799a80761209609ba51cc323cc11f87.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/19217b667c2ff42c33e275904a303ce5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/366e238a65b06565648ed2e78ad71c52.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/89161b5a1979ec5cf12d9280ccfaf468.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/98811d450917fec55891345ac1271829.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/c350da2b6f187117c9fb7ba94c02ed6f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/c4b598256db089e2613feb266d3555fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/eb5ea3c6e052448412c3f55ba0735eb6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/ee8b102b412b482d2e5f1ff4f6246ad9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270140/f0c4fee4114fb5349260bb4f48b4a413.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/0e995c9df56b8260b84daaff89f08989.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/0f80825d12938f288b8d06cc23c01e20.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/1c050bd45b2cd7e047ce97a1167a4c1f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/20dba01f065aee9f3a709cc316244106.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/350374042d4d05c6584a43cdc789e668.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/415818bba20c757ff65ba1f4b88fc270.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/4ec50966f200229ef3290c4316330376.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/5776d123d9074a83c46f36d599e51b92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/57cc46e528510fce36480cccf66ce407.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/5d0175a55bbf8c234235e00278b04336.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/6b3db4bf0a691394d0b0a67a35f017f3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/6b54deecaaacad2e0118311abc4c60f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/6b7739ac6429f5d5d09c3ce6127bfafb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/763bae0ef13f52f733f43a0ce4c0a365.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/7d455c9aea59e3274ae14b3965376f67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/7e567abbf38c71c2a0bc7f7d5cfd142f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/8c1dfb864f5e74f1bc3d6023333c55bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/8dace418459659f94bd5802d8b251ab5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/9000ebe6c8dfac4ecdc78a4422e44e7d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/914a941fd0ec658c861973e0abf9a68b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/91ee4a551996263eedf1c2fd822a444b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/9a7d69489dcb6a8d9413537ec4f432d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/9e5190e8106be36c66025fd517af4746.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/a2ec63faaf9da54f287d4f52af64c521.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/b5177a873ab73d6f6dec509c96d5e9d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/bd5e2d38030ec9f36b0cedd6881db69f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/be2f7959c987ea69ec0927f8add0498e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270140/c39f1144ab17a5831f6cbc0d9b1a5463.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:01"
+}

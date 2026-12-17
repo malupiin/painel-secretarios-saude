@@ -1,0 +1,53 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210545/818c16a39a1078fd81d17c3ba69d40dc.pdf",
+   "secretario": "MARIA ANTONIA DE SOUSA CARVALHO",
+   "prefeito": "CARLOS ROBERTO RAMOS DA SILVA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210545/ddaf47fc2e55894410d4f664239a1ed9.pdf",
+   "secretario": "MARIA ANTONIA DE SOUSA CARVALHO",
+   "prefeito": "CARLOS ROBERTO RAMOS DA SILVA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210545/08e6c19585e0635c40a2dd60fbb68183.pdf",
+   "secretario": "MARIA ANTONIA DE SOUSA CARVALHO",
+   "prefeito": "CARLOS ROBERTO RAMOS DA SILVA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210545/08e6c19585e0635c40a2dd60fbb68183.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210545/818c16a39a1078fd81d17c3ba69d40dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210545/ddaf47fc2e55894410d4f664239a1ed9.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:51"
+}

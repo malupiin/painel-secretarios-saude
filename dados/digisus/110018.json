@@ -1,0 +1,515 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-04-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/7aa05162f20bbc10441f8276ab77c15a.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2022-05-31",
+   "formato": "exercicio",
+   "data_registro": "2022-05-31"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-04-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/e83ab8ee00d7c1e6a3c1cdcd0b1d5c58.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2022-10-07",
+   "formato": "exercicio",
+   "data_registro": "2022-10-07"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/576a7080507a46c9f7b09421ea6e447a.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/e11adf4ca9faa6c91246b7fbfb5fc4c0.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/c3687a1b81f9be93d54a069c3c130b1e.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-01-04",
+   "formato": "periodo",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/2a4e5ca3be35c989aa601f1501f312fb.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-03-03",
+   "formato": "exercicio",
+   "data_registro": "2023-03-03"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/40e2595895324df0215486b797dbb5ce.pdf",
+   "secretario": "MARINEIDE GOULART MARIANO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-03-03",
+   "formato": "exercicio",
+   "data_registro": "2023-03-03"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/6ce77327df73664b658caa48f3ed13bb.pdf",
+   "secretario": "RAFAEL ASSIS DE PAULA",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-07-13",
+   "formato": "exercicio",
+   "data_registro": "2023-07-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/88c49435ca0a3e837a0b38c83a8d27b5.pdf",
+   "secretario": "RAFAEL ASSIS DE PAULA",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-07-13",
+   "formato": "exercicio",
+   "data_registro": "2023-07-13"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/9c8e233d7b8e3dd788d7c4125e7ba504.pdf",
+   "secretario": "RAFAEL ASSIS DE PAULA",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-12-04",
+   "formato": "exercicio",
+   "data_registro": "2023-12-04"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/1d2b3db61d705347f5e3e021ec44f032.pdf",
+   "secretario": "RAFAEL ASSIS DE PAULA",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-12-04",
+   "formato": "exercicio",
+   "data_registro": "2023-12-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/03a022b2409759ecf21b2e7c8bb766e9.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-12-19",
+   "formato": "exercicio",
+   "data_registro": "2023-12-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/46edbb8ed9420f1851844472522ef748.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2023-12-19",
+   "formato": "exercicio",
+   "data_registro": "2023-12-19"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/cff9484f25df84eb7d499fb596175fa8.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2024-01-09",
+   "formato": "exercicio",
+   "data_registro": "2024-01-09"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/9b7603574575afe34c34ef15d48c2cb7.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2024-01-09",
+   "formato": "exercicio",
+   "data_registro": "2024-01-09"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/e772079465e00c8e26d160edd92c4a1c.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/23cf63a527e199efdf0e8f8fe852e5b4.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/6d99d2aab59995c86d40fc552f703a80.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/c49094847752331ffe1dbd3611ed370a.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/a5c0f81e1e042940ff896f1d2a449872.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2025-02-18",
+   "formato": "exercicio",
+   "data_registro": "2025-02-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/1c6fb3381327eb543d29a2e41f815c22.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2025-02-18",
+   "formato": "exercicio",
+   "data_registro": "2025-02-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/11358eb03be1c046d10078b5dd5393fd.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2025-02-21",
+   "formato": "exercicio",
+   "data_registro": "2025-02-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/8aeae8d80edbd3cfa6fc28da997da6b2.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2025-03-26",
+   "formato": "exercicio",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/7117e02e245fb31ca2cd285f828cc6e1.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "ARISMAR ARAUJO DE LIMA",
+   "data_consulta": "2025-03-26",
+   "formato": "exercicio",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/7514d864e0275e935e3ce32f8f305ac7.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2025-05-30",
+   "formato": "exercicio",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/c25b59d177af5cb764108c1ac3a1cfb9.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2025-06-05",
+   "formato": "exercicio",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/1d54bb1894f42439dde6e844a4d4d6b9.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2025-06-05",
+   "formato": "exercicio",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/902f3cb8abd3ec42989811480f46bdd1.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/924f1a4618cccc3facb68bac2c8e87fb.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/4f715f0e0398ed9140ef126ad3d2bdcd.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2025-08-19",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/81fcac60f1a7f635f5f9391aeebe516b.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/3852b21357ac847d18d4e8b5957fe027.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/0ab7cb9432574a35dd5e95bde380429d.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/8436b3ba072b688df66ffa0b3ec82530.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/d8d579f97103218e8ac02bb3beac25ab.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/684a4f8f15ffb19965a105b338da9549.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/9ef78053794af875b124d23f1a6bceea.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/c3aa3c510f06c89080d79355cba6c1dd.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/e916052f683ffafca6f6f0f1be25a9ec.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/7d331983795b560614d5bef001b49870.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/8dbd8cc264d161e9329eaa3f719f948c.pdf",
+   "secretario": "ANDREIA FERREIRA SAMPAIO",
+   "prefeito": "MARCILENE RODRIGUES DA SILVA SOUZA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/11358eb03be1c046d10078b5dd5393fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/23cf63a527e199efdf0e8f8fe852e5b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/576a7080507a46c9f7b09421ea6e447a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/684a4f8f15ffb19965a105b338da9549.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/7117e02e245fb31ca2cd285f828cc6e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/8436b3ba072b688df66ffa0b3ec82530.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/8aeae8d80edbd3cfa6fc28da997da6b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/9ef78053794af875b124d23f1a6bceea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/c3687a1b81f9be93d54a069c3c130b1e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/d8d579f97103218e8ac02bb3beac25ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/e11adf4ca9faa6c91246b7fbfb5fc4c0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/110018/e772079465e00c8e26d160edd92c4a1c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/03a022b2409759ecf21b2e7c8bb766e9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/0ab7cb9432574a35dd5e95bde380429d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/1c6fb3381327eb543d29a2e41f815c22.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/1d2b3db61d705347f5e3e021ec44f032.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/1d54bb1894f42439dde6e844a4d4d6b9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/2a4e5ca3be35c989aa601f1501f312fb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/3852b21357ac847d18d4e8b5957fe027.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/40e2595895324df0215486b797dbb5ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/46edbb8ed9420f1851844472522ef748.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/4f715f0e0398ed9140ef126ad3d2bdcd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/6ce77327df73664b658caa48f3ed13bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/6d99d2aab59995c86d40fc552f703a80.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/7514d864e0275e935e3ce32f8f305ac7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/7aa05162f20bbc10441f8276ab77c15a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/7d331983795b560614d5bef001b49870.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/81fcac60f1a7f635f5f9391aeebe516b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/88c49435ca0a3e837a0b38c83a8d27b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/8dbd8cc264d161e9329eaa3f719f948c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/902f3cb8abd3ec42989811480f46bdd1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/924f1a4618cccc3facb68bac2c8e87fb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/9b7603574575afe34c34ef15d48c2cb7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/9c8e233d7b8e3dd788d7c4125e7ba504.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/a5c0f81e1e042940ff896f1d2a449872.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/c25b59d177af5cb764108c1ac3a1cfb9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/c3aa3c510f06c89080d79355cba6c1dd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/c49094847752331ffe1dbd3611ed370a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/cff9484f25df84eb7d499fb596175fa8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/e83ab8ee00d7c1e6a3c1cdcd0b1d5c58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/110018/e916052f683ffafca6f6f0f1be25a9ec.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:44"
+}

@@ -1,0 +1,171 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/956129faf23a8614f730cad14b13cea7.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2023-01-23",
+   "formato": "exercicio",
+   "data_registro": "2023-01-23"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-01-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/7c7221e73f0df56342e8dc5a348b5ec2.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2023-01-23",
+   "formato": "periodo",
+   "data_registro": "2023-01-23"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/46345395573d6f2f94a79fb58c5b4115.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2024-03-29",
+   "formato": "exercicio",
+   "data_registro": "2024-03-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/5c542e24cb7eaf628d8528b412f45367.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2024-03-29",
+   "formato": "exercicio",
+   "data_registro": "2024-03-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-01-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/faef69adbf2bc7c8c16be6542b0ca7f4.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2024-03-29",
+   "formato": "periodo",
+   "data_registro": "2024-03-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/965fbb9d13b5c139052741d3c668ea57.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/75565740b9560bc7385b8ee858e56616.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/5e7fa22642a548f7aa7a49876ea94da5.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2025-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/c40265d1b14417ff1fd070ea4396c6f2.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/4f75494b1189362159c9afff2cb58bb3.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270280/86b2c2c9a3c4c213d9ede133ab3bfc3b.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2026-04-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-17",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270280/cf0c8d37e85a5ee5b747b88e86c82d38.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2026-04-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-17",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270280/0b38550e35115b0fdfe83005cb1e5fbc.pdf",
+   "secretario": "TATIANA LINS DE OLIVEIRA",
+   "prefeito": "SILVANA MARIA CAVALCANTE DA COSTA PINTO",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-19",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/46345395573d6f2f94a79fb58c5b4115.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/4f75494b1189362159c9afff2cb58bb3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/5c542e24cb7eaf628d8528b412f45367.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/5e7fa22642a548f7aa7a49876ea94da5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/75565740b9560bc7385b8ee858e56616.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/7c7221e73f0df56342e8dc5a348b5ec2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/956129faf23a8614f730cad14b13cea7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/965fbb9d13b5c139052741d3c668ea57.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/c40265d1b14417ff1fd070ea4396c6f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270280/faef69adbf2bc7c8c16be6542b0ca7f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270280/0b38550e35115b0fdfe83005cb1e5fbc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270280/86b2c2c9a3c4c213d9ede133ab3bfc3b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270280/cf0c8d37e85a5ee5b747b88e86c82d38.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:01"
+}

@@ -1,0 +1,112 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/d2a391c00016dd94d35f75b70b31615c.pdf",
+   "secretario": "CARLOS HENRIQUE MARINHO DOS SANTOS",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2023-06-08",
+   "formato": "exercicio",
+   "data_registro": "2023-06-08"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/70254da7609c9f6d902d274ed54cdd72.pdf",
+   "secretario": "CARLOS HENRIQUE MARINHO DOS SANTOS",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2023-06-08",
+   "formato": "periodo",
+   "data_registro": "2023-06-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/2da00c722c4fc52beaaa7f7f16009f24.pdf",
+   "secretario": "CARLOS HENRIQUE MARINHO DOS SANTOS",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2024-03-02",
+   "formato": "exercicio",
+   "data_registro": "2024-03-02"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/f3fc069b69ed1d7768f412da5467b9c5.pdf",
+   "secretario": "CARLOS HENRIQUE MARINHO DOS SANTOS",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2024-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-03-02"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/2439aa6b8eaa4fb5049470aa1d7b7929.pdf",
+   "secretario": "ANEMACTON DA COSTA BRANDAO",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2025-12-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/2734b7acefae21e858804bf5704845dd.pdf",
+   "secretario": "ANEMACTON DA COSTA BRANDAO",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2025-12-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/12e06d5c7e4ee1ed57ac5e6e5ff90f38.pdf",
+   "secretario": "ANEMACTON DA COSTA BRANDAO",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/b33a74333f70da318d83ced702b21079.pdf",
+   "secretario": "ANEMACTON DA COSTA BRANDAO",
+   "prefeito": "ALESSANDRO GONÇALVES BORGES",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/12e06d5c7e4ee1ed57ac5e6e5ff90f38.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/2439aa6b8eaa4fb5049470aa1d7b7929.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/2734b7acefae21e858804bf5704845dd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/2da00c722c4fc52beaaa7f7f16009f24.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/70254da7609c9f6d902d274ed54cdd72.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/b33a74333f70da318d83ced702b21079.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/d2a391c00016dd94d35f75b70b31615c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171395/f3fc069b69ed1d7768f412da5467b9c5.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:46"
+}

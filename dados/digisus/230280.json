@@ -1,0 +1,432 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/22adb730cbb53bde66e397f7f7b743ee.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-09",
+   "formato": "exercicio",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/ffd19a56aca7fa3fc7b625832471f97f.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-09",
+   "formato": "exercicio",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/909b0e4b6a4c14553a4d49839bc4e777.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-09",
+   "formato": "periodo",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a8ef783213febc5a7b643525d9a9f7ad.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/bd0e3977f92b13c175c34fc9b58dcddd.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-08-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/69061bbd802850d161d0d06ef1eda072.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/f5c70c6dbb5b9ca7e10802b3d98f096e.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/6226a20cbb57d1cd3836950855537a92.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/d448c8274a1c1823de2942370c1ddc67.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "periodo",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/c967937d8f579b1405a0299900d0809a.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-10",
+   "formato": "periodo",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/00566af6559910581be602677deb5624.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-13",
+   "formato": "exercicio",
+   "data_registro": "2023-02-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/de99b699346d46ed814923469bd96238.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-13",
+   "formato": "exercicio",
+   "data_registro": "2023-02-13"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/6e060ec6d87584708234465157d9e4b6.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-02-13",
+   "formato": "periodo",
+   "data_registro": "2023-02-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a20f6b340293ab8b5cd0dd616ce67b75.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-12-14",
+   "formato": "exercicio",
+   "data_registro": "2023-12-14"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/851581818da2d86bee665c2472bd4455.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2023-12-14",
+   "formato": "exercicio",
+   "data_registro": "2023-12-14"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/7a5551ada4df8d1393a8f684a21c6058.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/84003d5de7a3d2da88cd56190348de64.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/ec9e25ecfd89b1dcbbca90908ce009f1.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/475739083009de7fcfd3c77175ef392e.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/3e061d281459d1b3d0860a6c19f3e6b7.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/ae25625bd9c055d57a9eb81409dc5905.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/f6dfe0630538a2840c41c426d5a900d4.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-11-18",
+   "formato": "periodo",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/db38e8c8cbd04a9d76e4b535b4b59d7c.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-11-21",
+   "formato": "exercicio",
+   "data_registro": "2024-11-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/dceeeecb443ee16a38da9f9d9a45db44.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2024-11-21",
+   "formato": "periodo",
+   "data_registro": "2024-11-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/c34a98852c556690c8f0ba05e12fc3ee.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2025-01-02",
+   "formato": "exercicio",
+   "data_registro": "2025-01-02"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/24e9633ba68f87a5c09bce9b77eb6a11.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2025-01-02",
+   "formato": "periodo",
+   "data_registro": "2025-01-02"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/501b6f14f3330a00ad053f81107201be.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2025-02-28",
+   "formato": "exercicio",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/0a4e537a863013b4c93077031f0a7512.pdf",
+   "secretario": "ISLAYNE DE FATIMA COSTA RAMOS",
+   "prefeito": "MARIA DO ROZARIO ARAUJO PEDROSA XIMENES",
+   "data_consulta": "2025-02-28",
+   "formato": "periodo",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/5817bdffe52c71e7c03f3c8a44615948.pdf",
+   "secretario": "ARTUR PAIVA DOS SANTOS SANCHEZ",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2025-06-07",
+   "formato": "periodo",
+   "data_registro": "2025-06-07"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/2f2f35144dd5a284bdc8f178d42e011d.pdf",
+   "secretario": "ARTUR PAIVA DOS SANTOS SANCHEZ",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2025-10-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/8bc32df07e4630473287283ce29c0b7f.pdf",
+   "secretario": "ARTUR PAIVA DOS SANTOS SANCHEZ",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2025-08-29",
+   "formato": "periodo",
+   "data_registro": "2025-08-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/281ec208b640a1537155c1a6a872b31b.pdf",
+   "secretario": "ALINE MAYARA ALVES ALMEIDA",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a33bd05e3887e62b6544c898dc2d12dc.pdf",
+   "secretario": "ALINE MAYARA ALVES ALMEIDA",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a73ae4ab372483ded7f17593180ad915.pdf",
+   "secretario": "ALINE MAYARA ALVES ALMEIDA",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2026-07-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/ccfd71ab2d105f50b0c5f551d58fec16.pdf",
+   "secretario": "ALINE MAYARA ALVES ALMEIDA",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-10",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/277f8825ecc57c9d5009ffa1fc3b20ef.pdf",
+   "secretario": "ALINE MAYARA ALVES ALMEIDA",
+   "prefeito": "FRANCISCO JARDEL SOUSA PINHO",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-10",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/22adb730cbb53bde66e397f7f7b743ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/24e9633ba68f87a5c09bce9b77eb6a11.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/8bc32df07e4630473287283ce29c0b7f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/909b0e4b6a4c14553a4d49839bc4e777.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/ae25625bd9c055d57a9eb81409dc5905.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/c34a98852c556690c8f0ba05e12fc3ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/ec9e25ecfd89b1dcbbca90908ce009f1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230280/ffd19a56aca7fa3fc7b625832471f97f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/00566af6559910581be602677deb5624.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/0a4e537a863013b4c93077031f0a7512.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/277f8825ecc57c9d5009ffa1fc3b20ef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/281ec208b640a1537155c1a6a872b31b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/2f2f35144dd5a284bdc8f178d42e011d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/3e061d281459d1b3d0860a6c19f3e6b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/475739083009de7fcfd3c77175ef392e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/501b6f14f3330a00ad053f81107201be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/5817bdffe52c71e7c03f3c8a44615948.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/6226a20cbb57d1cd3836950855537a92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/69061bbd802850d161d0d06ef1eda072.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/6e060ec6d87584708234465157d9e4b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/7a5551ada4df8d1393a8f684a21c6058.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/84003d5de7a3d2da88cd56190348de64.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/851581818da2d86bee665c2472bd4455.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a20f6b340293ab8b5cd0dd616ce67b75.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a33bd05e3887e62b6544c898dc2d12dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a73ae4ab372483ded7f17593180ad915.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/a8ef783213febc5a7b643525d9a9f7ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/bd0e3977f92b13c175c34fc9b58dcddd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/c967937d8f579b1405a0299900d0809a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/ccfd71ab2d105f50b0c5f551d58fec16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/d448c8274a1c1823de2942370c1ddc67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/db38e8c8cbd04a9d76e4b535b4b59d7c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/dceeeecb443ee16a38da9f9d9a45db44.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/de99b699346d46ed814923469bd96238.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/f5c70c6dbb5b9ca7e10802b3d98f096e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230280/f6dfe0630538a2840c41c426d5a900d4.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:18"
+}

@@ -1,0 +1,108 @@
+{
+ "municipio": "Belém",
+ "uf": "PA",
+ "ibge": "1501402",
+ "diarios": 489,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-05-13",
+ "periodos": [
+  {
+   "nome": "Romulo Simão Nina de Azevedo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-09",
+   "ultima_assinatura": "2025-05-13",
+   "n_publicacoes": 56,
+   "dias_com_assinatura": 14,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1501402/2025-01-09/71b0bd55ccd3d5e3c5a903f0263079a7c8e75355.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1501402/2025-05-13/5d31b210665748b59a72733105e84b1916f8143e.pdf",
+   "data_entrada": "2025-01-02",
+   "data_saida": "2025-05-13",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " DE JANEIRO DE 2025. O PREFEITO MUNICIPAL DE BELÉM RESOLVE: Nomear de acordo com o art 94, incisos II e XX, da Lei Orgânica do Município de Belém, ROMULO SIMÃO NINA DE AZEVEDO para exercer o cargo comissionado de Secretário Municipal de Saúde (DAS 201.10), a contar de 01 de janeiro de 2025. PALÁCIO ANTÔNIO LEMOS, 02 DE J",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/1501402/2025-01-02/7c515b18e9c56c28473f0fa1b8a9c9b2802fa107.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-09",
+     "trecho": "ucação - SEMEC EULER GUIMARÃES SIZO Secretário de Urbanismo - SEURB ROMULO SIMÃO NINA DE AZEVEDO Secretário de Saúde - SESMA THAYTA MARTINS FERREIRA Secret",
+     "url": "https://data.queridodiario.ok.org.br/1501402/2025-01-09/71b0bd55ccd3d5e3c5a903f0263079a7c8e75355.pdf"
+    },
+    {
+     "data": "2025-05-13",
+     "trecho": "MARÃES SIZO Secretário Municipal de Obras e Infraestrutura - SEINFRA ROMULO SIMÃO NINA DE AZEVEDO Secretário Municipal de Saúde - SESMA THAYTA MARTINS FERREIRA Secret",
+     "url": "https://data.queridodiario.ok.org.br/1501402/2025-05-13/5d31b210665748b59a72733105e84b1916f8143e.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Pedro Ribeiro Anaisse",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 2056,
+   "dias_com_assinatura": 467,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1501402/2023-01-02/75cbc9cddbfdfcf9fb7bc1508b6e58336017b8cc.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1501402/2024-12-30/18bddf5a3d5565f79dcd76d13ea57b65e752a9eb.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/01/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "X, da Lei Orgânica do Município de Belém, e D E C R E T A : Nomear PEDRO RIBEIRO ANAISSE, para o cargo comissionado de DAS 201.10 - Secretário Municipal de Saúde, a contar de 02 de janeiro de 2023. PALÁCIO ANTÔNIO LEMOS, 02 DE JANEIRO DE 202",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/1501402/2023-01-02/75cbc9cddbfdfcf9fb7bc1508b6e58336017b8cc.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "ia de Educação - SEMEC DEIVISON COSTA ALVES Secretário de Urbanismo - SEURB PEDRO RIBEIRO ANAISSE Secretário de Saúde - SESMA IVANISE COELHO GASPARIM Secret",
+     "url": "https://data.queridodiario.ok.org.br/1501402/2023-01-02/75cbc9cddbfdfcf9fb7bc1508b6e58336017b8cc.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "a de Educação - SEMEC LÉLIO COSTA DA SILVA Secretário de Urbanismo - SEURB PEDRO RIBEIRO ANAISSE Secretário de Saúde - SESMA IVANISE COELHO GASPARIM Secret",
+     "url": "https://data.queridodiario.ok.org.br/1501402/2024-12-30/18bddf5a3d5565f79dcd76d13ea57b65e752a9eb.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "PEDRO RIBEIRO ANAISSE",
+   "trecho": "X, da Lei Orgânica do Município de Belém, e D E C R E T A : Nomear PEDRO RIBEIRO ANAISSE, para o cargo comissionado de DAS 201.10 - Secretário Municipal de Saúde, a contar de 02 de janeiro de 2023. PALÁCIO ANTÔNIO LEMOS, 02 DE JANEIRO DE 202",
+   "url": "https://data.queridodiario.ok.org.br/1501402/2023-01-02/75cbc9cddbfdfcf9fb7bc1508b6e58336017b8cc.pdf"
+  },
+  {
+   "data": "2023-02-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Pedro Ribeiro Anaisse",
+   "trecho": " Decreto nº 105.882/2023-PMB, de 02 de janeiro de 2023, que nomeia Pedro Ribeiro Anaisse, para cargo de Secretário Municipal de Saúde; Considerando a Lei 7.847, de 10 de outubro de 1997, quer dispõe sobre o Con- s",
+   "url": "https://data.queridodiario.ok.org.br/1501402/2023-02-24/3c08e9546eb3c8d61b8077d0e1ee3b920bc0cadb.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ROMULO SIMÃO NINA DE AZEVEDO",
+   "trecho": " DE JANEIRO DE 2025. O PREFEITO MUNICIPAL DE BELÉM RESOLVE: Nomear de acordo com o art 94, incisos II e XX, da Lei Orgânica do Município de Belém, ROMULO SIMÃO NINA DE AZEVEDO para exercer o cargo comissionado de Secretário Municipal de Saúde (DAS 201.10), a contar de 01 de janeiro de 2025. PALÁCIO ANTÔNIO LEMOS, 02 DE J",
+   "url": "https://data.queridodiario.ok.org.br/1501402/2025-01-02/7c515b18e9c56c28473f0fa1b8a9c9b2802fa107.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T08:16"
+ }
+}

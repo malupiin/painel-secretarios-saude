@@ -1,0 +1,68 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/8aa66e3a6ade9e615be493e5e9a7a76f.pdf",
+   "secretario": "ADERVAN FRANS GUIMARAES MIRA",
+   "prefeito": "CARLOS SAMPAIO DUARTE",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/710faeff4416efa053af8bbdb68ec280.pdf",
+   "secretario": "ADERVAN FRANS GUIMARAES MIRA",
+   "prefeito": "CARLOS SAMPAIO DUARTE",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/4aa3b1236d98a81b6271bf384defbf90.pdf",
+   "secretario": "ZANILSON RAMOS MIRANDA",
+   "prefeito": "KELLEY LOBATO",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/15d21547b0ad8e54d637b7f1ce3ba88b.pdf",
+   "secretario": "ZANILSON RAMOS MIRANDA",
+   "prefeito": "KELLEY LOBATO",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/15d21547b0ad8e54d637b7f1ce3ba88b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/4aa3b1236d98a81b6271bf384defbf90.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/710faeff4416efa053af8bbdb68ec280.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160010/8aa66e3a6ade9e615be493e5e9a7a76f.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:12"
+}

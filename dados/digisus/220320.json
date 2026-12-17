@@ -1,0 +1,342 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/1323dd4951c609bf78b3d6b57708ed87.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2023-04-22",
+   "formato": "exercicio",
+   "data_registro": "2023-04-22"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/f320bf5779a28b5b1cc55e9c9cbfd5c5.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2023-04-24",
+   "formato": "exercicio",
+   "data_registro": "2023-04-24"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/4bfc48fea1a4ad509e20d761cb4f71ab.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2023-04-24",
+   "formato": "exercicio",
+   "data_registro": "2023-04-24"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/13f5b5bbe62a2b669936ec3af223cd2c.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2023-04-24",
+   "formato": "exercicio",
+   "data_registro": "2023-04-24"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/33217a088cce901ed55184d556f69203.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2024-06-10",
+   "formato": "exercicio",
+   "data_registro": "2024-06-10"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/f6fcc1046492879f82c74f65cf32b4d9.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2024-06-11",
+   "formato": "exercicio",
+   "data_registro": "2024-06-11"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/71512546c1f0e750ddaf52df954cb21e.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2024-06-11",
+   "formato": "exercicio",
+   "data_registro": "2024-06-11"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/b5dcd76d3b134fdc89402de83e25d27f.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2024-06-11",
+   "formato": "exercicio",
+   "data_registro": "2024-06-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/30224b495c49a52cdb58bfb10c27b571.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2024-07-05",
+   "formato": "exercicio",
+   "data_registro": "2024-07-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/cff0dda38735f0ad43de7570eb8751ce.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2024-11-11",
+   "formato": "exercicio",
+   "data_registro": "2024-11-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/9389c7d146aa5dd4cd172ff1639ee3b3.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2025-08-21",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/3f82b7e55bbb8b191a97a6b590d8335e.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2025-08-21",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/5f0eb9172bfed56fabc10345124449b7.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/630a8a93ac0b050c38ae8dfb6b42dd53.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/3f686081b32ba4eb64796689f14b10e4.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/a7b41c10817f26c932dc2454f131d035.pdf",
+   "secretario": "JOSONILSON MIRANDA ALVES",
+   "prefeito": "VALDECIR RODRIGUES DE ALBUQUERQUE JUNIOR",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/073d0ddd123856c78be5c515122122ff.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/dce981c6706605036d3a6183fb0fecde.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/10d69c56d9d0ebe072cec647ca9ffba5.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/26c4720c9a0f7d546a31ad660f5255d0.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/c6061331e4943c3725589da0824b0b43.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/cdb399ce7b358befee4c8dd2b6d3cf0d.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/fb45736e955fee84e52e3790343d732a.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/a290df05869918abb6e4cea69f3a2c3c.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/e6e97ef7b0c93a8fa7c5e6a63c061c3a.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-11-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/9b0b34648efb31d1fb2044d297f8b294.pdf",
+   "secretario": "GISELLY PEREIRA DA SILVA",
+   "prefeito": "JOSE ADELMO DA SILVA",
+   "data_consulta": "2026-11-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/13f5b5bbe62a2b669936ec3af223cd2c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/3f82b7e55bbb8b191a97a6b590d8335e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/9389c7d146aa5dd4cd172ff1639ee3b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/b5dcd76d3b134fdc89402de83e25d27f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/c6061331e4943c3725589da0824b0b43.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220320/cdb399ce7b358befee4c8dd2b6d3cf0d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/073d0ddd123856c78be5c515122122ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/10d69c56d9d0ebe072cec647ca9ffba5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/1323dd4951c609bf78b3d6b57708ed87.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/26c4720c9a0f7d546a31ad660f5255d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/30224b495c49a52cdb58bfb10c27b571.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/33217a088cce901ed55184d556f69203.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/3f686081b32ba4eb64796689f14b10e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/4bfc48fea1a4ad509e20d761cb4f71ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/5f0eb9172bfed56fabc10345124449b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/630a8a93ac0b050c38ae8dfb6b42dd53.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/71512546c1f0e750ddaf52df954cb21e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/9b0b34648efb31d1fb2044d297f8b294.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/a290df05869918abb6e4cea69f3a2c3c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/a7b41c10817f26c932dc2454f131d035.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/cff0dda38735f0ad43de7570eb8751ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/dce981c6706605036d3a6183fb0fecde.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/e6e97ef7b0c93a8fa7c5e6a63c061c3a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/f320bf5779a28b5b1cc55e9c9cbfd5c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/f6fcc1046492879f82c74f65cf32b4d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220320/fb45736e955fee84e52e3790343d732a.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:55"
+}

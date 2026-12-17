@@ -1,0 +1,67 @@
+{
+ "municipio": "Manaus",
+ "uf": "AM",
+ "ibge": "1302603",
+ "diarios": 1091,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-12-03",
+ "periodos": [
+  {
+   "nome": "Shadia Hussami Hauache Fraxe",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-16",
+   "ultima_assinatura": "2025-10-31",
+   "n_publicacoes": 47,
+   "dias_com_assinatura": 23,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1302603/2023-01-16/9509b7df479559b336cf5bcc43cf1bffa043342a.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1302603/2025-10-31/7b9126a65db66f51e78d76e6de70ed9d5c82b955.pdf",
+   "data_entrada": "2023-01-16",
+   "data_saida": "2025-10-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-16",
+     "trecho": "sempenho na APS (Previne Brasil) e I Oficina Força Pré-Natal SUS. Shádia Hussami Hauache Fraxe: Secretária Municipal de Saúde; Matrícula: 119.983-8C; Destino: Brasí",
+     "url": "https://data.queridodiario.ok.org.br/1302603/2023-01-16/9509b7df479559b336cf5bcc43cf1bffa043342a.pdf"
+    },
+    {
+     "data": "2025-10-31",
+     "trecho": "úde Pública de Manaus _______________________________________ SHÁDIA HUSSAMI HAUACHE FRAXE Secretária Municipal de Saúde de Manaus SECRETARIA MUNICIPA",
+     "url": "https://data.queridodiario.ok.org.br/1302603/2025-10-31/7b9126a65db66f51e78d76e6de70ed9d5c82b955.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-06-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "DJALMA PINHEIRO PESSOA COELHO",
+   "trecho": " da Lei Orgânica do Município de Manaus, resolve CONSIDERAR NOMEADO, a contar de 05-06-2024, nos termos do art. 11, inc. II, da Lei nº 1.118, de 01-09-1971 ― Estatuto dos Servidores Públicos do Município de Manaus, o senhor DJALMA PINHEIRO PESSOA COELHO para exercer o cargo de SECRETÁRIO MUNICIPAL DE SAÚDE, objeto da Lei nº 2.927, de 05 de julho de 2022, combinada com as Leis nº 2.979",
+   "url": "https://data.queridodiario.ok.org.br/1302603/2024-06-06/343f8bb3ebf730072d166ee4559fc721249e2f0e.pdf"
+  },
+  {
+   "data": "2024-08-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "SHADIA HUSSAMI HAUACHE FRAXE",
+   "trecho": "0, inc. XI, da Lei Orgânica do Município de Manaus, resolve NOMEAR, a contar de 06-08-2024, nos termos do art. 11, inc. II, da Lei nº 1.118, de 01-09-1971 ― Estatuto dos Servidores Públicos do Município de Manaus, a senhora SHADIA HUSSAMI HAUACHE FRAXE para exercer o cargo de SECRETÁRIO MUNICIPAL DE SAÚDE, objeto da Lei nº 2.927, de 05 de julho de 2022, combinada com as Leis nº 2.979",
+   "url": "https://data.queridodiario.ok.org.br/1302603/2024-08-06/4b115ae93aaa339b6bf7f4a2c670ecfffc080f02.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T04:57"
+ }
+}

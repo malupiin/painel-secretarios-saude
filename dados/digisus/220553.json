@@ -1,0 +1,83 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220553/5d3ad46242ce4ef514cc272af8a7b452.pdf",
+   "secretario": "AURIZORLAN DIAS DE OLIVEIRA",
+   "prefeito": "KAYLANNE DA SILVA OLIVEIRA",
+   "data_consulta": "2026-02-28",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220553/6de5a1db0e5b4539a2a714a480ce2d21.pdf",
+   "secretario": "AURIZORLAN DIAS DE OLIVEIRA",
+   "prefeito": "KAYLANNE DA SILVA OLIVEIRA",
+   "data_consulta": "2026-02-28",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220553/f264beed83ffaa77f0e461cf01e9eb98.pdf",
+   "secretario": "AURIZORLAN DIAS DE OLIVEIRA",
+   "prefeito": "KAYLANNE DA SILVA OLIVEIRA",
+   "data_consulta": "2026-02-28",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220553/5a93684309fcf3c39dabc0993195b655.pdf",
+   "secretario": "AURIZORLAN DIAS DE OLIVEIRA",
+   "prefeito": "KAYLANNE DA SILVA OLIVEIRA",
+   "data_consulta": "2026-02-28",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220553/a83eb04b3e29f647682ff45c336c8629.pdf",
+   "secretario": "AURIZORLAN DIAS DE OLIVEIRA",
+   "prefeito": "KAYLANNE DA SILVA OLIVEIRA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220553/5a93684309fcf3c39dabc0993195b655.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220553/a83eb04b3e29f647682ff45c336c8629.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220553/5d3ad46242ce4ef514cc272af8a7b452.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220553/6de5a1db0e5b4539a2a714a480ce2d21.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220553/f264beed83ffaa77f0e461cf01e9eb98.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:16"
+}

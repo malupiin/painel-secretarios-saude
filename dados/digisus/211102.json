@@ -1,0 +1,486 @@
+{
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/f6ab8965e0c6023fcd1e91fd20c4ff11.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2022-10-06",
+   "formato": "exercicio",
+   "data_registro": "2022-10-06"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/fca071b520dba8fef4d667654658ebae.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2023-02-07",
+   "formato": "exercicio",
+   "data_registro": "2023-02-07"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-11-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/a8740e23d17fc2a7fc4a46b187dd9fff.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2023-02-07",
+   "formato": "exercicio",
+   "data_registro": "2023-02-07"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-11-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/1aab7fee54b1e4ac41f6bf9bdeb33157.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2023-02-20",
+   "formato": "exercicio",
+   "data_registro": "2023-02-20"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/2a9f65becdcad4fc2dbaa5e3a36666eb.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/af632fc74658e92a4daef1a3bf931733.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/eacbdbb309eded42b89f236f384d1fec.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2023-04-30",
+   "periodo_ref": [
+    "2023-01-01",
+    "2023-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/be376dc86e3d2d03de2428747d85ab6a.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/1c7f5e30245da03370a9b3ded8a4a0e9.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/7126862c75aa4e363ed3a5bb048d0f6b.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/fae72eb3c58b7029389e7702b6fe52e8.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-08-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/34507948ea03db4cf5ab6ef1f447220f.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/1d839a2340ee237fa30ab67298842cab.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/04b6e135b237d2a89d6d13e63d736e51.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/7524dbfb9c32551ccf8af54b63625851.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/dc9d0f68d24ffd7fc28281e5c6fb859d.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/de5cd8a49dd75617e6ce9109fa0bd3ae.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/9c6c284158d78c34b046e8511600a507.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/2eeb0e5edd29fec7264590ed424fe895.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/d0a8272bfeb76fdd04f8a737b1912b5b.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/b9b147adf066fdc24833633360f491ad.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2024-11-12",
+   "formato": "exercicio",
+   "data_registro": "2024-11-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/8c68e01155db089c7292550137dc85d9.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2024-11-12",
+   "formato": "exercicio",
+   "data_registro": "2024-11-12"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/5d18e8536c26b2c3af58ebf4e59b0708.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/be7b97de9216d0beda4cae3bb27313fe.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/28b78b9541b7e4c4547b714a471702b5.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/06bb09bab0b4f8686dcc2c268a12cc99.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/4d5161797059a1d5c02227f6f3a9ce16.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/2ca1e3ce8983c9aadebdb6d679670695.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/ad0270deb5abbbf542fce041c6b26a7e.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/2633996215761b9c4884f754eca37863.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/8698d1c7a3b59155e8b06d5fb7f8f3ad.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/8d9c46511dc19bb95960fa7de4858277.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/3e5a2f1ce0146895dbdcbe3bdb45d10c.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/7e1a404037f6b8ece67120a5b6e047c4.pdf",
+   "secretario": "LUCIANA GONCALVES DA SILVA",
+   "prefeito": "ANTONIO BRUNO CARDOSO DOS SANTOS",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/1aab7fee54b1e4ac41f6bf9bdeb33157.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/2633996215761b9c4884f754eca37863.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/7524dbfb9c32551ccf8af54b63625851.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/8c68e01155db089c7292550137dc85d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/8d9c46511dc19bb95960fa7de4858277.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/b9b147adf066fdc24833633360f491ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211102/dc9d0f68d24ffd7fc28281e5c6fb859d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/04b6e135b237d2a89d6d13e63d736e51.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/06bb09bab0b4f8686dcc2c268a12cc99.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/1c7f5e30245da03370a9b3ded8a4a0e9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/1d839a2340ee237fa30ab67298842cab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/28b78b9541b7e4c4547b714a471702b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/2a9f65becdcad4fc2dbaa5e3a36666eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/2ca1e3ce8983c9aadebdb6d679670695.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/2eeb0e5edd29fec7264590ed424fe895.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/34507948ea03db4cf5ab6ef1f447220f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/3e5a2f1ce0146895dbdcbe3bdb45d10c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/4d5161797059a1d5c02227f6f3a9ce16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/5d18e8536c26b2c3af58ebf4e59b0708.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/7126862c75aa4e363ed3a5bb048d0f6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/7e1a404037f6b8ece67120a5b6e047c4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/8698d1c7a3b59155e8b06d5fb7f8f3ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/9c6c284158d78c34b046e8511600a507.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/a8740e23d17fc2a7fc4a46b187dd9fff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/ad0270deb5abbbf542fce041c6b26a7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/af632fc74658e92a4daef1a3bf931733.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/be376dc86e3d2d03de2428747d85ab6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/be7b97de9216d0beda4cae3bb27313fe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/d0a8272bfeb76fdd04f8a737b1912b5b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/de5cd8a49dd75617e6ce9109fa0bd3ae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/eacbdbb309eded42b89f236f384d1fec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/f6ab8965e0c6023fcd1e91fd20c4ff11.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/fae72eb3c58b7029389e7702b6fe52e8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/211102/fca071b520dba8fef4d667654658ebae.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:43"
+}

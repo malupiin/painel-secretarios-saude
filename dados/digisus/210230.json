@@ -1,0 +1,83 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210230/204af70ebb9a206aaafeac5de1a0c1b3.pdf",
+   "secretario": "LUCIMAR SA DA SILVA",
+   "prefeito": "LUCIANA BORGES LEOCADIO",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/5c4f70c74642509d695bf49a44e2a590.pdf",
+   "secretario": "LUCIMAR SA DA SILVA",
+   "prefeito": "LUCIANA BORGES LEOCADIO",
+   "data_consulta": "2025-07-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/3f936c9819082f349ee0eeb5cd382e3b.pdf",
+   "secretario": "LUCIMAR SA DA SILVA",
+   "prefeito": "LUCIANA BORGES LEOCADIO",
+   "data_consulta": "2025-07-08",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/a5b473ebb48f4e9bc931c3fd79648d92.pdf",
+   "secretario": "LUCIMAR SA DA SILVA",
+   "prefeito": "LUCIANA BORGES LEOCADIO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/ef40a7795e8cff358245a3a57be07f56.pdf",
+   "secretario": "LUCIMAR SA DA SILVA",
+   "prefeito": "LUCIANA BORGES LEOCADIO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/3f936c9819082f349ee0eeb5cd382e3b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/5c4f70c74642509d695bf49a44e2a590.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/a5b473ebb48f4e9bc931c3fd79648d92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210230/ef40a7795e8cff358245a3a57be07f56.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210230/204af70ebb9a206aaafeac5de1a0c1b3.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:04"
+}

@@ -1,0 +1,75 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150580/8883366ad9247b9bad22f8f01933c96f.pdf",
+   "secretario": "BENEDITO MARCIO SHERLO SILVA MARTINS",
+   "prefeito": "VICENTE DE PAULO FERREIRA OLIVEIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "exercicio",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150580/ff279064c17160e16e82c5738c54533b.pdf",
+   "secretario": "BENEDITO MARCIO SHERLO SILVA MARTINS",
+   "prefeito": "VICENTE DE PAULO FERREIRA OLIVEIRA",
+   "data_consulta": "2025-06-06",
+   "formato": "periodo",
+   "data_registro": "2025-06-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150580/42626c1059e13a92b34d31828b9ca4a9.pdf",
+   "secretario": "BENEDITO MARCIO SHERLO SILVA MARTINS",
+   "prefeito": "VICENTE DE PAULO FERREIRA OLIVEIRA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150580/c9f6e3928ac2c5ec777fc8e372adaf44.pdf",
+   "secretario": "BENEDITO MARCIO SHERLO SILVA MARTINS",
+   "prefeito": "VICENTE DE PAULO FERREIRA OLIVEIRA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150580/e75940dc3b863c8cea8498fc70672319.pdf",
+   "secretario": "BENEDITO MARCIO SHERLO SILVA MARTINS",
+   "prefeito": "VICENTE DE PAULO FERREIRA OLIVEIRA",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150580/8883366ad9247b9bad22f8f01933c96f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150580/e75940dc3b863c8cea8498fc70672319.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150580/42626c1059e13a92b34d31828b9ca4a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150580/c9f6e3928ac2c5ec777fc8e372adaf44.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150580/ff279064c17160e16e82c5738c54533b.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:42"
+}

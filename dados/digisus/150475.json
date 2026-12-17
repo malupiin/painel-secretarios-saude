@@ -1,0 +1,330 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/79ea015cf8101c394f9ae624e009928c.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2022-05-24",
+   "formato": "exercicio",
+   "data_registro": "2022-05-24"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/7cd3011443f0f2bc1eea9696f9bad850.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2023-02-27",
+   "formato": "exercicio",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/4805885729778a163d90a2f2ac218aa0.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2023-03-13",
+   "formato": "exercicio",
+   "data_registro": "2023-03-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/3ded87f6bff52c0333bd4fb3988d16e7.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2023-05-17",
+   "formato": "exercicio",
+   "data_registro": "2023-05-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/3fd1fbf8f6142ba961b7560daa7039e1.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2023-05-17",
+   "formato": "exercicio",
+   "data_registro": "2023-05-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/29b0fa1856265cbcb45613aabadc028d.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2023-09-20",
+   "formato": "exercicio",
+   "data_registro": "2023-09-20"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/4af350527073206b6e9c4ff8a849c863.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2023-09-20",
+   "formato": "exercicio",
+   "data_registro": "2023-09-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/cb99c2db9badd021cba8a8d831da718c.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-02-27",
+   "formato": "exercicio",
+   "data_registro": "2024-02-27"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/248877b731b297d6ff507ce43d1671e1.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-02-27",
+   "formato": "periodo",
+   "data_registro": "2024-02-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-09-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/7e5286ea0065fd8fc24e7364e108fd3e.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-03-06",
+   "formato": "exercicio",
+   "data_registro": "2024-03-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/8a9561205199472e7202d7c0639b2e2d.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-03-21",
+   "formato": "exercicio",
+   "data_registro": "2024-03-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/21da7754f14c4f47fbfd7b8e5b7be736.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-03-21",
+   "formato": "exercicio",
+   "data_registro": "2024-03-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/e0a8508a0d2836de5566576a3529ac7b.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-04-24",
+   "formato": "exercicio",
+   "data_registro": "2024-04-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/49858ccc446d2da31085ab46f9f20264.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2024-11-01",
+   "formato": "exercicio",
+   "data_registro": "2024-11-01"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/1224906cea71acd496b48a20aec92a02.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2025-05-28",
+   "formato": "exercicio",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/d3cdae1eda7e6ea2f00ba0400b06003c.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/e50f55fa6d7cf8c17a4a14a4a5cc88c1.pdf",
+   "secretario": "GLAYTON JEAN DA SILVA RODRIGUES",
+   "prefeito": "MARCO ANTONIO MACHADO LIMA",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/fddb3c9bb089303873236c57cb73cb83.pdf",
+   "secretario": "ANDRE GOMES DE SOUSA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/210e73e792b843dafd1b95f7abfcdcc6.pdf",
+   "secretario": "ANDRE GOMES DE SOUSA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/77ff98cf2236d8503ad35efde7bb5ef8.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/d69d046b5b20dc4a2b12523f5ab319b9.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/c5edae062c3fa4b2fa62ce6eaabea7c6.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/c3d594e5552ed2e0d2fd519adcb4c0a1.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/e04cfcacb0d1e38a6805b440a0949d56.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/6678ab9a2d961a3395322544661e2f53.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/0e8aab0db02ab9bccf8555552492561e.pdf",
+   "secretario": "ADELIANE SILVA FROTA",
+   "prefeito": "JAILSON DA COSTA ALVES",
+   "data_consulta": "2026-10-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/21da7754f14c4f47fbfd7b8e5b7be736.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/7cd3011443f0f2bc1eea9696f9bad850.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/8a9561205199472e7202d7c0639b2e2d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/c3d594e5552ed2e0d2fd519adcb4c0a1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/c5edae062c3fa4b2fa62ce6eaabea7c6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150475/d3cdae1eda7e6ea2f00ba0400b06003c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/0e8aab0db02ab9bccf8555552492561e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/1224906cea71acd496b48a20aec92a02.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/210e73e792b843dafd1b95f7abfcdcc6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/248877b731b297d6ff507ce43d1671e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/29b0fa1856265cbcb45613aabadc028d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/3ded87f6bff52c0333bd4fb3988d16e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/3fd1fbf8f6142ba961b7560daa7039e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/4805885729778a163d90a2f2ac218aa0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/49858ccc446d2da31085ab46f9f20264.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/4af350527073206b6e9c4ff8a849c863.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/6678ab9a2d961a3395322544661e2f53.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/77ff98cf2236d8503ad35efde7bb5ef8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/79ea015cf8101c394f9ae624e009928c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/7e5286ea0065fd8fc24e7364e108fd3e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/cb99c2db9badd021cba8a8d831da718c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/d69d046b5b20dc4a2b12523f5ab319b9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/e04cfcacb0d1e38a6805b440a0949d56.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/e0a8508a0d2836de5566576a3529ac7b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/e50f55fa6d7cf8c17a4a14a4a5cc88c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150475/fddb3c9bb089303873236c57cb73cb83.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:10"
+}

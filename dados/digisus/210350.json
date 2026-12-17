@@ -1,0 +1,38 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210350/1c2036f0584841923fdf27b4daa756d7.pdf",
+   "secretario": "SOLIANE DA SILVA MONTEIRO",
+   "prefeito": "VALMIRA MIRANDA DA SILVA BARROSO",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210350/cfd6bbe2c5580dec9df0a67143cbf2fa.pdf",
+   "secretario": "SOLIANE DA SILVA MONTEIRO",
+   "prefeito": "RENATO DE SOUSA SANTOS",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210350/1c2036f0584841923fdf27b4daa756d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210350/cfd6bbe2c5580dec9df0a67143cbf2fa.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:50"
+}

@@ -1,0 +1,53 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210450/7787895626ff524afc9cfae4dabfa31f.pdf",
+   "secretario": "VIVIANNE DA SILVA VIEIRA",
+   "prefeito": "ANT¿NIA LEIDE FERREIRA DA SILVA OLIVEIRA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210450/e111b1852a3f29795ccdcf27d7c0c5c5.pdf",
+   "secretario": "VIVIANNE DA SILVA VIEIRA",
+   "prefeito": "ANT¿NIA LEIDE FERREIRA DA SILVA OLIVEIRA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210450/4455ee3330ef5ed0520743b8e01f977d.pdf",
+   "secretario": "VIVIANNE DA SILVA VIEIRA",
+   "prefeito": "ANT¿NIA LEIDE FERREIRA DA SILVA OLIVEIRA",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210450/4455ee3330ef5ed0520743b8e01f977d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210450/7787895626ff524afc9cfae4dabfa31f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210450/e111b1852a3f29795ccdcf27d7c0c5c5.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:50"
+}

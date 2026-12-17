@@ -1,0 +1,94 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210250/05ccf488de39a9ec097126dc0a459c95.pdf",
+   "secretario": "LIDIA TAJRA FEITOSA MELO",
+   "prefeito": "CONSTANCIO ALESSANCO COELHO DE SOUZA",
+   "data_consulta": "2025-03-31",
+   "formato": "exercicio",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/608aa156134e882f43fc82cc734649a2.pdf",
+   "secretario": "LIDIA TAJRA FEITOSA MELO",
+   "prefeito": "CONSTANCIO ALESSANCO COELHO DE SOUZA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/88d42db9c2e9287a8255ce8d4f670cea.pdf",
+   "secretario": "LIDIA TAJRA FEITOSA MELO",
+   "prefeito": "CONSTANCIO ALESSANCO COELHO DE SOUZA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210250/d628d5fea95be208933b989338a3cfdc.pdf",
+   "secretario": "LIDIA TAJRA FEITOSA MELO",
+   "prefeito": "CONSTANCIO ALESSANCO COELHO DE SOUZA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/7d55644280ce19e78e0d7fbfa16a2159.pdf",
+   "secretario": "LIDIA TAJRA FEITOSA MELO",
+   "prefeito": "CONSTANCIO ALESSANCO COELHO DE SOUZA",
+   "data_consulta": "2026-09-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/b9c8d0d4c257f55f68e5a68d65358cfd.pdf",
+   "secretario": "LIDIA TAJRA FEITOSA MELO",
+   "prefeito": "CONSTANCIO ALESSANCO COELHO DE SOUZA",
+   "data_consulta": "2026-09-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210250/05ccf488de39a9ec097126dc0a459c95.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210250/d628d5fea95be208933b989338a3cfdc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/608aa156134e882f43fc82cc734649a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/7d55644280ce19e78e0d7fbfa16a2159.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/88d42db9c2e9287a8255ce8d4f670cea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210250/b9c8d0d4c257f55f68e5a68d65358cfd.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:50"
+}

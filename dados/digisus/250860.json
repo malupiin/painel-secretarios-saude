@@ -1,0 +1,71 @@
+{
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250860/72b42dfbc2d158d04cd7f2c79e92619b.pdf",
+   "secretario": "JOAO RODRIGUES DOS SANTOS JUNIOR",
+   "prefeito": "LEOMAX DA COSTA BANDEIRA",
+   "data_consulta": "2022-09-20",
+   "formato": "exercicio",
+   "data_registro": "2022-09-20"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/2bd428375a6a4e6f168212a4549c397a.pdf",
+   "secretario": "JOAO RODRIGUES DOS SANTOS JUNIOR",
+   "prefeito": "LEOMAX DA COSTA BANDEIRA",
+   "data_consulta": "2023-05-07",
+   "formato": "exercicio",
+   "data_registro": "2023-05-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/a725fa707e433b3e0d259dfcb5be6451.pdf",
+   "secretario": "JOAO RODRIGUES DOS SANTOS JUNIOR",
+   "prefeito": "LEOMAX DA COSTA BANDEIRA",
+   "data_consulta": "2026-02-12",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/895c1d80e0bd597b92a3a910252fa0a9.pdf",
+   "secretario": "JOAO RODRIGUES DOS SANTOS JUNIOR",
+   "prefeito": "LEOMAX DA COSTA BANDEIRA",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/655b5997a28f26de250fa4da836cda1c.pdf",
+   "secretario": "JOAO RODRIGUES DOS SANTOS JUNIOR",
+   "prefeito": "LEOMAX DA COSTA BANDEIRA",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/2bd428375a6a4e6f168212a4549c397a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/655b5997a28f26de250fa4da836cda1c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/895c1d80e0bd597b92a3a910252fa0a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250860/a725fa707e433b3e0d259dfcb5be6451.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250860/72b42dfbc2d158d04cd7f2c79e92619b.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:21"
+}

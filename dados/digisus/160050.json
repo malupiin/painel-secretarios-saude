@@ -1,0 +1,82 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/103a7f3cd3aba316431172226ae2633b.pdf",
+   "secretario": "KAIT DAYANA DOS SANTOS RAMOS",
+   "prefeito": "BRENO LIMA DE ALMEIDA",
+   "data_consulta": "2022-12-15",
+   "formato": "exercicio",
+   "data_registro": "2022-12-15"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/359b04a4826e687604055aaa00e3e104.pdf",
+   "secretario": "KAIT DAYANA DOS SANTOS RAMOS",
+   "prefeito": "BRENO LIMA DE ALMEIDA",
+   "data_consulta": "2022-12-22",
+   "formato": "exercicio",
+   "data_registro": "2022-12-22"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160050/9495c5e66a6955f23cddf8b10e2df99b.pdf",
+   "secretario": "KAIT DAYANA DOS SANTOS RAMOS",
+   "prefeito": "BRENO LIMA DE ALMEIDA",
+   "data_consulta": "2023-02-24",
+   "formato": "exercicio",
+   "data_registro": "2023-02-24"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/140bc27a3f34ccdb4611a7c006d9b48a.pdf",
+   "secretario": "KAIT DAYANA DOS SANTOS RAMOS",
+   "prefeito": "BRENO LIMA DE ALMEIDA",
+   "data_consulta": "2023-03-23",
+   "formato": "exercicio",
+   "data_registro": "2023-03-23"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160050/2a807e8aac428be6444a09df6ccdfb0d.pdf",
+   "secretario": "JOSIMAR SILVA DOS SANTOS",
+   "prefeito": "PEDRO GUIDO NASCIMENTO DE CASTRO",
+   "data_consulta": "2026-05-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/d2483e37600f24b757df65f9fa37b274.pdf",
+   "secretario": "JOSIMAR SILVA DOS SANTOS",
+   "prefeito": "PEDRO GUIDO NASCIMENTO DE CASTRO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160050/2a807e8aac428be6444a09df6ccdfb0d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160050/9495c5e66a6955f23cddf8b10e2df99b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/103a7f3cd3aba316431172226ae2633b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/140bc27a3f34ccdb4611a7c006d9b48a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/359b04a4826e687604055aaa00e3e104.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160050/d2483e37600f24b757df65f9fa37b274.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T03:59"
+}

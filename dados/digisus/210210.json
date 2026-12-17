@@ -1,0 +1,105 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210210/4de7831eee046461935bc1826174d513.pdf",
+   "secretario": "LEIDE DAIANE SOUSA COSTA",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210210/741d8a206b7d57d694bc301e46db4ea9.pdf",
+   "secretario": "LEIDE DAIANE SOUSA COSTA",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/375f3a136b438a593f488ef541b45d1f.pdf",
+   "secretario": "GILBERTO DA COSTA",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/aa21b098c1bb30c8a77106b9b2cbfbaf.pdf",
+   "secretario": "LEIDE DAIANE SOUSA COSTA",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2024-12-18",
+   "formato": "exercicio",
+   "data_registro": "2024-12-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210210/0e789c342d67f125b15a6e40abe5fbc8.pdf",
+   "secretario": "RONALDO SOUSA DA LUZ",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/7c7023a573908a7eba4abbd9df5d378a.pdf",
+   "secretario": "RONALDO SOUSA DA LUZ",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/708b5a2bc66603390ef4c5ba3ae789de.pdf",
+   "secretario": "JOSYFRANK SILVA DOS SANTOS",
+   "prefeito": "JOSÉ FARIAS DE CASTRO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/375f3a136b438a593f488ef541b45d1f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/708b5a2bc66603390ef4c5ba3ae789de.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/7c7023a573908a7eba4abbd9df5d378a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210210/aa21b098c1bb30c8a77106b9b2cbfbaf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210210/0e789c342d67f125b15a6e40abe5fbc8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210210/4de7831eee046461935bc1826174d513.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210210/741d8a206b7d57d694bc301e46db4ea9.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:49"
+}

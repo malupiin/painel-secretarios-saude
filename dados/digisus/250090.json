@@ -1,0 +1,519 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/1ee8d16ea283a8b75562f09fab4ab8cf.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-04-20",
+   "formato": "exercicio",
+   "data_registro": "2023-04-20"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/7e38e062211946fc8d73832fcf7808a7.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-04-20",
+   "formato": "periodo",
+   "data_registro": "2023-04-20"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/b6b5844b163aae1076f43545303409ee.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/a18272d61956447bd0c3a686b4037e96.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/3f4ecfe95d1a1e7940b9279791cdc70d.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/c6bc1663000e77ffeb614d85e4153ab0.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-07-11",
+   "formato": "periodo",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/af38dd2a9d703f121cb1d9ebbbf5251c.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-07-11",
+   "formato": "periodo",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/26dc13c0f54c6b1379afc9c985702375.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2023-07-11",
+   "formato": "periodo",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/808b706da0a36c4e4473913d7191a50e.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-06",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/d32b42fe8ec9bfee8e87886074cacf98.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-06",
+   "formato": "periodo",
+   "data_registro": "2023-07-31",
+   "periodo_ref": [
+    "2023-05-01",
+    "2023-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/d9af1e11a171131c369b931b5056cfe8.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/f452300ff6f0341cf92822e05d8d867c.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/5e12e65c525c5091772ec06f92871201.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/6c379e72620e9a77f726cfcbd8ef12a9.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/5ff6dc4cf89e974b3999708105673445.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/590572fa2563499f1a11f39d78bf9439.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/72505d248e3befba0adc92ec5bdb8c2f.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/04ede1616c162d8e0ca8be09d2c3cd8e.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/b22bcf941efc59525515faf621b9c03f.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/4ef9f63ccc3dd7dd6a4e24662aaaa3df.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-07-05",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/fcad5a5050f54f9e25dc01cf107f3276.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/3d1a5b88bfae44891b9cadbe62239323.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/9ec60e32f28482562b3f861191a1f8ef.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/7d3728eefbd2abe7aaa905f076455256.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-06-10",
+   "formato": "exercicio",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/4810cf6e3369ffd84f308a1132f968d7.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-06-10",
+   "formato": "periodo",
+   "data_registro": "2025-06-10"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/89452871cd6e7511f24cd90f1a29859a.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "JOSÉ AILTON PEREIRA DA SILVA",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/3882bfb45a1e372280d9d6a4a9536251.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/208c7b93835e8a019e21c5f75f343aa2.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/eb4cb9a6e330eebff0b8ef2add6907c1.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/b4ce75ccb47488ccc868be11537c598f.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-14",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/1b38696e56d7b8d874bdd267b2dadb56.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-14",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/5350d7ce404e7a619042b7e2505a6617.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-14",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/ab7f03f82484db04cbb292f9ebb91de3.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-14",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/0351d237c6008157048c6f5d10347c47.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2026-08-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/97659dd0f830f436c24639f7662885c5.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2026-08-09",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/83fd360cbc7e93f1651fcbecd97f2ac9.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/2aa7450ff342dd35c7ea2881af1be0ff.pdf",
+   "secretario": "JOSINELMA LAZARO DA SILVA COSTA",
+   "prefeito": "AMARILDO CARVALHO PEREIRA FILHO",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/1b38696e56d7b8d874bdd267b2dadb56.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/1ee8d16ea283a8b75562f09fab4ab8cf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/4810cf6e3369ffd84f308a1132f968d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/4ef9f63ccc3dd7dd6a4e24662aaaa3df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/72505d248e3befba0adc92ec5bdb8c2f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/7d3728eefbd2abe7aaa905f076455256.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/7e38e062211946fc8d73832fcf7808a7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250090/ab7f03f82484db04cbb292f9ebb91de3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/0351d237c6008157048c6f5d10347c47.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/04ede1616c162d8e0ca8be09d2c3cd8e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/208c7b93835e8a019e21c5f75f343aa2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/26dc13c0f54c6b1379afc9c985702375.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/2aa7450ff342dd35c7ea2881af1be0ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/3882bfb45a1e372280d9d6a4a9536251.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/3d1a5b88bfae44891b9cadbe62239323.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/3f4ecfe95d1a1e7940b9279791cdc70d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/5350d7ce404e7a619042b7e2505a6617.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/590572fa2563499f1a11f39d78bf9439.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/5e12e65c525c5091772ec06f92871201.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/5ff6dc4cf89e974b3999708105673445.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/6c379e72620e9a77f726cfcbd8ef12a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/808b706da0a36c4e4473913d7191a50e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/83fd360cbc7e93f1651fcbecd97f2ac9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/89452871cd6e7511f24cd90f1a29859a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/97659dd0f830f436c24639f7662885c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/9ec60e32f28482562b3f861191a1f8ef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/a18272d61956447bd0c3a686b4037e96.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/af38dd2a9d703f121cb1d9ebbbf5251c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/b22bcf941efc59525515faf621b9c03f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/b4ce75ccb47488ccc868be11537c598f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/b6b5844b163aae1076f43545303409ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/c6bc1663000e77ffeb614d85e4153ab0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/d32b42fe8ec9bfee8e87886074cacf98.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/d9af1e11a171131c369b931b5056cfe8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/eb4cb9a6e330eebff0b8ef2add6907c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/f452300ff6f0341cf92822e05d8d867c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250090/fcad5a5050f54f9e25dc01cf107f3276.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:23"
+}

@@ -1,0 +1,542 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/8d8f65914c7c51107e15bda642cac4e7.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2022-11-29",
+   "formato": "exercicio",
+   "data_registro": "2022-11-29"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-09-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/fac7865660ab4b880c695140aaf90cb1.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2022-11-29",
+   "formato": "exercicio",
+   "data_registro": "2022-11-29"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/85645b7e818b1c6edfb67a2b2104ca7d.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-01-18",
+   "formato": "exercicio",
+   "data_registro": "2023-01-18"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/2ca269d1eda64aaf0cdf5cdb15dd2323.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-05-31",
+   "formato": "exercicio",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/fe0b037b49747062d0828d955b061ca1.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-05-31",
+   "formato": "exercicio",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/7565172c6a9a2659b328be29fadd1225.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-05-31",
+   "formato": "exercicio",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/ba0f44f2fb974d12d9c5cbaf764c6d89.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/f2b70b1048cd1580a9b0fa3ff8f82f02.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/535675952d6366b86e92692c403f8d85.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/604455836930ebc7b0edb3e6c85382e0.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/3491ed26414d43cff848c31d550c150e.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/06f64801cbf7d3643bd9190cd211a7f3.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2023-12-06",
+   "formato": "exercicio",
+   "data_registro": "2023-12-06"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/f4d300fe8e47fbb88245543206fda130.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2024-08-02",
+   "formato": "exercicio",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/9decd4c29b2e7c072054641b6a9fd9fc.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2024-08-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/59ae1372eb480c07b88523a5562acf77.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2024-08-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/ced1ce184338c64c2586d2634dd52ac3.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2024-09-04",
+   "formato": "exercicio",
+   "data_registro": "2024-09-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/a372bc9687ee947b6e8c0cf9eab398e0.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2024-09-04",
+   "formato": "periodo",
+   "data_registro": "2024-09-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/d6bbcb35c6df03a33f747ac228b094b4.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-04-09",
+   "formato": "exercicio",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/87e99d53ff6439462a85e380ed6d8228.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-04-09",
+   "formato": "exercicio",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/530c7d74324b9635f9aa82a4fb96267b.pdf",
+   "secretario": "LIDIANE RODRIGUES DA COSTA",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-04-09",
+   "formato": "exercicio",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/d19712be815e5fe13e9aeb9c1d7305bb.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/4f87f5c1b4bfece39cb6697c5b41f05b.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/e3fc0155988b0b133ce4219a870a2ed7.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/8d7a6863381457b640be983ac218fec8.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/cf1445dafda71a0c26159595bd4db873.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-05-06",
+   "formato": "exercicio",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/90bc46a42122876c5e19ddf886418fa3.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/b54df8959797410fb4d660bcf03dcd5b.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/d8536aa8bb7f8331ee7f44028b2ff025.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2025-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-05-06"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/1c122579555eeada858c34baea9ad760.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/25f63340f6adaf4da22db48b10c649c9.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/4700039c05b6cb5b56826c94605a79b7.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/8047dcffe3caa15b8e891bfe96bd8816.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/b9088a814f2f1c474683e1dedcc9b321.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/7f0b4b1603b1c034e0f123e67b5c6413.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/a9bc051c26d4dbd861a4ea72ec4e549f.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/d276b29b9d0218d30c355148697e40e6.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/a41ab66a42404d725fca4766680cbf7f.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/3987866946fb2be6bb27a4da2aa59773.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/dc5912956aef2fd910e63eaa2377d7cc.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/18c0e7ab80225ba9a9bdf2a2ba91e10e.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/860cc93888501576f2d90c6918101f1f.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-04-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/30ea5405b25f89ff3c850b89c048bf77.pdf",
+   "secretario": "JOAO WELLTON DE AZEVEDO HENRIQUE JUNIOR",
+   "prefeito": "DANIEL GURGEL MARINHO FERNANDES",
+   "data_consulta": "2026-09-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/2ca269d1eda64aaf0cdf5cdb15dd2323.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/530c7d74324b9635f9aa82a4fb96267b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/7565172c6a9a2659b328be29fadd1225.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/7f0b4b1603b1c034e0f123e67b5c6413.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/87e99d53ff6439462a85e380ed6d8228.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/a41ab66a42404d725fca4766680cbf7f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/a9bc051c26d4dbd861a4ea72ec4e549f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/b54df8959797410fb4d660bcf03dcd5b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/d276b29b9d0218d30c355148697e40e6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/d6bbcb35c6df03a33f747ac228b094b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/d8536aa8bb7f8331ee7f44028b2ff025.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/dc5912956aef2fd910e63eaa2377d7cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/240820/fe0b037b49747062d0828d955b061ca1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/06f64801cbf7d3643bd9190cd211a7f3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/18c0e7ab80225ba9a9bdf2a2ba91e10e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/1c122579555eeada858c34baea9ad760.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/25f63340f6adaf4da22db48b10c649c9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/30ea5405b25f89ff3c850b89c048bf77.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/3491ed26414d43cff848c31d550c150e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/3987866946fb2be6bb27a4da2aa59773.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/4700039c05b6cb5b56826c94605a79b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/4f87f5c1b4bfece39cb6697c5b41f05b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/535675952d6366b86e92692c403f8d85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/59ae1372eb480c07b88523a5562acf77.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/604455836930ebc7b0edb3e6c85382e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/8047dcffe3caa15b8e891bfe96bd8816.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/85645b7e818b1c6edfb67a2b2104ca7d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/860cc93888501576f2d90c6918101f1f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/8d7a6863381457b640be983ac218fec8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/8d8f65914c7c51107e15bda642cac4e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/90bc46a42122876c5e19ddf886418fa3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/9decd4c29b2e7c072054641b6a9fd9fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/a372bc9687ee947b6e8c0cf9eab398e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/b9088a814f2f1c474683e1dedcc9b321.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/ba0f44f2fb974d12d9c5cbaf764c6d89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/ced1ce184338c64c2586d2634dd52ac3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/cf1445dafda71a0c26159595bd4db873.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/d19712be815e5fe13e9aeb9c1d7305bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/e3fc0155988b0b133ce4219a870a2ed7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/f2b70b1048cd1580a9b0fa3ff8f82f02.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/f4d300fe8e47fbb88245543206fda130.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240820/fac7865660ab4b880c695140aaf90cb1.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:28"
+}

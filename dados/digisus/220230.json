@@ -1,0 +1,381 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/3ac9b2359f037ac5a05f05e7f3fe5acb.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2022-11-11",
+   "formato": "exercicio",
+   "data_registro": "2022-11-11"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/820b138d52bc871936138a0437dbe51a.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2022-11-11",
+   "formato": "exercicio",
+   "data_registro": "2022-11-11"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/3495349e2334bb10dabe32188949e2ea.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2022-11-11",
+   "formato": "periodo",
+   "data_registro": "2022-11-11"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/d3fe77009bb00301fa247c2d46c2b55a.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-01-26",
+   "formato": "exercicio",
+   "data_registro": "2023-01-26"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/c89380f930e2fda4434f171b9222d2dc.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-01-26",
+   "formato": "exercicio",
+   "data_registro": "2023-01-26"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/383703cedaf1f5086ce3aa3aa909fc69.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-01-26",
+   "formato": "exercicio",
+   "data_registro": "2023-01-26"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/196e03594b1c6acb960cc20520503b9f.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-01-26",
+   "formato": "exercicio",
+   "data_registro": "2023-01-26"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/63ecd9f4f36eebb31302610e8b9482c3.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-01-26",
+   "formato": "periodo",
+   "data_registro": "2023-01-26"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/f8ae34973a808c0ab6369616179a2711.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-01-26",
+   "formato": "periodo",
+   "data_registro": "2023-01-26"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/8c255467b899fc9454d0e35b654324db.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-02-14",
+   "formato": "exercicio",
+   "data_registro": "2023-02-14"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/1373e30af919111e0a193c24603078aa.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-02-14",
+   "formato": "exercicio",
+   "data_registro": "2023-02-14"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/ec6322c22fbc1faceb1d98d2827d5ea3.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2023-02-14",
+   "formato": "periodo",
+   "data_registro": "2023-02-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/73e33dbaeee96ec0af47bbb40d256ee0.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-02",
+   "formato": "exercicio",
+   "data_registro": "2024-12-02"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-01-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/f7dbc1696a56c4eaab43392a6f101adb.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/29d4141393b032bdcea9e2a8398c77e7.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/092495b57aae05124861223950e1106e.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/4985b6baa7f9a16bc27f511a18ccdf1e.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/a821ac12ebc8958fd42195d4df124e2e.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/605d98b1986c5681afe70446789d75fc.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/e4a2ead7e235ec2250b7175d064e5e1e.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-01-05",
+   "formato": "exercicio",
+   "data_registro": "2025-01-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/1b8aad1248b03e2f5b1d3b02bcab0a31.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-01-05",
+   "formato": "exercicio",
+   "data_registro": "2025-01-05"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/fd8311d3e96c0f6430f3ac777867fa53.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-03-31",
+   "formato": "exercicio",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/d166d0bbe43ded4861a5de369550a476.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-03-31",
+   "formato": "exercicio",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/01457a49d4e5ee9bef69fd295fe8cd85.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/f672a37c86e5518fa658e84aee66d329.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-11-12",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/fb59d6f7abf57e3518e0f0aba4097503.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-11-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/a2079428130c0b388252e429119917a3.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2025-11-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/652b46cb86e4a15eb20db6cb9168bef0.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/baa849f8c00cf8c01834db5015837eeb.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/9401c3c715e7c2f9807920c84f5fb5ee.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/9f11e2ba3f6018eb225f98e7f1bec755.pdf",
+   "secretario": "CARLOS HENRIQUE MACEDO ALVES",
+   "prefeito": "MARCUS FELLIPE NUNES ALVES",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/1373e30af919111e0a193c24603078aa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/605d98b1986c5681afe70446789d75fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/8c255467b899fc9454d0e35b654324db.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/9401c3c715e7c2f9807920c84f5fb5ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/9f11e2ba3f6018eb225f98e7f1bec755.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/d166d0bbe43ded4861a5de369550a476.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/ec6322c22fbc1faceb1d98d2827d5ea3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220230/fd8311d3e96c0f6430f3ac777867fa53.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/01457a49d4e5ee9bef69fd295fe8cd85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/092495b57aae05124861223950e1106e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/196e03594b1c6acb960cc20520503b9f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/1b8aad1248b03e2f5b1d3b02bcab0a31.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/29d4141393b032bdcea9e2a8398c77e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/3495349e2334bb10dabe32188949e2ea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/383703cedaf1f5086ce3aa3aa909fc69.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/3ac9b2359f037ac5a05f05e7f3fe5acb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/4985b6baa7f9a16bc27f511a18ccdf1e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/63ecd9f4f36eebb31302610e8b9482c3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/652b46cb86e4a15eb20db6cb9168bef0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/73e33dbaeee96ec0af47bbb40d256ee0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/820b138d52bc871936138a0437dbe51a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/a2079428130c0b388252e429119917a3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/a821ac12ebc8958fd42195d4df124e2e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/baa849f8c00cf8c01834db5015837eeb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/c89380f930e2fda4434f171b9222d2dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/d3fe77009bb00301fa247c2d46c2b55a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/e4a2ead7e235ec2250b7175d064e5e1e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/f672a37c86e5518fa658e84aee66d329.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/f7dbc1696a56c4eaab43392a6f101adb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/f8ae34973a808c0ab6369616179a2711.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220230/fb59d6f7abf57e3518e0f0aba4097503.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:48"
+}

@@ -1,0 +1,94 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/28292c479ef3e365140b2017f0480f30.pdf",
+   "secretario": "ELISANGELA ALBUQUERQUE ROCHA DOS SANTOS",
+   "prefeito": "JOSE SERAFIM PICANCO FILHO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/cbd0dbed7b234bb5eb371ad98290e26e.pdf",
+   "secretario": "LILIAN CORDEIRO DE ABREU",
+   "prefeito": "JOSE SERAFIM PICANCO FILHO",
+   "data_consulta": "2024-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-05-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/74e26834b0e31cc1191e3086244a7abe.pdf",
+   "secretario": "ELISANGELA ALBUQUERQUE ROCHA DOS SANTOS",
+   "prefeito": "JOSE SERAFIM PICANCO FILHO",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/15a54873bbef2c2cf93f7f2424539f44.pdf",
+   "secretario": "ELISANGELA ALBUQUERQUE ROCHA DOS SANTOS",
+   "prefeito": "JAISOM DA COSTA PICANCO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/b68119409214a413fc3036ce5610fffa.pdf",
+   "secretario": "ELISANGELA ALBUQUERQUE ROCHA DOS SANTOS",
+   "prefeito": "JAISOM DA COSTA PICANCO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160025/7019d204dfdd75b337991a5ec5f1847c.pdf",
+   "secretario": "ELISANGELA ALBUQUERQUE ROCHA DOS SANTOS",
+   "prefeito": "JAISOM DA COSTA PICANCO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/15a54873bbef2c2cf93f7f2424539f44.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/28292c479ef3e365140b2017f0480f30.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/74e26834b0e31cc1191e3086244a7abe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/b68119409214a413fc3036ce5610fffa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/160025/cbd0dbed7b234bb5eb371ad98290e26e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/160025/7019d204dfdd75b337991a5ec5f1847c.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:32"
+}

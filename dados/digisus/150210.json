@@ -1,0 +1,112 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/d6be10584e68f4955ca91713d6319ea2.pdf",
+   "secretario": "KLENARD ATTILIO RANIERI",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2023-05-04",
+   "formato": "periodo",
+   "data_registro": "2023-05-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/ad2e420403c9d4b1dc7243f307e4e621.pdf",
+   "secretario": "KLENARD ATTILIO RANIERI",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2023-05-04",
+   "formato": "periodo",
+   "data_registro": "2023-05-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/4655400cb6ec3347ca656a4178136f1a.pdf",
+   "secretario": "KLENARD ATTILIO RANIERI",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/d8190780cf8e1a39637620c2c0eb3068.pdf",
+   "secretario": "KLENARD ATTILIO RANIERI",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2025-12-14",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-09-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/fecc2853ee2dde2cb35ba68055fe2223.pdf",
+   "secretario": "CHARLES CEZAR TOCANTINS DE SOUZA",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/a77be990a03157b852c2a5d54ec350e4.pdf",
+   "secretario": "CHARLES CEZAR TOCANTINS DE SOUZA",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2025-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/31bd10b9e8616b99791e6f809433e77e.pdf",
+   "secretario": "JOAO BATISTA MONTEIRO NETO",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/38faab61ec9573baa8335edb8914efa7.pdf",
+   "secretario": "JOAO BATISTA MONTEIRO NETO",
+   "prefeito": "VICTOR CORREA CASSIANO",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/31bd10b9e8616b99791e6f809433e77e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/38faab61ec9573baa8335edb8914efa7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/4655400cb6ec3347ca656a4178136f1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/a77be990a03157b852c2a5d54ec350e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/ad2e420403c9d4b1dc7243f307e4e621.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/d6be10584e68f4955ca91713d6319ea2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/d8190780cf8e1a39637620c2c0eb3068.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150210/fecc2853ee2dde2cb35ba68055fe2223.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:40"
+}

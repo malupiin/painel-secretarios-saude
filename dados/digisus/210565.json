@@ -1,0 +1,53 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210565/e75f60e47824278930fe5537de9c4a3d.pdf",
+   "secretario": "AYRTON DO NASCIMENTO ABAS",
+   "prefeito": "ANTONIO RODRIGUES DO NASCIMENTO FILHO",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210565/dcd4b064abbcbf8fa798197c2b4fce0c.pdf",
+   "secretario": "AYRTON DO NASCIMENTO ABAS",
+   "prefeito": "ANTONIO RODRIGUES DO NASCIMENTO FILHO",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210565/6c2771bfb25bd7249489ccbeee8d0884.pdf",
+   "secretario": "AYRTON DO NASCIMENTO ABAS",
+   "prefeito": "ANTONIO RODRIGUES DO NASCIMENTO FILHO",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210565/6c2771bfb25bd7249489ccbeee8d0884.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210565/dcd4b064abbcbf8fa798197c2b4fce0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210565/e75f60e47824278930fe5537de9c4a3d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:38"
+}

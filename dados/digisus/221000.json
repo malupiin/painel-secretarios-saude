@@ -1,0 +1,455 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/1e817d3d1ad15113811fc4fb48dc9b0f.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/5bbb4d301cbaed53e267882ac050936d.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/286b3e3b27d148f5fd169c9cfcd4d2f5.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/e50b94ac53346aa29ae1288692378ccb.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-02-05",
+   "formato": "exercicio",
+   "data_registro": "2023-02-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/b08e0c176fe7eb515a448a85de80792d.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-02-05",
+   "formato": "exercicio",
+   "data_registro": "2023-02-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/44a750890daf7e35512fd68d18552c5a.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-02-05",
+   "formato": "exercicio",
+   "data_registro": "2023-02-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/889e91eaa49376d9430c2d87d9f023ac.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-05-19",
+   "formato": "exercicio",
+   "data_registro": "2023-05-19"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/9e0b2eafa839b33682ffd8ff9e804372.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-10-10",
+   "formato": "exercicio",
+   "data_registro": "2023-10-10"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/b9db89eb015acc52377165633563235e.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2023-10-10",
+   "formato": "exercicio",
+   "data_registro": "2023-10-10"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/cf238975d82a4bae3cf8c46e7f3c30b7.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/193aa89b39fdef9e0afd546ef01d5371.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/5a5c6223fadaf2ccfa42479f90cb6aae.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-02-07",
+   "formato": "exercicio",
+   "data_registro": "2024-02-07"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/e4ffaa71c2c62c48f63e3864c87a75f4.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-02-07",
+   "formato": "exercicio",
+   "data_registro": "2024-02-07"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/f0a5113f55de617517075f9e105d8285.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-02-07",
+   "formato": "exercicio",
+   "data_registro": "2024-02-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/89e0e9bf6df40e3c2b85061df22cd833.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-04-28",
+   "formato": "exercicio",
+   "data_registro": "2024-04-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/a2a222280b731a6f6cb0de78c6c6b919.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-04-28",
+   "formato": "exercicio",
+   "data_registro": "2024-04-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/b4a9d74c8a7c3b6f67660ab9ee1f6736.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-09-08",
+   "formato": "exercicio",
+   "data_registro": "2024-09-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/85d7432a87eb950993e838fd1c7f14e1.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-09-08",
+   "formato": "exercicio",
+   "data_registro": "2024-09-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/d6d33d7904c2ba6b615c7e520ab3121f.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-09-08",
+   "formato": "exercicio",
+   "data_registro": "2024-09-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/a9406fae95bf35c66c48e8a2e4b07111.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2024-09-08",
+   "formato": "exercicio",
+   "data_registro": "2024-09-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/85081249b43c0ced740280171500edb7.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/826003a4a73b348cb4c369d4ddbc5dcd.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/b2c9f81567f128efda9234d74d86ef3f.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-01-01",
+   "formato": "exercicio",
+   "data_registro": "2025-01-01"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/7b0d0009a0c3716488c87a91a81409f4.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-01-01",
+   "formato": "exercicio",
+   "data_registro": "2025-01-01"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/5c8706a5a394af95fa0fba825106192b.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-01-01",
+   "formato": "exercicio",
+   "data_registro": "2025-01-01"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/0daf5427aef8333d92b1e257db9f0846.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/6c698c8b56198bd8c3ce620fe18c2fd7.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/6884babefe6776c43eb65e52b7d4589c.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-05-21",
+   "formato": "exercicio",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/0344fc5b6b182b3480bd519871121d63.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-05-21",
+   "formato": "exercicio",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/891d136857728a131754fe9a33939e9d.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/fa34ce764ffd6e9a25da8cdff7642155.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/fd382f4ab6e4120d2150a45f9cdce61c.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-11-26",
+   "formato": "periodo",
+   "data_registro": "2025-11-26",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/3aa16b46e2004671c2352b5a4470a7e7.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2025-11-26",
+   "formato": "periodo",
+   "data_registro": "2025-11-26",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/1f8606ed60cefbb91b8354fd1fa71a81.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2026-06-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/1abea8ffc7c3414ca3309744bf8ca778.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2026-06-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/5ff055dce80df9e0eab9710c30f37b1a.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2026-08-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-13",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/ddb8f641549f9e01ce6e0a9633304f6a.pdf",
+   "secretario": "YNAIARA COELHO MOREIRA",
+   "prefeito": "EDNEI MODESTO AMORIM",
+   "data_consulta": "2026-08-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-13",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/1e817d3d1ad15113811fc4fb48dc9b0f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/286b3e3b27d148f5fd169c9cfcd4d2f5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/5a5c6223fadaf2ccfa42479f90cb6aae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/5bbb4d301cbaed53e267882ac050936d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/5c8706a5a394af95fa0fba825106192b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/7b0d0009a0c3716488c87a91a81409f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/826003a4a73b348cb4c369d4ddbc5dcd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/85081249b43c0ced740280171500edb7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/b2c9f81567f128efda9234d74d86ef3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/e4ffaa71c2c62c48f63e3864c87a75f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221000/f0a5113f55de617517075f9e105d8285.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/0344fc5b6b182b3480bd519871121d63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/0daf5427aef8333d92b1e257db9f0846.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/193aa89b39fdef9e0afd546ef01d5371.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/1abea8ffc7c3414ca3309744bf8ca778.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/1f8606ed60cefbb91b8354fd1fa71a81.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/3aa16b46e2004671c2352b5a4470a7e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/44a750890daf7e35512fd68d18552c5a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/5ff055dce80df9e0eab9710c30f37b1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/6884babefe6776c43eb65e52b7d4589c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/6c698c8b56198bd8c3ce620fe18c2fd7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/85d7432a87eb950993e838fd1c7f14e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/889e91eaa49376d9430c2d87d9f023ac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/891d136857728a131754fe9a33939e9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/89e0e9bf6df40e3c2b85061df22cd833.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/9e0b2eafa839b33682ffd8ff9e804372.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/a2a222280b731a6f6cb0de78c6c6b919.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/a9406fae95bf35c66c48e8a2e4b07111.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/b08e0c176fe7eb515a448a85de80792d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/b4a9d74c8a7c3b6f67660ab9ee1f6736.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/b9db89eb015acc52377165633563235e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/cf238975d82a4bae3cf8c46e7f3c30b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/d6d33d7904c2ba6b615c7e520ab3121f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/ddb8f641549f9e01ce6e0a9633304f6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/e50b94ac53346aa29ae1288692378ccb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/fa34ce764ffd6e9a25da8cdff7642155.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221000/fd382f4ab6e4120d2150a45f9cdce61c.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:01"
+}

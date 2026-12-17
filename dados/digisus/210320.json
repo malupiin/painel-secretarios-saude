@@ -1,0 +1,418 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c422da32f5e02888c35bf9adecd883cc.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2022-10-26",
+   "formato": "exercicio",
+   "data_registro": "2022-10-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c739f7fbefd750dc7ad89a81c3e46157.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2022-10-26",
+   "formato": "exercicio",
+   "data_registro": "2022-10-26"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/3f03db96ee3657bb58eacb739be592ba.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2022-11-22",
+   "formato": "exercicio",
+   "data_registro": "2022-11-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c0eafddd1a2d10b810c0d5a7439210f2.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2022-11-22",
+   "formato": "exercicio",
+   "data_registro": "2022-11-22"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/8c76f0fb7ed740ae7e31f1791f0cdfbe.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2022-11-22",
+   "formato": "periodo",
+   "data_registro": "2022-11-22"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/f803f7eb12804155efcb752d80bf2a14.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/771cfdfdafb77956addb35bec692b8b1.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/54f9fb36727e75da2c71314e711f0f6a.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/c89a8c5eaa1071f177f149cad47d8c64.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/0a5963485be80e0e0cdf0e549d4a73a5.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/33a64469198b4c25a6e19d29b60b1360.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/4d93ba9581f40a26201dda0b139734ca.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c88d7df6e6ebb374c28da559db6726e2.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-08-29",
+   "formato": "exercicio",
+   "data_registro": "2023-08-29"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/5c3c00a2c11fb71bd923c107cf88e165.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-08-29",
+   "formato": "exercicio",
+   "data_registro": "2023-08-29"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/790fb4be3add751e84a9d881e94c5227.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-11-08",
+   "formato": "exercicio",
+   "data_registro": "2023-11-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/0d9e762f20c5eee681c3949b039f574d.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2023-11-08",
+   "formato": "exercicio",
+   "data_registro": "2023-11-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/a6dd440d95a887f5bf8ef2936bf56d29.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/321546af54c5c5d96d676e831d83eba1.pdf",
+   "secretario": "ALBERTO CARLOS PEREIRA JUNIOR",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/64b65a6df97474a0c4e7167ba7d1722d.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2024-05-21",
+   "formato": "exercicio",
+   "data_registro": "2024-05-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/4729383940939475972f1e0e26303411.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2024-09-19",
+   "formato": "exercicio",
+   "data_registro": "2024-09-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/1d0f0b06386cbeef6b95d01cf895797d.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/b0a110da4577ca704734c0735ac5c53d.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/5177db563b304bd1c186037347bc1b0f.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2025-03-21",
+   "formato": "exercicio",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/b1c38297ed1423e081ee6c7f2f47d01e.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2025-06-12",
+   "formato": "exercicio",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/e6042e26e85ca4c4a90efa2ae3a66955.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/ef6cc3bb3806624d10327ce7f7e70c8b.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/8fcbc64946efde42a32dca1a82c257ff.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MAGNO AUGUSTO BACELAR NUNES",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c79444e512b63d4c8a0ea9ad88531d8b.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MAGNO AUGUSTO BACELAR NUNES",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/073e80fd4e23cdeaf538777c552e3086.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/4c5eb8d76df4bd4c8eee823e75667af5.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/8ceffda832580ab0d2c100319861763b.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2026-04-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-22",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/b1eecab56b9b3b8459c556d707dce13d.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2026-04-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-22",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/0be71bfd2d42e044318096b7ce8204f0.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/a5cf982cd60b2028aa9fb655661cde92.pdf",
+   "secretario": "ALEX MONTEIRO CASTELO BRANCO",
+   "prefeito": "MARIA DUCILENE PONTES CORDEIRO",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/073e80fd4e23cdeaf538777c552e3086.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/0a5963485be80e0e0cdf0e549d4a73a5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/33a64469198b4c25a6e19d29b60b1360.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/4c5eb8d76df4bd4c8eee823e75667af5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/4d93ba9581f40a26201dda0b139734ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/5177db563b304bd1c186037347bc1b0f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/a6dd440d95a887f5bf8ef2936bf56d29.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210320/c89a8c5eaa1071f177f149cad47d8c64.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/0be71bfd2d42e044318096b7ce8204f0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/0d9e762f20c5eee681c3949b039f574d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/1d0f0b06386cbeef6b95d01cf895797d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/321546af54c5c5d96d676e831d83eba1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/3f03db96ee3657bb58eacb739be592ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/4729383940939475972f1e0e26303411.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/54f9fb36727e75da2c71314e711f0f6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/5c3c00a2c11fb71bd923c107cf88e165.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/64b65a6df97474a0c4e7167ba7d1722d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/771cfdfdafb77956addb35bec692b8b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/790fb4be3add751e84a9d881e94c5227.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/8c76f0fb7ed740ae7e31f1791f0cdfbe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/8ceffda832580ab0d2c100319861763b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/8fcbc64946efde42a32dca1a82c257ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/a5cf982cd60b2028aa9fb655661cde92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/b0a110da4577ca704734c0735ac5c53d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/b1c38297ed1423e081ee6c7f2f47d01e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/b1eecab56b9b3b8459c556d707dce13d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c0eafddd1a2d10b810c0d5a7439210f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c422da32f5e02888c35bf9adecd883cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c739f7fbefd750dc7ad89a81c3e46157.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c79444e512b63d4c8a0ea9ad88531d8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/c88d7df6e6ebb374c28da559db6726e2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/e6042e26e85ca4c4a90efa2ae3a66955.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/ef6cc3bb3806624d10327ce7f7e70c8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210320/f803f7eb12804155efcb752d80bf2a14.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:12"
+}

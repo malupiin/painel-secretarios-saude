@@ -1,0 +1,53 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/120045/61db4b66885ab9b9e253bbf41b7092b8.pdf",
+   "secretario": "DAYANA COSTA DOS REIS",
+   "prefeito": "ROSANA PEREIRA DA SILVA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/120045/505cc7282df686db6649c77ba3055634.pdf",
+   "secretario": "DAYANA COSTA DOS REIS",
+   "prefeito": "ROSANA PEREIRA DA SILVA",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/120045/88e994c4d163f24329440dc5f248e28d.pdf",
+   "secretario": "DAYANA COSTA DOS REIS",
+   "prefeito": "ROSANA PEREIRA DA SILVA",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/120045/505cc7282df686db6649c77ba3055634.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/120045/88e994c4d163f24329440dc5f248e28d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/120045/61db4b66885ab9b9e253bbf41b7092b8.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:22"
+}

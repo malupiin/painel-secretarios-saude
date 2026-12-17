@@ -1,0 +1,485 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/54589baf8993a2a33989e82e4d84d416.pdf",
+   "secretario": "MARYJANNE MACEDO LUCENA DE MEDEIROS",
+   "prefeito": "DOUGLAS LUCENA MOURA DE MEDEIROS",
+   "data_consulta": "2022-05-22",
+   "formato": "exercicio",
+   "data_registro": "2022-05-22"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/8565d83841d1e005e4691710c3beecd4.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2022-11-21",
+   "formato": "exercicio",
+   "data_registro": "2022-11-21"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/9c618f870c86b95c94dc35f42301e5fe.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/1cfaeb59630f01bc167fe70f03d958b6.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/7b62314d026ca2bf36f609c606b0451f.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-03-10",
+   "formato": "exercicio",
+   "data_registro": "2023-03-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/99f1b127aa169ad4187d32e6df1d9da3.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-03-10",
+   "formato": "exercicio",
+   "data_registro": "2023-03-10"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/b60195cbfbb465f9f0f82f9228863896.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/d6bd4591dc93da6ba69fc851729bfc7f.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/231a7569cfc63fc1db424f88e352d95e.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-10-24",
+   "formato": "exercicio",
+   "data_registro": "2023-10-24"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/eb31cdd9d9d2de7d096e7beda26d2650.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2023-10-24",
+   "formato": "exercicio",
+   "data_registro": "2023-10-24"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/8ef3e5388039be5b8cf0eb8e5233f1cc.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/200ea3186d3475eaaa3f0f6864b2d134.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/15b94d449c4e180bbfcf43dbe9ebe387.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/a942e9854526accfe01964a6f0304610.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/6876ac2bf525a0b87ccb1e6ff04da4d5.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "periodo",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/fa96ccb44a796b4103d38c7d6dc4c44d.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "periodo",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/2f534f6066deddc589f562e76d8b7963.pdf",
+   "secretario": "LEDNA MARIA JERONIMO FERNANDES",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-02-29",
+   "formato": "periodo",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/c1dd53bc778f8646eb1b09ca1b28b097.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-07-18",
+   "formato": "exercicio",
+   "data_registro": "2024-07-18"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/58e1169bc503d13315d81a9e80f78ca0.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-07-18",
+   "formato": "exercicio",
+   "data_registro": "2024-07-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/78d8168942d12deda5fab9e2c174c984.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-09-16",
+   "formato": "exercicio",
+   "data_registro": "2024-09-16"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/e05403b210a42426879696c1e3f3f423.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2024-10-23",
+   "formato": "exercicio",
+   "data_registro": "2024-10-23"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-01-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/20768ba96452a20cbc9e7fc69494d298.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-01-02",
+   "formato": "exercicio",
+   "data_registro": "2025-01-02"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/9c1ee5b52e7a91c6730b35d78fb8a4f9.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-01-02",
+   "formato": "exercicio",
+   "data_registro": "2025-01-02"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/bd5b135539217a9d008cc44b9b8ef1ee.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-01-03",
+   "formato": "exercicio",
+   "data_registro": "2025-01-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/c4251cbfc8f92e95e44ff3bee8214830.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-01-03",
+   "formato": "exercicio",
+   "data_registro": "2025-01-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/82af22822a7630adc20cfb66b94142d7.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-05-24",
+   "formato": "periodo",
+   "data_registro": "2025-05-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/68543c68082af8e03b9d766084c8706d.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-05-24",
+   "formato": "periodo",
+   "data_registro": "2025-05-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/91130d9eaa5c29941af174c5a4555f69.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/528af99be267c77445749d6414d2e0f6.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/7933cb2d69d5c25046a38a154c550288.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "DOUGLAS LUCENA MOURA DE MEDEIROS",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/cdd7987de0036c553dd027709ad38c18.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "DOUGLAS LUCENA MOURA DE MEDEIROS",
+   "data_consulta": "2026-01-13",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/5246d3cef6ad7e9a8c50e7b7cf569574.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/784363cf4738c0d0030cbf8d1f91df3e.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/5e98153c78212bfb9b2d28ed4b5658bd.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/cf4d61886352f0e352a8809d9691c1ba.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/3985cf7a1296ffb118a1f0af109818f9.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/a402093c20ae5e662bb6029042684678.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/5f45b17ba883d6f6995beac966e21ac1.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/4ca0591e56e517b3f75be302045f4e69.pdf",
+   "secretario": "TARCISIO HERCULANO DOS SANTOS",
+   "prefeito": "MATHEUS DE MELO BEZERRA CAVALCANTI",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/200ea3186d3475eaaa3f0f6864b2d134.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/2f534f6066deddc589f562e76d8b7963.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/5246d3cef6ad7e9a8c50e7b7cf569574.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/6876ac2bf525a0b87ccb1e6ff04da4d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/784363cf4738c0d0030cbf8d1f91df3e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/7b62314d026ca2bf36f609c606b0451f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/99f1b127aa169ad4187d32e6df1d9da3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/a942e9854526accfe01964a6f0304610.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/bd5b135539217a9d008cc44b9b8ef1ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/c4251cbfc8f92e95e44ff3bee8214830.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250150/fa96ccb44a796b4103d38c7d6dc4c44d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/15b94d449c4e180bbfcf43dbe9ebe387.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/1cfaeb59630f01bc167fe70f03d958b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/20768ba96452a20cbc9e7fc69494d298.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/231a7569cfc63fc1db424f88e352d95e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/3985cf7a1296ffb118a1f0af109818f9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/4ca0591e56e517b3f75be302045f4e69.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/528af99be267c77445749d6414d2e0f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/54589baf8993a2a33989e82e4d84d416.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/58e1169bc503d13315d81a9e80f78ca0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/5e98153c78212bfb9b2d28ed4b5658bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/5f45b17ba883d6f6995beac966e21ac1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/68543c68082af8e03b9d766084c8706d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/78d8168942d12deda5fab9e2c174c984.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/7933cb2d69d5c25046a38a154c550288.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/82af22822a7630adc20cfb66b94142d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/8565d83841d1e005e4691710c3beecd4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/8ef3e5388039be5b8cf0eb8e5233f1cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/91130d9eaa5c29941af174c5a4555f69.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/9c1ee5b52e7a91c6730b35d78fb8a4f9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/9c618f870c86b95c94dc35f42301e5fe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/a402093c20ae5e662bb6029042684678.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/b60195cbfbb465f9f0f82f9228863896.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/c1dd53bc778f8646eb1b09ca1b28b097.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/cdd7987de0036c553dd027709ad38c18.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/cf4d61886352f0e352a8809d9691c1ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/d6bd4591dc93da6ba69fc851729bfc7f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/e05403b210a42426879696c1e3f3f423.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250150/eb31cdd9d9d2de7d096e7beda26d2650.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:23"
+}

@@ -1,0 +1,52 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/d95299470e56cbb4fcc4444537535139.pdf",
+   "secretario": "SILVANA MACEDO MARINHO",
+   "prefeito": "ERONITA SPOSITO LE¿O E LIMA",
+   "data_consulta": "2023-03-31",
+   "formato": "exercicio",
+   "data_registro": "2023-03-31"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/311c984e54a772ad6e92e5eb4feee1a6.pdf",
+   "secretario": "SILVANA MACEDO MARINHO",
+   "prefeito": "ERONITA SPOSITO LE¿O E LIMA",
+   "data_consulta": "2024-03-30",
+   "formato": "exercicio",
+   "data_registro": "2024-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/d0f20bc4dbff531a6e887bff9cda7956.pdf",
+   "secretario": "WICTOR RENATO DE CARVALHO SOUZA",
+   "prefeito": "ERONITA SPOSITO LE¿O E LIMA",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/6ba1feb8859220351374754367ad782a.pdf",
+   "secretario": "WICTOR RENATO DE CARVALHO SOUZA",
+   "prefeito": "ERONITA SPOSITO LE¿O E LIMA",
+   "data_consulta": "2025-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-06-08"
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/311c984e54a772ad6e92e5eb4feee1a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/6ba1feb8859220351374754367ad782a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/d0f20bc4dbff531a6e887bff9cda7956.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270730/d95299470e56cbb4fcc4444537535139.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:02"
+}

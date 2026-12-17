@@ -1,0 +1,49 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211060/6c8c778410ebeac8db141b0f27049eaf.pdf",
+   "secretario": "HAROLDO AIRES CASTRO",
+   "prefeito": "JOAO IGOR VIEIRA CARVALHO",
+   "data_consulta": "2024-02-28",
+   "formato": "exercicio",
+   "data_registro": "2024-02-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211060/259b47bd48a84cbe9cb4264276db68ab.pdf",
+   "secretario": "HAROLDO AIRES CASTRO",
+   "prefeito": "JOAO IGOR VIEIRA CARVALHO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211060/bf3045c1e377a521796d225084777c8a.pdf",
+   "secretario": "GRAZIELA MARQUES MORENO",
+   "prefeito": "FRANCISCO DAS CHAGAS CARVALHO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211060/259b47bd48a84cbe9cb4264276db68ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211060/6c8c778410ebeac8db141b0f27049eaf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211060/bf3045c1e377a521796d225084777c8a.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:52"
+}

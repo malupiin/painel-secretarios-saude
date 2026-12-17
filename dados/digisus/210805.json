@@ -1,0 +1,115 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/7466fea9de2a33bdd0695e338b82dcff.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2023-03-30",
+   "formato": "exercicio",
+   "data_registro": "2023-03-30"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/996ec47f656cad0e9ec4685953854e8d.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2023-03-30",
+   "formato": "exercicio",
+   "data_registro": "2023-03-30"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210805/eb994f8323431db23198d7705b6ae533.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2023-10-03",
+   "formato": "exercicio",
+   "data_registro": "2023-10-03"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/432ae6fb455708fe2aa4c376ea33292c.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2024-03-18",
+   "formato": "exercicio",
+   "data_registro": "2024-03-18"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/8fd03a6b0e7b1a2cf259264f74fecf74.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2024-03-18",
+   "formato": "exercicio",
+   "data_registro": "2024-03-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/fcb470a52e12e3fceaab583b56ab4c7d.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2025-03-14",
+   "formato": "exercicio",
+   "data_registro": "2025-03-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/fcfde9bb75488364b7f6f7aa061001c8.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2025-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-03-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/e067c1b8473633cc4fee4fb23f5eb135.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/ad2467ea0b63bea18a543d3df0edab85.pdf",
+   "secretario": "LUCAS RANIERE BARBOSA BRAS",
+   "prefeito": "RAIMUNDO DE OLIVEIRA FILHO",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/432ae6fb455708fe2aa4c376ea33292c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/7466fea9de2a33bdd0695e338b82dcff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/8fd03a6b0e7b1a2cf259264f74fecf74.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/996ec47f656cad0e9ec4685953854e8d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/ad2467ea0b63bea18a543d3df0edab85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/e067c1b8473633cc4fee4fb23f5eb135.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/fcb470a52e12e3fceaab583b56ab4c7d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210805/fcfde9bb75488364b7f6f7aa061001c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210805/eb994f8323431db23198d7705b6ae533.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:10"
+}

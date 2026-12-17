@@ -1,0 +1,122 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/9d2f18ec0a6dee0e1318d709bc972a95.pdf",
+   "secretario": "CLAUDEANE ALVES RIBEIRO",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2023-03-14",
+   "formato": "exercicio",
+   "data_registro": "2023-03-14"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/894519fc9280c0e9e6b9a83b9f8fef4e.pdf",
+   "secretario": "CLAUDEANE ALVES RIBEIRO",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2023-04-03",
+   "formato": "exercicio",
+   "data_registro": "2023-04-03"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/e79bc03ce261841f0f15280bb4e34659.pdf",
+   "secretario": "CLAUDEANE ALVES RIBEIRO",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2023-04-03",
+   "formato": "exercicio",
+   "data_registro": "2023-04-03"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/ca09bdf0fc65def57c52235250157595.pdf",
+   "secretario": "CLAUDEANE ALVES RIBEIRO",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2023-04-03",
+   "formato": "exercicio",
+   "data_registro": "2023-04-03"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/d25614918a37c3667e1816a8c0ec4ece.pdf",
+   "secretario": "JOAO PAULO PORFIRIO SILVA",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2024-03-29",
+   "formato": "exercicio",
+   "data_registro": "2024-03-29"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/f5ce697757e9344a2430446f90040d23.pdf",
+   "secretario": "JOAO PAULO PORFIRIO SILVA",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/1e270adb8cb8de7315f47be4aa0da402.pdf",
+   "secretario": "JOAO PAULO PORFIRIO SILVA",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/ab26f56b4baf42c413396ef1e87d4105.pdf",
+   "secretario": "JOAO PAULO PORFIRIO SILVA",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2024-10-28",
+   "formato": "exercicio",
+   "data_registro": "2024-10-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/3ff6bfdc269037878b3c14c446a19a20.pdf",
+   "secretario": "JOAO PAULO PORFIRIO SILVA",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/7e733be5d7109a913fa07753546ff15f.pdf",
+   "secretario": "THAISE CABRAL BARBOZA",
+   "prefeito": "JOSIMAR DIONISIO",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/3ff6bfdc269037878b3c14c446a19a20.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/7e733be5d7109a913fa07753546ff15f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/9d2f18ec0a6dee0e1318d709bc972a95.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270600/d25614918a37c3667e1816a8c0ec4ece.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/1e270adb8cb8de7315f47be4aa0da402.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/894519fc9280c0e9e6b9a83b9f8fef4e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/ab26f56b4baf42c413396ef1e87d4105.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/ca09bdf0fc65def57c52235250157595.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/e79bc03ce261841f0f15280bb4e34659.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270600/f5ce697757e9344a2430446f90040d23.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:47"
+}

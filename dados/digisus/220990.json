@@ -1,0 +1,423 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/73102d66faf4a212a157486644d0f0f4.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2022-10-27",
+   "formato": "exercicio",
+   "data_registro": "2022-10-27"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-07-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/97f84306e66b002444f3f13877923a3f.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2022-10-27",
+   "formato": "exercicio",
+   "data_registro": "2022-10-27"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/f5e079847f13e67b7e1c454a06cfb143.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/c7dc835f0eb2ffffe5d8166b0d5e6694.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/2be4d4086d5ab5596ca335ebf769c817.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2023-05-12",
+   "formato": "periodo",
+   "data_registro": "2023-05-12"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/b7a311e2755330e81b9a522be4c84a4f.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2023-07-12",
+   "formato": "exercicio",
+   "data_registro": "2023-07-12"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/c714f04226c4d0bc458ca522ad277102.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2023-07-12",
+   "formato": "exercicio",
+   "data_registro": "2023-07-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/3d807cbc7a1f0ddaf6ef898b25a049bd.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2023-12-05",
+   "formato": "periodo",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/240780b6ae1ef086bde65f55b3abe12d.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-04-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/d32e34f2b1ace6be3f7517612971dea8.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-07-12",
+   "formato": "exercicio",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/9e9e168926308b8c9c2a92e95826a9ae.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-07-12",
+   "formato": "periodo",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/2e87eaa7ad0075775f3f561d5c23e084.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-07-12",
+   "formato": "periodo",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/2e429d0e5440fecdd3d305fd924cb59e.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-07-12",
+   "formato": "periodo",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/50b782061b7104ccab4c44fca48a2f65.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-11-08",
+   "formato": "exercicio",
+   "data_registro": "2024-11-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/21d347102e6d6511c2f9039124b6d71f.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-11-08",
+   "formato": "periodo",
+   "data_registro": "2024-11-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/5c53bc01e55402b946332216b9678c03.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2024-11-08",
+   "formato": "periodo",
+   "data_registro": "2024-11-08"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/eed3aaf6e49887457a08f75ebed8505d.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-03-20",
+   "formato": "exercicio",
+   "data_registro": "2025-03-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/3a39bd77976de5d15dcf7cf35cf601e3.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-03-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/b6bee55d66800f21beea8e9a9003a75a.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-06-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/4e17e3fe8b5e51ce7f5f389275f47c35.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-06-13",
+   "formato": "periodo",
+   "data_registro": "2025-06-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/1159e1b58b651e55210609f3a0838c8b.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/cd08a2c152e1b6f968385e2a7d5dc049.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/c126b4abe863946e4f704c00110c6406.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-12-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-01",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/5fce4a5bda5a94130457ebff92dc2c6b.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2025-12-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-01",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/3f3736ed8e5752821f2d9a593675d513.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/9906424513a69a0dca82c05fb6af86a1.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/3769c90a0cb2e79a9b11c4b8b2f4a9aa.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/d88dea91456eed83bd57f69f52099806.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/a36a6b26bf89e2ded4a6091e64eda307.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/254fbe76401fade69f72492d188b5eeb.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/84ed44c443009cc67dd9a2c58e8e1bb5.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/7df8798262daec89b0ef28a87b2a2f66.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/c4f0487ffeb04774b6f1b8e759cca756.pdf",
+   "secretario": "RIVALDA OLIVEIRA ROCHA",
+   "prefeito": "JOAO FRANCISCO GOMES DA ROCHA",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/240780b6ae1ef086bde65f55b3abe12d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/2e429d0e5440fecdd3d305fd924cb59e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/3769c90a0cb2e79a9b11c4b8b2f4a9aa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/3f3736ed8e5752821f2d9a593675d513.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/9906424513a69a0dca82c05fb6af86a1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/9e9e168926308b8c9c2a92e95826a9ae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/a36a6b26bf89e2ded4a6091e64eda307.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/b7a311e2755330e81b9a522be4c84a4f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/c714f04226c4d0bc458ca522ad277102.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/220990/d88dea91456eed83bd57f69f52099806.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/1159e1b58b651e55210609f3a0838c8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/21d347102e6d6511c2f9039124b6d71f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/254fbe76401fade69f72492d188b5eeb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/2be4d4086d5ab5596ca335ebf769c817.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/2e87eaa7ad0075775f3f561d5c23e084.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/3a39bd77976de5d15dcf7cf35cf601e3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/3d807cbc7a1f0ddaf6ef898b25a049bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/4e17e3fe8b5e51ce7f5f389275f47c35.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/50b782061b7104ccab4c44fca48a2f65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/5c53bc01e55402b946332216b9678c03.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/5fce4a5bda5a94130457ebff92dc2c6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/73102d66faf4a212a157486644d0f0f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/7df8798262daec89b0ef28a87b2a2f66.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/84ed44c443009cc67dd9a2c58e8e1bb5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/97f84306e66b002444f3f13877923a3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/b6bee55d66800f21beea8e9a9003a75a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/c126b4abe863946e4f704c00110c6406.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/c4f0487ffeb04774b6f1b8e759cca756.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/c7dc835f0eb2ffffe5d8166b0d5e6694.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/cd08a2c152e1b6f968385e2a7d5dc049.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/d32e34f2b1ace6be3f7517612971dea8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/eed3aaf6e49887457a08f75ebed8505d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220990/f5e079847f13e67b7e1c454a06cfb143.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:23"
+}

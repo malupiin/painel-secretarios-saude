@@ -1,0 +1,438 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/5a78278d8cbacfba4e67e4c318cb826b.pdf",
+   "secretario": "NUBIA MARIA PEREIRA DIAS",
+   "prefeito": "AILTON PARENTE ARAUJO",
+   "data_consulta": "2022-06-01",
+   "formato": "exercicio",
+   "data_registro": "2022-06-01"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/f5b3af92e03c785ca954a58dc990e8af.pdf",
+   "secretario": "NUBIA MARIA PEREIRA DIAS",
+   "prefeito": "AILTON PARENTE ARAUJO",
+   "data_consulta": "2022-06-01",
+   "formato": "exercicio",
+   "data_registro": "2022-06-01"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/498c6595d30591e4e175130231522e49.pdf",
+   "secretario": "NUBIA MARIA PEREIRA DIAS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2022-09-21",
+   "formato": "exercicio",
+   "data_registro": "2022-09-21"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/360bf55bc3092c4b950f5cbcd896c3ad.pdf",
+   "secretario": "NUBIA MARIA PEREIRA DIAS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-01-16",
+   "formato": "exercicio",
+   "data_registro": "2023-01-16"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/321f387b7453c5b151d1e0c32f3917f2.pdf",
+   "secretario": "NUBIA MARIA PEREIRA DIAS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/cd6dd1d1f0759ee6bf85dc264c4e7d79.pdf",
+   "secretario": "JOSE PEREIRA DOS SANTOS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-05-30",
+   "formato": "exercicio",
+   "data_registro": "2023-05-30"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/9472549efb0c22c5b2e3b8f006b30095.pdf",
+   "secretario": "JOSE PEREIRA DOS SANTOS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-05-30",
+   "formato": "exercicio",
+   "data_registro": "2023-05-30"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/f0ef9706c39f6419fbb585cf241ba758.pdf",
+   "secretario": "JOSE PEREIRA DOS SANTOS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-09-15",
+   "formato": "exercicio",
+   "data_registro": "2023-09-15"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/53c427795c34f6efda0c91ff82deb82d.pdf",
+   "secretario": "JOSE PEREIRA DOS SANTOS",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-09-15",
+   "formato": "exercicio",
+   "data_registro": "2023-09-15"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/ffe96c0d88eed9c746daea2c9bae6964.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-12-18",
+   "formato": "exercicio",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/faa9d379940ef5a83750720d468d33ee.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-12-18",
+   "formato": "exercicio",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/98a54439aa736c3482c26e53dbd38bb4.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-12-18",
+   "formato": "exercicio",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/3b206732c9585683a53eb17011119d01.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2023-12-18",
+   "formato": "exercicio",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/becb9ebd57c34e7ea2e8078def31d2d0.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2024-09-11",
+   "formato": "exercicio",
+   "data_registro": "2024-09-11"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/eb1735cb32594d5607720a222a03344a.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/6ae6844d51a170f68ee414a2d97d0b01.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/c3ff587a83c7354143094bbd69d07eed.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2024-12-06",
+   "formato": "periodo",
+   "data_registro": "2024-12-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/799aeb1857e14d608bf619db8b1e764f.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2024-12-06",
+   "formato": "periodo",
+   "data_registro": "2024-12-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/a8f0ddfde7407550bf3a62160191010e.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2024-12-06",
+   "formato": "periodo",
+   "data_registro": "2024-12-06"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/4760e0344370250563caa71a86c6e1c7.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-02-17",
+   "formato": "periodo",
+   "data_registro": "2025-02-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/5498107fd22d055e2d94a033382648ae.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/95886fbdef5ebb8571343db476c1e04d.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/435843773a020b5e1963ab18829ccbb3.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/76971e0407ba971b634114296ee5f88c.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/7ad65310903d04653352b5b9c8aeac85.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/28d91edee65a3b097395d74c9bd28519.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/9c12e310de616b76e90fe7cb408cca8e.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/5f37e3f1976979911d791f92b16be3e9.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/d6fc81b93f5660a16bac07cd553636d5.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/a704c88c8bc6f6e70ac4e2fa2fa2cc6d.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/b2cf641dbb2875b15641a78e3f2e5a89.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/dab102049076733507c8f5bd677e1511.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-11-17",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/c70f5a1e8d99f21e4e1bcc982e46cc98.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/3832de6ce1e26c99746547077637017b.pdf",
+   "secretario": "RAIANE LANUCY RODRIGUES SOARES",
+   "prefeito": "LEVI TEIXEIRA DE OLIVEIRA",
+   "data_consulta": "2025-11-25",
+   "formato": "periodo",
+   "data_registro": "2025-11-25",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/321f387b7453c5b151d1e0c32f3917f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/3832de6ce1e26c99746547077637017b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/799aeb1857e14d608bf619db8b1e764f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/a8f0ddfde7407550bf3a62160191010e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/c3ff587a83c7354143094bbd69d07eed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/c70f5a1e8d99f21e4e1bcc982e46cc98.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/faa9d379940ef5a83750720d468d33ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171890/ffe96c0d88eed9c746daea2c9bae6964.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/28d91edee65a3b097395d74c9bd28519.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/360bf55bc3092c4b950f5cbcd896c3ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/3b206732c9585683a53eb17011119d01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/435843773a020b5e1963ab18829ccbb3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/4760e0344370250563caa71a86c6e1c7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/498c6595d30591e4e175130231522e49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/53c427795c34f6efda0c91ff82deb82d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/5498107fd22d055e2d94a033382648ae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/5a78278d8cbacfba4e67e4c318cb826b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/5f37e3f1976979911d791f92b16be3e9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/6ae6844d51a170f68ee414a2d97d0b01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/76971e0407ba971b634114296ee5f88c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/7ad65310903d04653352b5b9c8aeac85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/9472549efb0c22c5b2e3b8f006b30095.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/95886fbdef5ebb8571343db476c1e04d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/98a54439aa736c3482c26e53dbd38bb4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/9c12e310de616b76e90fe7cb408cca8e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/a704c88c8bc6f6e70ac4e2fa2fa2cc6d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/b2cf641dbb2875b15641a78e3f2e5a89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/becb9ebd57c34e7ea2e8078def31d2d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/cd6dd1d1f0759ee6bf85dc264c4e7d79.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/d6fc81b93f5660a16bac07cd553636d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/dab102049076733507c8f5bd677e1511.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/eb1735cb32594d5607720a222a03344a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/f0ef9706c39f6419fbb585cf241ba758.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171890/f5b3af92e03c785ca954a58dc990e8af.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:39"
+}

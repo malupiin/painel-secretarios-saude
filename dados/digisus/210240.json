@@ -1,0 +1,135 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/15404d699db1aa1831155098efcdd863.pdf",
+   "secretario": "WEND JESSICA MOREIRA SOUZA",
+   "prefeito": "MARCONE PINHEIRO MARQUES",
+   "data_consulta": "2025-03-13",
+   "formato": "exercicio",
+   "data_registro": "2025-03-13"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/499c53d84f2e6aead92d9cb65cddd532.pdf",
+   "secretario": "WEND JESSICA MOREIRA SOUZA",
+   "prefeito": "MARCONE PINHEIRO MARQUES",
+   "data_consulta": "2025-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-03-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/ce8b913ddbbb5e3aef287d6d5075ef90.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/b4f0abced4f882be42c7adc7f740be68.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-03-13",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/aff7bc7925c89e5a07a42c25916b5089.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-02-28",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/fb36bf2565a704205abebbd059075056.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/094e6146bdadc1d03a4c550de8bb0221.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/d38e880e16f05d3c079f86812134446b.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-09-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/4c617e30de7f3131ccea817a14287f1b.pdf",
+   "secretario": "ANTONIO CARLOS PAIVA JUNIOR",
+   "prefeito": "ROMULO ROBERTO MARQUES NUNES",
+   "data_consulta": "2026-09-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/094e6146bdadc1d03a4c550de8bb0221.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/15404d699db1aa1831155098efcdd863.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/499c53d84f2e6aead92d9cb65cddd532.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210240/fb36bf2565a704205abebbd059075056.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/4c617e30de7f3131ccea817a14287f1b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/aff7bc7925c89e5a07a42c25916b5089.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/b4f0abced4f882be42c7adc7f740be68.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/ce8b913ddbbb5e3aef287d6d5075ef90.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210240/d38e880e16f05d3c079f86812134446b.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:39"
+}

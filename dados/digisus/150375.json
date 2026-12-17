@@ -1,0 +1,120 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/13afcaa980b95d3dc7b4a2360954a65e.pdf",
+   "secretario": "ALAN MARCELO SIMON",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/03be64f0157664b05c96cd9bafa40602.pdf",
+   "secretario": "ALAN MARCELO SIMON",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/1f543a61189cc102c8f6778a5cb1db6b.pdf",
+   "secretario": "ALAN MARCELO SIMON",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-10-21",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/5bf97959600572b87c0cfd298403eee0.pdf",
+   "secretario": "ALAN MARCELO SIMON",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2025-10-21",
+   "formato": "periodo",
+   "data_registro": "2025-10-21",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/428bcad004d71be8841f7550a000d80b.pdf",
+   "secretario": "LEDIONETA DE SOUSA SILVA",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2026-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/764b666e303e64869333c03ca8aeb261.pdf",
+   "secretario": "LEDIONETA DE SOUSA SILVA",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2026-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/70b32b1b3198bb6d6cf0fba70975d701.pdf",
+   "secretario": "LEDIONETA DE SOUSA SILVA",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2026-07-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150375/5f3c5a7e1a0f32f8fddc60f010c7c4a6.pdf",
+   "secretario": "LEDIONETA DE SOUSA SILVA",
+   "prefeito": "SEBASTI¿O AURIVALDO PEREIRA SILVA",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/03be64f0157664b05c96cd9bafa40602.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/13afcaa980b95d3dc7b4a2360954a65e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/1f543a61189cc102c8f6778a5cb1db6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/428bcad004d71be8841f7550a000d80b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/5bf97959600572b87c0cfd298403eee0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/70b32b1b3198bb6d6cf0fba70975d701.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150375/764b666e303e64869333c03ca8aeb261.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150375/5f3c5a7e1a0f32f8fddc60f010c7c4a6.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:01"
+}

@@ -1,0 +1,421 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/7c7cb99e535e13fbf41f3c3c79884bb6.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2022-12-19",
+   "formato": "exercicio",
+   "data_registro": "2022-12-19"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/b075e8a62c985af567de1c4872e5cf3e.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2022-12-19",
+   "formato": "exercicio",
+   "data_registro": "2022-12-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/a9b2b34776df613306249450cc0a2f45.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2022-12-29",
+   "formato": "exercicio",
+   "data_registro": "2022-12-29"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/2d66dcd1f62707807248ee62560956bb.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2022-12-29",
+   "formato": "exercicio",
+   "data_registro": "2022-12-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/f9be466c350478cde71968816adb7f52.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2022-12-29",
+   "formato": "periodo",
+   "data_registro": "2022-12-29"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/a2d369b1bcf1d291737bee2f709ec7a2.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-01-27",
+   "formato": "exercicio",
+   "data_registro": "2023-01-27"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/ec5e4f55b3949c1cc6183c2cd3e4d71e.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-01-27",
+   "formato": "exercicio",
+   "data_registro": "2023-01-27"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/a1d3547838d59a813b2750cdc0bf2205.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-02-09",
+   "formato": "exercicio",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/253fa42a449bd265ea7d51c7d8f1e509.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-02-09",
+   "formato": "exercicio",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/65bffa3c936ee725284952cfe8977316.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/bfe3db85e3623e7e5dab80906d2dcdb8.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/72aed47043d0bf5207ff5e486d4c2216.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/558bad05bfa64550adaac4ab8ffda3e3.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/90d070fbefd88c0d18d7df47076f5d95.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/bd9bb7f07fe37b6e9939bfd33d01f43c.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/11c82fe0362e389398fe8762afad4e23.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-11-13",
+   "formato": "exercicio",
+   "data_registro": "2023-11-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/1040d7fcd70fc183f66c382087df81c3.pdf",
+   "secretario": "THAYNARA DE MELO MOURA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2023-11-13",
+   "formato": "exercicio",
+   "data_registro": "2023-11-13"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/3a248a5be464e0268740297f2a63c764.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2024-12-26",
+   "formato": "exercicio",
+   "data_registro": "2024-12-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/37d426aa0fcd1f733f1d9fdc71b1e7a5.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2024-12-26",
+   "formato": "exercicio",
+   "data_registro": "2024-12-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/f38da16f074251887d92b3e66cad578b.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2024-12-26",
+   "formato": "exercicio",
+   "data_registro": "2024-12-26"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/9bd3aec416cb30b065716d5f732bc47b.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2025-02-13",
+   "formato": "exercicio",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/af730711743d4d192bc303ced0340846.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2025-02-13",
+   "formato": "exercicio",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/901be9ed4809c941bc761bdebe9faf93.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2025-02-13",
+   "formato": "exercicio",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/ec9e97c69a6c4d1028c2ee9efdd0b64a.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2025-02-13",
+   "formato": "exercicio",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/8aa1e68cc0861041946acd3697e6b1eb.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "PAULO ANTONIO DE LIMA SEGUNDO",
+   "data_consulta": "2025-02-13",
+   "formato": "exercicio",
+   "data_registro": "2025-02-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/240242724c997785d2f554dd81cda3f3.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/d30eb13fd558dea25afeec747876f675.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/6bf95e21d6a19183c0509dc665c48908.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/872aac8d1d6092bb3b12678d2f57e6a0.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2025-10-06",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/baab88786fbb97a4b8fbaa7c199b9f38.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2026-02-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/b8f8aa8820d992ba0d28d25efdd4567a.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2026-02-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/c342b2eddced78b126007201394203a2.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/fb3c80ebc97308bd122f1f489d721100.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/ddfa891e7b5b6653d731126b75be5e5d.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2026-12-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/552904d1709c2ebc4e872105aed16da2.pdf",
+   "secretario": "FELIPE PORFIRIO DE OLIVEIRA",
+   "prefeito": "THAYNARA DE MELO MOURA",
+   "data_consulta": "2026-12-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/253fa42a449bd265ea7d51c7d8f1e509.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/72aed47043d0bf5207ff5e486d4c2216.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/8aa1e68cc0861041946acd3697e6b1eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/901be9ed4809c941bc761bdebe9faf93.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/a1d3547838d59a813b2750cdc0bf2205.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/bd9bb7f07fe37b6e9939bfd33d01f43c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/c342b2eddced78b126007201394203a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/ec9e97c69a6c4d1028c2ee9efdd0b64a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/170070/fb3c80ebc97308bd122f1f489d721100.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/1040d7fcd70fc183f66c382087df81c3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/11c82fe0362e389398fe8762afad4e23.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/240242724c997785d2f554dd81cda3f3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/2d66dcd1f62707807248ee62560956bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/37d426aa0fcd1f733f1d9fdc71b1e7a5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/3a248a5be464e0268740297f2a63c764.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/552904d1709c2ebc4e872105aed16da2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/558bad05bfa64550adaac4ab8ffda3e3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/65bffa3c936ee725284952cfe8977316.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/6bf95e21d6a19183c0509dc665c48908.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/7c7cb99e535e13fbf41f3c3c79884bb6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/872aac8d1d6092bb3b12678d2f57e6a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/90d070fbefd88c0d18d7df47076f5d95.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/9bd3aec416cb30b065716d5f732bc47b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/a2d369b1bcf1d291737bee2f709ec7a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/a9b2b34776df613306249450cc0a2f45.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/af730711743d4d192bc303ced0340846.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/b075e8a62c985af567de1c4872e5cf3e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/b8f8aa8820d992ba0d28d25efdd4567a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/baab88786fbb97a4b8fbaa7c199b9f38.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/bfe3db85e3623e7e5dab80906d2dcdb8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/d30eb13fd558dea25afeec747876f675.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/ddfa891e7b5b6653d731126b75be5e5d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/ec5e4f55b3949c1cc6183c2cd3e4d71e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/f38da16f074251887d92b3e66cad578b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/170070/f9be466c350478cde71968816adb7f52.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:32"
+}

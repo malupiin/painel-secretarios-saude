@@ -1,0 +1,83 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210440/5f1910d7e8a77d784780b2d2abfed1ca.pdf",
+   "secretario": "CAMILA DE SOUSA ANDRADE LEANDRO",
+   "prefeito": "ANTONIO SOARES DE SENA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/a7f0aa6487072ecc14b5cc11ace7b464.pdf",
+   "secretario": "CAMILA DE SOUSA ANDRADE LEANDRO",
+   "prefeito": "ANTONIO SOARES DE SENA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/c047e260070f8446069ce533dbd68398.pdf",
+   "secretario": "CAMILA DE SOUSA ANDRADE LEANDRO",
+   "prefeito": "ANTONIO SOARES DE SENA",
+   "data_consulta": "2026-03-19",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/cdabf2ac6428c8d1af32c6bdc552a46d.pdf",
+   "secretario": "BALTAZAR BARROS MARINHO NETO",
+   "prefeito": "SUANE MARIA BARROS DIAS",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/dd5403377cdf69f0911a335de8f218ac.pdf",
+   "secretario": "BALTAZAR BARROS MARINHO NETO",
+   "prefeito": "SUANE MARIA BARROS DIAS",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/a7f0aa6487072ecc14b5cc11ace7b464.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/c047e260070f8446069ce533dbd68398.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/cdabf2ac6428c8d1af32c6bdc552a46d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210440/dd5403377cdf69f0911a335de8f218ac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210440/5f1910d7e8a77d784780b2d2abfed1ca.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:40"
+}

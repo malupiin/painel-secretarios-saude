@@ -1,0 +1,522 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/1ed1b8ad340aa75a1a60d20c3ae29da2.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-04",
+   "formato": "exercicio",
+   "data_registro": "2023-07-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/ba6f1e11eba985ceb25d29a2d8e19449.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-04",
+   "formato": "exercicio",
+   "data_registro": "2023-07-04"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/44f7046959f732c058840be4d422d61d.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-21",
+   "formato": "exercicio",
+   "data_registro": "2023-07-21"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/e7cbfdcd7a887c6c5ab4244c30b81b57.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-21",
+   "formato": "exercicio",
+   "data_registro": "2023-07-21"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/cfa5ddda2abfe888254ecb2a47267ce8.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-31",
+   "formato": "exercicio",
+   "data_registro": "2023-07-31"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/b0e2f1d2c08b8ece470ae5038ed2c963.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-31",
+   "formato": "exercicio",
+   "data_registro": "2023-07-31"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/c9a29cd4494aa8fb6dfdf35b4b0207d3.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-31",
+   "formato": "exercicio",
+   "data_registro": "2023-07-31"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/0879d2fdebb17e6d3c298c94bbc1dc24.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-31",
+   "formato": "exercicio",
+   "data_registro": "2023-07-31"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/290fce98e56f1431244fcf4ff1a3cf16.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-31",
+   "formato": "exercicio",
+   "data_registro": "2023-07-31"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/778db9fb3df843c99044ae47be2a605c.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-07-31",
+   "formato": "exercicio",
+   "data_registro": "2023-07-31"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/db551881bf57d00a5be89ad4b082a176.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/44834985b89d3a4dba5907bc1ac098ad.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/3a3472aa65b5d39df65fca72f49da39c.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/ed3db67f2886c02946c7056fa176255d.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/a98cfa2f6fedcd710371ee4368ad2119.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/7d5746401d1d9bd19a4f75eef2d77e10.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/fe040da517c747a0563ca426312a5179.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/0cae14f82ab810c166f8a1321385d972.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-08-14",
+   "formato": "exercicio",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/76d201b822d20c4e4cdd54e1701681a0.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-08-14",
+   "formato": "exercicio",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/f72dcec0d04502ed96f8f692ead49a1d.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-08-14",
+   "formato": "exercicio",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/6605b32cefac47c79d9afea7697e9adb.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-08-14",
+   "formato": "exercicio",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/b41c9af2b1f7a1de7a3a5885c4857e40.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-09-30",
+   "formato": "exercicio",
+   "data_registro": "2024-09-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/4737e92d1f957700a76502ecf073f85b.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2024-10-30",
+   "formato": "exercicio",
+   "data_registro": "2024-10-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/b11cf019ead8f9c17cf5489148525196.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-01-29",
+   "formato": "exercicio",
+   "data_registro": "2025-01-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/584bcd845e28e924dd30db8a833e018b.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-01-29",
+   "formato": "exercicio",
+   "data_registro": "2025-01-29"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/2939a713a56c0e4b7be5d9f3066b95c7.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-02-26",
+   "formato": "exercicio",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/04e38273700e57bb7fa05031e8fb9f12.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-02-26",
+   "formato": "exercicio",
+   "data_registro": "2025-02-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/50372dba6455d2a6476344464f0dbb59.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-05-29",
+   "formato": "exercicio",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/bac62c06ca433a159a9398ff66243d60.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-05-29",
+   "formato": "periodo",
+   "data_registro": "2025-05-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/868f8736f01da10413854cf3257f8952.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-10-28",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/6f1076bf297057b3866c526843956405.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2025-10-28",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/33f5235f5f9dfad6008ff6ff356c0d2d.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/94edec2b9b451e64b4dba41b3a5764c2.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-02-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/ca321407bf8b823e9fc0ae785a83c7ea.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/c6493460a3fca8a6774b4a0ee6a8777d.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/77908a61584f58bf86672e8be1d91134.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/5b4ca4e92677ee8892c0d8362df120ed.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/5aa0ae367c8b981caeec8f2901b7cb18.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "LUSIMAR PORFIRIO DA SILVA",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/78bfb01f0f48fa109e716902b965bea9.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "GISELY PORFIRIO CAVALCANTE",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/133269f8eaa17bfea06fad97e9b88740.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "GISELY PORFIRIO CAVALCANTE",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/ececc9633909cddbc940996f2d615efa.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "GISELY PORFIRIO CAVALCANTE",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/d378f0a752dad83bfa228d54405638b2.pdf",
+   "secretario": "POLIANA ALVES PORFIRIO",
+   "prefeito": "GISELY PORFIRIO CAVALCANTE",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/1ed1b8ad340aa75a1a60d20c3ae29da2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/584bcd845e28e924dd30db8a833e018b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/5aa0ae367c8b981caeec8f2901b7cb18.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/5b4ca4e92677ee8892c0d8362df120ed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/77908a61584f58bf86672e8be1d91134.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/a98cfa2f6fedcd710371ee4368ad2119.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/b11cf019ead8f9c17cf5489148525196.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/ba6f1e11eba985ceb25d29a2d8e19449.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/c6493460a3fca8a6774b4a0ee6a8777d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/ca321407bf8b823e9fc0ae785a83c7ea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/241190/ed3db67f2886c02946c7056fa176255d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/04e38273700e57bb7fa05031e8fb9f12.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/0879d2fdebb17e6d3c298c94bbc1dc24.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/0cae14f82ab810c166f8a1321385d972.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/133269f8eaa17bfea06fad97e9b88740.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/290fce98e56f1431244fcf4ff1a3cf16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/2939a713a56c0e4b7be5d9f3066b95c7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/33f5235f5f9dfad6008ff6ff356c0d2d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/3a3472aa65b5d39df65fca72f49da39c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/44834985b89d3a4dba5907bc1ac098ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/44f7046959f732c058840be4d422d61d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/4737e92d1f957700a76502ecf073f85b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/50372dba6455d2a6476344464f0dbb59.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/6605b32cefac47c79d9afea7697e9adb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/6f1076bf297057b3866c526843956405.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/76d201b822d20c4e4cdd54e1701681a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/778db9fb3df843c99044ae47be2a605c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/78bfb01f0f48fa109e716902b965bea9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/7d5746401d1d9bd19a4f75eef2d77e10.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/868f8736f01da10413854cf3257f8952.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/94edec2b9b451e64b4dba41b3a5764c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/b0e2f1d2c08b8ece470ae5038ed2c963.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/b41c9af2b1f7a1de7a3a5885c4857e40.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/bac62c06ca433a159a9398ff66243d60.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/c9a29cd4494aa8fb6dfdf35b4b0207d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/cfa5ddda2abfe888254ecb2a47267ce8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/d378f0a752dad83bfa228d54405638b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/db551881bf57d00a5be89ad4b082a176.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/e7cbfdcd7a887c6c5ab4244c30b81b57.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/ececc9633909cddbc940996f2d615efa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/f72dcec0d04502ed96f8f692ead49a1d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241190/fe040da517c747a0563ca426312a5179.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:29"
+}

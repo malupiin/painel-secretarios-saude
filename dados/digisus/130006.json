@@ -1,0 +1,546 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-09-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/267896910dfc5f4ff0923db02c87d7a3.pdf",
+   "secretario": "TEODOMAR BRAGA RAMOS",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2022-11-15",
+   "formato": "exercicio",
+   "data_registro": "2022-11-15"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/3414c09dea6064740c066a06782e6c37.pdf",
+   "secretario": "TEODOMAR BRAGA RAMOS",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2022-11-15",
+   "formato": "exercicio",
+   "data_registro": "2022-11-15"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/e9ea3baecdfc2796fff994f4c85a250d.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/192f14b9a6770b1443c7b4e68997b39a.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/a01d5566440718bb853eadfe39986acc.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2023-12-19",
+   "formato": "exercicio",
+   "data_registro": "2023-12-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/5bd502c5450ef5ab1268784277046cf6.pdf",
+   "secretario": "TEODOMAR BRAGA RAMOS",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/7565ac3dd7260e429013f265a31a91eb.pdf",
+   "secretario": "TEODOMAR BRAGA RAMOS",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/20731aba0860b580cf6e34d49b358cc0.pdf",
+   "secretario": "TEODOMAR BRAGA RAMOS",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-02-29",
+   "formato": "periodo",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/0ae74d3d93e4c16f1e0696d7b591b735.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-03",
+   "formato": "exercicio",
+   "data_registro": "2024-03-03"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/1d3b614f998d20f494efef7b442d8a60.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-03",
+   "formato": "exercicio",
+   "data_registro": "2024-03-03"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/03d7b1ea2df11016b38dc30c69166f6b.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-03",
+   "formato": "exercicio",
+   "data_registro": "2024-03-03"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/6b153f5f090f97a3e848d33ebcd8a1ef.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-05",
+   "formato": "exercicio",
+   "data_registro": "2024-03-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/fa458fac1805be86eee468e93c125f9d.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-05",
+   "formato": "exercicio",
+   "data_registro": "2024-03-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/7897c14c87217a3906aedb99f5b40ccc.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-09",
+   "formato": "exercicio",
+   "data_registro": "2024-03-09"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/c32f63a4c8a669e01383bfeab4861131.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-03-09",
+   "formato": "exercicio",
+   "data_registro": "2024-03-09"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-10-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/2b861e832e5e6dcf21708115eb69e60d.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-10-12",
+   "formato": "exercicio",
+   "data_registro": "2024-10-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/f9d03c701df25dd722febf6224ec5aa7.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-10-12",
+   "formato": "exercicio",
+   "data_registro": "2024-10-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/27cf27d9116089997faefb2d8db48419.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-12-04",
+   "formato": "exercicio",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/ea48c67bd6263b28a47a42d1008b872d.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-12-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/4faf1914193212817cb4e22a879a19e2.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-12-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/9b236b2eda21c3fe771c3efe15e81fa9.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-12-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/ee920c4d5ae75d838f5c4a03b70d41d2.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-12-17",
+   "formato": "exercicio",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/74abcfde1df797242bd3761bcbc2611a.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2024-12-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-17"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/02219e1af94a70bd32bf3dd934ca9e13.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/e44750a2371239da650f479e562be815.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/b53c50b10c5e2c7761b8e843376c5d40.pdf",
+   "secretario": "JANETE BARROSO EUFRASIO",
+   "prefeito": "JOSE AUGUSTO BARROZO EUFRASIO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/6a7d3a9d2d7013d7475dffedefa9e274.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/fb6f7de899c5588e0402b5f9b02f646b.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/51958d01aaa70233b233ea049b317155.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/a4305b7832845220b876385c92ced4f2.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/b5a1e6a7fc4205263edac6b932ec3a6a.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/dfaf40d2ff0edabf0c679479fbeac488.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/1b57b64f979aa37aea11d135c425ca82.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/2fff1e98eb886734e821625a39cff9b4.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-15",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/a83dd983e51d761d1f91fe7602955f3c.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-07-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-15",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/671ee852b099e938ff650475e7e44c97.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/32ecc515066a68b22ed1109b6f5aee52.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/255965891fa9712ef844590cee3544b3.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/828112c4f27a3617f9304989de2d213f.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/605c5d3855eae2e649d46438110aae81.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/db73b5dc3c5562345bd97e62ef2e3186.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/18aff5f6a67f902b3667fbedf14813ff.pdf",
+   "secretario": "WALDINEA AVELINO RAMOS",
+   "prefeito": "MARIA DE NAZARE DA SILVA ROCHA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/192f14b9a6770b1443c7b4e68997b39a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/2fff1e98eb886734e821625a39cff9b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/6b153f5f090f97a3e848d33ebcd8a1ef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/9b236b2eda21c3fe771c3efe15e81fa9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/a83dd983e51d761d1f91fe7602955f3c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/e9ea3baecdfc2796fff994f4c85a250d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/ea48c67bd6263b28a47a42d1008b872d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/130006/fa458fac1805be86eee468e93c125f9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/02219e1af94a70bd32bf3dd934ca9e13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/03d7b1ea2df11016b38dc30c69166f6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/0ae74d3d93e4c16f1e0696d7b591b735.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/18aff5f6a67f902b3667fbedf14813ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/1b57b64f979aa37aea11d135c425ca82.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/1d3b614f998d20f494efef7b442d8a60.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/20731aba0860b580cf6e34d49b358cc0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/255965891fa9712ef844590cee3544b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/267896910dfc5f4ff0923db02c87d7a3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/27cf27d9116089997faefb2d8db48419.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/2b861e832e5e6dcf21708115eb69e60d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/32ecc515066a68b22ed1109b6f5aee52.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/3414c09dea6064740c066a06782e6c37.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/4faf1914193212817cb4e22a879a19e2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/51958d01aaa70233b233ea049b317155.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/5bd502c5450ef5ab1268784277046cf6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/605c5d3855eae2e649d46438110aae81.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/671ee852b099e938ff650475e7e44c97.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/6a7d3a9d2d7013d7475dffedefa9e274.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/74abcfde1df797242bd3761bcbc2611a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/7565ac3dd7260e429013f265a31a91eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/7897c14c87217a3906aedb99f5b40ccc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/828112c4f27a3617f9304989de2d213f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/a01d5566440718bb853eadfe39986acc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/a4305b7832845220b876385c92ced4f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/b53c50b10c5e2c7761b8e843376c5d40.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/b5a1e6a7fc4205263edac6b932ec3a6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/c32f63a4c8a669e01383bfeab4861131.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/db73b5dc3c5562345bd97e62ef2e3186.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/dfaf40d2ff0edabf0c679479fbeac488.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/e44750a2371239da650f479e562be815.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/ee920c4d5ae75d838f5c4a03b70d41d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/f9d03c701df25dd722febf6224ec5aa7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/130006/fb6f7de899c5588e0402b5f9b02f646b.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:17"
+}

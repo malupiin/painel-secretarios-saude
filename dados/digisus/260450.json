@@ -1,0 +1,407 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/4e4c0c078ce7524525537edcb105e4a5.pdf",
+   "secretario": "MARCELO FERREIRA LIMA FALCAO",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2022-09-01",
+   "formato": "periodo",
+   "data_registro": "2022-09-01"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/7550dbef4d9049457ca76b89840a9efa.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/bf63a3d9bb26ff546d760805b2c70f85.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-05-03",
+   "formato": "exercicio",
+   "data_registro": "2023-05-03"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/8f4c2c2c7c7b448dc71175e494f869c5.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-06-16",
+   "formato": "exercicio",
+   "data_registro": "2023-06-16"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/8ac0a8e441d2606204b8d6cd77956606.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-06-16",
+   "formato": "exercicio",
+   "data_registro": "2023-06-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/8097783c483be40d71ff631efa9d447e.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-09-28",
+   "formato": "exercicio",
+   "data_registro": "2023-09-28"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/50363dd2bb620c9a767539716591d2d5.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-09-28",
+   "formato": "exercicio",
+   "data_registro": "2023-09-28"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/bf2628ebc0e624466795f535a922bb9b.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2023-09-28",
+   "formato": "exercicio",
+   "data_registro": "2023-09-28"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/bc489bb128647c594b480fe7809f82bc.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-02-26",
+   "formato": "exercicio",
+   "data_registro": "2024-02-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/96daa2e3df89e097ad91aea56277692b.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-02-26",
+   "formato": "exercicio",
+   "data_registro": "2024-02-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/88eb7df1d2c131ac9e6e38d09120b816.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/d7b42066c7903233e56bc2975bef2f57.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/7bfdecff6f948a94ec428b04083925fd.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/ceb63f9d0d81c5ef9291cd26a8c1c2b7.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/25d15f79b01f23c1abf520e63babaf61.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2024-09-24",
+   "formato": "exercicio",
+   "data_registro": "2024-09-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/3a5fc8a4531649144cf1075ceefda4a2.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2025-09-11",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/ba86ed1b9c7fbceddd59ca956651a004.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2025-05-08",
+   "formato": "exercicio",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/06fe07e33e65d88314c662ad70be67b3.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2025-05-08",
+   "formato": "exercicio",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/87ea9fc7957bf39f620ed57c8d0ae47b.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2025-05-08",
+   "formato": "exercicio",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/db35767823022fc5f90ad255a98935eb.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2025-05-08",
+   "formato": "exercicio",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/9f306a33178d48af2fff518663973b60.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2025-05-08",
+   "formato": "exercicio",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/dedec3f31fda089b7e7b0233435790cb.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "DIOGO ALEXANDRE GOMES NETO",
+   "data_consulta": "2025-05-08",
+   "formato": "exercicio",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/554507dbab78443bf183901a7532995c.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/7721a67730ab26a6d39a95391d868331.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/79ac8afbd152e873d7a5996cb2a56d8b.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2025-05-28",
+   "formato": "periodo",
+   "data_registro": "2025-05-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/6686f4619127a2232081017c1557c4fe.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2025-10-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/a11297d3b16a00f5c84e94289580f21c.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2025-10-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/273df174258b21ed5cea21a333687204.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/719e93b3a380c50c5db7e8d046db1b01.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/defe82051367213876359576e381dc0d.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2026-03-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/de41d9b9f02f22b507fa5ccfca0196d5.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2026-03-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/47227375e19103eaebeae78ec14202d0.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2026-07-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/3b396ec5893d7e1e493b0428827d83c8.pdf",
+   "secretario": "JAIRO AMORIM PAIVA",
+   "prefeito": "SANDRO CORREA DOS SANTOS",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/06fe07e33e65d88314c662ad70be67b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/719e93b3a380c50c5db7e8d046db1b01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/88eb7df1d2c131ac9e6e38d09120b816.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/bf63a3d9bb26ff546d760805b2c70f85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/d7b42066c7903233e56bc2975bef2f57.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/de41d9b9f02f22b507fa5ccfca0196d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260450/dedec3f31fda089b7e7b0233435790cb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/25d15f79b01f23c1abf520e63babaf61.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/273df174258b21ed5cea21a333687204.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/3a5fc8a4531649144cf1075ceefda4a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/3b396ec5893d7e1e493b0428827d83c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/47227375e19103eaebeae78ec14202d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/4e4c0c078ce7524525537edcb105e4a5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/50363dd2bb620c9a767539716591d2d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/554507dbab78443bf183901a7532995c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/6686f4619127a2232081017c1557c4fe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/7550dbef4d9049457ca76b89840a9efa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/7721a67730ab26a6d39a95391d868331.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/79ac8afbd152e873d7a5996cb2a56d8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/7bfdecff6f948a94ec428b04083925fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/8097783c483be40d71ff631efa9d447e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/87ea9fc7957bf39f620ed57c8d0ae47b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/8ac0a8e441d2606204b8d6cd77956606.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/8f4c2c2c7c7b448dc71175e494f869c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/96daa2e3df89e097ad91aea56277692b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/9f306a33178d48af2fff518663973b60.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/a11297d3b16a00f5c84e94289580f21c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/ba86ed1b9c7fbceddd59ca956651a004.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/bc489bb128647c594b480fe7809f82bc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/bf2628ebc0e624466795f535a922bb9b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/ceb63f9d0d81c5ef9291cd26a8c1c2b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/db35767823022fc5f90ad255a98935eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260450/defe82051367213876359576e381dc0d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:58"
+}

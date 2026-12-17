@@ -1,0 +1,104 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/c08005e794e4dab7ca9395145d0da0e7.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2023-03-26",
+   "formato": "exercicio",
+   "data_registro": "2023-03-26"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/799b1ab0e54fa2f153abcaf1007d0536.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2023-03-26",
+   "formato": "exercicio",
+   "data_registro": "2023-03-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/4ed26d28089f1ce5db7ad4e783d99833.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/caa2090cefc11892fad5a28dadc9a818.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/5930c4a5583b3972e627fca33c537e27.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/ca51b60c5fe2707797a48c5c95fd6199.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2025-12-16",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/f62297515fd170e8e1d5b660b76bb6ae.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2025-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-03-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/2442bf2583b4373004c3c7c6db380a06.pdf",
+   "secretario": "MICHELLE GALGANI DA CUNHA SILVA",
+   "prefeito": "MARCIO JOSE MELO SANTIAGO",
+   "data_consulta": "2025-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-03-07"
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/2442bf2583b4373004c3c7c6db380a06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/4ed26d28089f1ce5db7ad4e783d99833.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/5930c4a5583b3972e627fca33c537e27.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/799b1ab0e54fa2f153abcaf1007d0536.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/c08005e794e4dab7ca9395145d0da0e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/ca51b60c5fe2707797a48c5c95fd6199.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/caa2090cefc11892fad5a28dadc9a818.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/211023/f62297515fd170e8e1d5b660b76bb6ae.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:11"
+}

@@ -1,0 +1,89 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/1ab63f1474ba44590a0140d6728bd517.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2023-03-27",
+   "formato": "exercicio",
+   "data_registro": "2023-03-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/655c3deb91419cb007c5ecb0d9c9cc28.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2023-03-27",
+   "formato": "exercicio",
+   "data_registro": "2023-03-27"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/37d26fa5d7a86ec506ffef79aae0e7d1.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2023-03-27",
+   "formato": "exercicio",
+   "data_registro": "2023-03-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/01fab56cfd20a7163f136b7566354794.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2024-02-29",
+   "formato": "exercicio",
+   "data_registro": "2024-02-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/7232e68e313fd62da7d2150c744b2ac0.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2025-03-21",
+   "formato": "exercicio",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/098a8ebdcf72b96df9c341557d53fbd1.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2025-03-21",
+   "formato": "periodo",
+   "data_registro": "2025-03-21"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/0314e5fba6e5a8d3e078343b7da6ef49.pdf",
+   "secretario": "ANA CRISTINA NASCIMENTO DO REGO",
+   "prefeito": "LUIZ CELSO MALTA BRANDAO FILHO",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/01fab56cfd20a7163f136b7566354794.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/0314e5fba6e5a8d3e078343b7da6ef49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/098a8ebdcf72b96df9c341557d53fbd1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/1ab63f1474ba44590a0140d6728bd517.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/37d26fa5d7a86ec506ffef79aae0e7d1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/655c3deb91419cb007c5ecb0d9c9cc28.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270330/7232e68e313fd62da7d2150c744b2ac0.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:35"
+}

@@ -1,0 +1,426 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/93f156cd21cd8c2ad21b18f5932c8f2b.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/e40d7161eb38cecfff0c01eb5c086ac0.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/f619e626160615bbb17cff02f2d8ad39.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/d83f19d72811294b4145da60e45f5411.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-03-07",
+   "formato": "exercicio",
+   "data_registro": "2023-03-07"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/0f70da2e3ec5c3d7c1259a996f958813.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-03-07",
+   "formato": "exercicio",
+   "data_registro": "2023-03-07"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/0ece1079f376d3467657c68fb3788b27.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-05-11",
+   "formato": "exercicio",
+   "data_registro": "2023-05-11"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/763429f21e4b769f6f45a951fb2c7343.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-05-11",
+   "formato": "periodo",
+   "data_registro": "2023-05-11"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/65e9cd7e318e989294b677dde2a3ec7f.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-09-26",
+   "formato": "exercicio",
+   "data_registro": "2023-09-26"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/f25a004b86081d120541ae5ab8e14572.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-09-26",
+   "formato": "periodo",
+   "data_registro": "2023-09-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/94c26be7159a8591f988d8e5ff96e9b7.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-12-20",
+   "formato": "exercicio",
+   "data_registro": "2023-12-20"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/64675c46f81d7a25b5bfc28f3d135805.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2023-12-20",
+   "formato": "periodo",
+   "data_registro": "2023-12-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/b7e91c146ea9a6cf12fe348cc5c757c9.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2024-03-20",
+   "formato": "exercicio",
+   "data_registro": "2024-03-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/ce14658554ec5824de3cca9d30648ad0.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2024-03-20",
+   "formato": "periodo",
+   "data_registro": "2024-03-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/483a010d30b0432b4f3bb95c526b8767.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2024-10-09",
+   "formato": "periodo",
+   "data_registro": "2024-10-09"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/83e0c81cc1142b4109b829677c8d3c06.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2024-10-09",
+   "formato": "periodo",
+   "data_registro": "2024-10-09"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/9116dd0ffe06c607e7a44e695d72932a.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2024-10-09",
+   "formato": "periodo",
+   "data_registro": "2024-10-09"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/865c4011462adb2a7432f04f4b635c6b.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2024-10-09",
+   "formato": "periodo",
+   "data_registro": "2024-10-09"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/ea43c01ff51bd8a120237f5739335f30.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2025-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/8285ab9fbe9ab4281534dad8acda0382.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2025-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/d37d28637fb3ca6621c43c461c2664e4.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2025-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/00833cfc85cb920bc2c46beec6a5017d.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2025-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/e57115be7416f9116b99956e9c14a740.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2025-04-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/c198bfb92296749eeedbdb890238e07a.pdf",
+   "secretario": "AMANDA PEREIRA FREIRE DE ALBUQUERQUE",
+   "prefeito": "CRISTIANO FERREIRA MONTEIRO",
+   "data_consulta": "2025-04-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/934a57ef178fc5ddadb0a4780a3bd10c.pdf",
+   "secretario": "JESSICA GOMES DE LIMA FALCAO",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/e2dffe3ff72aaee55713a81d32a880bb.pdf",
+   "secretario": "JESSICA GOMES DE LIMA FALCAO",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/15bf95bff5bb71c9bcfca5d51e345046.pdf",
+   "secretario": "JESSICA GOMES DE LIMA FALCAO",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/1996699ca2c936f37e7286a0ad8d01dd.pdf",
+   "secretario": "JESSICA GOMES DE LIMA FALCAO",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/3e87832bfa6ee0627c62e8f539b55060.pdf",
+   "secretario": "JESSICA GOMES DE LIMA FALCAO",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/788af94b44da7651ae9778494f74d607.pdf",
+   "secretario": "JESSICA GOMES DE LIMA FALCAO",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2025-12-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-22",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/058b7442d6128927168d652c312dffab.pdf",
+   "secretario": "ALBARINA KELLY DE LIMA PEREIRA",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2026-05-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/160b9f6b408ec24621e95e16207efbc9.pdf",
+   "secretario": "ALBARINA KELLY DE LIMA PEREIRA",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2026-05-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/a36d7d9dd3ba80d2f180630d02163401.pdf",
+   "secretario": "ALBARINA KELLY DE LIMA PEREIRA",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/12eb3e53b4b41ee13002213560283ef3.pdf",
+   "secretario": "ALBARINA KELLY DE LIMA PEREIRA",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/15ffeae4f709f9981ed2f0bbd6e181ed.pdf",
+   "secretario": "ALBARINA KELLY DE LIMA PEREIRA",
+   "prefeito": "FRANCISCO NAZARIO DE OLIVEIRA",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/00833cfc85cb920bc2c46beec6a5017d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/1996699ca2c936f37e7286a0ad8d01dd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/788af94b44da7651ae9778494f74d607.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/93f156cd21cd8c2ad21b18f5932c8f2b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/b7e91c146ea9a6cf12fe348cc5c757c9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/ce14658554ec5824de3cca9d30648ad0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250300/d37d28637fb3ca6621c43c461c2664e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/058b7442d6128927168d652c312dffab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/0ece1079f376d3467657c68fb3788b27.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/0f70da2e3ec5c3d7c1259a996f958813.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/12eb3e53b4b41ee13002213560283ef3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/15bf95bff5bb71c9bcfca5d51e345046.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/15ffeae4f709f9981ed2f0bbd6e181ed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/160b9f6b408ec24621e95e16207efbc9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/3e87832bfa6ee0627c62e8f539b55060.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/483a010d30b0432b4f3bb95c526b8767.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/64675c46f81d7a25b5bfc28f3d135805.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/65e9cd7e318e989294b677dde2a3ec7f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/763429f21e4b769f6f45a951fb2c7343.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/8285ab9fbe9ab4281534dad8acda0382.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/83e0c81cc1142b4109b829677c8d3c06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/865c4011462adb2a7432f04f4b635c6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/9116dd0ffe06c607e7a44e695d72932a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/934a57ef178fc5ddadb0a4780a3bd10c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/94c26be7159a8591f988d8e5ff96e9b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/a36d7d9dd3ba80d2f180630d02163401.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/c198bfb92296749eeedbdb890238e07a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/d83f19d72811294b4145da60e45f5411.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/e2dffe3ff72aaee55713a81d32a880bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/e40d7161eb38cecfff0c01eb5c086ac0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/e57115be7416f9116b99956e9c14a740.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/ea43c01ff51bd8a120237f5739335f30.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/f25a004b86081d120541ae5ab8e14572.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250300/f619e626160615bbb17cff02f2d8ad39.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:32"
+}

@@ -1,0 +1,49 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260840/8dc6865cef7a3b0b9b0c58a8d827ca6a.pdf",
+   "secretario": "LIDIANE CORREIA DE CAMPOS",
+   "prefeito": "EDVALDO MARCOS RAMOS FERREIRA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260840/366dbc77d255cb60b08c68aba02410d0.pdf",
+   "secretario": "LIDIANE CORREIA DE CAMPOS",
+   "prefeito": "EDVALDO MARCOS RAMOS FERREIRA",
+   "data_consulta": "2025-03-07",
+   "formato": "periodo",
+   "data_registro": "2025-03-07"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260840/ee6a0379984d325602a5b5b085e187b4.pdf",
+   "secretario": "LIDIANE CORREIA DE CAMPOS",
+   "prefeito": "EDVALDO MARCOS RAMOS FERREIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260840/366dbc77d255cb60b08c68aba02410d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260840/8dc6865cef7a3b0b9b0c58a8d827ca6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260840/ee6a0379984d325602a5b5b085e187b4.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:57"
+}

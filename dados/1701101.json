@@ -1,0 +1,67 @@
+{
+ "municipio": "Aparecida do Rio Negro",
+ "uf": "TO",
+ "ibge": "1701101",
+ "diarios": 387,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2025-10-29",
+ "periodos": [
+  {
+   "nome": "Sebastiana Luzia da Conceição Batista",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-09",
+   "ultima_assinatura": "2024-05-17",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1701101/2023-01-09/be14e5a71c410afec267d82732df159b85e40c93.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1701101/2024-05-17/4d6146ee28c7a6ce3a03c2450d2af06fc4dc93ee.pdf",
+   "data_entrada": "2023-01-09",
+   "data_saida": "2024-05-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-09",
+     "trecho": "recida do Rio Negro – TO, ao 09 dia do mês JANEIRO de 2022. SEBASTIANA LUZIA DA CONCEIÇÃO BATISTA Secretária Municipal de Saúde 2023-01-09T09:20:11-0300 MUNICIPIO",
+     "url": "https://data.queridodiario.ok.org.br/1701101/2023-01-09/be14e5a71c410afec267d82732df159b85e40c93.pdf"
+    },
+    {
+     "data": "2024-05-17",
+     "trecho": "pensa Licitação emitida pela Secretária Municipal de Saúde . Sebastiana Luzia Batista Conceição – Secretária Municipal de Saúde/ FMAS. 2024-05-17T17:05:39-0300 PR",
+     "url": "https://data.queridodiario.ok.org.br/1701101/2024-05-17/4d6146ee28c7a6ce3a03c2450d2af06fc4dc93ee.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "CARMELITA LIMA TAVARES",
+   "trecho": "cípio e art. 37 da Constituição Federal; RESOLVE: Art. 1º - Nomear a partir desta data, para exercer o cargo em comissão, a Sra. CARMELITA LIMA TAVARES na função de SECRETÁRIA MUNICIPAL DE SAÚDE, obedecendo os termos do Estatuto dos Servidores Públicos Municipais. Art. 2º -",
+   "url": "https://data.queridodiario.ok.org.br/1701101/2025-01-07/8b8a162166b642aea1104ed7e986b52b47a45755.pdf"
+  },
+  {
+   "data": "2025-10-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LARA REGINA RIBEIRO DE ARAÚJO",
+   "trecho": "cípio e art. 37 da Constituição Federal; RESOLVE: Art. 1º - Nomear, a partir de 15 de outubro de 2025, para exercer o cargo em comissão, a Sra. LARA REGINA RIBEIRO DE ARAÚJO, na função de SECRETÁRIA EXECUTIVA DE SAÚDE, da Secretária Municipal de Saúde, obedecendo os termos do Estatuto dos Servidores Públicos Municipais. Art. 2º -",
+   "url": "https://data.queridodiario.ok.org.br/1701101/2025-10-24/ae7d99cb9eb5adbeccb67bf09c099b19c4e20e31.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T07:23"
+ }
+}

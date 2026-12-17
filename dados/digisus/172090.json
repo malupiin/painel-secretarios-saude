@@ -1,0 +1,388 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/9a9e3efe0c2aa622882e2f627ab0b58c.pdf",
+   "secretario": "SIRLENE PEREIRA DOS SANTOS FARIAS",
+   "prefeito": "ALTAMIRANDO ZEQUINHA GONCALVES TAGUATINGA",
+   "data_consulta": "2022-06-06",
+   "formato": "exercicio",
+   "data_registro": "2022-06-06"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/78f081f22e1efb607533cfecf5a7ea0c.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2022-09-13",
+   "formato": "exercicio",
+   "data_registro": "2022-09-13"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/e361e9aac9be37af36bc5282cdde7563.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2022-09-13",
+   "formato": "exercicio",
+   "data_registro": "2022-09-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/c544f5a66bea1c09e287f3034ecef3b4.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-02-03",
+   "formato": "exercicio",
+   "data_registro": "2023-02-03"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/72848e6e0dcec55336392f185adc633a.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-02-03",
+   "formato": "exercicio",
+   "data_registro": "2023-02-03"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-02-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/e477097ddfa678013f645ed509bec433.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-02-07",
+   "formato": "exercicio",
+   "data_registro": "2023-02-07"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/cd9ef983c06081976b90f60487e238b6.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-02-07",
+   "formato": "exercicio",
+   "data_registro": "2023-02-07"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/268868176205a0f9222a219757987b25.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-05-04",
+   "formato": "exercicio",
+   "data_registro": "2023-05-04"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/622cfb4438ec46ecae2baeb57961eb84.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-05-04",
+   "formato": "exercicio",
+   "data_registro": "2023-05-04"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/2e8716ceff3c3d44c93506a3ffa8c4ca.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-09-27",
+   "formato": "exercicio",
+   "data_registro": "2023-09-27"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/f745a6db6fdb6733c72f294232b04f44.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-09-27",
+   "formato": "exercicio",
+   "data_registro": "2023-09-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/cbadd48b395f14e9a374b1045cce2177.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-12-14",
+   "formato": "exercicio",
+   "data_registro": "2023-12-14"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/a24b33df53fee0d32f5e7d83e17a49b3.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2023-12-14",
+   "formato": "exercicio",
+   "data_registro": "2023-12-14"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/dccbc0a3635c0a8c61eea3479b84dd7d.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-01-04",
+   "formato": "exercicio",
+   "data_registro": "2024-01-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/889313ade8b2e3bcc023936490e5d21b.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-01-04",
+   "formato": "exercicio",
+   "data_registro": "2024-01-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/1f6a7cc2198fb5f1e775343c614bc385.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-04-03",
+   "formato": "exercicio",
+   "data_registro": "2024-04-03"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/9107f9dcfcb74f0ed6d227b294614975.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-04-03",
+   "formato": "exercicio",
+   "data_registro": "2024-04-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/3fa192ea1fa1689539ca4d4a1bc92949.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/b2d7ca1ebe6402b3836d912259c233fc.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/42724e4b691c21fcfc6f87fb2482fa6b.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-08-07",
+   "formato": "exercicio",
+   "data_registro": "2024-08-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/d4b6cef54979bd5da82a2b9b95863db0.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2024-08-07",
+   "formato": "exercicio",
+   "data_registro": "2024-08-07"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/dcf5979f6181219be858d545cf2ca30f.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/337c79df3f0bb60ba840539347ab00d7.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/576eddcea75d1df6f2c5e979c83d1a0d.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/d1ca2f0ea7019ea6f362ebc9b2488735.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/f4b29056358dd08b990190f84bf28859.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/3c060a1a3c0561e355e9e9a7f11242bc.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2025-11-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/2defe1e84d3809778a6842d3f2d33631.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "ALTAMIRANDO ZEQUINHA GONCALVES TAGUATINGA",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/ea11c416af01cd6d9241e46110396753.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/4185361304f3a104ed4dde9cb6213ae2.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "ALTAMIRANDO ZEQUINHA GONCALVES TAGUATINGA",
+   "data_consulta": "2026-01-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/81cae9aa1abd44fb2500630c1e272de1.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/834ef58dcebf9066deb210639b54ce47.pdf",
+   "secretario": "LEANDRO DE AMORIM LOPES CASTRO",
+   "prefeito": "PAULO ROBERTO RIBEIRO",
+   "data_consulta": "2026-06-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/42724e4b691c21fcfc6f87fb2482fa6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/81cae9aa1abd44fb2500630c1e272de1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/a24b33df53fee0d32f5e7d83e17a49b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/cbadd48b395f14e9a374b1045cce2177.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/cd9ef983c06081976b90f60487e238b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/d4b6cef54979bd5da82a2b9b95863db0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/e477097ddfa678013f645ed509bec433.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/172090/ea11c416af01cd6d9241e46110396753.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/1f6a7cc2198fb5f1e775343c614bc385.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/268868176205a0f9222a219757987b25.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/2defe1e84d3809778a6842d3f2d33631.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/2e8716ceff3c3d44c93506a3ffa8c4ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/337c79df3f0bb60ba840539347ab00d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/3c060a1a3c0561e355e9e9a7f11242bc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/3fa192ea1fa1689539ca4d4a1bc92949.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/4185361304f3a104ed4dde9cb6213ae2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/576eddcea75d1df6f2c5e979c83d1a0d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/622cfb4438ec46ecae2baeb57961eb84.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/72848e6e0dcec55336392f185adc633a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/78f081f22e1efb607533cfecf5a7ea0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/834ef58dcebf9066deb210639b54ce47.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/889313ade8b2e3bcc023936490e5d21b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/9107f9dcfcb74f0ed6d227b294614975.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/9a9e3efe0c2aa622882e2f627ab0b58c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/b2d7ca1ebe6402b3836d912259c233fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/c544f5a66bea1c09e287f3034ecef3b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/d1ca2f0ea7019ea6f362ebc9b2488735.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/dccbc0a3635c0a8c61eea3479b84dd7d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/dcf5979f6181219be858d545cf2ca30f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/e361e9aac9be37af36bc5282cdde7563.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/f4b29056358dd08b990190f84bf28859.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/172090/f745a6db6fdb6733c72f294232b04f44.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:16"
+}

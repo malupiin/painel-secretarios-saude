@@ -1,0 +1,396 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/505f4616a4f42c978170b0bc27f4b288.pdf",
+   "secretario": "ANNA CRYSTINA MOTA BRITO BEZERRA",
+   "prefeito": "JOAQUIM MAIA LEITE NETO",
+   "data_consulta": "2022-06-27",
+   "formato": "periodo",
+   "data_registro": "2022-06-27"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/b144ffce732f8f93fe3d5277a3a3f252.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-02-06",
+   "formato": "exercicio",
+   "data_registro": "2023-02-06"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/e37a3476f94f0bf7aed20c84f1a0cfcd.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-02-06",
+   "formato": "periodo",
+   "data_registro": "2023-02-06"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-04-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/8a06c9371ce4ab72f4affceff52163f0.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-03-31",
+   "formato": "exercicio",
+   "data_registro": "2023-03-31"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-04-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/b285a2e08269aeb8d15179956ba3f066.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-03-31",
+   "formato": "exercicio",
+   "data_registro": "2023-03-31"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/8ab915716c05f00b4a44d693f74e1d5f.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-05-25",
+   "formato": "exercicio",
+   "data_registro": "2023-05-25"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/cc6bdbbdbdcf32c621062ffd345f1971.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-05-25",
+   "formato": "exercicio",
+   "data_registro": "2023-05-25"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/abef3cc73e361d0b99f716bec2bb1c88.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-09-15",
+   "formato": "exercicio",
+   "data_registro": "2023-09-15"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/c846a4c71a81213e93d751c4f9db27bd.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-09-15",
+   "formato": "exercicio",
+   "data_registro": "2023-09-15"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/52b1604754e2bb1ae679098cb5f77d6c.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-12-18",
+   "formato": "exercicio",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/36ea78e6e4c42f40a0ad498c2c5ed864.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2023-12-18",
+   "formato": "exercicio",
+   "data_registro": "2023-12-18"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/afdfd983545fcf670c910c1df962b5de.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-04-09",
+   "formato": "exercicio",
+   "data_registro": "2024-04-09"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/12fd3413dda184c47120944e9f6c89b9.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/1e4fdd3dd790e75127c7480be2e1dc9b.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-05-06",
+   "formato": "exercicio",
+   "data_registro": "2024-05-06"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/14fb8b8795dbc927dbb8e4d234aa2c58.pdf",
+   "secretario": "LORENA MARTINS VILELA",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-07-25",
+   "formato": "exercicio",
+   "data_registro": "2024-07-25"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/7cedb697eb397e12e487c5d5e43e7a8c.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-07-29",
+   "formato": "exercicio",
+   "data_registro": "2024-07-29"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/6d49efc76f90576b49ef11c200d01a97.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-10-14",
+   "formato": "exercicio",
+   "data_registro": "2024-10-14"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/7515f9fc51123053a3a99ed0f16ea7f2.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2024-10-14",
+   "formato": "exercicio",
+   "data_registro": "2024-10-14"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/e107a1027a2052cb145cf0cb658793ee.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/f87f21ceab909383935a53f307766b44.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2025-02-03",
+   "formato": "exercicio",
+   "data_registro": "2025-02-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/b284ae7f2289ae310b617d2ad5f64731.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2025-05-19",
+   "formato": "exercicio",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/ee1598abdfa0f99a3ea2c893c5a82968.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2025-05-19",
+   "formato": "exercicio",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/971c9fb671cc52ad1539febf32d17ede.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2025-07-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/2a92e97f5ec4453bda750ee8418aeb59.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "JOAQUIM MAIA LEITE NETO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/9aa4433e40d2b94ea5d7376dd2149e7e.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "JOAQUIM MAIA LEITE NETO",
+   "data_consulta": "2025-08-05",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/8b9cd1918d0bc9d4bdc0ee51831268d0.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "JOAQUIM MAIA LEITE NETO",
+   "data_consulta": "2026-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/58c3a5c7547da01afd9090b9a4b7f62b.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/bc50fb110ae3d27386cfdf05f5d77808.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/5646cfa170e8a6e97b5a18719cfdb830.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/59c331ada8fb0c552575e8e68793c483.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/a04231b2f5bf5d9a77c1d35ab374fa6f.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/355afb75b7ff79a76085e4a6135392b6.pdf",
+   "secretario": "CRISTIANE NUNES DE OLIVEIRA AIRES AMARAL",
+   "prefeito": "RONIVON MACIEL GAMA",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/12fd3413dda184c47120944e9f6c89b9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/14fb8b8795dbc927dbb8e4d234aa2c58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/1e4fdd3dd790e75127c7480be2e1dc9b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/58c3a5c7547da01afd9090b9a4b7f62b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/afdfd983545fcf670c910c1df962b5de.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/b284ae7f2289ae310b617d2ad5f64731.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/bc50fb110ae3d27386cfdf05f5d77808.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/171820/ee1598abdfa0f99a3ea2c893c5a82968.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/2a92e97f5ec4453bda750ee8418aeb59.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/355afb75b7ff79a76085e4a6135392b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/36ea78e6e4c42f40a0ad498c2c5ed864.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/505f4616a4f42c978170b0bc27f4b288.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/52b1604754e2bb1ae679098cb5f77d6c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/5646cfa170e8a6e97b5a18719cfdb830.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/59c331ada8fb0c552575e8e68793c483.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/6d49efc76f90576b49ef11c200d01a97.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/7515f9fc51123053a3a99ed0f16ea7f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/7cedb697eb397e12e487c5d5e43e7a8c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/8a06c9371ce4ab72f4affceff52163f0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/8ab915716c05f00b4a44d693f74e1d5f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/8b9cd1918d0bc9d4bdc0ee51831268d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/971c9fb671cc52ad1539febf32d17ede.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/9aa4433e40d2b94ea5d7376dd2149e7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/a04231b2f5bf5d9a77c1d35ab374fa6f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/abef3cc73e361d0b99f716bec2bb1c88.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/b144ffce732f8f93fe3d5277a3a3f252.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/b285a2e08269aeb8d15179956ba3f066.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/c846a4c71a81213e93d751c4f9db27bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/cc6bdbbdbdcf32c621062ffd345f1971.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/e107a1027a2052cb145cf0cb658793ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/e37a3476f94f0bf7aed20c84f1a0cfcd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/171820/f87f21ceab909383935a53f307766b44.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:47"
+}

@@ -1,0 +1,105 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/dd5cca44fbbd4b681235a666d858e3d4.pdf",
+   "secretario": "FERNANDA BARROS ALVES DA SILVA",
+   "prefeito": "MARCIO DOUGLAS CAVALCANTI DUARTE",
+   "data_consulta": "2025-07-20",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/31f8772c82b3fb69aceaee5b557e7b2d.pdf",
+   "secretario": "FERNANDA BARROS ALVES DA SILVA",
+   "prefeito": "MARCIO DOUGLAS CAVALCANTI DUARTE",
+   "data_consulta": "2025-07-20",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/04b83d22393c2b843fd583f13f10875d.pdf",
+   "secretario": "FERNANDA BARROS ALVES DA SILVA",
+   "prefeito": "MARCIO DOUGLAS CAVALCANTI DUARTE",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/1cb79aee72b69f846668a76fd65239f2.pdf",
+   "secretario": "FERNANDA BARROS ALVES DA SILVA",
+   "prefeito": "MARCIO DOUGLAS CAVALCANTI DUARTE",
+   "data_consulta": "2025-09-01",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/2a312951cc58541ddc4185d35aef0bd6.pdf",
+   "secretario": "FERNANDA BARROS ALVES DA SILVA",
+   "prefeito": "MARCIO DOUGLAS CAVALCANTI DUARTE",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/a831d664156e9f82cdd4f320e0bba35a.pdf",
+   "secretario": "FERNANDA BARROS ALVES DA SILVA",
+   "prefeito": "MARCIO DOUGLAS CAVALCANTI DUARTE",
+   "data_consulta": "2025-06-26",
+   "formato": "periodo",
+   "data_registro": "2025-06-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/1d1c620d5c0aaa9c30ef61c5f890bb3f.pdf",
+   "secretario": "AMANNDA BEZERRA DE MORAIS",
+   "prefeito": "CARLOS HENRIQUE FIGUEIREDO LOPES LIMA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/04b83d22393c2b843fd583f13f10875d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/1cb79aee72b69f846668a76fd65239f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/1d1c620d5c0aaa9c30ef61c5f890bb3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/2a312951cc58541ddc4185d35aef0bd6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/31f8772c82b3fb69aceaee5b557e7b2d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/a831d664156e9f82cdd4f320e0bba35a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260100/dd5cca44fbbd4b681235a666d858e3d4.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:25"
+}

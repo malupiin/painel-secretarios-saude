@@ -1,0 +1,56 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/62f4efea32240ddde085eda7a63b6648.pdf",
+   "secretario": "MICHELLINE BARBOSA DA SILVA",
+   "prefeito": "TEOGENES HIGINO MELO LESSA",
+   "data_consulta": "2023-03-29",
+   "formato": "exercicio",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/b507a7ba56f30460f24ba560f6a6cdc9.pdf",
+   "secretario": "MICHELLINE BARBOSA DA SILVA",
+   "prefeito": "TEOGENES HIGINO MELO LESSA",
+   "data_consulta": "2024-03-14",
+   "formato": "exercicio",
+   "data_registro": "2024-03-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/0a9ae7bbabf5f8fbd5b6174afc7a7d0d.pdf",
+   "secretario": "MICHELLINE BARBOSA DA SILVA",
+   "prefeito": "TEOGENES HIGINO MELO LESSA",
+   "data_consulta": "2025-03-27",
+   "formato": "exercicio",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/6b8107e244895edd0ee35d0639e1d538.pdf",
+   "secretario": "MICHELLINE BARBOSA DA SILVA",
+   "prefeito": "TEOGENES HIGINO MELO LESSA",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/0a9ae7bbabf5f8fbd5b6174afc7a7d0d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/62f4efea32240ddde085eda7a63b6648.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/6b8107e244895edd0ee35d0639e1d538.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270150/b507a7ba56f30460f24ba560f6a6cdc9.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:46"
+}

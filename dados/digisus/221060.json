@@ -1,0 +1,484 @@
+{
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/ea4a801fef79767f9a11dce7e8742513.pdf",
+   "secretario": "JUSSIVAL DE MACEDO SILVA JUNIOR",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2022-09-30",
+   "formato": "exercicio",
+   "data_registro": "2022-09-30"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/47c9f8a0a3dfaeb8c040cc73093fcc65.pdf",
+   "secretario": "JUSSIVAL DE MACEDO SILVA JUNIOR",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/1bc6b83d379fd632a97f2d7776706688.pdf",
+   "secretario": "JUSSIVAL DE MACEDO SILVA JUNIOR",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/042ceec3af07b44843168c4cf4dbe180.pdf",
+   "secretario": "JUSSIVAL DE MACEDO SILVA JUNIOR",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/1270d8e35a1a1b585a80024d45fa1cfb.pdf",
+   "secretario": "JUSSIVAL DE MACEDO SILVA JUNIOR",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-02-13",
+   "formato": "exercicio",
+   "data_registro": "2023-02-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/9125e0a21d3fcf14cb519177b263eec1.pdf",
+   "secretario": "JUSSIVAL DE MACEDO SILVA JUNIOR",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-02-13",
+   "formato": "exercicio",
+   "data_registro": "2023-02-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/e21df5b0b00ecb3013e1a68bae6f94ec.pdf",
+   "secretario": "TALLITA OLIVEIRA MEDEIROS",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-05-30",
+   "formato": "exercicio",
+   "data_registro": "2023-05-30"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/cb104d94bec87c3d3ad43b420e2bc497.pdf",
+   "secretario": "TALLITA OLIVEIRA MEDEIROS",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-05-30",
+   "formato": "exercicio",
+   "data_registro": "2023-05-30"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/b6fa7398e2dd7ce12032a9eb78d7c313.pdf",
+   "secretario": "TALLITA OLIVEIRA MEDEIROS",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-09-20",
+   "formato": "exercicio",
+   "data_registro": "2023-09-20"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/aa4348a033dbcf1b2082b9d0b9b44a32.pdf",
+   "secretario": "TALLITA OLIVEIRA MEDEIROS",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2023-09-20",
+   "formato": "exercicio",
+   "data_registro": "2023-09-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/3a47b2cebfddd2f92005f5bce17817f2.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-02-06",
+   "formato": "exercicio",
+   "data_registro": "2024-02-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/d3ea1f394747f7ceef75922434a88164.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-02-06",
+   "formato": "exercicio",
+   "data_registro": "2024-02-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/37392afab932ab2b1ca9f96ad24c862f.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-02-06",
+   "formato": "exercicio",
+   "data_registro": "2024-02-06"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2eaa3c6d56e14287ec58b5d896c14273.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/5e44129ae1c11cbb7cd4f8e9155e8339.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/18860f3a53617c0379f7caa2bbbf179d.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/eddb62054427138db67e5a6427647b07.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/4e8f532bf452e3f8e7bf28067533c60d.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/358d6efdb1f90a9c92cb955725fa27a8.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-07-17",
+   "formato": "exercicio",
+   "data_registro": "2024-07-17"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/996c2f835079dd7907411c08477de949.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-07-17",
+   "formato": "exercicio",
+   "data_registro": "2024-07-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/fc2953031f99fe08474726ea64d1bb3c.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-10-28",
+   "formato": "exercicio",
+   "data_registro": "2024-10-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/fbb3cc026f02434500cedd622b44d7c0.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2024-10-28",
+   "formato": "exercicio",
+   "data_registro": "2024-10-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/e4ca613399fdbb62bdf4d34ebfc05673.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-01-01",
+   "formato": "exercicio",
+   "data_registro": "2025-01-01"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/411ee731dd13d8308e518db43071778b.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-01-01",
+   "formato": "exercicio",
+   "data_registro": "2025-01-01"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/1fdd9815efce67539c71be59047fcd17.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-03-11",
+   "formato": "exercicio",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/9683196dbbfc49d81b1b9349245e3941.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-03-11",
+   "formato": "exercicio",
+   "data_registro": "2025-03-11"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2fa90f879f63c1d04ecdf8e22294e312.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/f507cc0d2403cb72ef1ff5eb3626a685.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-06-05",
+   "formato": "periodo",
+   "data_registro": "2025-06-05"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/71e63c54cdc6f76bbc79b1c4d183e119.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/e4c5ba71678caf61b0a7b6f133fb73de.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/925f7d222488ea6ac3558223f67b2473.pdf",
+   "secretario": "JUCARA GONCALVES DE CASTRO",
+   "prefeito": "CARMELITA DE CASTRO SILVA",
+   "data_consulta": "2025-07-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-04"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/7d6d210799216c975d142b2d7c506c25.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/71916ee4bc680e2f7135083c1eacd054.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2025-07-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/57ce7309da0a45fd1727a2a6369a2e8c.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-16",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/637fb74b3e8281f10b74b17a4503b119.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-16",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/5df2c5d8139891986aa1e0ea53ef98a3.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-16",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2cb405fdfe2d3736b5c82979a5734f4b.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/12da6f657dee6ce2f36001a1b39453df.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/620e03bb7e45cfbb176c4790506da264.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2764cd97cc0616eea6b314ae9bbc20ac.pdf",
+   "secretario": "JACQUELINE DIAS OLIVEIRA",
+   "prefeito": "ROGERIO ARAUJO DE CASTRO",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/042ceec3af07b44843168c4cf4dbe180.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/1bc6b83d379fd632a97f2d7776706688.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/37392afab932ab2b1ca9f96ad24c862f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/3a47b2cebfddd2f92005f5bce17817f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/411ee731dd13d8308e518db43071778b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/47c9f8a0a3dfaeb8c040cc73093fcc65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/71916ee4bc680e2f7135083c1eacd054.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/7d6d210799216c975d142b2d7c506c25.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/d3ea1f394747f7ceef75922434a88164.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221060/e4ca613399fdbb62bdf4d34ebfc05673.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/1270d8e35a1a1b585a80024d45fa1cfb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/12da6f657dee6ce2f36001a1b39453df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/18860f3a53617c0379f7caa2bbbf179d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/1fdd9815efce67539c71be59047fcd17.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2764cd97cc0616eea6b314ae9bbc20ac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2cb405fdfe2d3736b5c82979a5734f4b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2eaa3c6d56e14287ec58b5d896c14273.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/2fa90f879f63c1d04ecdf8e22294e312.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/358d6efdb1f90a9c92cb955725fa27a8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/4e8f532bf452e3f8e7bf28067533c60d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/57ce7309da0a45fd1727a2a6369a2e8c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/5df2c5d8139891986aa1e0ea53ef98a3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/5e44129ae1c11cbb7cd4f8e9155e8339.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/620e03bb7e45cfbb176c4790506da264.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/637fb74b3e8281f10b74b17a4503b119.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/71e63c54cdc6f76bbc79b1c4d183e119.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/9125e0a21d3fcf14cb519177b263eec1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/925f7d222488ea6ac3558223f67b2473.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/9683196dbbfc49d81b1b9349245e3941.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/996c2f835079dd7907411c08477de949.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/aa4348a033dbcf1b2082b9d0b9b44a32.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/b6fa7398e2dd7ce12032a9eb78d7c313.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/cb104d94bec87c3d3ad43b420e2bc497.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/e21df5b0b00ecb3013e1a68bae6f94ec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/e4c5ba71678caf61b0a7b6f133fb73de.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/ea4a801fef79767f9a11dce7e8742513.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/eddb62054427138db67e5a6427647b07.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/f507cc0d2403cb72ef1ff5eb3626a685.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/fbb3cc026f02434500cedd622b44d7c0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221060/fc2953031f99fe08474726ea64d1bb3c.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:28"
+}

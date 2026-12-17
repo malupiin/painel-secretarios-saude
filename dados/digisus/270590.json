@@ -1,0 +1,134 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/dee398c385db8e2d591f7d328bb1d69c.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2023-03-29",
+   "formato": "exercicio",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/3045c963b3517b86353d8b99c1882203.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2023-03-29",
+   "formato": "periodo",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/ea54dfd2fcd942343447081ec941eda5.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2023-03-29",
+   "formato": "periodo",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/52777a52b4bbbd197c6a71fdb6a1f737.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2023-03-29",
+   "formato": "periodo",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/fb4343c6d6ec6d27699459b238dbc238.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2024-03-26",
+   "formato": "exercicio",
+   "data_registro": "2024-03-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/9ccc35eb8e1adc385d70c622ea946b1d.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2025-03-27",
+   "formato": "exercicio",
+   "data_registro": "2025-03-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/7f8bfb98abeab59e765ce6e887d360a6.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2026-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/7f1a6f66ae08ef31b7f0fe26a13c2d70.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/f0c8f6f4fd2a6fc52788bfe6b76807db.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/a51abee2b0caca370b58107066de1cb9.pdf",
+   "secretario": "EDINALVA ALMEIDA DA VERA CRUZ",
+   "prefeito": "MARIA SUZANICE HIGINO BAH¿",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/9ccc35eb8e1adc385d70c622ea946b1d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/a51abee2b0caca370b58107066de1cb9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/dee398c385db8e2d591f7d328bb1d69c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270590/fb4343c6d6ec6d27699459b238dbc238.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/3045c963b3517b86353d8b99c1882203.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/52777a52b4bbbd197c6a71fdb6a1f737.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/7f1a6f66ae08ef31b7f0fe26a13c2d70.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/7f8bfb98abeab59e765ce6e887d360a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/ea54dfd2fcd942343447081ec941eda5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270590/f0c8f6f4fd2a6fc52788bfe6b76807db.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:02"
+}

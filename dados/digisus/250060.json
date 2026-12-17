@@ -1,0 +1,423 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/383f0c38facd3dc2c76e1e1ed0f64c8a.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-01-13",
+   "formato": "exercicio",
+   "data_registro": "2023-01-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/8ebce8db77eafcd31166c9e62fb6e321.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-01-13",
+   "formato": "exercicio",
+   "data_registro": "2023-01-13"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/112685729afc7d443528518e38aa4c89.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-04-07",
+   "formato": "exercicio",
+   "data_registro": "2023-04-07"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/be7e1893ee0201b1e835befe669a8d92.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-06-02",
+   "formato": "exercicio",
+   "data_registro": "2023-06-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/5e27fba60cd570937bbc586ee0c7cc71.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-06-02",
+   "formato": "exercicio",
+   "data_registro": "2023-06-02"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/f687f496438a8ef48cc7b5067ba67986.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-11-08",
+   "formato": "exercicio",
+   "data_registro": "2023-11-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/7056af5a4ba70a0ba5523105aac542f7.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2023-11-08",
+   "formato": "exercicio",
+   "data_registro": "2023-11-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/681da693e59cb295830e5205c1d3105e.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-01-26",
+   "formato": "exercicio",
+   "data_registro": "2024-01-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/82c353fdd06a6b7ef18ddeafcb0d37d8.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-01-26",
+   "formato": "exercicio",
+   "data_registro": "2024-01-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/f07d714b126b5d5cc45a882de5805fe3.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-02-28",
+   "formato": "exercicio",
+   "data_registro": "2024-02-28"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/b006fa812d36154fe2da705b9d855fc0.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-02-28",
+   "formato": "exercicio",
+   "data_registro": "2024-02-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/cd6bf7097c41f11d786b88f94f29ec0c.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-11-26",
+   "formato": "exercicio",
+   "data_registro": "2024-11-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/3f6e4ff3183ca60cedb67d18ca81f7e4.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-11-26",
+   "formato": "exercicio",
+   "data_registro": "2024-11-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/1b7c9aad3a49dddd5759ae6fb59d3cfb.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2024-11-29",
+   "formato": "exercicio",
+   "data_registro": "2024-11-29"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/497aeff058a74efd26771f64ef50293b.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-01-24",
+   "formato": "exercicio",
+   "data_registro": "2025-01-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/698db82724e9903c33e328c2d03483bf.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-03-23",
+   "formato": "exercicio",
+   "data_registro": "2025-03-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/d0b6c1bdd7188ff8dc18fa3b81fec8b4.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-03-23",
+   "formato": "exercicio",
+   "data_registro": "2025-03-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/ae304cf74b7f7c62bca8009d02ada49c.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-03-23",
+   "formato": "exercicio",
+   "data_registro": "2025-03-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/3d688c6dd3a2b385834ecc5885df411b.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-03-23",
+   "formato": "exercicio",
+   "data_registro": "2025-03-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/bc523a2b798e2c393a3d7bee995d49d4.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-03-23",
+   "formato": "exercicio",
+   "data_registro": "2025-03-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/0d1144851b3dcc9132e5fb9524643af7.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "RENATO MENDES LEITE",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/4173be14982d458b97deb815d549c5b1.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "RENATO MENDES LEITE",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/995cd6ef0476dbc1906b3a26a4551f0f.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "RENATO MENDES LEITE",
+   "data_consulta": "2025-07-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/7d106d93ba5d7e371a41b73072f67872.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/fce1ef48045556aac6d5f1c369737296.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/41ac133bad6a9bd80e077928d578fe76.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/6b62efc2bbe0ad4a4531635c1846857b.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/517b935c53dc1ddba068c20404308316.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/ebb22e3b69d29c4eea62cd29b77191bf.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2026-03-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/0a09675bc67ad4ec0a846a8e2593d9db.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2026-07-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/f9c2684b4390ad96a21ddb56cb4505f6.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2026-07-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/97418616befdbe0e3654ed8bd6d1415a.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2026-08-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/b5d2f1bb269874eca5515e49547d40e5.pdf",
+   "secretario": "HARVEY JEFFERSON DE CARVALHO FERREIRA",
+   "prefeito": "MARCELO RODRIGUES DA COSTA",
+   "data_consulta": "2026-08-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-14",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/112685729afc7d443528518e38aa4c89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/3d688c6dd3a2b385834ecc5885df411b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/517b935c53dc1ddba068c20404308316.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/698db82724e9903c33e328c2d03483bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/ae304cf74b7f7c62bca8009d02ada49c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/b006fa812d36154fe2da705b9d855fc0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/bc523a2b798e2c393a3d7bee995d49d4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/d0b6c1bdd7188ff8dc18fa3b81fec8b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/ebb22e3b69d29c4eea62cd29b77191bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/250060/f07d714b126b5d5cc45a882de5805fe3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/0a09675bc67ad4ec0a846a8e2593d9db.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/0d1144851b3dcc9132e5fb9524643af7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/1b7c9aad3a49dddd5759ae6fb59d3cfb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/383f0c38facd3dc2c76e1e1ed0f64c8a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/3f6e4ff3183ca60cedb67d18ca81f7e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/4173be14982d458b97deb815d549c5b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/41ac133bad6a9bd80e077928d578fe76.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/497aeff058a74efd26771f64ef50293b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/5e27fba60cd570937bbc586ee0c7cc71.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/681da693e59cb295830e5205c1d3105e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/6b62efc2bbe0ad4a4531635c1846857b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/7056af5a4ba70a0ba5523105aac542f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/7d106d93ba5d7e371a41b73072f67872.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/82c353fdd06a6b7ef18ddeafcb0d37d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/8ebce8db77eafcd31166c9e62fb6e321.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/97418616befdbe0e3654ed8bd6d1415a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/995cd6ef0476dbc1906b3a26a4551f0f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/b5d2f1bb269874eca5515e49547d40e5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/be7e1893ee0201b1e835befe669a8d92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/cd6bf7097c41f11d786b88f94f29ec0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/f687f496438a8ef48cc7b5067ba67986.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/f9c2684b4390ad96a21ddb56cb4505f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250060/fce1ef48045556aac6d5f1c369737296.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:32"
+}

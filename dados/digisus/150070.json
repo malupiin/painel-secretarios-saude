@@ -1,0 +1,98 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150070/2e6bf321acc247397f4e2dd3b6d7ba41.pdf",
+   "secretario": "AURILENE PEREIRA ANDRADE",
+   "prefeito": "VIVALDO MENDES DA CONCEI¿¿O",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150070/a7d2c48a80594041d57ca51b44f357a4.pdf",
+   "secretario": "AURILENE PEREIRA ANDRADE",
+   "prefeito": "VIVALDO MENDES DA CONCEI¿¿O",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150070/4bbba62dcfe34fd9fffb40c26ad34c98.pdf",
+   "secretario": "AURILENE PEREIRA ANDRADE",
+   "prefeito": "VIVALDO MENDES DA CONCEI¿¿O",
+   "data_consulta": "2025-09-24",
+   "formato": "periodo",
+   "data_registro": "2025-09-24",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150070/8a5a9f41fa5c774e1a3cf9f84e636002.pdf",
+   "secretario": "AURILENE PEREIRA ANDRADE",
+   "prefeito": "VIVALDO MENDES DA CONCEI¿¿O",
+   "data_consulta": "2026-10-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150070/d90fb1f289367a0ed4ddd6882f7b5571.pdf",
+   "secretario": "JOAO FRANCISCO DE SOUZA FARIAS",
+   "prefeito": "VIVALDO MENDES DA CONCEI¿¿O",
+   "data_consulta": "2026-10-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150070/143c7859adce544a5a11b325220899ce.pdf",
+   "secretario": "JOAO FRANCISCO DE SOUZA FARIAS",
+   "prefeito": "VIVALDO MENDES DA CONCEI¿¿O",
+   "data_consulta": "2026-10-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150070/2e6bf321acc247397f4e2dd3b6d7ba41.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150070/4bbba62dcfe34fd9fffb40c26ad34c98.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150070/a7d2c48a80594041d57ca51b44f357a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150070/143c7859adce544a5a11b325220899ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150070/8a5a9f41fa5c774e1a3cf9f84e636002.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150070/d90fb1f289367a0ed4ddd6882f7b5571.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:52"
+}

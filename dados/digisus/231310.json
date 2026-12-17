@@ -1,0 +1,480 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/0e45032a05ba308715fac86f64ef45a8.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2022-05-04",
+   "formato": "exercicio",
+   "data_registro": "2022-05-04"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/8860796084dcc1833e401dc73e2c5acb.pdf",
+   "secretario": "DIANA KERLEY CABO MAIA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2022-09-06",
+   "formato": "exercicio",
+   "data_registro": "2022-09-06"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/85efb8e6f520f255881b06f26cd7ce8d.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/060d9e1c851eb410e87996b50d2ee9c6.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/bb073e532787c81b772634104c68b1a3.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/4f14dc835e38f36081f1fc1682e6ec4c.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-01-06",
+   "formato": "exercicio",
+   "data_registro": "2023-01-06"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/12a766ba859b8f941c552a945d3bbf01.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-01-06",
+   "formato": "exercicio",
+   "data_registro": "2023-01-06"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/9f088d675323ce750540d7e6ff2f50cc.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-08-24",
+   "formato": "exercicio",
+   "data_registro": "2023-08-24"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/f8a8e851879fd35de4fe8a7043b660a7.pdf",
+   "secretario": "CHARLES CAMPELO DE OLIVEIRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-08-24",
+   "formato": "exercicio",
+   "data_registro": "2023-08-24"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/17410780ecc0d88dd9023215de9938ba.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-09-03",
+   "formato": "exercicio",
+   "data_registro": "2023-09-03"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/cddd33128964364f59145daa20bb8a2a.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-09-03",
+   "formato": "exercicio",
+   "data_registro": "2023-09-03"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/ac44aa882c4c1e73e4c5c09c243acaf9.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-12-04",
+   "formato": "exercicio",
+   "data_registro": "2023-12-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/4a870bafe7a99c4724ea959b02526bdd.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2023-12-04",
+   "formato": "exercicio",
+   "data_registro": "2023-12-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/edb0c0c659db4490a6b0ef1ce682ce95.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/5ef3e9b71a3f5e8c3e93daf49056399a.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-01-12",
+   "formato": "exercicio",
+   "data_registro": "2024-01-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/9b29ac9d960ea42757f2f3c8eff9c24f.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-04-04",
+   "formato": "exercicio",
+   "data_registro": "2024-04-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/b94840b26a10f093903e087dcd9825b6.pdf",
+   "secretario": "THAIS LIMA MATOS",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-04-04",
+   "formato": "exercicio",
+   "data_registro": "2024-04-04"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/3afc8a02556c4d62ee76c919ffec2a16.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-11-11",
+   "formato": "exercicio",
+   "data_registro": "2024-11-11"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/d2e0907f720bd0ffb73e3e03893954be.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-11-25",
+   "formato": "exercicio",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/92cdc15c477beb2d8ffe72bc79c49dbd.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2024-11-25",
+   "formato": "exercicio",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/65b1af1f001857ee584c1342ed83802f.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2025-01-07",
+   "formato": "exercicio",
+   "data_registro": "2025-01-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/1b0ccdc73b111d46d85a87a47281181d.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2025-01-08",
+   "formato": "exercicio",
+   "data_registro": "2025-01-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/59393c00d924ab82c16dba26b656cb10.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2025-01-08",
+   "formato": "exercicio",
+   "data_registro": "2025-01-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/fa33f876314b8e68c9666ddc9d4da09f.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2025-01-08",
+   "formato": "exercicio",
+   "data_registro": "2025-01-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/054e5ee3b710c53ce4605c5bd5cf579c.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2025-01-08",
+   "formato": "exercicio",
+   "data_registro": "2025-01-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/360406b402d65938352b52b26b692ff8.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RILDSON RABELO VASCONCELOS",
+   "data_consulta": "2025-01-08",
+   "formato": "exercicio",
+   "data_registro": "2025-01-08"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/fee49c3d482d5edd596586da8347a8c1.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-05-02",
+   "formato": "periodo",
+   "data_registro": "2025-05-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/cbe13d099dfdd3a53fec818a49237aea.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-05-02",
+   "formato": "periodo",
+   "data_registro": "2025-05-02"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6996b4437dde167ec69dd7233b15b8db.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/faad2dae376e4f28fe4779aa527638d0.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6469703dd62c4840001d77133b450a74.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6c27c6f15375d0d7eba0e4a687b62448.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/f3a108068c9b89c3d9744f574c9b0e7c.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-08-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6ae3c7bd5d0627652c48cb3003076b3c.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2025-08-09",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/222299f94f688f2f24e42335e1c76e05.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/01e1855f90415c2e696b89fbd649d570.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6e8f56276b39c17c5dd803caf66d3dca.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/08583ff18abf7445cfdbc04019352a04.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/f2be066dbbe12c9b58131d0c8577621f.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/e3917c2fe98eb06c19b6cb5a78f5500d.pdf",
+   "secretario": "RUTH EDWIGES DE LIMA BIZERRA",
+   "prefeito": "RENATA THAIS DUARTE VASCONCELOS",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/054e5ee3b710c53ce4605c5bd5cf579c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/12a766ba859b8f941c552a945d3bbf01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/1b0ccdc73b111d46d85a87a47281181d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/360406b402d65938352b52b26b692ff8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/4f14dc835e38f36081f1fc1682e6ec4c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/59393c00d924ab82c16dba26b656cb10.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/5ef3e9b71a3f5e8c3e93daf49056399a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/cbe13d099dfdd3a53fec818a49237aea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/edb0c0c659db4490a6b0ef1ce682ce95.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/fa33f876314b8e68c9666ddc9d4da09f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/231310/fee49c3d482d5edd596586da8347a8c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/01e1855f90415c2e696b89fbd649d570.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/060d9e1c851eb410e87996b50d2ee9c6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/08583ff18abf7445cfdbc04019352a04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/0e45032a05ba308715fac86f64ef45a8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/17410780ecc0d88dd9023215de9938ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/222299f94f688f2f24e42335e1c76e05.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/3afc8a02556c4d62ee76c919ffec2a16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/4a870bafe7a99c4724ea959b02526bdd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6469703dd62c4840001d77133b450a74.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/65b1af1f001857ee584c1342ed83802f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6996b4437dde167ec69dd7233b15b8db.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6ae3c7bd5d0627652c48cb3003076b3c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6c27c6f15375d0d7eba0e4a687b62448.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/6e8f56276b39c17c5dd803caf66d3dca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/85efb8e6f520f255881b06f26cd7ce8d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/8860796084dcc1833e401dc73e2c5acb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/92cdc15c477beb2d8ffe72bc79c49dbd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/9b29ac9d960ea42757f2f3c8eff9c24f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/9f088d675323ce750540d7e6ff2f50cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/ac44aa882c4c1e73e4c5c09c243acaf9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/b94840b26a10f093903e087dcd9825b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/bb073e532787c81b772634104c68b1a3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/cddd33128964364f59145daa20bb8a2a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/d2e0907f720bd0ffb73e3e03893954be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/e3917c2fe98eb06c19b6cb5a78f5500d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/f2be066dbbe12c9b58131d0c8577621f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/f3a108068c9b89c3d9744f574c9b0e7c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/f8a8e851879fd35de4fe8a7043b660a7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231310/faad2dae376e4f28fe4779aa527638d0.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:58"
+}

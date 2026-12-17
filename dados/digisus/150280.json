@@ -1,0 +1,123 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/0b7085b0e1da487df95c138c86e649a2.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-08-14",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150280/acc4d5353dd5a5043bfed05c9adad1e1.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-05-21",
+   "formato": "exercicio",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/48bfd1d854915a8f1c889c98c788a1b5.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-05-21",
+   "formato": "exercicio",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/b914c13ef26d758f7b7be20f63351a16.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/7a7df0776070d3ceea19b4a5b1575186.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/b2ac0c356ff566e681e602ed6fd35044.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-05-21",
+   "formato": "periodo",
+   "data_registro": "2025-05-21"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150280/ae4f9330981d0295933f72b5f646f59f.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "MARIA ALDA AIRES COSTA",
+   "data_consulta": "2025-07-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-18",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150280/178b65c11e8b5329ba67741c72defd8e.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2025-10-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/3afd54d1f76d10562f8ce6c7e231d533.pdf",
+   "secretario": "JOSE RAIMUNDO FARIAS DE MORAES",
+   "prefeito": "CLEBER EDSON DOS SANTOS RODRIGUES",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/0b7085b0e1da487df95c138c86e649a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/3afd54d1f76d10562f8ce6c7e231d533.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/48bfd1d854915a8f1c889c98c788a1b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/7a7df0776070d3ceea19b4a5b1575186.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/b2ac0c356ff566e681e602ed6fd35044.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150280/b914c13ef26d758f7b7be20f63351a16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150280/178b65c11e8b5329ba67741c72defd8e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150280/acc4d5353dd5a5043bfed05c9adad1e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/150280/ae4f9330981d0295933f72b5f646f59f.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T03:55"
+}

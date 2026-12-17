@@ -1,0 +1,68 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-09-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/a6e34b2e9873f34c70aefa98f338773c.pdf",
+   "secretario": "IOLANDA MARQUES SILVA",
+   "prefeito": "DOMINGOS ERINALDO SOUSA SERRA",
+   "data_consulta": "2025-09-08",
+   "formato": "periodo",
+   "data_registro": "2022-12-31",
+   "periodo_ref": [
+    "2022-08-01",
+    "2022-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/6c41bee3568e130692c134bb53f2f312.pdf",
+   "secretario": "IOLANDA MARQUES SILVA",
+   "prefeito": "DOMINGOS ERINALDO SOUSA SERRA",
+   "data_consulta": "2025-09-09",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/f53d0904bda8aa5060076e8ca2eb6ee7.pdf",
+   "secretario": "IOLANDA MARQUES SILVA",
+   "prefeito": "DOMINGOS ERINALDO SOUSA SERRA",
+   "data_consulta": "2026-01-30",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/6d2c954d6a34fc5c939e28640e31e0fc.pdf",
+   "secretario": "IOLANDA TEIXEIRA SERRA",
+   "prefeito": "DOMINGOS ERINALDO SOUSA SERRA",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/6c41bee3568e130692c134bb53f2f312.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/6d2c954d6a34fc5c939e28640e31e0fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/a6e34b2e9873f34c70aefa98f338773c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210825/f53d0904bda8aa5060076e8ca2eb6ee7.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:50"
+}

@@ -1,0 +1,60 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/1237d955078e8479000dc361a97dfa89.pdf",
+   "secretario": "EMANNO RAFAEL FERNANDES FERREIRA",
+   "prefeito": "JOSE RIBAMAR SOUSA DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "exercicio",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/6f5596aa285d0469484c74bc63c13b5c.pdf",
+   "secretario": "EMANNO RAFAEL FERNANDES FERREIRA",
+   "prefeito": "JOSE RIBAMAR SOUSA DA SILVA",
+   "data_consulta": "2025-03-26",
+   "formato": "exercicio",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/eafc63facc57b9b2a4f147c3d923aae8.pdf",
+   "secretario": "EMANNO RAFAEL FERNANDES FERREIRA",
+   "prefeito": "JOSE RIBAMAR SOUSA DA SILVA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/22258357afcd10585a88c939c612eb0f.pdf",
+   "secretario": "EMANNO RAFAEL FERNANDES FERREIRA",
+   "prefeito": "JOSE RIBAMAR SOUSA DA SILVA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/1237d955078e8479000dc361a97dfa89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/22258357afcd10585a88c939c612eb0f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/6f5596aa285d0469484c74bc63c13b5c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/150250/eafc63facc57b9b2a4f147c3d923aae8.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:22"
+}

@@ -1,0 +1,418 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/833fd907721abdd7f4e4a3b365654d88.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/6047cf3e29ba78a57be6e1e1be8fc1b5.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/04fbcc6b20af9e3d1eccc8f69bb461ce.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-01-19",
+   "formato": "exercicio",
+   "data_registro": "2023-01-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/72aae9c500ae4e7199bd9f95fcd3d26d.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/460e1824af23d036611e7f2a0d73b3c7.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/589fd78090c9425b44abdd0415fed832.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-05-24",
+   "formato": "exercicio",
+   "data_registro": "2023-05-24"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/e0a95d33b7de06f44d9559243b5b5494.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-09-22",
+   "formato": "exercicio",
+   "data_registro": "2023-09-22"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/87f76db46f9bd74022599ebd889b8f70.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2023-09-22",
+   "formato": "exercicio",
+   "data_registro": "2023-09-22"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/7bd277c80b53194acf3d289867396340.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/b7eca77f79a3eef935b0589705b543cd.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/371ca1473e93c630f19d8d4d5d9a2456.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/8d62c2ff4c444004b740b45b65d7f01c.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-03-01",
+   "formato": "exercicio",
+   "data_registro": "2024-03-01"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/fcc17d3c20bf0e824d21cb4d8df61fcd.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-04-28",
+   "formato": "exercicio",
+   "data_registro": "2024-04-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/43ebc4cc1e2baf51c14893a63e74a208.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-04-28",
+   "formato": "exercicio",
+   "data_registro": "2024-04-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/631449c4b111e3e9c110a337c34ce1c1.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-09-08",
+   "formato": "exercicio",
+   "data_registro": "2024-09-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/f690d8fd64c139a0e2dbe316f66e0b11.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-10-19",
+   "formato": "exercicio",
+   "data_registro": "2024-10-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/9e6a3c0d9f759cd6969ca132867cb576.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2024-10-19",
+   "formato": "exercicio",
+   "data_registro": "2024-10-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/5c803bf0350b7cf0788965e753cff2f7.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-01-21",
+   "formato": "exercicio",
+   "data_registro": "2025-01-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/33c44e0f5ff8ca4477e7cf91682f6de8.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-01-21",
+   "formato": "exercicio",
+   "data_registro": "2025-01-21"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/00583b56c29e2da19136c0c0f32d8ff5.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/0a3e3069b0955500858c7b7ddb54e9d2.pdf",
+   "secretario": "JOSE CARLOS DA SILVA",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-01-31",
+   "formato": "exercicio",
+   "data_registro": "2025-01-31"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/9e714186ace62a5e56785388a5e6d31b.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-05-07",
+   "formato": "exercicio",
+   "data_registro": "2025-05-07"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/a93e32b1fce7a36e3114b371900b1478.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-05-07",
+   "formato": "periodo",
+   "data_registro": "2025-05-07"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/e49c8831fe7646736a2f6926d0d7dc9f.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/753f066fa101538e92fb3eb406cdef53.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-06-12",
+   "formato": "periodo",
+   "data_registro": "2025-06-12"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/67fe416ba2f0600d6c3b1298a3d1caaa.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/057ef35b592ec07d495025516e221665.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2025-09-26",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/7f9252dc6ab8b789a6dd2c5145812e2d.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/ba13f3fd6983d63b154a0a89d4994e9c.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/291bffec71afcccbf09a112dff28ada1.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/8f565382e1bb247a5e99382c3941e732.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/c6bcb1c9ec8c518129f9e39a3693b2b9.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/27bc6b1a2fd6ceba55eacd0540237d38.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/6e1af35eabc180f7bd96d196dd652695.pdf",
+   "secretario": "NAYANE DA COSTA PAES LANDIM",
+   "prefeito": "RAIMUNDO NONATO ALVES PAES LANDIM",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/04fbcc6b20af9e3d1eccc8f69bb461ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/33c44e0f5ff8ca4477e7cf91682f6de8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/5c803bf0350b7cf0788965e753cff2f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/6047cf3e29ba78a57be6e1e1be8fc1b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/753f066fa101538e92fb3eb406cdef53.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/7bd277c80b53194acf3d289867396340.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/833fd907721abdd7f4e4a3b365654d88.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/b7eca77f79a3eef935b0589705b543cd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/221135/e49c8831fe7646736a2f6926d0d7dc9f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/00583b56c29e2da19136c0c0f32d8ff5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/057ef35b592ec07d495025516e221665.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/0a3e3069b0955500858c7b7ddb54e9d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/27bc6b1a2fd6ceba55eacd0540237d38.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/291bffec71afcccbf09a112dff28ada1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/371ca1473e93c630f19d8d4d5d9a2456.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/43ebc4cc1e2baf51c14893a63e74a208.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/460e1824af23d036611e7f2a0d73b3c7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/589fd78090c9425b44abdd0415fed832.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/631449c4b111e3e9c110a337c34ce1c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/67fe416ba2f0600d6c3b1298a3d1caaa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/6e1af35eabc180f7bd96d196dd652695.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/72aae9c500ae4e7199bd9f95fcd3d26d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/7f9252dc6ab8b789a6dd2c5145812e2d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/87f76db46f9bd74022599ebd889b8f70.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/8d62c2ff4c444004b740b45b65d7f01c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/8f565382e1bb247a5e99382c3941e732.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/9e6a3c0d9f759cd6969ca132867cb576.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/9e714186ace62a5e56785388a5e6d31b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/a93e32b1fce7a36e3114b371900b1478.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/ba13f3fd6983d63b154a0a89d4994e9c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/c6bcb1c9ec8c518129f9e39a3693b2b9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/e0a95d33b7de06f44d9559243b5b5494.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/f690d8fd64c139a0e2dbe316f66e0b11.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221135/fcc17d3c20bf0e824d21cb4d8df61fcd.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:00"
+}

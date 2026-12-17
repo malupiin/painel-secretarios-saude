@@ -1,0 +1,116 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/527e1fa9f83722192fe911ce32e4a77d.pdf",
+   "secretario": "ANGELA MARIA RABELO DE SOUSA",
+   "prefeito": "JOSIMAR ALVES DE OLIVEIRA",
+   "data_consulta": "2023-03-04",
+   "formato": "exercicio",
+   "data_registro": "2023-03-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/7292ce904844e6270423de4ed2f4ca26.pdf",
+   "secretario": "ANGELA MARIA RABELO DE SOUSA",
+   "prefeito": "JOSIMAR ALVES DE OLIVEIRA",
+   "data_consulta": "2023-03-04",
+   "formato": "exercicio",
+   "data_registro": "2023-03-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/acf600ea0c58716f4f8683f9c60ed042.pdf",
+   "secretario": "ANGELA MARIA RABELO DE SOUSA",
+   "prefeito": "JOSIMAR ALVES DE OLIVEIRA",
+   "data_consulta": "2023-03-06",
+   "formato": "exercicio",
+   "data_registro": "2023-03-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/231ff908c6bcd37bd7f3a0be5266bdbb.pdf",
+   "secretario": "ANGELA MARIA RABELO DE SOUSA",
+   "prefeito": "JOSIMAR ALVES DE OLIVEIRA",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/505ba5514d4cc36850279a8f8a5f408a.pdf",
+   "secretario": "HENRIQUE KAIAN SOUZA FONSECA",
+   "prefeito": "LUIS FERNANDO DE CASTRO BRAGA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/75f79aa87f843a3f4d45cfbf22742221.pdf",
+   "secretario": "HENRIQUE KAIAN SOUZA FONSECA",
+   "prefeito": "LUIS FERNANDO DE CASTRO BRAGA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/33d0bc48e12ff069050361a1167a12bd.pdf",
+   "secretario": "HENRIQUE KAIAN SOUZA FONSECA",
+   "prefeito": "LUIS FERNANDO DE CASTRO BRAGA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/e83be045c8d5ee42db3ba07e256b7587.pdf",
+   "secretario": "HENRIQUE KAIAN SOUZA FONSECA",
+   "prefeito": "LUIS FERNANDO DE CASTRO BRAGA",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/231ff908c6bcd37bd7f3a0be5266bdbb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/527e1fa9f83722192fe911ce32e4a77d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/7292ce904844e6270423de4ed2f4ca26.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/210467/75f79aa87f843a3f4d45cfbf22742221.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/33d0bc48e12ff069050361a1167a12bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/505ba5514d4cc36850279a8f8a5f408a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/acf600ea0c58716f4f8683f9c60ed042.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/210467/e83be045c8d5ee42db3ba07e256b7587.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:38"
+}
