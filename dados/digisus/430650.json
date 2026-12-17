@@ -1,0 +1,388 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/6121d092213069e0678781b75aab5d41.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2022-11-24",
+   "formato": "exercicio",
+   "data_registro": "2022-11-24"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/d6bbe6878416440edefde06dd69e9522.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2022-12-13",
+   "formato": "exercicio",
+   "data_registro": "2022-12-13"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/347a6993fe1f5d4cb292ce0673d5a900.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2022-12-13",
+   "formato": "periodo",
+   "data_registro": "2022-12-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/ab7edb72ccb2f4c67724c512e5f4534a.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/5ba83f4843394082a923f388129a17dc.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/3b6f73100900a3ac65c6614d9d90a73c.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/9073ade250f40914562b011db95c15fc.pdf",
+   "secretario": "RAUL BRAULIO SANT ANNA MONTEIRO",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/d97279bd11fb3467af07d667fba3afdf.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-07-06",
+   "formato": "exercicio",
+   "data_registro": "2023-07-06"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/de3771776656da7b78ab9c17db6dc80c.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-07-06",
+   "formato": "exercicio",
+   "data_registro": "2023-07-06"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/2da3868e524ad8131a82b0f19f74b778.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-09-26",
+   "formato": "exercicio",
+   "data_registro": "2023-09-26"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/0dedba1b1fd9a2d9c8c5dc13c2a622b8.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-09-26",
+   "formato": "exercicio",
+   "data_registro": "2023-09-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/907bd11c2fdc08130fcba403d5c08698.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-12-05",
+   "formato": "exercicio",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/3fca1bad67d661a8fd4e2e2331feb276.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2023-12-05",
+   "formato": "exercicio",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/f65a6c8a2ed91d6d3ea999769b2862bc.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2024-01-19",
+   "formato": "exercicio",
+   "data_registro": "2024-01-19"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/54516efbbf3ff53929910ecc99ed899c.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2024-01-19",
+   "formato": "exercicio",
+   "data_registro": "2024-01-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/b46d1f2e5aaf1d5da4c466649250434b.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2024-03-08",
+   "formato": "exercicio",
+   "data_registro": "2024-03-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/b0df041a68e0307c393ca5e555916bf1.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2024-03-08",
+   "formato": "exercicio",
+   "data_registro": "2024-03-08"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/aaf09cd7e2d137f87e6b8797552cc677.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2024-06-10",
+   "formato": "exercicio",
+   "data_registro": "2024-06-10"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/7e30191d0183b24f22d1812fc0d3ea92.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2024-06-10",
+   "formato": "exercicio",
+   "data_registro": "2024-06-10"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/eb27a3063be8a022e02da8c3d4da1a79.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2025-01-06",
+   "formato": "exercicio",
+   "data_registro": "2025-01-06"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/ce123101ad24ada959848806e9867e6a.pdf",
+   "secretario": "ISABEL DE LACERDA WIATROWSKI",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2025-01-06",
+   "formato": "exercicio",
+   "data_registro": "2025-01-06"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/c1d6f6eb60e060d1b8d4e9afe2a8839b.pdf",
+   "secretario": "MARCO AURELIO TYSKA",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2025-01-06",
+   "formato": "exercicio",
+   "data_registro": "2025-01-06"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/f267525e60b65d7aa35dde13a0aff47e.pdf",
+   "secretario": "ISABEL DE LACERDA WIATROWSKI",
+   "prefeito": "CLENIO BOEIRA DA SILVA",
+   "data_consulta": "2025-01-06",
+   "formato": "exercicio",
+   "data_registro": "2025-01-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/04508d79431983807826de9e57bdffd7.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2025-02-25",
+   "formato": "exercicio",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/18470e2a6d117b4e8346e1ccbcb4ad57.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/e7d81d51a5927a9334f97570889f96ab.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2025-09-03",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/63ef51f62657be2cdfbc00f9c3737cbd.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-10-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/73c8f6d8d30600be858674afe6c157e2.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-10-29",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/b1f8e02a76c193a02242a441d2990064.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/8570ea237ed76f88cc792165384149b0.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2026-02-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/e99d0d499a86ad3872f8c64e0c71aac2.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2026-04-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-29",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/1fe5b2e4156a66d618c5f2716c6799c9.pdf",
+   "secretario": "TAMIRES STACHLEWSKI",
+   "prefeito": "TIAGO ANDRE SZORTYKA",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-05-28",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/54516efbbf3ff53929910ecc99ed899c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/5ba83f4843394082a923f388129a17dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/63ef51f62657be2cdfbc00f9c3737cbd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/73c8f6d8d30600be858674afe6c157e2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/9073ade250f40914562b011db95c15fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/b0df041a68e0307c393ca5e555916bf1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/b46d1f2e5aaf1d5da4c466649250434b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430650/f65a6c8a2ed91d6d3ea999769b2862bc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/04508d79431983807826de9e57bdffd7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/0dedba1b1fd9a2d9c8c5dc13c2a622b8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/18470e2a6d117b4e8346e1ccbcb4ad57.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/1fe5b2e4156a66d618c5f2716c6799c9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/2da3868e524ad8131a82b0f19f74b778.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/347a6993fe1f5d4cb292ce0673d5a900.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/3b6f73100900a3ac65c6614d9d90a73c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/3fca1bad67d661a8fd4e2e2331feb276.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/6121d092213069e0678781b75aab5d41.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/7e30191d0183b24f22d1812fc0d3ea92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/8570ea237ed76f88cc792165384149b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/907bd11c2fdc08130fcba403d5c08698.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/aaf09cd7e2d137f87e6b8797552cc677.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/ab7edb72ccb2f4c67724c512e5f4534a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/b1f8e02a76c193a02242a441d2990064.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/c1d6f6eb60e060d1b8d4e9afe2a8839b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/ce123101ad24ada959848806e9867e6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/d6bbe6878416440edefde06dd69e9522.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/d97279bd11fb3467af07d667fba3afdf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/de3771776656da7b78ab9c17db6dc80c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/e7d81d51a5927a9334f97570889f96ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/e99d0d499a86ad3872f8c64e0c71aac2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/eb27a3063be8a022e02da8c3d4da1a79.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/f267525e60b65d7aa35dde13a0aff47e.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T02:12"
+}
