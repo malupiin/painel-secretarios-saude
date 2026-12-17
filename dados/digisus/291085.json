@@ -1,0 +1,440 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/4f3b2ca55913731f7644c5371c588717.pdf",
+   "secretario": "EPAMINONDAS FERREIRA MOTA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2022-09-04",
+   "formato": "exercicio",
+   "data_registro": "2022-09-04"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/55487084e6feaae90d89f4745124275d.pdf",
+   "secretario": "EPAMINONDAS FERREIRA MOTA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2022-09-04",
+   "formato": "exercicio",
+   "data_registro": "2022-09-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/78a3e0cea4a3655210a16fc8ccbe2957.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/a8766cbac2f47bc1b580e8a3848ba2ea.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2024-04-04",
+   "formato": "exercicio",
+   "data_registro": "2024-04-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/c3942f678b0e89067d273205093c691a.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/0cee1d175d13910cdfc0b0ca8167c060.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5cec25fbc76cae2f8bd740d8485b5d2d.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/328e6c234103e9d903b74e9f6cf2eed7.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/0739037e4eac1a4e83f56c11d0bb0543.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/a61b4d35d7012157a58e7cdb37337f65.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/8c0c12b7b9f8a386a3736bd217e1ca82.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-04-08",
+   "formato": "exercicio",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/96f2903534ce0c1519f71b840986583e.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-04-08",
+   "formato": "exercicio",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/94c38ef9a83b2c07a253218b3ad7ddfb.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/b64cca9b2b0aed7e9c074f25919a5f41.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/d6dd1ba5322ffe3ce76aa6558f1d4350.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-05-17",
+   "formato": "exercicio",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/699eff825c9c9d65902d4a5674d3ab28.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-05-17",
+   "formato": "exercicio",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5d9b88fb51269b6f47f61ca1a7423131.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-05-17",
+   "formato": "exercicio",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/81246f298663fbdc44f04f825e1969a0.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-05-17",
+   "formato": "exercicio",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/8322864d2ae5a0b48a86bcc39e6b23d6.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-05-17",
+   "formato": "exercicio",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/641ec48bf654b78f29054592552c072c.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-05-17",
+   "formato": "exercicio",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/a35e285d159d37b7a126577d1f825d43.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/2d1d38488b471f337d3a985e263aed06.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/b5fbbb48867b05e9e10a74e095a96d32.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2025-11-18",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/e8010761566795ff62658760e1d1a748.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-01-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/4e0151db9962bb15bbb9a1fe9559c518.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-01-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/c6a28cb73492f483371d856111062585.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-01-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/06af8e92ff6511807880bcc10eb83d43.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/f0bb796b411e1dcbc4dcc6f8cab21f7c.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5efd14a147f4a12fda225e068a0507e8.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-06-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5cfba80433d379efaa46f790b242460c.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-06-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/91e450761179e789778619f6f0fa9d75.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/fad5ec8dc4477a7ad34bdca1cfefb4b3.pdf",
+   "secretario": "ODEJONNES BARBOSA PEREIRA",
+   "prefeito": "LOURIVALDO PEREIRA MAIA",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-04",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/06af8e92ff6511807880bcc10eb83d43.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/328e6c234103e9d903b74e9f6cf2eed7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/8c0c12b7b9f8a386a3736bd217e1ca82.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/96f2903534ce0c1519f71b840986583e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/a61b4d35d7012157a58e7cdb37337f65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/a8766cbac2f47bc1b580e8a3848ba2ea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291085/f0bb796b411e1dcbc4dcc6f8cab21f7c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/0739037e4eac1a4e83f56c11d0bb0543.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/0cee1d175d13910cdfc0b0ca8167c060.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/2d1d38488b471f337d3a985e263aed06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/4e0151db9962bb15bbb9a1fe9559c518.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/4f3b2ca55913731f7644c5371c588717.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/55487084e6feaae90d89f4745124275d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5cec25fbc76cae2f8bd740d8485b5d2d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5cfba80433d379efaa46f790b242460c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5d9b88fb51269b6f47f61ca1a7423131.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/5efd14a147f4a12fda225e068a0507e8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/641ec48bf654b78f29054592552c072c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/699eff825c9c9d65902d4a5674d3ab28.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/78a3e0cea4a3655210a16fc8ccbe2957.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/81246f298663fbdc44f04f825e1969a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/8322864d2ae5a0b48a86bcc39e6b23d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/91e450761179e789778619f6f0fa9d75.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/94c38ef9a83b2c07a253218b3ad7ddfb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/a35e285d159d37b7a126577d1f825d43.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/b5fbbb48867b05e9e10a74e095a96d32.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/b64cca9b2b0aed7e9c074f25919a5f41.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/c3942f678b0e89067d273205093c691a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/c6a28cb73492f483371d856111062585.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/d6dd1ba5322ffe3ce76aa6558f1d4350.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/e8010761566795ff62658760e1d1a748.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291085/fad5ec8dc4477a7ad34bdca1cfefb4b3.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:52"
+}

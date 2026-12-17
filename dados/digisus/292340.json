@@ -1,0 +1,603 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/492ac2d29c44fa0230dd8f122918d2e0.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-06-19",
+   "formato": "exercicio",
+   "data_registro": "2023-06-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-01-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/737cc99b19067d7cf7b5ac22bf74822e.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-06-19",
+   "formato": "exercicio",
+   "data_registro": "2023-06-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/c78813407dd41fbc3894d61ecbd0228e.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-06-19",
+   "formato": "periodo",
+   "data_registro": "2023-06-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/7f7377aff82cbf6f9e4587bda7476848.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-10-05",
+   "formato": "exercicio",
+   "data_registro": "2023-10-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/8a9d4b8e5324d009daf672642e4549ec.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-10-05",
+   "formato": "exercicio",
+   "data_registro": "2023-10-05"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-01-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/7afbce742b8d4f5b8e33a6d1c6e9c9dc.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-10-05",
+   "formato": "exercicio",
+   "data_registro": "2023-10-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-01-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/b5dba3323291135742c3858161958f72.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-10-05",
+   "formato": "exercicio",
+   "data_registro": "2023-10-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/2dc9639b1975a65b62374132e307f449.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2023-10-05",
+   "formato": "exercicio",
+   "data_registro": "2023-10-05"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/c559c5e2d811b6e75fec4cbf78f32e73.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-01-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/4085c1e5c3503325606f86e36926ce94.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/66ce1d134cdef81a44c4060cd613403f.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/2005c6e8de932164dd5a7b4c442c2b3b.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/bc7908499ee4df7127d1b8692863a146.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/6396b4c7d8619a8a046f3873717e907d.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/bad101edf2d5eea8680e7181b3730391.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/04a2a9263688527732fc8e606ffe964c.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/5bbec6f7ad4d63b3dca10c49dd0939be.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/35d8ee9e7ae37a0c7032d75694f91073.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-17",
+   "formato": "exercicio",
+   "data_registro": "2024-01-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/4479b98cda96e394aa546409a224626b.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-30",
+   "formato": "exercicio",
+   "data_registro": "2024-01-30"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/92d51781dcbeff32995eb6e9315c21f2.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-30",
+   "formato": "exercicio",
+   "data_registro": "2024-01-30"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/827d4445f20ee2e12c1ca4dc41305902.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-01-30",
+   "formato": "exercicio",
+   "data_registro": "2024-01-30"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/66103f5b505e6a7eb7f91e4554827e27.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/34dfd419246dd543cce592ba960b404d.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/34b7f9e503aa4f852a517d4ee2a3af35.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/f7d304e7236ae3f8899eea05844319cb.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-08-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/f7edf3cf703cec9ee85b093108bb683b.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/b5457bda33af5552e7e5e1b42b4be622.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-08-15"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/8a67ffe0ef962e77541f5577b23ff555.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-08-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/4ab238c9f5f82760c3de0b3d30bd4dae.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-08-16",
+   "formato": "periodo",
+   "data_registro": "2024-08-16"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/825d3e17b2a7b26ae53541c9c46d005d.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-10-29",
+   "formato": "exercicio",
+   "data_registro": "2024-10-29"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/ab50a3e2251056a7ad5733ba0562186d.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-10-29",
+   "formato": "exercicio",
+   "data_registro": "2024-10-29"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/9d30e9e4e8d12bb791af4589a6307d60.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-10-29",
+   "formato": "exercicio",
+   "data_registro": "2024-10-29"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/74b3f91aa74bd2b1003029657e20d409.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-10-29",
+   "formato": "periodo",
+   "data_registro": "2024-10-29"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/57512af54abfc76f2572d040eb60e2eb.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-10-29",
+   "formato": "periodo",
+   "data_registro": "2024-10-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/7b41356cea54845257de772ac071b067.pdf",
+   "secretario": "MARCOS TULIO LARANJEIRA ROCHA",
+   "prefeito": "MANOEL RUBENS VICENTE DA CRUZ",
+   "data_consulta": "2024-10-29",
+   "formato": "periodo",
+   "data_registro": "2024-10-29"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/fd0b3c2bf50f3247ef4293fb4213938c.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/137676a3f448834eb4c319471de53bd2.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2025-07-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/759ba5926936ab33c58799c575f43b5d.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2025-07-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-23",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/30519fd434d93177326ae822b853e747.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2025-07-23",
+   "formato": "periodo",
+   "data_registro": "2025-07-23",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/7b4b34132af19e5f67386eeabab70c83.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/c93dae14131fc3c4c27c00422bd80f86.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/2def06122067ec4a4f7c7d93036819d0.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/da17da6fad73acb26cef84ce775893d4.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/616578c85a1aaa86a1d569bc9cb960c5.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/1edd8c640b5b9eed17a8596dc69f1ad3.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/1d627b51ee5b8b99c9012fd10d3cc19e.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/061c2e261d975906cc671f90509ee19d.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/5baf9a6eab9df8683da6a0b24a4757ec.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/07dcf59e07cd6817c9523119a19d57be.pdf",
+   "secretario": "CARLOS ANDRE SILVA MAGALHAES",
+   "prefeito": "MARCOS TULIO LARANJEIRA ROCHA",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/2def06122067ec4a4f7c7d93036819d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/34b7f9e503aa4f852a517d4ee2a3af35.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/34dfd419246dd543cce592ba960b404d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/492ac2d29c44fa0230dd8f122918d2e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/616578c85a1aaa86a1d569bc9cb960c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/66103f5b505e6a7eb7f91e4554827e27.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/737cc99b19067d7cf7b5ac22bf74822e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/7b41356cea54845257de772ac071b067.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/c78813407dd41fbc3894d61ecbd0228e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/da17da6fad73acb26cef84ce775893d4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/f7d304e7236ae3f8899eea05844319cb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292340/f7edf3cf703cec9ee85b093108bb683b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/04a2a9263688527732fc8e606ffe964c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/061c2e261d975906cc671f90509ee19d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/07dcf59e07cd6817c9523119a19d57be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/137676a3f448834eb4c319471de53bd2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/1d627b51ee5b8b99c9012fd10d3cc19e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/1edd8c640b5b9eed17a8596dc69f1ad3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/2005c6e8de932164dd5a7b4c442c2b3b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/2dc9639b1975a65b62374132e307f449.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/30519fd434d93177326ae822b853e747.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/35d8ee9e7ae37a0c7032d75694f91073.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/4085c1e5c3503325606f86e36926ce94.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/4479b98cda96e394aa546409a224626b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/4ab238c9f5f82760c3de0b3d30bd4dae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/57512af54abfc76f2572d040eb60e2eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/5baf9a6eab9df8683da6a0b24a4757ec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/5bbec6f7ad4d63b3dca10c49dd0939be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/6396b4c7d8619a8a046f3873717e907d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/66ce1d134cdef81a44c4060cd613403f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/74b3f91aa74bd2b1003029657e20d409.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/759ba5926936ab33c58799c575f43b5d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/7afbce742b8d4f5b8e33a6d1c6e9c9dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/7b4b34132af19e5f67386eeabab70c83.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/7f7377aff82cbf6f9e4587bda7476848.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/825d3e17b2a7b26ae53541c9c46d005d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/827d4445f20ee2e12c1ca4dc41305902.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/8a67ffe0ef962e77541f5577b23ff555.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/8a9d4b8e5324d009daf672642e4549ec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/92d51781dcbeff32995eb6e9315c21f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/9d30e9e4e8d12bb791af4589a6307d60.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/ab50a3e2251056a7ad5733ba0562186d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/b5457bda33af5552e7e5e1b42b4be622.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/b5dba3323291135742c3858161958f72.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/bad101edf2d5eea8680e7181b3730391.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/bc7908499ee4df7127d1b8692863a146.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/c559c5e2d811b6e75fec4cbf78f32e73.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/c93dae14131fc3c4c27c00422bd80f86.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292340/fd0b3c2bf50f3247ef4293fb4213938c.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:44"
+}

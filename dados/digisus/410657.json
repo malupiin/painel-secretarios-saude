@@ -1,0 +1,451 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/eea17e868de708da68a0ee3258b04ccc.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-04-04",
+   "formato": "exercicio",
+   "data_registro": "2023-04-04"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-06-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/2dc27b293a52d2a444966067a25e051f.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-04-05",
+   "formato": "exercicio",
+   "data_registro": "2023-04-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-06-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/afe6661e5a70bfd7d12ab2349925b383.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-04-05",
+   "formato": "exercicio",
+   "data_registro": "2023-04-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/7bd2f058a3a7b316ef07e665fecad047.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-09-11",
+   "formato": "exercicio",
+   "data_registro": "2023-09-11"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/424628648ffba2e3624331d5be179332.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-09-12",
+   "formato": "exercicio",
+   "data_registro": "2023-09-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/3d166d2ba8b76787e1ac24495fe0ae66.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-09-12",
+   "formato": "exercicio",
+   "data_registro": "2023-09-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/2511ba638809583317a00a817bd2e835.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-09-12",
+   "formato": "exercicio",
+   "data_registro": "2023-09-12"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/f4ca8cd6263589c9510833d6a2940077.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-09-19",
+   "formato": "exercicio",
+   "data_registro": "2023-09-19"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/5ef4d607df30876844ada63471fdd966.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2023-09-19",
+   "formato": "exercicio",
+   "data_registro": "2023-09-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/6d243cddf5c2a3ebbf10b6da6a5ddcec.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/7bdf615f8e12b2fa46aa93e42f7ba3df.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/8465673cd31d843782fb2763157cac6f.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/45d892b538ea4846249574319e35b010.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2024-01-24",
+   "formato": "exercicio",
+   "data_registro": "2024-01-24"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/b98e272cb98b1822d62a6c7896c88835.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/52db611022eae3fcf50216ee7867115d.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/9ed8f8a1a221cd28266753abf7572a0c.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/36f18f3d094a76264502d7bb1e1de541.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/ff49286665474ce4e6d41e2f774ae1d4.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/5fb91505ab1f808e9f9bbd975c487056.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/25bc5bcb795c1ae9f08e38639c1f0e41.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/1e0c259114cd2860623b3cd99c80883f.pdf",
+   "secretario": "CLEUSA BOSA PINZON",
+   "prefeito": "LEONIR ANT¿NIO GELHEN",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/4ac2f1be119136e3b85f9f0f953ed291.pdf",
+   "secretario": "DIANE TEREZINHA TURMINA",
+   "prefeito": "RENI KOVALSKI",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/d6386e0e892aa4e8f8678db6886f03fe.pdf",
+   "secretario": "DIANE TEREZINHA TURMINA",
+   "prefeito": "RENI KOVALSKI",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/11e03bfd7da04b63fb11797d50016d57.pdf",
+   "secretario": "GIZELI DIENI GESSER GONCALVES",
+   "prefeito": "JULIANO MORELLI",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/41c0c49d352953ae8dc92a7263b75243.pdf",
+   "secretario": "GIZELI DIENI GESSER GONCALVES",
+   "prefeito": "JULIANO MORELLI",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/946b699f8fa059a84b490fe2f1b9e6d7.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/1c879bb653fcb14772bfe873c96cd4b4.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/b40eee962d6a434d9c183c75e18e608b.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/f427ac10330f8189b465724f51144289.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-03-09",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/0e9367645d61579e62bc103910138151.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/e24dfcb42361cea11c0db479289ba48f.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-08-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/c4e74e9c32aaa81e6714a7659b7fcaa4.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/6385250845853d2a2a9b581248b9cc36.pdf",
+   "secretario": "FABIELE KREFF CARDOSO",
+   "prefeito": "JEAN CARLOS CARDOSO",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/1e0c259114cd2860623b3cd99c80883f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/45d892b538ea4846249574319e35b010.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/5fb91505ab1f808e9f9bbd975c487056.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/8465673cd31d843782fb2763157cac6f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/b40eee962d6a434d9c183c75e18e608b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410657/f427ac10330f8189b465724f51144289.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/0e9367645d61579e62bc103910138151.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/11e03bfd7da04b63fb11797d50016d57.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/1c879bb653fcb14772bfe873c96cd4b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/2511ba638809583317a00a817bd2e835.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/25bc5bcb795c1ae9f08e38639c1f0e41.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/2dc27b293a52d2a444966067a25e051f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/36f18f3d094a76264502d7bb1e1de541.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/3d166d2ba8b76787e1ac24495fe0ae66.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/41c0c49d352953ae8dc92a7263b75243.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/424628648ffba2e3624331d5be179332.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/4ac2f1be119136e3b85f9f0f953ed291.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/52db611022eae3fcf50216ee7867115d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/5ef4d607df30876844ada63471fdd966.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/6385250845853d2a2a9b581248b9cc36.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/6d243cddf5c2a3ebbf10b6da6a5ddcec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/7bd2f058a3a7b316ef07e665fecad047.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/7bdf615f8e12b2fa46aa93e42f7ba3df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/946b699f8fa059a84b490fe2f1b9e6d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/9ed8f8a1a221cd28266753abf7572a0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/afe6661e5a70bfd7d12ab2349925b383.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/b98e272cb98b1822d62a6c7896c88835.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/c4e74e9c32aaa81e6714a7659b7fcaa4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/d6386e0e892aa4e8f8678db6886f03fe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/e24dfcb42361cea11c0db479289ba48f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/eea17e868de708da68a0ee3258b04ccc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/f4ca8cd6263589c9510833d6a2940077.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410657/ff49286665474ce4e6d41e2f774ae1d4.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:00"
+}
