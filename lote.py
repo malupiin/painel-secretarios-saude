@@ -51,9 +51,12 @@ def main():
     ap.add_argument("--max-minutos", type=float, default=320)
     ap.add_argument("--dias-atualizacao", type=int, default=7)
     ap.add_argument("--inicio", default="2023-01-01")
+    ap.add_argument("--reverso", action="store_true", help="começa pelo fim da fila (coleta local em paralelo ao Actions)")
     a = ap.parse_args()
     t0 = time.time()
     fila = alvos([u.upper() for u in a.ufs], a.shard, a.shards, a.dias_atualizacao)
+    if a.reverso:
+        fila = [m for m in fila if not (DADOS / f"{m['ibge7']}.json").exists()][::-1]
     R.log(f"Fatia {a.shard + 1}/{a.shards}: {len(fila)} municípios na fila")
     feitos = 0
     R.PRAZO = t0 + a.max_minutos * 60
