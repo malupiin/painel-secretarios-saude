@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "ibge": "1100049",
+  "municipio": "Cacoal",
+  "uf": "RO",
+  "anterior": "Aline Barros Sulzbach",
+  "novo": "Meila Witt Silva",
+  "data_troca": "2026-12-17",
+  "troca_desde": "2026-12-16",
+  "precisao": "intervalo",
+  "fonte": "Troca entre 16/12/2026 e 17/12/2026: 1º registro em Cadastro SIOPS coletado em 17/12/2026",
+  "detectado_em": "2026-12-17T18:58"
+ },
+ {
+  "ibge": "2608750",
+  "municipio": "Lagoa Grande",
+  "uf": "PE",
+  "anterior": "Ana Lucia de Araujo",
+  "novo": "Greicy Amorim Oliveira Gabriel",
+  "data_troca": "2026-12-17",
+  "troca_desde": "2026-12-16",
+  "precisao": "intervalo",
+  "fonte": "Troca entre 16/12/2026 e 17/12/2026: 1º registro em Cadastro SIOPS coletado em 17/12/2026",
+  "detectado_em": "2026-12-17T18:58"
+ }
+]
