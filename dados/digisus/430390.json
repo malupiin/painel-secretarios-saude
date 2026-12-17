@@ -1,0 +1,481 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/94b0ede553d321ee8a4d571e1d49eb78.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/93acb5fc187a7a6bdc02b71c02d2abe5.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/5c25eb6c3dcf914bfca339a42cb36f99.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-02-14",
+   "formato": "exercicio",
+   "data_registro": "2023-02-14"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/9718f0006d879bd4458ce090698ab45b.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-02-14",
+   "formato": "exercicio",
+   "data_registro": "2023-02-14"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/59637f1ac501726b255e07f1945e9665.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-06-14",
+   "formato": "exercicio",
+   "data_registro": "2023-06-14"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/9701574c51fe2f581756beefdc9e31f7.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-06-14",
+   "formato": "exercicio",
+   "data_registro": "2023-06-14"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/3773a58d701c2d2a801494099e1cedab.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-10-10",
+   "formato": "exercicio",
+   "data_registro": "2023-10-10"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/3049051844d93f1fe501d0ee577c76b3.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2023-10-10",
+   "formato": "exercicio",
+   "data_registro": "2023-10-10"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/2996c31143453e7434ce3deea72c5155.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/b5a352d95cbbab05e51369a82214b3e4.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/e91365ffa4fceb10971c6c60a4d00ecf.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/330a69df2940a2dee9cdf5d242769f06.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/42cc752d07ce18a87cd54e527842eaa6.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/e0fcc290b2202b0e8574a27170ecd6bb.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/92fc790d8731b71e6272eec9afe9bbcf.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/c5374411190785867554ab9439c1da12.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/869833b1cf3ee292c868990e6ae368fe.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/08c33c1499cd69a4c90d4552bee77868.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/08fafc8da82bcf6d2a983c919ea65f20.pdf",
+   "secretario": "SUZANA AMBROS PEREIRA",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/ca4442d526cd5c099611dcb7bb9cbe7a.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-09-11",
+   "formato": "exercicio",
+   "data_registro": "2024-09-11"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/a08ffc9054d43486c32716ff6e8a8f7f.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2024-09-11",
+   "formato": "exercicio",
+   "data_registro": "2024-09-11"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/6f5dee6bff19b48d8c25c49012e62b4c.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "LUCIANO LIBORIO BAPTISTA ORSI",
+   "data_consulta": "2025-01-14",
+   "formato": "exercicio",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/7d63d80e5a891b193c8164b793226f58.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-03-17",
+   "formato": "exercicio",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/f1556d3e52cef6e4e215648edb053a6b.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-03-17",
+   "formato": "exercicio",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/85ff59ed4947ebe8b4d44800e1eb6d9b.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-03-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/9ee0f1e135cede811dec3be154fff15e.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-04-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/3f85fb56e115bcb10799643c2a042436.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-04-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/6ce1d5ad2a21a437ca217ac91d212aad.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-04-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/a7d59582103bedb2d9636be9eacb4782.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/d261516d2b347421e20127e317bc93c1.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/1eda9974bb98c91132d65c99ab00f3ef.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/f9eceabbb162aec23e216ab356e6791e.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2025-12-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-02",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/d664b361e206460a2173b5d62d7f4aef.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/94eef37fb941387903736eb8f7c8e437.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/ce7a35453a32cb1d90b3031ebb12cbf3.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/587af59d19d4d4741dbeb478f20f4e01.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/5935d3e0d5850ab7a99defcc7ed0745e.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/0557243aed7039bc1b7bfdac8bd714e0.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/ab09ff5cb589d75c14bb7dacf06166ff.pdf",
+   "secretario": "LUANA CAROLINE SCHNORR",
+   "prefeito": "GIOVANI BATISTA FELTES",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/1eda9974bb98c91132d65c99ab00f3ef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/42cc752d07ce18a87cd54e527842eaa6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/92fc790d8731b71e6272eec9afe9bbcf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/93acb5fc187a7a6bdc02b71c02d2abe5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/94b0ede553d321ee8a4d571e1d49eb78.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/b5a352d95cbbab05e51369a82214b3e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/e0fcc290b2202b0e8574a27170ecd6bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430390/f9eceabbb162aec23e216ab356e6791e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/0557243aed7039bc1b7bfdac8bd714e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/08c33c1499cd69a4c90d4552bee77868.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/08fafc8da82bcf6d2a983c919ea65f20.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/2996c31143453e7434ce3deea72c5155.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/3049051844d93f1fe501d0ee577c76b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/330a69df2940a2dee9cdf5d242769f06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/3773a58d701c2d2a801494099e1cedab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/3f85fb56e115bcb10799643c2a042436.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/587af59d19d4d4741dbeb478f20f4e01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/5935d3e0d5850ab7a99defcc7ed0745e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/59637f1ac501726b255e07f1945e9665.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/5c25eb6c3dcf914bfca339a42cb36f99.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/6ce1d5ad2a21a437ca217ac91d212aad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/6f5dee6bff19b48d8c25c49012e62b4c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/7d63d80e5a891b193c8164b793226f58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/85ff59ed4947ebe8b4d44800e1eb6d9b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/869833b1cf3ee292c868990e6ae368fe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/94eef37fb941387903736eb8f7c8e437.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/9701574c51fe2f581756beefdc9e31f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/9718f0006d879bd4458ce090698ab45b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/9ee0f1e135cede811dec3be154fff15e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/a08ffc9054d43486c32716ff6e8a8f7f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/a7d59582103bedb2d9636be9eacb4782.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/ab09ff5cb589d75c14bb7dacf06166ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/c5374411190785867554ab9439c1da12.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/ca4442d526cd5c099611dcb7bb9cbe7a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/ce7a35453a32cb1d90b3031ebb12cbf3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/d261516d2b347421e20127e317bc93c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/d664b361e206460a2173b5d62d7f4aef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/e91365ffa4fceb10971c6c60a4d00ecf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430390/f1556d3e52cef6e4e215648edb053a6b.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T03:03"
+}

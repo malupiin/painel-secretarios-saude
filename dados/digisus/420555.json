@@ -1,0 +1,396 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/271f0c4166b96c8180a1f2e55318449d.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-03-13",
+   "formato": "exercicio",
+   "data_registro": "2023-03-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/a7f5d00b40a3f3f0072da0f1ee1026cd.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-03-13",
+   "formato": "periodo",
+   "data_registro": "2023-03-13"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/61a05212e95b94f7a6ec8ae0cfb61376.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-03-15",
+   "formato": "exercicio",
+   "data_registro": "2023-03-15"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/f78a5626b135dd662bc7b05e11517e46.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-03-15",
+   "formato": "exercicio",
+   "data_registro": "2023-03-15"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/89335240cd88f7877cb3de630a7dd68a.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-07-12",
+   "formato": "exercicio",
+   "data_registro": "2023-07-12"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/06a91dfc7a1e462eeade42a74d7d89ea.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-07-12",
+   "formato": "exercicio",
+   "data_registro": "2023-07-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/15c8ce9d9a799b4250efeb451a50a90c.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-11-30",
+   "formato": "exercicio",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/2b8c3c17991809a48110e591b1193584.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-11-30",
+   "formato": "exercicio",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/be68c0741de48a183c208e345f899f42.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-11-30",
+   "formato": "exercicio",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/2ac38c3e6c6ffb898fc9b06bd837ec1a.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2023-11-30",
+   "formato": "exercicio",
+   "data_registro": "2023-11-30"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/e31403900dbaed15cab054b6d40dafde.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-03-28",
+   "formato": "exercicio",
+   "data_registro": "2024-03-28"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/895bbf7a9a2e2a85ae3b00c8a45c7ffc.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-03-28",
+   "formato": "exercicio",
+   "data_registro": "2024-03-28"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/38c14c5d675074225458b91c50d8372c.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-03-28",
+   "formato": "exercicio",
+   "data_registro": "2024-03-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/98a107b8b766413af82a37d65dc63b9a.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-05-23",
+   "formato": "exercicio",
+   "data_registro": "2024-05-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/804d6ddc3a8b8f967ac6911fb9f905be.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-05-23",
+   "formato": "exercicio",
+   "data_registro": "2024-05-23"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/e24023306c9e7559fdf8336c3803fb29.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-05-23",
+   "formato": "exercicio",
+   "data_registro": "2024-05-23"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/ae38f0d770468cff13b679b49708e4fc.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-05-23",
+   "formato": "exercicio",
+   "data_registro": "2024-05-23"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/2c5a16d57bd241655bd438467cd06b34.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-10-31",
+   "formato": "exercicio",
+   "data_registro": "2024-10-31"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/236ab16738b4f546948c07f4e16275b3.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2024-10-31",
+   "formato": "exercicio",
+   "data_registro": "2024-10-31"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/34c4960a3e330e6ccd5309a08f46b542.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2025-03-05",
+   "formato": "exercicio",
+   "data_registro": "2025-03-05"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/b423f9f06f9cf9ebb655e66e5b395770.pdf",
+   "secretario": "VENERANDA FAQUIM PILON",
+   "prefeito": "JAIR DA SILVA RIBEIRO",
+   "data_consulta": "2025-03-05",
+   "formato": "exercicio",
+   "data_registro": "2025-03-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/46fea02511235d440741ca7f57d84f66.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-05-26",
+   "formato": "exercicio",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/e1473e0dc95930a40802b645bb879adc.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-05-26",
+   "formato": "exercicio",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/4bdbfb13da53c55340b51bd3bb370ed9.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/5659857b95d18a8ecbb5d5a3a72292c6.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-09-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/67873f582befe288d41f2d7815616dda.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/fa878914f945c8b2f2bf3660c941de1f.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/1ad95883d6821ffa8007cf8ed82c197a.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2025-11-11",
+   "formato": "periodo",
+   "data_registro": "2025-11-11",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/ee8e9910fe593de9d810555c28a75d10.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/a20748caf286dfa250fe156cf466165c.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/7a048357519114c6d48b95ed6608386c.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2026-07-09",
+   "formato": "periodo",
+   "data_registro": "2026-07-09",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/a39417f192d06f8b09779b5df83f735e.pdf",
+   "secretario": "ADHEMAR KAZURO OGAWA",
+   "prefeito": "IVO JOSE MAZZUCO",
+   "data_consulta": "2026-07-09",
+   "formato": "periodo",
+   "data_registro": "2026-07-09",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/1ad95883d6821ffa8007cf8ed82c197a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/271f0c4166b96c8180a1f2e55318449d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/34c4960a3e330e6ccd5309a08f46b542.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/38c14c5d675074225458b91c50d8372c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/895bbf7a9a2e2a85ae3b00c8a45c7ffc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/a7f5d00b40a3f3f0072da0f1ee1026cd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/b423f9f06f9cf9ebb655e66e5b395770.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420555/e31403900dbaed15cab054b6d40dafde.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/06a91dfc7a1e462eeade42a74d7d89ea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/15c8ce9d9a799b4250efeb451a50a90c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/236ab16738b4f546948c07f4e16275b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/2ac38c3e6c6ffb898fc9b06bd837ec1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/2b8c3c17991809a48110e591b1193584.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/2c5a16d57bd241655bd438467cd06b34.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/46fea02511235d440741ca7f57d84f66.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/4bdbfb13da53c55340b51bd3bb370ed9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/5659857b95d18a8ecbb5d5a3a72292c6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/61a05212e95b94f7a6ec8ae0cfb61376.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/67873f582befe288d41f2d7815616dda.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/7a048357519114c6d48b95ed6608386c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/804d6ddc3a8b8f967ac6911fb9f905be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/89335240cd88f7877cb3de630a7dd68a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/98a107b8b766413af82a37d65dc63b9a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/a20748caf286dfa250fe156cf466165c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/a39417f192d06f8b09779b5df83f735e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/ae38f0d770468cff13b679b49708e4fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/be68c0741de48a183c208e345f899f42.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/e1473e0dc95930a40802b645bb879adc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/e24023306c9e7559fdf8336c3803fb29.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/ee8e9910fe593de9d810555c28a75d10.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/f78a5626b135dd662bc7b05e11517e46.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420555/fa878914f945c8b2f2bf3660c941de1f.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T03:10"
+}
