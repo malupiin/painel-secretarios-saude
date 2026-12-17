@@ -1,0 +1,60 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260640/2ad000bf04e05f9434240121384417f3.pdf",
+   "secretario": "LAERCIO ROBERTO LEMOS DE SOUZA",
+   "prefeito": "JOSELITO GOMES DA SILVA",
+   "data_consulta": "2023-02-15",
+   "formato": "exercicio",
+   "data_registro": "2023-02-15"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260640/264aff49199cb1eecbfc40b9a9927d5f.pdf",
+   "secretario": "LAERCIO ROBERTO LEMOS DE SOUZA",
+   "prefeito": "JOSELITO GOMES DA SILVA",
+   "data_consulta": "2023-02-15",
+   "formato": "exercicio",
+   "data_registro": "2023-02-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-07-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260640/fecf1c01fa22584a726affb7f5065dc8.pdf",
+   "secretario": "VIVIANY CAVALCANTE DE OLIVEIRA",
+   "prefeito": "JOSELITO GOMES DA SILVA",
+   "data_consulta": "2025-07-14",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260640/c71777bd71a464f4d4c9823f78ede1dc.pdf",
+   "secretario": "VIVIANE RIBEIRO SALGADO SANJURJO",
+   "prefeito": "JOSELITO GOMES DA SILVA",
+   "data_consulta": "2026-06-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260640/264aff49199cb1eecbfc40b9a9927d5f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260640/c71777bd71a464f4d4c9823f78ede1dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260640/fecf1c01fa22584a726affb7f5065dc8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260640/2ad000bf04e05f9434240121384417f3.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:24"
+}

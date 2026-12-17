@@ -1,0 +1,626 @@
+{
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/bdbfecc43f7eb37144d23d485120eedd.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2022-11-28",
+   "formato": "exercicio",
+   "data_registro": "2022-11-28"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-06-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/aec77e230ed992649373bd4f4532b35e.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2022-11-28",
+   "formato": "exercicio",
+   "data_registro": "2022-11-28"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b01e08e8355c8147e4cfbeb8ec04d00b.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2023-01-11",
+   "formato": "exercicio",
+   "data_registro": "2023-01-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-06-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/75fc259466637af3c076dd89d30a0225.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2023-01-11",
+   "formato": "exercicio",
+   "data_registro": "2023-01-11"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/e427f8cef2799320814633bcb2a23038.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-03-25",
+   "formato": "exercicio",
+   "data_registro": "2024-03-25"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-06-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a9f385fa3076b679acf5261ea850bbd9.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-03-25",
+   "formato": "exercicio",
+   "data_registro": "2024-03-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/6b82b8823ed16223589a4ac4b30d163d.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-03-25",
+   "formato": "periodo",
+   "data_registro": "2024-03-25"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/fc39c7beecf15cb93835566eaddfbfd5.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/2073543a82e9267e3038b4ee72ce855d.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/9716b07a6eed0332dda2abab8f98cf2e.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/0335c79d4181bf8bfc7b89bcb2d921d4.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-05-28",
+   "formato": "exercicio",
+   "data_registro": "2024-05-28"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-08-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/cd6e9ee3ea80e7aabf1cca559c8df403.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-05-28",
+   "formato": "exercicio",
+   "data_registro": "2024-05-28"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-08-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/f3c4091203e898f63850d5d0db1724d6.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-05-28",
+   "formato": "exercicio",
+   "data_registro": "2024-05-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/f87f69c6b04fe44f45ab10c2144038be.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/163f564cf00f817cad23da5be6e42768.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a8aa94f17928346d344db728b08702f2.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-11",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/ff5b07288588604ce0c0756f7583d8ca.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-08-14",
+   "formato": "exercicio",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/3542dc8c63d8dff454d38509f161741d.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-08-14",
+   "formato": "exercicio",
+   "data_registro": "2024-08-14"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/00d9f504f57ae82a689b1f9875379241.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-08-16",
+   "formato": "exercicio",
+   "data_registro": "2024-08-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b973fca5ee6e13fbf606ac4c039375a2.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-08-16",
+   "formato": "exercicio",
+   "data_registro": "2024-08-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/c7613c1e16180a352b04b646de213856.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-08-16",
+   "formato": "exercicio",
+   "data_registro": "2024-08-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/f868d8f2f8aa905c5e667ae57dbf3308.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-08-16",
+   "formato": "exercicio",
+   "data_registro": "2024-08-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/f7c8bb2e82201451a7c054e5cc10fc67.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-12-16",
+   "formato": "exercicio",
+   "data_registro": "2024-12-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/e6d4a6b5f31e258e971e79030aa4ba65.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2024-12-16",
+   "formato": "exercicio",
+   "data_registro": "2024-12-16"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/6f032f1dbbf197777799a36b7780b6a1.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-24",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/848637c940932ea5682f943a26e793a7.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-07-24",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/ff81c68b8d9948a9d107974d62cfd4a4.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/ad5462bcc1477f40d2ef98b31148e121.pdf",
+   "secretario": "JOSE ADEILSON DOS SANTOS",
+   "prefeito": "JOSE ARAKEM ARAGAO",
+   "data_consulta": "2025-08-18",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/27bc63a6c528bfa547543dc346b80697.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b13e708b5a6c8a665ade8fad5bc97ea2.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b5e30d86c5f701321fe8fb96961384cb.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/64c29e504df7669e03c5f5aa21d58b73.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/40cffb10668eaf0adc90de22e054f478.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a30affdb19bbcdfecd40e2e559fbd986.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/6f848588a9b7e5a4950c42cbf5b900ab.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/aa23642175a3de2328ce7c086c55738a.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2025-09-30",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/eaafc053e3acb4c1b4c1c27d0224ad09.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/c60293581cfee73aca90f971e08efac5.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/6348bd9b47d2a7ea73db3abdc3324d2a.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/8370417e8e370511cc3709bc49273f26.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/ed2a38be7450855f33ced3e517229f84.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-01-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/f73df7760e820ec3006bb506b9308778.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/cc952d9c4920cd533a4cdca40294ded5.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/e18b0728070462b1f09dc2859cc8eba9.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/3e0bbe977467d6812c27d451abeb33e6.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a1f3b17584a157155327c2af7b539bcc.pdf",
+   "secretario": "EDIZIO DOS SANTOS",
+   "prefeito": "JOSE NICARCIO DE ARAGAO",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/0335c79d4181bf8bfc7b89bcb2d921d4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/6348bd9b47d2a7ea73db3abdc3324d2a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/ad5462bcc1477f40d2ef98b31148e121.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/cd6e9ee3ea80e7aabf1cca559c8df403.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/e6d4a6b5f31e258e971e79030aa4ba65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/f3c4091203e898f63850d5d0db1724d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/f73df7760e820ec3006bb506b9308778.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/f7c8bb2e82201451a7c054e5cc10fc67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280260/ff81c68b8d9948a9d107974d62cfd4a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/00d9f504f57ae82a689b1f9875379241.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/163f564cf00f817cad23da5be6e42768.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/2073543a82e9267e3038b4ee72ce855d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/27bc63a6c528bfa547543dc346b80697.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/3542dc8c63d8dff454d38509f161741d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/3e0bbe977467d6812c27d451abeb33e6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/40cffb10668eaf0adc90de22e054f478.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/64c29e504df7669e03c5f5aa21d58b73.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/6b82b8823ed16223589a4ac4b30d163d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/6f032f1dbbf197777799a36b7780b6a1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/6f848588a9b7e5a4950c42cbf5b900ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/75fc259466637af3c076dd89d30a0225.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/8370417e8e370511cc3709bc49273f26.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/848637c940932ea5682f943a26e793a7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/9716b07a6eed0332dda2abab8f98cf2e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a1f3b17584a157155327c2af7b539bcc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a30affdb19bbcdfecd40e2e559fbd986.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a8aa94f17928346d344db728b08702f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/a9f385fa3076b679acf5261ea850bbd9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/aa23642175a3de2328ce7c086c55738a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/aec77e230ed992649373bd4f4532b35e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b01e08e8355c8147e4cfbeb8ec04d00b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b13e708b5a6c8a665ade8fad5bc97ea2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b5e30d86c5f701321fe8fb96961384cb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/b973fca5ee6e13fbf606ac4c039375a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/bdbfecc43f7eb37144d23d485120eedd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/c60293581cfee73aca90f971e08efac5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/c7613c1e16180a352b04b646de213856.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/cc952d9c4920cd533a4cdca40294ded5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/e18b0728070462b1f09dc2859cc8eba9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/e427f8cef2799320814633bcb2a23038.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/eaafc053e3acb4c1b4c1c27d0224ad09.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/ed2a38be7450855f33ced3e517229f84.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/f868d8f2f8aa905c5e667ae57dbf3308.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/f87f69c6b04fe44f45ab10c2144038be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/fc39c7beecf15cb93835566eaddfbfd5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280260/ff5b07288588604ce0c0756f7583d8ca.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:13"
+}

@@ -1,0 +1,97 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/35b429acbfeb6078d777b4b56fea1007.pdf",
+   "secretario": "SARABELLE DE ARAUJO OLIVEIRA",
+   "prefeito": "ERIVALDO DE MELO LIMA",
+   "data_consulta": "2023-09-29",
+   "formato": "exercicio",
+   "data_registro": "2023-09-29"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/d9c4853685be3ddfd0162477ff98e3ec.pdf",
+   "secretario": "SARABELLE DE ARAUJO OLIVEIRA",
+   "prefeito": "ERIVALDO DE MELO LIMA",
+   "data_consulta": "2023-09-29",
+   "formato": "exercicio",
+   "data_registro": "2023-09-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/d3c2a4e01bd6fbaae54fdf53d80d1ca0.pdf",
+   "secretario": "SARABELLE DE ARAUJO OLIVEIRA",
+   "prefeito": "ERIVALDO DE MELO LIMA",
+   "data_consulta": "2024-04-17",
+   "formato": "exercicio",
+   "data_registro": "2024-04-17"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/5445978a935de1b7ce3f5f6581a7c94f.pdf",
+   "secretario": "SARABELLE DE ARAUJO OLIVEIRA",
+   "prefeito": "ERIVALDO DE MELO LIMA",
+   "data_consulta": "2024-04-17",
+   "formato": "periodo",
+   "data_registro": "2024-04-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/9aa92a35b022a22cb72fcc5f3a8ecd46.pdf",
+   "secretario": "SARABELLE DE ARAUJO OLIVEIRA",
+   "prefeito": "ERIVALDO DE MELO LIMA",
+   "data_consulta": "2025-08-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/4ee2ad6ec79028dd60cd52e17a4f28d6.pdf",
+   "secretario": "SARABELLE DE ARAUJO OLIVEIRA",
+   "prefeito": "ERIVALDO DE MELO LIMA",
+   "data_consulta": "2025-08-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/21a4d714be903b590f212a1eff8b9c65.pdf",
+   "secretario": "VALKIRIA CAMPOS BRANDAO CARVALHO",
+   "prefeito": "MARIA FABIANA FARIAS DE ALENCAR",
+   "data_consulta": "2026-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/21a4d714be903b590f212a1eff8b9c65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/35b429acbfeb6078d777b4b56fea1007.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/4ee2ad6ec79028dd60cd52e17a4f28d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/5445978a935de1b7ce3f5f6581a7c94f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/9aa92a35b022a22cb72fcc5f3a8ecd46.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/d3c2a4e01bd6fbaae54fdf53d80d1ca0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270500/d9c4853685be3ddfd0162477ff98e3ec.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:15"
+}

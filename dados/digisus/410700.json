@@ -1,0 +1,411 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/afcaf4fc15edc2a7df5c12f3d8f879f9.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-04",
+   "formato": "exercicio",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/eaf2c71a05ca4bc25b4801f0b8ee7d45.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-04",
+   "formato": "exercicio",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/72414933a052e57d26916eff8a96fe69.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-04",
+   "formato": "exercicio",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/b77cdfb0858afe2a02559ce936d803b4.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-04",
+   "formato": "exercicio",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/f663a08718e582ed0ce8f4afcfd9ce55.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-04",
+   "formato": "exercicio",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/922f64efdfdf8ee7284bc7a30cb19754.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-04",
+   "formato": "periodo",
+   "data_registro": "2024-12-04"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/e3a03017348886eb6bf8a09261bb93d8.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/0034984dc765eead8ff2de81dc4d7543.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/0f38c78ac4194841060c71acccdaa672.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/5a616018b2e7f5d05d5da9213576d4a4.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-09",
+   "formato": "exercicio",
+   "data_registro": "2024-12-09"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/365fab04fe3dce47058e18fa23b779e3.pdf",
+   "secretario": "CHRISTIANO GIUNTA BORGES",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2024-12-09",
+   "formato": "periodo",
+   "data_registro": "2024-12-09"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/0b3920d91e2de2249dc6691bcdba35aa.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-02-12"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/fd9a7496d881324d4f59b5a5efb7c6af.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-12",
+   "formato": "periodo",
+   "data_registro": "2025-02-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/0601aca42dfc293fae5ed7d576676494.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-27",
+   "formato": "exercicio",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/e9deec4b9b1675af1410581ec14957b7.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/e9f4e8ace41e8d7ea7ab0192ef6f617f.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/220df57dc0c242c5e94e08c9b1929677.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/99a47537d891ea2c5e06524aac772178.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/5cf6d3bf8c2cf5a427b7ec06623f2b13.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-02-27",
+   "formato": "periodo",
+   "data_registro": "2025-02-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/a6038bdaa23538d52a5e2d85e5408407.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-04-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-16"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/cd50b3d929f75e8ead3984f93b18bc60.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-04-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-16"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/bf371756c77433d89f352bb33dbaaa84.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-04-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-16"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/f5db029891b63ba3c49226edd752e347.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "NATA NAEL MOURA DOS SANTOS",
+   "data_consulta": "2025-04-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-16"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/7071683510c1d72070c5fec3e5a4cb08.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/11d71b411b791d685662368dd6231154.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/86ac233924d299a8f5f09487f2ba5859.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/d6cde75af75a915bb7f2878061dc9a4f.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/90182a4e56bac137bcf5c1177e35531e.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/c725a38a2bc094ea9df84beb425b2cd8.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-11-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/247e742f5a82d85070cd6f11cfcd2d1e.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/82fcc64d5c548a5b7afd5117788a7583.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/7cdebe2b05e75f310ddb49bf38c2ba21.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2026-08-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-18",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/039505db21adf473d92bbf69d901b31d.pdf",
+   "secretario": "LUIZ VANTUIL AJUZ",
+   "prefeito": "CHRISTIANO GIUNTA BORGES",
+   "data_consulta": "2026-08-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-18",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/0601aca42dfc293fae5ed7d576676494.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/5cf6d3bf8c2cf5a427b7ec06623f2b13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/72414933a052e57d26916eff8a96fe69.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/86ac233924d299a8f5f09487f2ba5859.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/d6cde75af75a915bb7f2878061dc9a4f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/eaf2c71a05ca4bc25b4801f0b8ee7d45.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/f5db029891b63ba3c49226edd752e347.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410700/f663a08718e582ed0ce8f4afcfd9ce55.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/0034984dc765eead8ff2de81dc4d7543.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/039505db21adf473d92bbf69d901b31d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/0b3920d91e2de2249dc6691bcdba35aa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/0f38c78ac4194841060c71acccdaa672.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/11d71b411b791d685662368dd6231154.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/220df57dc0c242c5e94e08c9b1929677.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/247e742f5a82d85070cd6f11cfcd2d1e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/365fab04fe3dce47058e18fa23b779e3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/5a616018b2e7f5d05d5da9213576d4a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/7071683510c1d72070c5fec3e5a4cb08.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/7cdebe2b05e75f310ddb49bf38c2ba21.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/82fcc64d5c548a5b7afd5117788a7583.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/90182a4e56bac137bcf5c1177e35531e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/922f64efdfdf8ee7284bc7a30cb19754.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/99a47537d891ea2c5e06524aac772178.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/a6038bdaa23538d52a5e2d85e5408407.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/afcaf4fc15edc2a7df5c12f3d8f879f9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/b77cdfb0858afe2a02559ce936d803b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/bf371756c77433d89f352bb33dbaaa84.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/c725a38a2bc094ea9df84beb425b2cd8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/cd50b3d929f75e8ead3984f93b18bc60.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/e3a03017348886eb6bf8a09261bb93d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/e9deec4b9b1675af1410581ec14957b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/e9f4e8ace41e8d7ea7ab0192ef6f617f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410700/fd9a7496d881324d4f59b5a5efb7c6af.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:31"
+}

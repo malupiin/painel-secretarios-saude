@@ -1,0 +1,619 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-06-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/3d53479bb21a18b600d341681b819050.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-06-25",
+   "formato": "exercicio",
+   "data_registro": "2023-06-25"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/84553b0eff42c9e8390611f0a3b7fdb1.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-06-25",
+   "formato": "periodo",
+   "data_registro": "2023-06-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/4401fdd0d893dfea3ca0fd1f321e7a0b.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-06-25",
+   "formato": "periodo",
+   "data_registro": "2023-06-25"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/28c20a279a1d7ccca3899aacacdb0290.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-06-25",
+   "formato": "periodo",
+   "data_registro": "2023-06-25"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/f135fc54ddc170a49bfbbb9cf0edbc43.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-06-25",
+   "formato": "periodo",
+   "data_registro": "2023-06-25"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/74ac51a40f40371373f6d114af54815e.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-07-08",
+   "formato": "exercicio",
+   "data_registro": "2023-07-08"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/00ace5de2af4477c30c4f8ea2ea7e4ec.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-07-08",
+   "formato": "periodo",
+   "data_registro": "2023-07-08"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/2bf5bdbae6c184eb372c5da8e600328c.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-07-08",
+   "formato": "periodo",
+   "data_registro": "2023-07-08"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/e49aa80566b30f2ea14023cce97db0af.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-07-08",
+   "formato": "periodo",
+   "data_registro": "2023-07-08"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/e98aeb3add82e814514f05e892928a3b.pdf",
+   "secretario": "FABIANY PRISCILA SIQUEIRA SILVA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-07-09",
+   "formato": "periodo",
+   "data_registro": "2023-07-09"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/648db580fe8d42cd8714d0c40623cd37.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "exercicio",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/68ffa6c8b6a5cb77f419ba7bae530879.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "exercicio",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/76b03800e257df4562e8c32f0b869a13.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "periodo",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/e5002b551ca784fa0448056a31b3bbbf.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "periodo",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/b9294271720ce32b1e67ff595b706241.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "periodo",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/d3091abedc7d6a5e8c7b98967b64c16b.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "periodo",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9a3f9c098ad1fb8ebde89b2433ea22f0.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "periodo",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/b63bf7fa7a346f74bc69c24648720902.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2023-10-08",
+   "formato": "periodo",
+   "data_registro": "2023-10-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/7e8ceed93450c7598b33c7d7c065c253.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-01-20",
+   "formato": "exercicio",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/3a19c83abc8b2a7cdf83fc29f27d0e52.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-01-20",
+   "formato": "exercicio",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/7175a3121ba041da7d3e655767055d4b.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-01-20",
+   "formato": "periodo",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/17f41e2caca9e1973054f884a9149c52.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-01-20",
+   "formato": "periodo",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9a1db51ede6f9c123d94e2af076d157b.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-01-20",
+   "formato": "periodo",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/a9143b341f4f978465c6e744b2eec2a9.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-01-20",
+   "formato": "periodo",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/0983050f559279f5f27df489f4ea85c4.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/c36a5c48147e6f794f3182963796f121.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-02-21",
+   "formato": "exercicio",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/02d2359e3d59edc54619008b6c22d461.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-02-21",
+   "formato": "periodo",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/13392005a95d0872911f68eb3cad39d9.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-02-21",
+   "formato": "periodo",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/f8105b49b57f1df23172947c9f019e85.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-02-21",
+   "formato": "periodo",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/157f4b6935bf0e60c995374d385e180f.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-02-21",
+   "formato": "periodo",
+   "data_registro": "2024-02-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/1e80700d856e0b0086bda9258d93d190.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-05-26",
+   "formato": "exercicio",
+   "data_registro": "2024-05-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/7d3504990e05cc7aca80a317a11ccde9.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-05-26",
+   "formato": "exercicio",
+   "data_registro": "2024-05-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/cb1b90d8f940550344c5a5534c4c027c.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-05-26",
+   "formato": "periodo",
+   "data_registro": "2024-05-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/c18846a07dae4e5377c3bdb41a50588b.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-05-26",
+   "formato": "periodo",
+   "data_registro": "2024-05-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/851fef975348da8974839bd7cdc4a714.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-05-26",
+   "formato": "periodo",
+   "data_registro": "2024-05-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9902aaa023c34a5ac2a0ace628c6d04c.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-06-15",
+   "formato": "exercicio",
+   "data_registro": "2024-06-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/0c9ad4d2a0b2756d9bc2dd672106341a.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-06-15",
+   "formato": "exercicio",
+   "data_registro": "2024-06-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/6cf7894e4f8399ab571bf43de5f4946e.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-06-15",
+   "formato": "periodo",
+   "data_registro": "2024-06-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/a0ea6d13be19c8c8976dd8c9afa902ab.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-06-15",
+   "formato": "periodo",
+   "data_registro": "2024-06-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/0dfc41bc5a293c75ff53d0859e5616d3.pdf",
+   "secretario": "GIVALDO DIAS JUNIOR",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2024-06-15",
+   "formato": "periodo",
+   "data_registro": "2024-06-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/209eed4c685834fee3249bff0f790921.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2025-01-14",
+   "formato": "exercicio",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/36715c66cd25fd848541388c9626512e.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2025-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/2aac816252ba7f9c85857e67a368b8e7.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2025-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/885748336eb5287c3a30a2282a2b1b20.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/8df9f0cbbeb299a7a905fa6d645bc06d.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/234bf446089f60f24f6bc196cf18a1dd.pdf",
+   "secretario": "JULIANA RAMOS SOUZA",
+   "prefeito": "FLAVIO FREIRE DIAS",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/600985e72fd963c23d0c52368e8a3474.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/5f7bf52bee4e6bad19a8f5239b56072f.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/8710552fc49c3b085fd1fab51bdca79a.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9734749819179f9e6c41f2a7882f532a.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/7f286d6582a37ccc105be4678a4a8683.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/056f286d63e959e460c9c57e1cb892c4.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/1a8a4b6485eb3cfd2dcd712ed5d003eb.pdf",
+   "secretario": "JOZELMA GONCALVES DE ASSUNCAO",
+   "prefeito": "LUCAS FREIRE VASCO",
+   "data_consulta": "2025-07-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-10",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/02d2359e3d59edc54619008b6c22d461.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/0983050f559279f5f27df489f4ea85c4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/13392005a95d0872911f68eb3cad39d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/157f4b6935bf0e60c995374d385e180f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/1a8a4b6485eb3cfd2dcd712ed5d003eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/209eed4c685834fee3249bff0f790921.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/2aac816252ba7f9c85857e67a368b8e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/36715c66cd25fd848541388c9626512e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/7f286d6582a37ccc105be4678a4a8683.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/c36a5c48147e6f794f3182963796f121.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/e98aeb3add82e814514f05e892928a3b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280730/f8105b49b57f1df23172947c9f019e85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/00ace5de2af4477c30c4f8ea2ea7e4ec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/056f286d63e959e460c9c57e1cb892c4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/0c9ad4d2a0b2756d9bc2dd672106341a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/0dfc41bc5a293c75ff53d0859e5616d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/17f41e2caca9e1973054f884a9149c52.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/1e80700d856e0b0086bda9258d93d190.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/234bf446089f60f24f6bc196cf18a1dd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/28c20a279a1d7ccca3899aacacdb0290.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/2bf5bdbae6c184eb372c5da8e600328c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/3a19c83abc8b2a7cdf83fc29f27d0e52.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/3d53479bb21a18b600d341681b819050.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/4401fdd0d893dfea3ca0fd1f321e7a0b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/5f7bf52bee4e6bad19a8f5239b56072f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/600985e72fd963c23d0c52368e8a3474.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/648db580fe8d42cd8714d0c40623cd37.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/68ffa6c8b6a5cb77f419ba7bae530879.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/6cf7894e4f8399ab571bf43de5f4946e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/7175a3121ba041da7d3e655767055d4b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/74ac51a40f40371373f6d114af54815e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/76b03800e257df4562e8c32f0b869a13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/7d3504990e05cc7aca80a317a11ccde9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/7e8ceed93450c7598b33c7d7c065c253.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/84553b0eff42c9e8390611f0a3b7fdb1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/851fef975348da8974839bd7cdc4a714.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/8710552fc49c3b085fd1fab51bdca79a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/885748336eb5287c3a30a2282a2b1b20.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/8df9f0cbbeb299a7a905fa6d645bc06d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9734749819179f9e6c41f2a7882f532a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9902aaa023c34a5ac2a0ace628c6d04c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9a1db51ede6f9c123d94e2af076d157b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/9a3f9c098ad1fb8ebde89b2433ea22f0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/a0ea6d13be19c8c8976dd8c9afa902ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/a9143b341f4f978465c6e744b2eec2a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/b63bf7fa7a346f74bc69c24648720902.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/b9294271720ce32b1e67ff595b706241.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/c18846a07dae4e5377c3bdb41a50588b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/cb1b90d8f940550344c5a5534c4c027c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/d3091abedc7d6a5e8c7b98967b64c16b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/e49aa80566b30f2ea14023cce97db0af.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/e5002b551ca784fa0448056a31b3bbbf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/f135fc54ddc170a49bfbbb9cf0edbc43.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:09"
+}
