@@ -5,9 +5,21 @@ Painel público (sem login, sem instalação) que mostra quem ocupou o cargo de
 (27 UFs) **de 2023 até hoje**, do mais atual para o mais antigo, com data de
 entrada, data de saída (ou **Em cargo**) e a fonte oficial de cada informação.
 
-- **Painel:** GitHub Pages deste repositório (`https://<usuário>.github.io/painel-secretarios-saude/`)
+- **Painel:** <https://malupiin.github.io/painel-secretarios-saude/>
 - **Planilha completa:** `dados/secretarios_saude.xlsx` (também baixável no painel)
 - **Busca:** município + UF, período com calendário; planilha do município filtrado em 1 clique.
+
+## Situação da base (17/12/2026)
+
+| | |
+|---|---|
+| Municípios com histórico | **5.569 de 5.571** (Brasília e Fernando de Noronha não têm secretaria municipal de saúde) |
+| Períodos de secretários registrados | **13.822** |
+| Municípios com dados do DigiSUS | 5.569 |
+| Municípios com dados do SIOPS | 5.563 |
+| Municípios com datas confirmadas em Diário Oficial | 76 (coleta em andamento) |
+
+A base é atualizada automaticamente a cada 6 horas; os números acima mudam a cada execução.
 
 ## Fontes oficiais (todas públicas)
 
@@ -73,6 +85,9 @@ O DigiSUS baixa só o início e o fim de cada PDF (onde ficam o quadro "1.3 Info
 e o índice do arquivo), cerca de 1/3 do tamanho; se o quadro não for encontrado, baixa o PDF
 inteiro. Para acelerar uma coleta grande, dá para rodar fatias localmente pela outra ponta da fila:
 `python digisus.py --shard 0 --shards 12 --reverso` (uma por fatia) e depois dar push em `dados/`.
+O mesmo vale para os diários: `python lote.py --shard 0 --shards 8 --reverso`. Ao publicar, o
+workflow sempre consolida com o código mais recente do `main`, então coletas locais e do Actions
+se juntam sem conflito.
 
 ## Rodar no VS Code
 
