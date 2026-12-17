@@ -1,0 +1,90 @@
+{
+ "municipio": "Rio Brilhante",
+ "uf": "MS",
+ "ibge": "5007208",
+ "diarios": 1059,
+ "primeiro_diario": "2024-02-01",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Assinam Lívia Cabelo Borges Baungaertner",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-06-05",
+   "ultima_assinatura": "2026-12-16",
+   "n_publicacoes": 482,
+   "dias_com_assinatura": 150,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5007208/2025-06-05/d9cee3331b0c9b8086c27b20e44513530107147b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5007208/2026-12-16/ebdde1afbce9b8cea518495f07299a475bab33d4.pdf",
+   "data_entrada": "2025-06-05",
+   "data_saida": "2026-12-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-06-05",
+     "trecho": "do protocolo da impugnação. Rio Brilhante-MS, 04 de junho de 2025 Livia Cabelo Borges Baungaerther Secretária Municipal de Saúde ......................................",
+     "url": "https://data.queridodiario.ok.org.br/5007208/2025-06-05/d9cee3331b0c9b8086c27b20e44513530107147b.pdf"
+    },
+    {
+     "data": "2026-12-16",
+     "trecho": "O LEGAL: Art. 136, IV, da Lei federal 14.133/2021 ASSINADO POR: LÍVIA CABELO BORGES BAUNGAERTNER, Secretária Municipal de Saúde. Rio Brilhante/MS, 15 de dezembro d",
+     "url": "https://data.queridodiario.ok.org.br/5007208/2026-12-16/ebdde1afbce9b8cea518495f07299a475bab33d4.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Assinam Gustavo Tonelli Peres",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-02-08",
+   "ultima_assinatura": "2025-05-30",
+   "n_publicacoes": 227,
+   "dias_com_assinatura": 107,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5007208/2024-02-08/8c39f5911a661dd17c88dc87d75ecd8cabc14098.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5007208/2025-05-30/ca0081c7adcd0d2758e1e15031599fbcdd80990b.pdf",
+   "data_entrada": "2024-02-08",
+   "data_saida": "2025-05-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-02-08",
+     "trecho": "ontar da data do protocolo da impugnação. Rio Brilhante-MS, 02 fevereiro 2024 Gustavo Tonelli Peres Secretário Municipal Saúde ......................................",
+     "url": "https://data.queridodiario.ok.org.br/5007208/2024-02-08/8c39f5911a661dd17c88dc87d75ecd8cabc14098.pdf"
+    },
+    {
+     "data": "2025-05-30",
+     "trecho": "de. fazer parte integrante do referido instrumento contratual. ASSINAM: GUSTAVO TONELLI PERES, Secretário Municipal de Saúde, pelo contratante, e JULIANO GONÇA",
+     "url": "https://data.queridodiario.ok.org.br/5007208/2025-05-30/ca0081c7adcd0d2758e1e15031599fbcdd80990b.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-12-23",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Gustavo Tonelli Peres",
+   "trecho": "o Município de Rio Brilhante. DECRETA: Art. 1º Ao meu juízo Exonero, o servidor(a) comissionado(a) Gustavo Tonelli Peres, matrícula 3.107, ocupante do cargo em comissão de Secretário Municipal de Saúde, lotado(a) na Secretaria Municipal de Saúde, e consequentemente revogo o Decret",
+   "url": "https://data.queridodiario.ok.org.br/5007208/2024-12-23/3018e974e376428dc3bbbbf65e40f4ff01ca5196.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T03:51"
+ }
+}

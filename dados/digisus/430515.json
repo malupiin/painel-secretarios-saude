@@ -1,0 +1,440 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0a3431d33aa98a141f4e18ef6829480c.pdf",
+   "secretario": "JUSSARA SARTORI CAMPAGNOLO",
+   "prefeito": "ELEEDES ZARDINELLO PINHEIRO",
+   "data_consulta": "2022-06-27",
+   "formato": "exercicio",
+   "data_registro": "2022-06-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/6cd81d234ae79421696fd1b4a026201a.pdf",
+   "secretario": "JUSSARA SARTORI CAMPAGNOLO",
+   "prefeito": "ELEEDES ZARDINELLO PINHEIRO",
+   "data_consulta": "2022-06-27",
+   "formato": "exercicio",
+   "data_registro": "2022-06-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0ad8b68994ac76a9b15593d19e86fffb.pdf",
+   "secretario": "JUSSARA SARTORI CAMPAGNOLO",
+   "prefeito": "ELEEDES ZARDINELLO PINHEIRO",
+   "data_consulta": "2022-06-27",
+   "formato": "periodo",
+   "data_registro": "2022-06-27"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/9cffcc5371c226957e379e1ee73035f6.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2022-10-24",
+   "formato": "exercicio",
+   "data_registro": "2022-10-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/1b7bfbc788c3b356cd401f6649b87c6b.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2022-10-24",
+   "formato": "exercicio",
+   "data_registro": "2022-10-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/26a37cce58aeb645d72af71a20169249.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2022-10-24",
+   "formato": "periodo",
+   "data_registro": "2022-10-24"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-01-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/649640ed0719a7c936f8505a79905caf.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/ee9ec6d88ef1630f1872ad201d8f6760.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/8524ee3f8fe84e70f51d2caa21bfe96b.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/4de2619734297f131a9526a9a2f2520f.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/8b9f1ac079168d64eddb8e6bac454fde.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/cae40b12df49c893a95cb003ce334277.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/b8f686f84cfa69b292134b6d35d90897.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/d7ab2071789899d8b60d6d897419d51f.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-02",
+   "formato": "periodo",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/64c9837d6724bbe0b61ab82dc0fbb6f0.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-12",
+   "formato": "exercicio",
+   "data_registro": "2023-01-12"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/0c161b4c70625ddffa0ac90ffee9c555.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-12",
+   "formato": "exercicio",
+   "data_registro": "2023-01-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/a876f91c40f356c5d07d8c22f01526fd.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-01-12",
+   "formato": "exercicio",
+   "data_registro": "2023-01-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/31d177922099a63a01e1e17af402e3e5.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2023-10-24",
+   "formato": "periodo",
+   "data_registro": "2023-10-24"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/799761634338a1dcc52e04f692134f55.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2024-01-26",
+   "formato": "exercicio",
+   "data_registro": "2024-01-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/081776e0cbf48e96466c34cef1e6f7e3.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2024-01-26",
+   "formato": "periodo",
+   "data_registro": "2024-01-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-01-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/bc9a07d32370986bdf95f8270bdc42be.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2024-02-26",
+   "formato": "exercicio",
+   "data_registro": "2024-02-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/cdc23fa24a6dd9f6de09a118f1fe1ab5.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2024-02-26",
+   "formato": "periodo",
+   "data_registro": "2024-02-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0f734e4dd5699ff9e49ea89382e24fa0.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2024-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-05-10"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/6fd1c28f75920e71341ed01d83a1229b.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2024-05-10",
+   "formato": "periodo",
+   "data_registro": "2024-05-10"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/c62ac239fc6fa1dd01f9f708ad520c8d.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2025-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-01-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/105a553c8779b702978e434b7017fd87.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2025-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-01-28"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/1b81f2d77dbeb7431e438b03b05f3925.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "VALMOR JOSE CAPELETTI",
+   "data_consulta": "2025-06-27",
+   "formato": "periodo",
+   "data_registro": "2025-06-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0262299917fb3e2e2daf3799afd8b54d.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2025-07-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/83ecba5e38a983fd835ef1c27e80dced.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2025-07-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-08",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/1042a812477666e67784a4805aca5d0d.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2025-10-15",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/05726dd73a6499168746c9e71808ace3.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2026-03-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/1d3a70f9096b07acd12a6931e3dc0cd4.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2026-03-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/7d47bfca594fdf8d94c3f37f57011eac.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2026-03-22",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/d95ecdfdebd0500d9af314ba02e62c1f.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/230b6f5cc5ca8c7a4b2eaebf9a4a0cff.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2026-05-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/5c67066af2d87f4bc99445a23e7ce9f9.pdf",
+   "secretario": "VALCIR DOMINGO ALBERTI",
+   "prefeito": "ALVARO DECARLI",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/05726dd73a6499168746c9e71808ace3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/0c161b4c70625ddffa0ac90ffee9c555.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/105a553c8779b702978e434b7017fd87.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/1d3a70f9096b07acd12a6931e3dc0cd4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/64c9837d6724bbe0b61ab82dc0fbb6f0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/7d47bfca594fdf8d94c3f37f57011eac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/a876f91c40f356c5d07d8c22f01526fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/bc9a07d32370986bdf95f8270bdc42be.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430515/cdc23fa24a6dd9f6de09a118f1fe1ab5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0262299917fb3e2e2daf3799afd8b54d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/081776e0cbf48e96466c34cef1e6f7e3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0a3431d33aa98a141f4e18ef6829480c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0ad8b68994ac76a9b15593d19e86fffb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/0f734e4dd5699ff9e49ea89382e24fa0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/1042a812477666e67784a4805aca5d0d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/1b7bfbc788c3b356cd401f6649b87c6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/1b81f2d77dbeb7431e438b03b05f3925.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/230b6f5cc5ca8c7a4b2eaebf9a4a0cff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/26a37cce58aeb645d72af71a20169249.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/31d177922099a63a01e1e17af402e3e5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/4de2619734297f131a9526a9a2f2520f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/5c67066af2d87f4bc99445a23e7ce9f9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/649640ed0719a7c936f8505a79905caf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/6cd81d234ae79421696fd1b4a026201a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/6fd1c28f75920e71341ed01d83a1229b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/799761634338a1dcc52e04f692134f55.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/83ecba5e38a983fd835ef1c27e80dced.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/8524ee3f8fe84e70f51d2caa21bfe96b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/8b9f1ac079168d64eddb8e6bac454fde.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/9cffcc5371c226957e379e1ee73035f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/b8f686f84cfa69b292134b6d35d90897.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/c62ac239fc6fa1dd01f9f708ad520c8d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/cae40b12df49c893a95cb003ce334277.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/d7ab2071789899d8b60d6d897419d51f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/d95ecdfdebd0500d9af314ba02e62c1f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430515/ee9ec6d88ef1630f1872ad201d8f6760.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T03:37"
+}

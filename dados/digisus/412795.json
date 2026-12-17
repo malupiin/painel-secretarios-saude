@@ -1,0 +1,462 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/630e6c4558146fbce3b0540f178fba78.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/793039cbfd7d545e430da5f424ab2816.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/085385d0453f1d8fd2c1ff534a98e974.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2023-02-16",
+   "formato": "periodo",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/c514161d9d5ed535b391a093ae691ac2.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2023-02-16",
+   "formato": "periodo",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/eaa53de6fbf70716d66f59f38202362d.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/07dd8e893b4143524e6bdbdc848b5231.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/c81cd4691c03d7eaabb482ce90088efe.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/95df858e0f0c0a9d6e4df00ca1decd2b.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-07-02",
+   "formato": "exercicio",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/cad303384da9ce6fe7e21a6b3cce6b49.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-07-02",
+   "formato": "periodo",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/6d2bd0fc2745d1c1003e848615810159.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-07-02",
+   "formato": "periodo",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/537487b44ce2ab52b453630b2e7eb931.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-07-02",
+   "formato": "periodo",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/9823a3c26ee37426ed42ed0559159672.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-02",
+   "formato": "exercicio",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-08-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/7469d75ef60a2494f3a39bd440eb1c6b.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-02",
+   "formato": "exercicio",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/ecc25d612e24d383ebf2521eed4bc4eb.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-02",
+   "formato": "exercicio",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/b8a266ba9f4af4a139972d0373df9188.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/c436b9cd7765c50ec76af007ada6e740.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/bd6a89f4b5f72e6e1f02cf2e2256dc7e.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-02",
+   "formato": "periodo",
+   "data_registro": "2024-08-02"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/41893c28015502675b879f1255555f42.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-05",
+   "formato": "exercicio",
+   "data_registro": "2024-08-05"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/f5aeb73370e04c0b1b255fb246e9a631.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-27",
+   "formato": "exercicio",
+   "data_registro": "2024-08-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/772154eb5be8cc75e5a25f6afcfee96b.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-27",
+   "formato": "periodo",
+   "data_registro": "2024-08-27"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/499d21d20b3f7638de48ae3204f2b8f5.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-30",
+   "formato": "exercicio",
+   "data_registro": "2024-08-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/fadaba52b7c124ba30b98f4e01ab593d.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-08-30",
+   "formato": "periodo",
+   "data_registro": "2024-08-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/a901f97af9d850bba278180d3a9bc8e7.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-09-03",
+   "formato": "periodo",
+   "data_registro": "2024-09-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/9cf0d2ff27a57c1bf613f03ac54a293a.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-09-03",
+   "formato": "periodo",
+   "data_registro": "2024-09-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/6c65f26cfefd76d2fb8760e1d5914d2f.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-11-04",
+   "formato": "periodo",
+   "data_registro": "2024-11-04"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/7703894c820b8f30de0b3a0b1339754b.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-11-04",
+   "formato": "periodo",
+   "data_registro": "2024-11-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/c27a6e39d0bf5a6fc24edab5d04e7eb5.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-11-04",
+   "formato": "periodo",
+   "data_registro": "2024-11-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/1561a2df1ef2a7a0bbdfe24d2c4fe4ca.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-11-04",
+   "formato": "periodo",
+   "data_registro": "2024-11-04"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/6df2df2be68548a6fcefe10e5938e593.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-11-04",
+   "formato": "periodo",
+   "data_registro": "2024-11-04"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/0e0acb16bc623a62b87c281db7834f18.pdf",
+   "secretario": "DAHIANE LOCATELLI DE SOUSA",
+   "prefeito": "LUIZ CARLOS BELETTI",
+   "data_consulta": "2024-11-04",
+   "formato": "periodo",
+   "data_registro": "2024-11-04"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/5bf35a2bb4ca12f235b11630fdda830d.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2025-06-02",
+   "formato": "periodo",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/a1ca6918c09d41fe8473ca15ef4252ce.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2025-06-02",
+   "formato": "periodo",
+   "data_registro": "2025-06-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/a974c0ad638fb072fe4270010a3f2f49.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/93c4f27037e82f65ef120067a1e257b6.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/d8e69455992359980e06b55f4ae1650b.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/9a7758e9de2a7d30076b1d0dd4476dfe.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/3aed16d5f5d65cc01b58879fca5099c1.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/3c7e20a77ea6b2bb289412ed306ca928.pdf",
+   "secretario": "EDSON VERGINIO",
+   "prefeito": "JOSE CARLOS MARIUSSI",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/07dd8e893b4143524e6bdbdc848b5231.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/41893c28015502675b879f1255555f42.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/630e6c4558146fbce3b0540f178fba78.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/93c4f27037e82f65ef120067a1e257b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/9cf0d2ff27a57c1bf613f03ac54a293a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/a901f97af9d850bba278180d3a9bc8e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/a974c0ad638fb072fe4270010a3f2f49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/c514161d9d5ed535b391a093ae691ac2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/c81cd4691c03d7eaabb482ce90088efe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412795/eaa53de6fbf70716d66f59f38202362d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/085385d0453f1d8fd2c1ff534a98e974.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/0e0acb16bc623a62b87c281db7834f18.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/1561a2df1ef2a7a0bbdfe24d2c4fe4ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/3aed16d5f5d65cc01b58879fca5099c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/3c7e20a77ea6b2bb289412ed306ca928.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/499d21d20b3f7638de48ae3204f2b8f5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/537487b44ce2ab52b453630b2e7eb931.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/5bf35a2bb4ca12f235b11630fdda830d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/6c65f26cfefd76d2fb8760e1d5914d2f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/6d2bd0fc2745d1c1003e848615810159.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/6df2df2be68548a6fcefe10e5938e593.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/7469d75ef60a2494f3a39bd440eb1c6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/7703894c820b8f30de0b3a0b1339754b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/772154eb5be8cc75e5a25f6afcfee96b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/793039cbfd7d545e430da5f424ab2816.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/95df858e0f0c0a9d6e4df00ca1decd2b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/9823a3c26ee37426ed42ed0559159672.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/9a7758e9de2a7d30076b1d0dd4476dfe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/a1ca6918c09d41fe8473ca15ef4252ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/b8a266ba9f4af4a139972d0373df9188.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/bd6a89f4b5f72e6e1f02cf2e2256dc7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/c27a6e39d0bf5a6fc24edab5d04e7eb5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/c436b9cd7765c50ec76af007ada6e740.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/cad303384da9ce6fe7e21a6b3cce6b49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/d8e69455992359980e06b55f4ae1650b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/ecc25d612e24d383ebf2521eed4bc4eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/f5aeb73370e04c0b1b255fb246e9a631.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/fadaba52b7c124ba30b98f4e01ab593d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T03:56"
+}
