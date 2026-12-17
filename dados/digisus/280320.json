@@ -1,0 +1,674 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/3d30c3b61388a99039d2f2c171200b5b.pdf",
+   "secretario": "EMANUELLY CARVALHO HORA SILVA",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-01-30",
+   "formato": "exercicio",
+   "data_registro": "2023-01-30"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/89317b3877db7f3526004e7fd9d5b12d.pdf",
+   "secretario": "EMANUELLY CARVALHO HORA SILVA",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-01-30",
+   "formato": "exercicio",
+   "data_registro": "2023-01-30"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/7fe7935ff0a3bc3f1986b52d5accccfa.pdf",
+   "secretario": "EMANUELLY CARVALHO HORA SILVA",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-02-11",
+   "formato": "exercicio",
+   "data_registro": "2023-02-11"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/542921c597f9e0bc86b48e255e36ccaa.pdf",
+   "secretario": "EMANUELLY CARVALHO HORA SILVA",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-02-11",
+   "formato": "exercicio",
+   "data_registro": "2023-02-11"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/42bdde3b93b8647c444efc3e7cc97691.pdf",
+   "secretario": "EMANUELLY CARVALHO HORA SILVA",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-02-11",
+   "formato": "exercicio",
+   "data_registro": "2023-02-11"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c8afa32286428f77c381114bb8273a7b.pdf",
+   "secretario": "EMANUELLY CARVALHO HORA SILVA",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-06-12",
+   "formato": "exercicio",
+   "data_registro": "2023-06-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/53e1c889841309c041ed4d968a7f1987.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-09-10",
+   "formato": "exercicio",
+   "data_registro": "2023-09-10"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/51bcd4f5193d3babfef7e45778c95035.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2023-09-10",
+   "formato": "exercicio",
+   "data_registro": "2023-09-10"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/cda79e01f79cf7271feb1dbb47fd6748.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2024-01-01",
+   "formato": "exercicio",
+   "data_registro": "2024-01-01"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/9991a5bf68a8f2c5d1dd1366dfb59e04.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2024-01-01",
+   "formato": "exercicio",
+   "data_registro": "2024-01-01"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7b87d48f067aeb7ed2144bb1ca79dfe2.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2024-01-09",
+   "formato": "exercicio",
+   "data_registro": "2024-01-09"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/316d438aa98435bdd59165bef8b620d6.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/ee4bccd3e830ac0a09f62a205ed3687e.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2024-02-05",
+   "formato": "exercicio",
+   "data_registro": "2024-02-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/27620b34334190cff56e8146da67246b.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2024-05-12",
+   "formato": "exercicio",
+   "data_registro": "2024-05-12"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/ec6eee4667b70cc7934d1b4cb53dd2d0.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2025-02-23",
+   "formato": "exercicio",
+   "data_registro": "2025-02-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/3838d856b2ca8c8e5407f596c28d027e.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "OTAVIO SILVEIRA SOBRAL",
+   "data_consulta": "2025-02-23",
+   "formato": "exercicio",
+   "data_registro": "2025-02-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7abe6e2507f5a7c576a0a3e814bcecef.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-05-30",
+   "formato": "exercicio",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7bc78ed2c0a463f76e0d5e01c28b445f.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-05-30",
+   "formato": "exercicio",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/aeb8b9acb1b12583af8c4a2bd6eb676a.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-05-30",
+   "formato": "periodo",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c8488daa5ef0acd5fb87e4415355ed04.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-05-30",
+   "formato": "periodo",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/9b58ede38b874d8910be116c5d81d98b.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-05-30",
+   "formato": "periodo",
+   "data_registro": "2025-05-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/923f1099e8a69ac8afdac50328b8cd18.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/540ef34fdc9120550dfb8c54ec5147b0.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/62a28b344f1a6173f8e645d36540f4a4.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/61def70338ec7bf85d7ff722c94a0054.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/5e905d6c0f509417fe5b9cdf9d87db1c.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/e34fbd8b5dfa6c5de7bd8be0d2809653.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/aad01e500ad2f8423dbeb407324acaec.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/35fbc67f9517d81a4cff968ee01702a4.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c75ba300b5aeee862ded87c0d974ca10.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/e0e7b4301ac63f0cce611a923aa969da.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/976fea575e5f89c559191b5fcae3f4aa.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/551a8889f2ca3c34030eb5e977e16b37.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/db821ed2640b618a2518b4e6ea535723.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/91591881fb9a6ae193bf3de38b1b6578.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/f3f9bb8a879d6315944695d3237cb1f8.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/56923fa001b875a517face16706d2250.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/5f1d1f5dca3b2c45fb9c35dd3febdb4c.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/47b6f16f8f855388f323fbdbd36dc233.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/947ae9a090563611d4634cd369b47455.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/408f3d716ab47f7fedb5453d556a7b00.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/3c0d0c66abee0fdd81a1737658811af9.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-02-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7e5ef0ec2bfe25853b49f1bf2757a30f.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c83b851d6f26e99ba15e4a097472bbc1.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/ddc5595f82be6391d51c2fcb00a4cee0.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/1e3073a6f912993ecc52f079515c016a.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/a4736a8005bb884204a4f5bc041ff397.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/f7a5485b966301356ed145bc72499f06.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/e3442768298c7bfb5de52b44e7101c81.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/cd9a5970655a6c1ae7dbaf82a184871e.pdf",
+   "secretario": "JARDEL MARTINS DE VASCONCELOS",
+   "prefeito": "IVAN APOSTOLO SOBRAL",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/3838d856b2ca8c8e5407f596c28d027e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/42bdde3b93b8647c444efc3e7cc97691.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/542921c597f9e0bc86b48e255e36ccaa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/551a8889f2ca3c34030eb5e977e16b37.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/7fe7935ff0a3bc3f1986b52d5accccfa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/91591881fb9a6ae193bf3de38b1b6578.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/976fea575e5f89c559191b5fcae3f4aa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/9991a5bf68a8f2c5d1dd1366dfb59e04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/cda79e01f79cf7271feb1dbb47fd6748.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/db821ed2640b618a2518b4e6ea535723.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280320/e0e7b4301ac63f0cce611a923aa969da.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/1e3073a6f912993ecc52f079515c016a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/27620b34334190cff56e8146da67246b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/316d438aa98435bdd59165bef8b620d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/35fbc67f9517d81a4cff968ee01702a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/3c0d0c66abee0fdd81a1737658811af9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/3d30c3b61388a99039d2f2c171200b5b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/408f3d716ab47f7fedb5453d556a7b00.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/47b6f16f8f855388f323fbdbd36dc233.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/51bcd4f5193d3babfef7e45778c95035.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/53e1c889841309c041ed4d968a7f1987.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/540ef34fdc9120550dfb8c54ec5147b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/56923fa001b875a517face16706d2250.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/5e905d6c0f509417fe5b9cdf9d87db1c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/5f1d1f5dca3b2c45fb9c35dd3febdb4c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/61def70338ec7bf85d7ff722c94a0054.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/62a28b344f1a6173f8e645d36540f4a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7abe6e2507f5a7c576a0a3e814bcecef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7b87d48f067aeb7ed2144bb1ca79dfe2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7bc78ed2c0a463f76e0d5e01c28b445f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/7e5ef0ec2bfe25853b49f1bf2757a30f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/89317b3877db7f3526004e7fd9d5b12d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/923f1099e8a69ac8afdac50328b8cd18.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/947ae9a090563611d4634cd369b47455.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/9b58ede38b874d8910be116c5d81d98b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/a4736a8005bb884204a4f5bc041ff397.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/aad01e500ad2f8423dbeb407324acaec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/aeb8b9acb1b12583af8c4a2bd6eb676a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c75ba300b5aeee862ded87c0d974ca10.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c83b851d6f26e99ba15e4a097472bbc1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c8488daa5ef0acd5fb87e4415355ed04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/c8afa32286428f77c381114bb8273a7b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/cd9a5970655a6c1ae7dbaf82a184871e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/ddc5595f82be6391d51c2fcb00a4cee0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/e3442768298c7bfb5de52b44e7101c81.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/e34fbd8b5dfa6c5de7bd8be0d2809653.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/ec6eee4667b70cc7934d1b4cb53dd2d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/ee4bccd3e830ac0a09f62a205ed3687e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/f3f9bb8a879d6315944695d3237cb1f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280320/f7a5485b966301356ed145bc72499f06.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T08:09"
+}

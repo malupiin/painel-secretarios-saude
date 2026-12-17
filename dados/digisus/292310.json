@@ -1,0 +1,447 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/de9e64ba999f61d8038c2155ad7744a5.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-07-12",
+   "formato": "exercicio",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/71305ee91e812f759e816f09a86c02e8.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-07-12",
+   "formato": "exercicio",
+   "data_registro": "2024-07-12"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-01-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/6bf3e01de26aad810a749019e3dc8f9f.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-07-16",
+   "formato": "periodo",
+   "data_registro": "2024-07-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/670640b097facfa777c51a38191c9fe7.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-07-22",
+   "formato": "exercicio",
+   "data_registro": "2024-07-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/33097ef48d538c0d0f819fb92db005f8.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3ff44863d6f1fcac01e7f9fe2f4d715e.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-09-16",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/f1cb15029c6afba09d74eb58c2e35e42.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/bb603170ca47c6335b6c429cd3e3494f.pdf",
+   "secretario": "IVAN MATEUS PEIXOTO",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/61586388deb5ab1e43f315e42bbaccfc.pdf",
+   "secretario": "IVAN MATEUS PEIXOTO",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3f9afa075f81e279e1bad521bc4d2343.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/ea750c7c71ba7c4937b93a387f45c344.pdf",
+   "secretario": "IVAN MATEUS PEIXOTO",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3a6518572ecc458a00f6cedb36a62d08.pdf",
+   "secretario": "GINEALDA RAMOS DE OLIVEIRA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2024-11-07",
+   "formato": "exercicio",
+   "data_registro": "2024-11-07"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/55fe8f9134fdce1853bb79af23739db8.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/2759468e693460f58430ec77fe33467e.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-08-26",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/f7003403714a2277d869e45656853947.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/6c982e74e3f92a78bdb8e24e0abb5547.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-10-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/996d1302ebd50fcd539fbabcd511ac4c.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-06-24",
+   "formato": "exercicio",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-06-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/aaae4495b8ea1336da2a1faa9f4624e1.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-06-24",
+   "formato": "exercicio",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/fabd6632129e3d8b397a7d151cc5fa34.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/f415e2e67b823b05ad92885b3b963c9e.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-06-24",
+   "formato": "periodo",
+   "data_registro": "2025-06-24"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/39b1b5feaa160f53da34247ed6ba26ff.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/94e1d5ccdec4a084aebcf0a329f620ce.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2025-11-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/bddfd134ed2757519e543eb7fefa95ab.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/92df4ad06bf101703da11d39a6d7abfa.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/a12753f9735866aa69acde10462bd1a0.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/67fa08824175727cea440eb14d9bc33b.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/c59ae80a76e854df3d1b8e4ca2a400bf.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3bb5a0623c8b11aadb187fbfad24f272.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/d8ef05e6202b84c041ffcc7b56fcb3cb.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/0daf6a976e58280fc28d734d18cff317.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/2a398ea74daddc9db5abe0fcf687307a.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/f02dcd7f1beae17018da05b0cf00155b.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/1eb4713d9d6ceebeb9fc0e34d054b940.pdf",
+   "secretario": "ANDREA DE MACEDO SANTANA",
+   "prefeito": "LUIZ ALBERTO ARAUJO DANTAS FILHO",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/67fa08824175727cea440eb14d9bc33b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/6bf3e01de26aad810a749019e3dc8f9f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/71305ee91e812f759e816f09a86c02e8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/a12753f9735866aa69acde10462bd1a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/de9e64ba999f61d8038c2155ad7744a5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/f415e2e67b823b05ad92885b3b963c9e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/292310/fabd6632129e3d8b397a7d151cc5fa34.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/0daf6a976e58280fc28d734d18cff317.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/1eb4713d9d6ceebeb9fc0e34d054b940.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/2759468e693460f58430ec77fe33467e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/2a398ea74daddc9db5abe0fcf687307a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/33097ef48d538c0d0f819fb92db005f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/39b1b5feaa160f53da34247ed6ba26ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3a6518572ecc458a00f6cedb36a62d08.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3bb5a0623c8b11aadb187fbfad24f272.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3f9afa075f81e279e1bad521bc4d2343.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/3ff44863d6f1fcac01e7f9fe2f4d715e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/55fe8f9134fdce1853bb79af23739db8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/61586388deb5ab1e43f315e42bbaccfc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/670640b097facfa777c51a38191c9fe7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/6c982e74e3f92a78bdb8e24e0abb5547.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/92df4ad06bf101703da11d39a6d7abfa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/94e1d5ccdec4a084aebcf0a329f620ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/996d1302ebd50fcd539fbabcd511ac4c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/aaae4495b8ea1336da2a1faa9f4624e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/bb603170ca47c6335b6c429cd3e3494f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/bddfd134ed2757519e543eb7fefa95ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/c59ae80a76e854df3d1b8e4ca2a400bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/d8ef05e6202b84c041ffcc7b56fcb3cb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/ea750c7c71ba7c4937b93a387f45c344.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/f02dcd7f1beae17018da05b0cf00155b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/f1cb15029c6afba09d74eb58c2e35e42.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292310/f7003403714a2277d869e45656853947.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T08:16"
+}

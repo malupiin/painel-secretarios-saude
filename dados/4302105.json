@@ -1,0 +1,126 @@
+{
+ "municipio": "Bento Gonçalves",
+ "uf": "RS",
+ "ibge": "4302105",
+ "diarios": 688,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2024-07-11",
+ "periodos": [
+  {
+   "nome": "Daiane Piuco",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-04-05",
+   "ultima_assinatura": "2024-05-29",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4302105/2024-04-05/29270659e69843e62bc7230b830d0f9964bac5b7.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4302105/2024-05-29/8d9539d419d7bf7f0f0da7ed00ced1964fe50e41.pdf",
+   "data_entrada": "2024-03-26",
+   "data_saida": "2024-05-29",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (26/03/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " alínea \"c\", da Lei Orgânica do Município, DECRETA: Art. 1° Nomeia DAIANE PIUCO para exercer o cargo de Secretária Municipal de Saúde, a contar de 27 de março de 2024. Art. 2° Pelo referido cargo, perceberá subsíd",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4302105/2024-03-26/bc84fc798db26f876957a84f1818c3dc99778fb0.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-04-05",
+     "trecho": "ARBOSA e composta pelos servidores: ADRIANE ZORZI, Secretaria Municipal de Educação; DAIANE PIUCO, Secretária Municipal de Saúde; ANA PAULA SALES, Assessor Administrati",
+     "url": "https://data.queridodiario.ok.org.br/4302105/2024-04-05/29270659e69843e62bc7230b830d0f9964bac5b7.pdf"
+    },
+    {
+     "data": "2024-05-29",
+     "trecho": " 9,69 50.768,73 9,40 Roseane Beatriz Bandeira da Silva Contadora CRC RS 097516/O1 Daiane Piucco Secretária de Saúde Bento Gonçalves, 28 de maio de 2024. ",
+     "url": "https://data.queridodiario.ok.org.br/4302105/2024-05-29/8d9539d419d7bf7f0f0da7ed00ced1964fe50e41.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Gilberto Santo Souza de Souza Júnior",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-29",
+   "ultima_assinatura": "2024-01-30",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4302105/2023-03-29/20a404dd42468ac0cb7e974916bfb9611b13222f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4302105/2024-01-30/0e68b8f8d487730c0caf12d8601ca31c196f015f.pdf",
+   "data_entrada": "2023-02-28",
+   "data_saida": "2024-03-26",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (28/02/2023)",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (26/03/2024)",
+   "observacao": "",
+   "ato_nomeacao": "a “c”, da Lei Orgânica do Município, D E C R E T A: Art. 1º Nomeia GILBERTO SANTO SOUZA DE SOUZA JÚNIOR para exercer o cargo de Secretário Municipal de Saúde, a contar de 1º de março de 2023. Art. 2º Pelo referido cargo, perceberá subsíd",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/4302105/2023-02-28/848dafd350bb7182e56fd017c8f86d01229892c8.pdf",
+   "ato_exoneracao": "urador-Geral do Município Decreto 12300/2024, de 26/03/2024 EXONERA GILBERTO SANTO SOUZA DE SOUZA JÚNIOR DO CARGO DE SECRETÁRIO MUNICIPAL DE SAÚDE DECRETO Nº 12.300, DE 26 DE MARÇO DE 2024. EXONERA GILBERTO SANTO SOUZA DE SOUZ",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/4302105/2024-03-26/bc84fc798db26f876957a84f1818c3dc99778fb0.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-29",
+     "trecho": "lva Contadora CRC/RS 097516/O-1 Gilberto Santo Souza de Souza Júnior Secretário de Saúde 2023-03-29T16:56:09-0300 FABIANE ",
+     "url": "https://data.queridodiario.ok.org.br/4302105/2023-03-29/20a404dd42468ac0cb7e974916bfb9611b13222f.pdf"
+    },
+    {
+     "data": "2024-01-30",
+     "trecho": " Contadora CRC RS 097516/O1 Gilberto Santo Souza de Souza Júnior Secretário de Saúde Diário Oficial do Município Edição ",
+     "url": "https://data.queridodiario.ok.org.br/4302105/2024-01-30/0e68b8f8d487730c0caf12d8601ca31c196f015f.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-01-17",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "GILBERTO SANTO SOUZA DE SOUZA JUNIOR",
+   "trecho": " Lei Complementar n° 75, de 22 de dezembro de 2004, resolve designar GILBERTO SANTO SOUZA DE SOUZA JUNIOR, Cadastro nº 15911-2, para responder pelo cargo de Secretário Municipal de Saúde, durante férias do Titular, no período de 16 de janeiro a 30 de janeiro de 2023",
+   "url": "https://data.queridodiario.ok.org.br/4302105/2023-01-17/61c563335c29e5578dd20232e0ec8b8a66f7dfd3.pdf"
+  },
+  {
+   "data": "2023-02-28",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "GILBERTO SANTO SOUZA DE SOUZA JÚNIOR",
+   "trecho": "a “c”, da Lei Orgânica do Município, D E C R E T A: Art. 1º Nomeia GILBERTO SANTO SOUZA DE SOUZA JÚNIOR para exercer o cargo de Secretário Municipal de Saúde, a contar de 1º de março de 2023. Art. 2º Pelo referido cargo, perceberá subsíd",
+   "url": "https://data.queridodiario.ok.org.br/4302105/2023-02-28/848dafd350bb7182e56fd017c8f86d01229892c8.pdf"
+  },
+  {
+   "data": "2024-03-26",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "GILBERTO SANTO SOUZA DE SOUZA JÚNIOR",
+   "trecho": "urador-Geral do Município Decreto 12300/2024, de 26/03/2024 EXONERA GILBERTO SANTO SOUZA DE SOUZA JÚNIOR DO CARGO DE SECRETÁRIO MUNICIPAL DE SAÚDE DECRETO Nº 12.300, DE 26 DE MARÇO DE 2024. EXONERA GILBERTO SANTO SOUZA DE SOUZ",
+   "url": "https://data.queridodiario.ok.org.br/4302105/2024-03-26/bc84fc798db26f876957a84f1818c3dc99778fb0.pdf"
+  },
+  {
+   "data": "2024-03-26",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "GILBERTO SANTO SOUZA DE SOUZA JÚNIOR",
+   "trecho": "NICIPAL DE SAÚDE DECRETO Nº 12.300, DE 26 DE MARÇO DE 2024. EXONERA GILBERTO SANTO SOUZA DE SOUZA JÚNIOR DO CARGO DE SECRETÁRIO MUNICIPAL DE SAÚDE DIOGO SEGABINAZZI SIQUEIRA, Prefeito Municipal de Bento Gonçalves, no uso de su",
+   "url": "https://data.queridodiario.ok.org.br/4302105/2024-03-26/bc84fc798db26f876957a84f1818c3dc99778fb0.pdf"
+  },
+  {
+   "data": "2024-03-26",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "DAIANE PIUCO",
+   "trecho": " alínea \"c\", da Lei Orgânica do Município, DECRETA: Art. 1° Nomeia DAIANE PIUCO para exercer o cargo de Secretária Municipal de Saúde, a contar de 27 de março de 2024. Art. 2° Pelo referido cargo, perceberá subsíd",
+   "url": "https://data.queridodiario.ok.org.br/4302105/2024-03-26/bc84fc798db26f876957a84f1818c3dc99778fb0.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T08:27"
+ }
+}
