@@ -1,0 +1,370 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/0ba13264c772d4ba185bbdfa82fbc433.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-04-13",
+   "formato": "exercicio",
+   "data_registro": "2023-04-13"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/ea8400ee5b381ee18584ceb996bf701a.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-04-13",
+   "formato": "periodo",
+   "data_registro": "2023-04-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/81f018ffcabe2ece279eb508d05cf541.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-05-04",
+   "formato": "exercicio",
+   "data_registro": "2023-05-04"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/4728d3173fd8a7affdaec8af5c1d5a25.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-05-04",
+   "formato": "exercicio",
+   "data_registro": "2023-05-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-05-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/cc2459d7f489e646a1e030a532a21af2.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-05-09",
+   "formato": "exercicio",
+   "data_registro": "2023-05-09"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/7beae173a346d5049d7460e8f439c80f.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-05-09",
+   "formato": "exercicio",
+   "data_registro": "2023-05-09"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/40a73e7adb2e3b0d2b76d9058c42b2ab.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-05-09",
+   "formato": "periodo",
+   "data_registro": "2023-05-09"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/0eb66d8f9fc111f506a6ec3a95d42b1d.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-09-14",
+   "formato": "exercicio",
+   "data_registro": "2023-09-14"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-01-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/9674686e1ead7f4f8e151876f9ac5788.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-09-14",
+   "formato": "exercicio",
+   "data_registro": "2023-09-14"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/78fb218dc17d4a1414876598904de140.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-12-17",
+   "formato": "exercicio",
+   "data_registro": "2023-12-17"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/3ade8c8b7f26d4a564a697ec7fb701b1.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2023-12-17",
+   "formato": "exercicio",
+   "data_registro": "2023-12-17"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/3a8fb80929dd35b6940b55fdc105f030.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2024-01-09",
+   "formato": "exercicio",
+   "data_registro": "2024-01-09"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/1db9adf100f977bb99b1ac09b410d52b.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2024-01-09",
+   "formato": "exercicio",
+   "data_registro": "2024-01-09"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/297f702175ac729e28885dc5a1c6c9fd.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2024-05-21",
+   "formato": "exercicio",
+   "data_registro": "2024-05-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/cfa0a11110bd0c81533cb205f064ed06.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2024-05-21",
+   "formato": "exercicio",
+   "data_registro": "2024-05-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/885a8bc56d935c4c12a8e8b387583748.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2024-08-03",
+   "formato": "exercicio",
+   "data_registro": "2024-08-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/cbd962ffc0c831ed1e2960b5e6e06df6.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2024-11-05",
+   "formato": "exercicio",
+   "data_registro": "2024-11-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/d25d01b8759648ca358fb699dc54ab63.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2025-01-15",
+   "formato": "exercicio",
+   "data_registro": "2025-01-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/6541cda3d8e8207cc33f418731ca3196.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2025-01-15",
+   "formato": "exercicio",
+   "data_registro": "2025-01-15"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/baaf6dee1b1cacf1141d7080d508c87a.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2025-01-15",
+   "formato": "exercicio",
+   "data_registro": "2025-01-15"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/119168fac28680c150f7dfc4855c64ab.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2025-01-15",
+   "formato": "exercicio",
+   "data_registro": "2025-01-15"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/05cd87c06190f9f3755905a5223a2cd7.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "REINALDO TEIXEIRA BRAGA FILHO",
+   "data_consulta": "2025-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-04-15"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/8f39cf8d3e52bd1e2a1028c513cb9ddb.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2025-07-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-20",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/27f1cda9fdf06d32732a092a8a739193.pdf",
+   "secretario": "MICHELL DA CRUZ OLIVEIRA",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2025-07-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-20",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/937b013119c146f89f8dc2dccb0bce17.pdf",
+   "secretario": "JOAO VICTOR SOUZA TRINDADE",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2025-12-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-26",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/97f35d9e5eea2fb525e39cafd2402b08.pdf",
+   "secretario": "JOAO VICTOR SOUZA TRINDADE",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/e5155c377fe6f6528191e7c7b48ae2a7.pdf",
+   "secretario": "JOAO VICTOR SOUZA TRINDADE",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-14",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/e9f892c29658bc0a41f40b30fe77cf1d.pdf",
+   "secretario": "JOAO VICTOR SOUZA TRINDADE",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2026-04-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-14",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/31ade24d19febb4cafe151f26888a854.pdf",
+   "secretario": "JOAO VICTOR SOUZA TRINDADE",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/842f60a6507c638f87b22dbeabdddea7.pdf",
+   "secretario": "JOAO VICTOR SOUZA TRINDADE",
+   "prefeito": "RENAN PINTO DANTAS BRAGA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/0ba13264c772d4ba185bbdfa82fbc433.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/119168fac28680c150f7dfc4855c64ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/3ade8c8b7f26d4a564a697ec7fb701b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/6541cda3d8e8207cc33f418731ca3196.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/78fb218dc17d4a1414876598904de140.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/97f35d9e5eea2fb525e39cafd2402b08.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/293360/ea8400ee5b381ee18584ceb996bf701a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/05cd87c06190f9f3755905a5223a2cd7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/0eb66d8f9fc111f506a6ec3a95d42b1d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/1db9adf100f977bb99b1ac09b410d52b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/27f1cda9fdf06d32732a092a8a739193.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/297f702175ac729e28885dc5a1c6c9fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/31ade24d19febb4cafe151f26888a854.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/3a8fb80929dd35b6940b55fdc105f030.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/40a73e7adb2e3b0d2b76d9058c42b2ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/4728d3173fd8a7affdaec8af5c1d5a25.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/7beae173a346d5049d7460e8f439c80f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/81f018ffcabe2ece279eb508d05cf541.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/842f60a6507c638f87b22dbeabdddea7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/885a8bc56d935c4c12a8e8b387583748.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/8f39cf8d3e52bd1e2a1028c513cb9ddb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/937b013119c146f89f8dc2dccb0bce17.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/9674686e1ead7f4f8e151876f9ac5788.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/baaf6dee1b1cacf1141d7080d508c87a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/cbd962ffc0c831ed1e2960b5e6e06df6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/cc2459d7f489e646a1e030a532a21af2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/cfa0a11110bd0c81533cb205f064ed06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/d25d01b8759648ca358fb699dc54ab63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/e5155c377fe6f6528191e7c7b48ae2a7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293360/e9f892c29658bc0a41f40b30fe77cf1d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:30"
+}

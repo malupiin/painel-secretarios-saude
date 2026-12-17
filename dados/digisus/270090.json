@@ -1,0 +1,138 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/05729f7e8147dc9648f0e4881c2b22a2.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2023-07-05",
+   "formato": "exercicio",
+   "data_registro": "2023-07-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/c49a876b614dfe7983718a6a286c78c1.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2023-09-19",
+   "formato": "exercicio",
+   "data_registro": "2023-09-19"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/daccac2f40d2c9f283f5f75c37ca5460.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2024-08-28",
+   "formato": "exercicio",
+   "data_registro": "2024-08-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/f33d87a2622306c9f6595d128d4836fc.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2025-04-01",
+   "formato": "exercicio",
+   "data_registro": "2025-04-01"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/24b9da6badacc043868a81880ee8895f.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2025-04-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-01"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/3c949103985d781cf7c133b72fcf2203.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2025-12-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/6321d153eaa961f03fd0744c31e5169a.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2025-12-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/e8d7f4ad1785488efc35338fa379e821.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2025-12-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/fa703282e8aafd3b6ab002cf2c2f5f11.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2025-12-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/5683ccaf8531ac076fd696283cfb12ca.pdf",
+   "secretario": "CHIRLEY MONTEIRO ROCHA",
+   "prefeito": "DALMO AUGUSTO DE ALMEIDA JUNIOR",
+   "data_consulta": "2026-06-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/05729f7e8147dc9648f0e4881c2b22a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/24b9da6badacc043868a81880ee8895f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/6321d153eaa961f03fd0744c31e5169a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/c49a876b614dfe7983718a6a286c78c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/f33d87a2622306c9f6595d128d4836fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270090/fa703282e8aafd3b6ab002cf2c2f5f11.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/3c949103985d781cf7c133b72fcf2203.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/5683ccaf8531ac076fd696283cfb12ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/daccac2f40d2c9f283f5f75c37ca5460.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270090/e8d7f4ad1785488efc35338fa379e821.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:30"
+}

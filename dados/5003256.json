@@ -1,0 +1,80 @@
+{
+ "municipio": "Costa Rica",
+ "uf": "MS",
+ "ibge": "5003256",
+ "diarios": 1493,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-15",
+ "periodos": [
+  {
+   "nome": "Daniel Rayckson Lemos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-09-12",
+   "ultima_assinatura": "2026-12-08",
+   "n_publicacoes": 22,
+   "dias_com_assinatura": 18,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5003256/2024-09-12/6b30e15091c826ca05e1512ded00db81f6963740.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5003256/2026-12-08/31c3494d3dd5878060855259dc3ec7d1afb3efd5.pdf",
+   "data_entrada": "2024-09-12",
+   "data_saida": "2026-12-08",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-09-12",
+     "trecho": "denador de Despesas/Prefeito Municipal SECRETARIA MUNICIPAL DE SAUDE Daniel Rayckson Lemos Santos Secretário Municipal de Saúde EXTRATO DE ATA DE REGISTRO DE PREÇOS",
+     "url": "https://data.queridodiario.ok.org.br/5003256/2024-09-12/6b30e15091c826ca05e1512ded00db81f6963740.pdf"
+    },
+    {
+     "data": "2026-12-08",
+     "trecho": "zembro de 2026. ____________________________________________ Daniel Rayckson Lemos Santos Secretário Municipal de Saúde Prefeito Municipal Cleverson Alves do",
+     "url": "https://data.queridodiario.ok.org.br/5003256/2026-12-08/31c3494d3dd5878060855259dc3ec7d1afb3efd5.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Jovenaldo Francisco dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-08",
+   "ultima_assinatura": "2024-02-23",
+   "n_publicacoes": 14,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5003256/2023-03-08/92c5b4ff8f276c5497f3fdfd2ec412a46694c60b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5003256/2024-02-23/ce20732c32c7162649c30f6c56dbb7ce41afc593.pdf",
+   "data_entrada": "2023-03-08",
+   "data_saida": "2024-02-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-08",
+     "trecho": "tera parcialmente o Decreto nº 4.735, de 1º de março de 2021. I – JOVENALDO FRANCISCO DOS SANTOS, Secretário Municipal de Saúde; II – LAURA VIVIANE GOMES DE OLIVEIRA R",
+     "url": "https://data.queridodiario.ok.org.br/5003256/2023-03-08/92c5b4ff8f276c5497f3fdfd2ec412a46694c60b.pdf"
+    },
+    {
+     "data": "2024-02-23",
+     "trecho": "to nº 4.869/2022, e que passa a ter a seguinte composição: I – Jovenaldo Francisco dos Santos – Secretário Municipal de Saúde II – Naylton Pereira Leite – Controle",
+     "url": "https://data.queridodiario.ok.org.br/5003256/2024-02-23/ce20732c32c7162649c30f6c56dbb7ce41afc593.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T05:26"
+ }
+}

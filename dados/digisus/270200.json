@@ -1,0 +1,89 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/60331e2bdba5c0566df68e31db07e084.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2023-02-09",
+   "formato": "exercicio",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/ca0095bfefd47d547b59fa855208a48d.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2023-02-09",
+   "formato": "periodo",
+   "data_registro": "2023-02-09"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/2aafcbb4b4a438352dd40114138d3a33.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2024-01-02",
+   "formato": "exercicio",
+   "data_registro": "2024-01-02"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/618a53020824a259ce1c5211fa2e9087.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2024-01-02",
+   "formato": "periodo",
+   "data_registro": "2024-01-02"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/add1eeb735e724b3fdae6070a83bb43b.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2025-02-28",
+   "formato": "exercicio",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/bf06c244a8d451ccfe8f9a2939c193e3.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2025-02-28",
+   "formato": "periodo",
+   "data_registro": "2025-02-28"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/b555511f1a6bc7fe34f6a516a6b7f463.pdf",
+   "secretario": "EDILENE SOARES DE ARAUJO",
+   "prefeito": "BUENO HIGINO DE SOUZA SILVA",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/2aafcbb4b4a438352dd40114138d3a33.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/60331e2bdba5c0566df68e31db07e084.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/618a53020824a259ce1c5211fa2e9087.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/add1eeb735e724b3fdae6070a83bb43b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/b555511f1a6bc7fe34f6a516a6b7f463.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/bf06c244a8d451ccfe8f9a2939c193e3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270200/ca0095bfefd47d547b59fa855208a48d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:30"
+}
