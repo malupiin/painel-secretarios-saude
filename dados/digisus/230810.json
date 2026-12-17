@@ -1,0 +1,389 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/47681361d4e02f3e21e92e10e162885a.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "ISAAC GOMES DA SILVA JUNIOR",
+   "data_consulta": "2023-03-29",
+   "formato": "exercicio",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/6eba63fec1b807ee3ceff206be1a055a.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "ISAAC GOMES DA SILVA JUNIOR",
+   "data_consulta": "2023-03-29",
+   "formato": "exercicio",
+   "data_registro": "2023-03-29"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-05-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/20aebaa1a8299f4624a91ea319d60ba2.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "ISAAC GOMES DA SILVA JUNIOR",
+   "data_consulta": "2023-04-08",
+   "formato": "exercicio",
+   "data_registro": "2023-04-08"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/17f313465bc5c929cb9964ca99325727.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "ISAAC GOMES DA SILVA JUNIOR",
+   "data_consulta": "2023-04-08",
+   "formato": "exercicio",
+   "data_registro": "2023-04-08"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/d0a40ecab79b102c25041c1a00a85adf.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-05-13",
+   "formato": "exercicio",
+   "data_registro": "2023-05-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/0eeb23bdc852f723c5d521a1d1015433.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-05-13",
+   "formato": "exercicio",
+   "data_registro": "2023-05-13"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/3a06193486af3354dbbf9afb06028dc4.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/8e816291a97eb8e76f9b5c92b2b0480f.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/785141aebb672e6a3e9c9aaf8cc073b7.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-12-15",
+   "formato": "exercicio",
+   "data_registro": "2023-12-15"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/0ca15a2975e00645c39bc710700879bf.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-12-26",
+   "formato": "exercicio",
+   "data_registro": "2023-12-26"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/cc445796de0a1377752e98eff94b363a.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2023-12-26",
+   "formato": "exercicio",
+   "data_registro": "2023-12-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-08-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/ff38421a1ada79d093cc26d02ca679e1.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2024-05-22",
+   "formato": "exercicio",
+   "data_registro": "2024-05-22"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/08589b158859eeabfbc8cc087a2823c2.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2024-05-22",
+   "formato": "exercicio",
+   "data_registro": "2024-05-22"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/c287dcfa2a5e95befe7570b5d83790b0.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2024-08-05",
+   "formato": "exercicio",
+   "data_registro": "2024-08-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/feebf5c4af1bb9fab960b4f54d91e5b6.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2024-08-05",
+   "formato": "exercicio",
+   "data_registro": "2024-08-05"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/2364825eb17be8f094800c292ca80550.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2024-08-19",
+   "formato": "exercicio",
+   "data_registro": "2024-08-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/3105509d1a45fe7d8f4917fbdf1d5f37.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2024-08-19",
+   "formato": "exercicio",
+   "data_registro": "2024-08-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/346df8b196852763afe81b61b6648d6e.pdf",
+   "secretario": "VALERIA GONCALVES DE LUCENA",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2025-02-08",
+   "formato": "exercicio",
+   "data_registro": "2025-02-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/910dcb3c3bbbbe115099dbc70c4b55b5.pdf",
+   "secretario": "VALERIA GONCALVES DE LUCENA",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2025-02-08",
+   "formato": "exercicio",
+   "data_registro": "2025-02-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/0cdbd3f902443d64e47515a3ec4cca3b.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2025-05-27",
+   "formato": "exercicio",
+   "data_registro": "2025-05-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/13adcf127c7b99a8a531e454ce783950.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2025-05-27",
+   "formato": "periodo",
+   "data_registro": "2025-05-27"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/469ca34cf699ffa22bb1b1277147efa3.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/1053c2360c66ff2193cf498193448981.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/5a7783958ee0e184cff4f8b5fe7aaced.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/ba6b10d6ba2400b7286bf5bb42448e38.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/89945ba3a4bf7fb978a8cbcae203d4e0.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/3ef3aac0da4028194804238978dd39f5.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/67b6a44d5cdc3db73960b8818f81172e.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-06-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/a669cab710907a76048e8388c86c1e13.pdf",
+   "secretario": "MARIA EVANIA SOUSA FURTADO",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-06-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/8617a9d6c9a49a652df694d22851748b.pdf",
+   "secretario": "MARIA APARECIDA DA SILVA BARBOSA",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-08-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-03",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/86f9a3f59859c58b45d82c065afadc6a.pdf",
+   "secretario": "MARIA APARECIDA DA SILVA BARBOSA",
+   "prefeito": "JOAO PAULO FURTADO",
+   "data_consulta": "2026-08-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-03",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/346df8b196852763afe81b61b6648d6e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/3ef3aac0da4028194804238978dd39f5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/47681361d4e02f3e21e92e10e162885a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/6eba63fec1b807ee3ceff206be1a055a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/785141aebb672e6a3e9c9aaf8cc073b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/910dcb3c3bbbbe115099dbc70c4b55b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/230810/ba6b10d6ba2400b7286bf5bb42448e38.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/08589b158859eeabfbc8cc087a2823c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/0ca15a2975e00645c39bc710700879bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/0cdbd3f902443d64e47515a3ec4cca3b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/0eeb23bdc852f723c5d521a1d1015433.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/1053c2360c66ff2193cf498193448981.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/13adcf127c7b99a8a531e454ce783950.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/17f313465bc5c929cb9964ca99325727.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/20aebaa1a8299f4624a91ea319d60ba2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/2364825eb17be8f094800c292ca80550.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/3105509d1a45fe7d8f4917fbdf1d5f37.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/3a06193486af3354dbbf9afb06028dc4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/469ca34cf699ffa22bb1b1277147efa3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/5a7783958ee0e184cff4f8b5fe7aaced.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/67b6a44d5cdc3db73960b8818f81172e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/8617a9d6c9a49a652df694d22851748b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/86f9a3f59859c58b45d82c065afadc6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/89945ba3a4bf7fb978a8cbcae203d4e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/8e816291a97eb8e76f9b5c92b2b0480f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/a669cab710907a76048e8388c86c1e13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/c287dcfa2a5e95befe7570b5d83790b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/cc445796de0a1377752e98eff94b363a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/d0a40ecab79b102c25041c1a00a85adf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/feebf5c4af1bb9fab960b4f54d91e5b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/ff38421a1ada79d093cc26d02ca679e1.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:51"
+}

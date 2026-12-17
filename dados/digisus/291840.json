@@ -1,0 +1,455 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/92fe97fa04867858b09dee6b17e18360.pdf",
+   "secretario": "FABIOLA DANTAS LIMA RIBEIRO",
+   "prefeito": "MARCUS PAULO ALCANTARA BOMFIM",
+   "data_consulta": "2022-05-26",
+   "formato": "exercicio",
+   "data_registro": "2022-05-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/dc21425545f3c969191ca0a16125169e.pdf",
+   "secretario": "FABIOLA DANTAS LIMA RIBEIRO",
+   "prefeito": "MARCUS PAULO ALCANTARA BOMFIM",
+   "data_consulta": "2022-05-26",
+   "formato": "periodo",
+   "data_registro": "2022-05-26"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/e8be77882e6abbc365dd5e8bfee1a700.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2022-10-20",
+   "formato": "exercicio",
+   "data_registro": "2022-10-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/cccdb6cda658845c9b35d655edb3afae.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2022-10-20",
+   "formato": "periodo",
+   "data_registro": "2022-10-20"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/af3a2ddb486584fdce50fa697013a5d2.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-19",
+   "formato": "exercicio",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/73efc24b3d3fd57311904e59fff9018d.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-19",
+   "formato": "exercicio",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/1293e332967c27d7b73170fe72aa90c2.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-19",
+   "formato": "exercicio",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/a41cd1b0476e07ad81bf660cdaef4d47.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-19",
+   "formato": "periodo",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/d3218d1c5f6149e5ca1f7ec40b78e509.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-19",
+   "formato": "periodo",
+   "data_registro": "2023-04-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-09-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/f94beba91db77bd5deb5766a7ac9f7d2.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-24",
+   "formato": "exercicio",
+   "data_registro": "2023-04-24"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/a025bc6cdb659d0c80797a3a4219a2c2.pdf",
+   "secretario": "FERNANDO ANTONIO BEZERRA DA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-04-24",
+   "formato": "exercicio",
+   "data_registro": "2023-04-24"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/f410e78961d5d188df44584164f7f901.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-07-07",
+   "formato": "exercicio",
+   "data_registro": "2023-07-07"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/088acf1659def133a11fc7be5d326c67.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-07-07",
+   "formato": "exercicio",
+   "data_registro": "2023-07-07"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/299d2185314b48ec63e91f7c65d2e5e0.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-10-16",
+   "formato": "exercicio",
+   "data_registro": "2023-10-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/f7ce04a7dc1790ce818038f097814f71.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2023-10-16",
+   "formato": "exercicio",
+   "data_registro": "2023-10-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/589c8dea54030f89c4e6c3a7793e088c.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-03-11",
+   "formato": "exercicio",
+   "data_registro": "2024-03-11"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/9c1ab4e6eb33c6d6c84af0d6147c35d0.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-03-11",
+   "formato": "exercicio",
+   "data_registro": "2024-03-11"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/57fbc4b32bd59a4cde5c75a0f860df8e.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/70eae95fa31f94cdb4456347ddd5e665.pdf",
+   "secretario": "ALLAN JONES DE CARVALHO OLIVEIRA COSTA",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-03-12",
+   "formato": "exercicio",
+   "data_registro": "2024-03-12"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/b6bc59373d382a2ecf344ef02e42e5b0.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-06-04",
+   "formato": "exercicio",
+   "data_registro": "2024-06-04"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/7d6f50f58cd19080b45d8a61f9217b08.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-06-04",
+   "formato": "exercicio",
+   "data_registro": "2024-06-04"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/a992f6c025fb9ebcc87b344ae0d50954.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-09-09",
+   "formato": "exercicio",
+   "data_registro": "2024-09-09"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/e02dce8ec8e090ee77e66a9b78d9b981.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2024-09-09",
+   "formato": "exercicio",
+   "data_registro": "2024-09-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/317a618fb7eb46eaa498c63181462168.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2025-09-23",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/b07e001e82ceb9b1a5133af7f615be50.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2025-06-09",
+   "formato": "periodo",
+   "data_registro": "2025-06-09"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/5e6a4bae9b319f55c62247e6e5835db1.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2025-06-11",
+   "formato": "exercicio",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/bd1972ee265257319a5063ff2cfb9fea.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2025-06-11",
+   "formato": "periodo",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/b32364b70a8aa7d0882e40d309a5d39b.pdf",
+   "secretario": "ANA LUCIA ALVES DA SILVA ARAUJO",
+   "prefeito": "SUZANA ALEXANDRE DE CARVALHO RAMOS",
+   "data_consulta": "2025-06-11",
+   "formato": "periodo",
+   "data_registro": "2025-06-11"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/b15e35a96a6e4e6f00b84b40febe4b4f.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/24837e3380101e95cf2e7094cf24b5cd.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-01-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/4e3eac9cebcbc7b1217f85a8844a7487.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/a380153f564c9f633c5d3b1d9836b63d.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/46492993c1e8415b15f172d126cd4105.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/f332c5d6d9e4a272866350ce420542b4.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/65dacf4acc85878ca94a2b855bd9deca.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-06-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/e6e7138d8a8dca98e0eb8ff0eae05b19.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/0ad1532ca4a30eea68d287ee09a0f091.pdf",
+   "secretario": "HELDER SILVEIRA COUTINHO",
+   "prefeito": "MARCOS ANDREI SOUZA GONCALVES DA SILVA",
+   "data_consulta": "2026-09-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/46492993c1e8415b15f172d126cd4105.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/57fbc4b32bd59a4cde5c75a0f860df8e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/5e6a4bae9b319f55c62247e6e5835db1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/70eae95fa31f94cdb4456347ddd5e665.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/a025bc6cdb659d0c80797a3a4219a2c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/b32364b70a8aa7d0882e40d309a5d39b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/bd1972ee265257319a5063ff2cfb9fea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/f332c5d6d9e4a272866350ce420542b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291840/f94beba91db77bd5deb5766a7ac9f7d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/088acf1659def133a11fc7be5d326c67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/0ad1532ca4a30eea68d287ee09a0f091.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/1293e332967c27d7b73170fe72aa90c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/24837e3380101e95cf2e7094cf24b5cd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/299d2185314b48ec63e91f7c65d2e5e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/317a618fb7eb46eaa498c63181462168.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/4e3eac9cebcbc7b1217f85a8844a7487.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/589c8dea54030f89c4e6c3a7793e088c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/65dacf4acc85878ca94a2b855bd9deca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/73efc24b3d3fd57311904e59fff9018d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/7d6f50f58cd19080b45d8a61f9217b08.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/92fe97fa04867858b09dee6b17e18360.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/9c1ab4e6eb33c6d6c84af0d6147c35d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/a380153f564c9f633c5d3b1d9836b63d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/a41cd1b0476e07ad81bf660cdaef4d47.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/a992f6c025fb9ebcc87b344ae0d50954.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/af3a2ddb486584fdce50fa697013a5d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/b07e001e82ceb9b1a5133af7f615be50.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/b15e35a96a6e4e6f00b84b40febe4b4f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/b6bc59373d382a2ecf344ef02e42e5b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/cccdb6cda658845c9b35d655edb3afae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/d3218d1c5f6149e5ca1f7ec40b78e509.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/dc21425545f3c969191ca0a16125169e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/e02dce8ec8e090ee77e66a9b78d9b981.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/e6e7138d8a8dca98e0eb8ff0eae05b19.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/e8be77882e6abbc365dd5e8bfee1a700.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/f410e78961d5d188df44584164f7f901.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291840/f7ce04a7dc1790ce818038f097814f71.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:59"
+}

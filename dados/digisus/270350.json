@@ -1,0 +1,67 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/b17b1f5a3574305243391b03b3d04f4c.pdf",
+   "secretario": "WANESSA POLLYANE FERREIRA CAVALCANTI",
+   "prefeito": "AMARO FERREIRA DA SILVA JUNIOR",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/75e558780e2b176b7a47ad655b4ef22e.pdf",
+   "secretario": "WANESSA POLLYANE FERREIRA CAVALCANTI",
+   "prefeito": "AMARO FERREIRA DA SILVA JUNIOR",
+   "data_consulta": "2023-03-28",
+   "formato": "exercicio",
+   "data_registro": "2023-03-28"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/7e830986a15bcf8731b3421ecb9e31e8.pdf",
+   "secretario": "WANESSA POLLYANE FERREIRA CAVALCANTI",
+   "prefeito": "AMARO FERREIRA DA SILVA JUNIOR",
+   "data_consulta": "2024-02-26",
+   "formato": "exercicio",
+   "data_registro": "2024-02-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/308a231854fcce2438749787added690.pdf",
+   "secretario": "WANESSA POLLYANE FERREIRA CAVALCANTI",
+   "prefeito": "AMARO FERREIRA DA SILVA JUNIOR",
+   "data_consulta": "2025-04-10",
+   "formato": "exercicio",
+   "data_registro": "2025-04-10"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/82ef6ed22baf3470d7c705b166c000b1.pdf",
+   "secretario": "MAYARA LAIS DE OLIVEIRA BOMFIM",
+   "prefeito": "MAYARA CRISTINA CAVALCANTE DE FREITAS",
+   "data_consulta": "2026-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/308a231854fcce2438749787added690.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/75e558780e2b176b7a47ad655b4ef22e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/7e830986a15bcf8731b3421ecb9e31e8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/82ef6ed22baf3470d7c705b166c000b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/b17b1f5a3574305243391b03b3d04f4c.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:55"
+}

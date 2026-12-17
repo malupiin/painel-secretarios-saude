@@ -1,0 +1,503 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/04d01db7a7f3089a194ceafd70c8e5ea.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2022-12-13",
+   "formato": "exercicio",
+   "data_registro": "2022-12-13"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/793ba5a550125029d0492b6105c71226.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2022-12-13",
+   "formato": "exercicio",
+   "data_registro": "2022-12-13"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-01-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/b65046272d71fdb8d487645f3a99b39a.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2022-12-13",
+   "formato": "periodo",
+   "data_registro": "2022-12-13"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/55be89933094a01a5d9731e77f98cf06.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/687ebe84fae45428a7aed689f5a8b5d8.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/a3a4aa2bd653eee1360cbe0656dfb302.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/0e1cac877e2e99f65a0c1d2cb1d32671.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-01-24",
+   "formato": "exercicio",
+   "data_registro": "2023-01-24"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/6e3a135162b74d74080617df9014f546.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-01-24",
+   "formato": "exercicio",
+   "data_registro": "2023-01-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/3bc0ceb78f20352b74a50b726e7737a1.pdf",
+   "secretario": "ROSINEIDE BARBOSA DIAS",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-01-24",
+   "formato": "exercicio",
+   "data_registro": "2023-01-24"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/d60b9516d8a696c912e20a681f8b29d9.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-05-31",
+   "formato": "exercicio",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/80cf7e10277892b269674561c4d8eba9.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-05-31",
+   "formato": "exercicio",
+   "data_registro": "2023-05-31"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/fc160f136adbf5aa42b06009e3e21a6c.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-11-22",
+   "formato": "exercicio",
+   "data_registro": "2023-11-22"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/d3a1b9514586c765bbed11197bc36a9e.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2023-11-22",
+   "formato": "exercicio",
+   "data_registro": "2023-11-22"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/0b51cefe5931cd6cd125698a3ac04931.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/0e3320ba9cadaa46008d6c47e6b73783.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/bb44354b7bef4c3254847c8f3a4c98ff.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/dfed8b7bf072d1f980ba8d828b360f2b.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/25900476c71b16a3aa7130288574155e.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-04-01",
+   "formato": "exercicio",
+   "data_registro": "2024-04-01"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/c3b1ce72c46fa290a05207440bf01c65.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-04-01",
+   "formato": "exercicio",
+   "data_registro": "2024-04-01"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/a601712ae91a22801dd30fb2ba9d4c13.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2024-11-11",
+   "formato": "exercicio",
+   "data_registro": "2024-11-11"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/efb0e17738acc49268265bb4bbbf82df.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/71dae583e240805cd72c6d8bf1831dc3.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-05-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/b3cb9eed409b60952977bb9ecec289d0.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/f19f321986238aa151593f8a87f7c241.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/ab3af8303c47200e502e376f690ed25e.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/16c5316789158c158e221b935aa7ff28.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/7b0eedc78aae25d251aac74d243a1d7d.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "exercicio",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/fb049a5fcd034f70e4841fd06b94415e.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/6d48c4922ad346de5034dd8824ffc4ed.pdf",
+   "secretario": "LUIS ANTONIO DIAS DE ANDRADE",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-01-30",
+   "formato": "periodo",
+   "data_registro": "2025-01-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/6484b39c45820a701b30cd25798a5a41.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2025-05-08",
+   "formato": "periodo",
+   "data_registro": "2025-05-08"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/7560c41be8f1b04a46e3179e898c9e43.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "CECILIA PETRINA DE CARVALHO",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/481668497d3b82c5931bc6c72269e884.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "CECILIA PETRINA DE CARVALHO",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/b0cd1aa2f77f681c075e6d69e71e32b2.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "CECILIA PETRINA DE CARVALHO",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/d525c640e014339e936dbdc39fad3997.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "CECILIA PETRINA DE CARVALHO",
+   "data_consulta": "2026-01-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/d6d2a92f0838db36038d4f3fd1664080.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/52df093f077e5368f02731232cf7b562.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-03-14",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/4c38d0e216d70fd3d30eaf6b8a01057c.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/ae14ffdfe1c3ab0fa015d619af0132a5.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/59758f99742a591249b442d6e2ad32b5.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-11-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/273b5a48ba7abbfbd1397a4f13c2da7a.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-11-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/aec329e3d06e3e719601d46d83b4e991.pdf",
+   "secretario": "ANDRE LUIZ OLIVEIRA CASTRO",
+   "prefeito": "JOS¿ FRANCISCO DOS SANTOS FILHO",
+   "data_consulta": "2026-11-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/52df093f077e5368f02731232cf7b562.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/55be89933094a01a5d9731e77f98cf06.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/687ebe84fae45428a7aed689f5a8b5d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/6d48c4922ad346de5034dd8824ffc4ed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/7b0eedc78aae25d251aac74d243a1d7d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/a3a4aa2bd653eee1360cbe0656dfb302.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/ab3af8303c47200e502e376f690ed25e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/bb44354b7bef4c3254847c8f3a4c98ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/d6d2a92f0838db36038d4f3fd1664080.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/dfed8b7bf072d1f980ba8d828b360f2b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291700/f19f321986238aa151593f8a87f7c241.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/04d01db7a7f3089a194ceafd70c8e5ea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/0b51cefe5931cd6cd125698a3ac04931.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/0e1cac877e2e99f65a0c1d2cb1d32671.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/0e3320ba9cadaa46008d6c47e6b73783.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/16c5316789158c158e221b935aa7ff28.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/25900476c71b16a3aa7130288574155e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/273b5a48ba7abbfbd1397a4f13c2da7a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/3bc0ceb78f20352b74a50b726e7737a1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/481668497d3b82c5931bc6c72269e884.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/4c38d0e216d70fd3d30eaf6b8a01057c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/59758f99742a591249b442d6e2ad32b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/6484b39c45820a701b30cd25798a5a41.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/6e3a135162b74d74080617df9014f546.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/71dae583e240805cd72c6d8bf1831dc3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/7560c41be8f1b04a46e3179e898c9e43.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/793ba5a550125029d0492b6105c71226.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/80cf7e10277892b269674561c4d8eba9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/a601712ae91a22801dd30fb2ba9d4c13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/ae14ffdfe1c3ab0fa015d619af0132a5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/aec329e3d06e3e719601d46d83b4e991.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/b0cd1aa2f77f681c075e6d69e71e32b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/b3cb9eed409b60952977bb9ecec289d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/b65046272d71fdb8d487645f3a99b39a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/c3b1ce72c46fa290a05207440bf01c65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/d3a1b9514586c765bbed11197bc36a9e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/d525c640e014339e936dbdc39fad3997.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/d60b9516d8a696c912e20a681f8b29d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/efb0e17738acc49268265bb4bbbf82df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/fb049a5fcd034f70e4841fd06b94415e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291700/fc160f136adbf5aa42b06009e3e21a6c.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:58"
+}

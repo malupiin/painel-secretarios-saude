@@ -1,0 +1,448 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/f2a6b16333a728f1992557fd075ec8b2.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "CHRISTIANO ROGERIO REGO CAVALCANTE",
+   "data_consulta": "2022-07-25",
+   "formato": "exercicio",
+   "data_registro": "2022-07-25"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/50f35a99476d7bec84715afdd358155f.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2022-09-22",
+   "formato": "exercicio",
+   "data_registro": "2022-09-22"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/77e16a4b3fb066b868e547522930112f.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/46842d915d4494f9ab158d93032866df.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-04-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/b9cd13739f03f50679a3d0fe536c6a2a.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-07-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/9d828f7c49482a97e95755cd6616dd4d.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-03-02",
+   "formato": "exercicio",
+   "data_registro": "2023-03-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/9bdffe06747f75c5a7c47affa65b3091.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-06-11",
+   "formato": "exercicio",
+   "data_registro": "2023-06-11"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/b1a2e15f9ec1f815747c2b29a37a47f7.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-06-11",
+   "formato": "exercicio",
+   "data_registro": "2023-06-11"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/3c497f18d59856e3368cce7c417118c8.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-10-09",
+   "formato": "exercicio",
+   "data_registro": "2023-10-09"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/700aafdaa7018fb23be03d0bd0e0d869.pdf",
+   "secretario": "ROGERIO FEITOSA NICOLAU",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2023-10-09",
+   "formato": "periodo",
+   "data_registro": "2023-10-09"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/a723710ba89b704920d83c79037ee5cc.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/617d2ca0ce6d873539b0a6d7cfccae78.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/839a6da52aaf3b41988aac0392364eaf.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/1bda073501d8b4666fc82b9406c7c635.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-07-31",
+   "formato": "periodo",
+   "data_registro": "2023-12-31",
+   "periodo_ref": [
+    "2023-08-01",
+    "2023-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/945337aa1fbd2cc755a9cbd7f2301bb1.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-12",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/8d662b3ee6d5ed5839eb9cb807a03a62.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-12",
+   "formato": "periodo",
+   "data_registro": "2024-04-30",
+   "periodo_ref": [
+    "2024-01-01",
+    "2024-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/5ecee9a16e4ddf528ef221cc57ce66a8.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/a73afe9f1515cd3e44eefa2fe4e624f8.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-07-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/3b9fa18358fcd0018aaf71bc79ce0231.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/78fa4ff2e8705f3ee28d9f7b4481c44c.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/bde14760a9a3923a55f9d4cccce3af68.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/62866388096e15f08329b297a2818840.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-08-15",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/cdb95f70b9d591d3030b5f65ffe4bb89.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/bf38e5392c9d7a8032884093fea9d51a.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/5dc7372b1f5c9c70640c2cff9d515c55.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/163e0f170664307b724c9a8190bb4027.pdf",
+   "secretario": "EDGARD BRITO NETO",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/785a89194ab36127f4218c42e6e562b6.pdf",
+   "secretario": "CARLOS ROBERTO OLIVEIRA CAVALCANTE JUNIOR",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/5a24cdd4e837d875d1191bd277a1cbb3.pdf",
+   "secretario": "CARLOS ROBERTO OLIVEIRA CAVALCANTE JUNIOR",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2026-04-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/35f7399d529bbc71f6214cd7f7a266d0.pdf",
+   "secretario": "CARLOS ROBERTO OLIVEIRA CAVALCANTE JUNIOR",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/8687c13f3fca67362da61d56e38d412d.pdf",
+   "secretario": "CARLOS ROBERTO OLIVEIRA CAVALCANTE JUNIOR",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/e0bade408c826c7da5864dd654057902.pdf",
+   "secretario": "CARLOS ROBERTO OLIVEIRA CAVALCANTE JUNIOR",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/dbe37ab15bdc40b59027fa7f551afe64.pdf",
+   "secretario": "SAMARA STEPHANNY MORAIS SANTOS MATOS",
+   "prefeito": "ROBSON MARTINS DE LIMA",
+   "data_consulta": "2026-10-30",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/1bda073501d8b4666fc82b9406c7c635.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/35f7399d529bbc71f6214cd7f7a266d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/46842d915d4494f9ab158d93032866df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/617d2ca0ce6d873539b0a6d7cfccae78.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/62866388096e15f08329b297a2818840.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/78fa4ff2e8705f3ee28d9f7b4481c44c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/8687c13f3fca67362da61d56e38d412d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/280270/b9cd13739f03f50679a3d0fe536c6a2a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/163e0f170664307b724c9a8190bb4027.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/3b9fa18358fcd0018aaf71bc79ce0231.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/3c497f18d59856e3368cce7c417118c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/50f35a99476d7bec84715afdd358155f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/5a24cdd4e837d875d1191bd277a1cbb3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/5dc7372b1f5c9c70640c2cff9d515c55.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/5ecee9a16e4ddf528ef221cc57ce66a8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/700aafdaa7018fb23be03d0bd0e0d869.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/77e16a4b3fb066b868e547522930112f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/785a89194ab36127f4218c42e6e562b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/839a6da52aaf3b41988aac0392364eaf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/8d662b3ee6d5ed5839eb9cb807a03a62.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/945337aa1fbd2cc755a9cbd7f2301bb1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/9bdffe06747f75c5a7c47affa65b3091.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/9d828f7c49482a97e95755cd6616dd4d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/a723710ba89b704920d83c79037ee5cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/a73afe9f1515cd3e44eefa2fe4e624f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/b1a2e15f9ec1f815747c2b29a37a47f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/bde14760a9a3923a55f9d4cccce3af68.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/bf38e5392c9d7a8032884093fea9d51a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/cdb95f70b9d591d3030b5f65ffe4bb89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/dbe37ab15bdc40b59027fa7f551afe64.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/e0bade408c826c7da5864dd654057902.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/f2a6b16333a728f1992557fd075ec8b2.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:54"
+}

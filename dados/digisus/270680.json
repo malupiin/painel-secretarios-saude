@@ -1,0 +1,38 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270680/420ebdf59dc6113bae16a5130de77bd3.pdf",
+   "secretario": "DJALMA GUTTEMBERG SIQUEIRA BREDA",
+   "prefeito": "RYMES MARINHO LESSA",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270680/c7dde5f27d5a8d0bc12a1fd612445d64.pdf",
+   "secretario": "DJALMA GUTTEMBERG SIQUEIRA BREDA",
+   "prefeito": "RYMES MARINHO LESSA",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270680/420ebdf59dc6113bae16a5130de77bd3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270680/c7dde5f27d5a8d0bc12a1fd612445d64.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:54"
+}
