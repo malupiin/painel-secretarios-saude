@@ -1,4 +1,4 @@
-# Painel de rotatividade de secretários municipais de saúde — Brasil
+# Painel de rotatividade de secretários municipais de saúde (Brasil)
 
 Painel público (sem login, sem instalação) que mostra quem ocupou o cargo de
 **Secretário(a) Municipal de Saúde** em **todos os 5.571 municípios do Brasil**
