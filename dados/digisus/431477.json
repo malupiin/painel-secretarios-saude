@@ -1,0 +1,587 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/1146814ede37ec3b9a59ba38719e4c6b.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-02-28",
+   "formato": "exercicio",
+   "data_registro": "2023-02-28"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/f41480dcf9ecdbc8d30f5d2098cb076f.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-02-28",
+   "formato": "exercicio",
+   "data_registro": "2023-02-28"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/28f6b3f87d6a7ff3d318c504c9cfa94b.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-03-19",
+   "formato": "exercicio",
+   "data_registro": "2023-03-19"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/2d3144aa5e53790367af7d6cdd0f7937.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-03-19",
+   "formato": "exercicio",
+   "data_registro": "2023-03-19"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/9f9a9e240ee96abcad409900cc0d9bd3.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-05-23",
+   "formato": "exercicio",
+   "data_registro": "2023-05-23"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2019b4c260aea7faf65d13ddf60ad98c.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-05-23",
+   "formato": "exercicio",
+   "data_registro": "2023-05-23"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/d38bebd5ce68e0eea0c5435544324214.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-05-23",
+   "formato": "exercicio",
+   "data_registro": "2023-05-23"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/741284439a73a80bce397c864b84cdae.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/e071d550149b8b9f9d29e7dc0bb5d59e.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/ea89d4e47b080f99b4b8980a8042f209.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/62d5fa37a4996d1fde58923620460536.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/0ceda5fc3ade5117c16772a7591207fc.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/4e00c9651da5cf27c406b0a7970e0ab7.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/72d4057a174ac0189ce57bc7252afadc.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/f50eb22c6be3a4873578de6889149af3.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2023-09-01",
+   "formato": "exercicio",
+   "data_registro": "2023-09-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/37a74d87f14dd71d0d5fe40c31a941c8.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-01-10",
+   "formato": "exercicio",
+   "data_registro": "2024-01-10"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/ac17140bdab9e9537db7bcce9f1b0f97.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-01-10",
+   "formato": "exercicio",
+   "data_registro": "2024-01-10"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/2182f069b9c470530c9b4177a4fe1496.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-03-06",
+   "formato": "exercicio",
+   "data_registro": "2024-03-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/bf955f528f4d8018a4bf5955c086df3d.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-03-06",
+   "formato": "exercicio",
+   "data_registro": "2024-03-06"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/183b2f2df10abad04aba2dbcbafa34b3.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-04-23",
+   "formato": "exercicio",
+   "data_registro": "2024-04-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/343224acb46d4a76ed8df2736d8e0e33.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-04-23",
+   "formato": "exercicio",
+   "data_registro": "2024-04-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/fad5ff73ee3443be771c5362dfd8389d.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-04-23",
+   "formato": "exercicio",
+   "data_registro": "2024-04-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/4f4bd7d2de5262411d317135bf7a3348.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-04-23",
+   "formato": "exercicio",
+   "data_registro": "2024-04-23"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/f533305cef285f8549d0d46964b3e6f7.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-04-23",
+   "formato": "exercicio",
+   "data_registro": "2024-04-23"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/0faf581c61b0e6d0ad6d1e6b4bc52a5e.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-09-17",
+   "formato": "exercicio",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/8af3c065459869fb60cc34315002eb22.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-09-17",
+   "formato": "exercicio",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/81e2d37b69f51d523e275b9d1327d7a6.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-09-17",
+   "formato": "exercicio",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2d019b90932751382633720473c40f53.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-09-17",
+   "formato": "exercicio",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/eba0a411c2679d664daa9f14ff3879d6.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2024-09-17",
+   "formato": "exercicio",
+   "data_registro": "2024-09-17"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/27be96767c6fa559964c2fb6fe91d645.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/fa558e3aad6ba20fb4334fc6fc672b5e.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/44ed4e6f1651f1d27a2eb4a15d33be84.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/7433835b309139fac4754f86ae0c06e8.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/f7526d129c79c5906e2416343ed852ef.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/55d8d0934240f717e326c133f4252e46.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/ae44b0e69430e7149dd6ed2a0bb9b38a.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/7de2ad5b161c584f0fe790425fc86f10.pdf",
+   "secretario": "TIAGO ELIAS VIANNA JORGENS",
+   "prefeito": "VELTON VICENTE HAHN",
+   "data_consulta": "2025-02-14",
+   "formato": "exercicio",
+   "data_registro": "2025-02-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/5587c529747fa368f45b40f3ca4fd915.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2025-06-23",
+   "formato": "exercicio",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2407d873aef95e72817d0e82411af70a.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2b12879dd8d5f692abb9d40cd753a4b3.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/a105e920487a9d73dd148a1078d1168d.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2025-10-14",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/eba0bb4479a1449298271539cef0171c.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/a1f04bea518a54ee68afe93c5e682d04.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/455ef5208d6d7c88ddea4e72f90ce039.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/db7e4861bff67988a59e2d246d2e83b2.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/5db334087e141c4bd9f692c5b262ca94.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/dcdb71d408cf1d41ce11d80d3dd6fffe.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-05-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/a29a3b4e2bc210f54b88406b55ec9d5e.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/89a28676cba51f0169140ac5c0be230a.pdf",
+   "secretario": "HENRIQUE SILVEIRA SOARES",
+   "prefeito": "LUIS FERNANDO PEREIRA DA SILVA",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/2182f069b9c470530c9b4177a4fe1496.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/28f6b3f87d6a7ff3d318c504c9cfa94b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/2d3144aa5e53790367af7d6cdd0f7937.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/44ed4e6f1651f1d27a2eb4a15d33be84.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/455ef5208d6d7c88ddea4e72f90ce039.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/55d8d0934240f717e326c133f4252e46.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/7de2ad5b161c584f0fe790425fc86f10.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/bf955f528f4d8018a4bf5955c086df3d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/db7e4861bff67988a59e2d246d2e83b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/f7526d129c79c5906e2416343ed852ef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431477/fa558e3aad6ba20fb4334fc6fc672b5e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/0ceda5fc3ade5117c16772a7591207fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/0faf581c61b0e6d0ad6d1e6b4bc52a5e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/1146814ede37ec3b9a59ba38719e4c6b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/183b2f2df10abad04aba2dbcbafa34b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2019b4c260aea7faf65d13ddf60ad98c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2407d873aef95e72817d0e82411af70a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/27be96767c6fa559964c2fb6fe91d645.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2b12879dd8d5f692abb9d40cd753a4b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/2d019b90932751382633720473c40f53.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/343224acb46d4a76ed8df2736d8e0e33.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/37a74d87f14dd71d0d5fe40c31a941c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/4e00c9651da5cf27c406b0a7970e0ab7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/4f4bd7d2de5262411d317135bf7a3348.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/5587c529747fa368f45b40f3ca4fd915.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/5db334087e141c4bd9f692c5b262ca94.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/62d5fa37a4996d1fde58923620460536.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/72d4057a174ac0189ce57bc7252afadc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/741284439a73a80bce397c864b84cdae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/7433835b309139fac4754f86ae0c06e8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/81e2d37b69f51d523e275b9d1327d7a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/89a28676cba51f0169140ac5c0be230a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/8af3c065459869fb60cc34315002eb22.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/9f9a9e240ee96abcad409900cc0d9bd3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/a105e920487a9d73dd148a1078d1168d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/a1f04bea518a54ee68afe93c5e682d04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/a29a3b4e2bc210f54b88406b55ec9d5e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/ac17140bdab9e9537db7bcce9f1b0f97.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/ae44b0e69430e7149dd6ed2a0bb9b38a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/d38bebd5ce68e0eea0c5435544324214.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/dcdb71d408cf1d41ce11d80d3dd6fffe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/e071d550149b8b9f9d29e7dc0bb5d59e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/ea89d4e47b080f99b4b8980a8042f209.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/eba0a411c2679d664daa9f14ff3879d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/eba0bb4479a1449298271539cef0171c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/f41480dcf9ecdbc8d30f5d2098cb076f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/f50eb22c6be3a4873578de6889149af3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/f533305cef285f8549d0d46964b3e6f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/fad5ff73ee3443be771c5362dfd8389d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T02:32"
+}

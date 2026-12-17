@@ -1,0 +1,590 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/cfc8c59ee920dcf9a5dd01c3f56dffc7.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-01-18",
+   "formato": "exercicio",
+   "data_registro": "2023-01-18"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/1d4298e1485812de5b92bd8d1b2b676d.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-01-18",
+   "formato": "exercicio",
+   "data_registro": "2023-01-18"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/3a0250c44260ffb125f6d7dfc0940f42.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-01-18",
+   "formato": "exercicio",
+   "data_registro": "2023-01-18"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/47a16bdbecb694bc86664b4341a36238.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-01-18",
+   "formato": "exercicio",
+   "data_registro": "2023-01-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/ed90c16b8a52ac12adf685086a846659.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/e729f942ad9fabac77b6da11a5089df3.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/d5a4cbfb4712f51f0ce72b100268fc8f.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/450091ad1f037802005bed2b1448c672.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/6a5aa4bd67fba0d177e79709b49c6a09.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/b7a856671e33fd3555cdb4bcc71e3b1b.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2023-12-11",
+   "formato": "exercicio",
+   "data_registro": "2023-12-11"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/813b5ae61a3f598512ac30ea7b7340eb.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/69e7a1e7e5f37aa48c1e8cce20977f16.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/45ca8b25b878587874939ca8a55bfe70.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/689f664b9803facb870996645d5aa060.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/c840725168247b3880345ee9299238f6.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/a986d3884ccdf59a8cf5785bddd82126.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/95d2c72e0a0613f321591584596a1bcc.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2024-09-24",
+   "formato": "exercicio",
+   "data_registro": "2024-09-24"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/54a0bda6a4745d8974eb1ab6e3da330e.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-02-10",
+   "formato": "exercicio",
+   "data_registro": "2025-02-10"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/201a5241747055b41b46e33046ec094c.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-02-21",
+   "formato": "exercicio",
+   "data_registro": "2025-02-21"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/ed517f94a9790c3b268bd7ece357b2a0.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-03-10",
+   "formato": "exercicio",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/eec17a62cdb8cc2d9da7c4ebd7b8cfda.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-03-10",
+   "formato": "exercicio",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/64f398d96abb872a9858633cef0c96a2.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-03-10",
+   "formato": "exercicio",
+   "data_registro": "2025-03-10"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/f08b7f46d701623197ce6e6e76502b9d.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/eb463baf9461b198f9f380954cfd5e61.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/babf78a7446c2da7a0f94b8b66c50302.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/ba1e537202029e08d9052f9fe752ccc5.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/18cceb2f5c9530f98331b808e0eda3d8.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "EDMAR PEDRO ROVADOSCHI",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/98b6214ca1c0beddd27f601a21ae364d.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/4ca6ca91953ad98a32742d726a9e5dc5.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/7bffd1a2876ec306f4e43bdd2a0735a9.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-09-25",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/39ad5c923b0d0f847f482c41cca010c1.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/eb47554ac5a7c697f5ac8888e80b5e98.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-11-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/40ee9b6e6e0e84b379de9aa09857f9ed.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-29",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/a4df421cd11c24c1b85b9d8ba701c963.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-29",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/5315caab5305005c55b8c160d5ed7dfd.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-29",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/f5d6839d417fcfa154c5263a11f5e81c.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-29",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/fadf0c72834491903d72f4a7bb0b88a7.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2025-12-29",
+   "formato": "periodo",
+   "data_registro": "2025-12-29",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/6dba38b61cf3ec9fff7ac6b1796af6d4.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/f74e38ab0d606e6fc38f346db191ccbd.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-03-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/8534637f73d3986a7c5d172b14c2b44c.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/78a774c6af264e2691b2893171c322c8.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/84a9178b15a82752ef85446bf755bf91.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/f2b5d8eb7a37367ed876fa50c0c818cf.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/a1e6698c69f987774397dd69dd4b20cd.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/87c41370adcfb317e9e0850bbb0b3819.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/3dee4249e5667aa29b286a277d79bf84.pdf",
+   "secretario": "ANA MARIA CAPRA ECKER",
+   "prefeito": "FERNANDO DAPONT",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/201a5241747055b41b46e33046ec094c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/3a0250c44260ffb125f6d7dfc0940f42.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/47a16bdbecb694bc86664b4341a36238.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/69e7a1e7e5f37aa48c1e8cce20977f16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/6dba38b61cf3ec9fff7ac6b1796af6d4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/a986d3884ccdf59a8cf5785bddd82126.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/c840725168247b3880345ee9299238f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431030/f74e38ab0d606e6fc38f346db191ccbd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/18cceb2f5c9530f98331b808e0eda3d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/1d4298e1485812de5b92bd8d1b2b676d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/39ad5c923b0d0f847f482c41cca010c1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/3dee4249e5667aa29b286a277d79bf84.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/40ee9b6e6e0e84b379de9aa09857f9ed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/450091ad1f037802005bed2b1448c672.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/45ca8b25b878587874939ca8a55bfe70.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/4ca6ca91953ad98a32742d726a9e5dc5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/5315caab5305005c55b8c160d5ed7dfd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/54a0bda6a4745d8974eb1ab6e3da330e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/64f398d96abb872a9858633cef0c96a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/689f664b9803facb870996645d5aa060.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/6a5aa4bd67fba0d177e79709b49c6a09.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/78a774c6af264e2691b2893171c322c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/7bffd1a2876ec306f4e43bdd2a0735a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/813b5ae61a3f598512ac30ea7b7340eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/84a9178b15a82752ef85446bf755bf91.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/8534637f73d3986a7c5d172b14c2b44c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/87c41370adcfb317e9e0850bbb0b3819.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/95d2c72e0a0613f321591584596a1bcc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/98b6214ca1c0beddd27f601a21ae364d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/a1e6698c69f987774397dd69dd4b20cd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/a4df421cd11c24c1b85b9d8ba701c963.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/b7a856671e33fd3555cdb4bcc71e3b1b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/ba1e537202029e08d9052f9fe752ccc5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/babf78a7446c2da7a0f94b8b66c50302.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/cfc8c59ee920dcf9a5dd01c3f56dffc7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/d5a4cbfb4712f51f0ce72b100268fc8f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/e729f942ad9fabac77b6da11a5089df3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/eb463baf9461b198f9f380954cfd5e61.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/eb47554ac5a7c697f5ac8888e80b5e98.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/ed517f94a9790c3b268bd7ece357b2a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/ed90c16b8a52ac12adf685086a846659.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/eec17a62cdb8cc2d9da7c4ebd7b8cfda.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/f08b7f46d701623197ce6e6e76502b9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/f2b5d8eb7a37367ed876fa50c0c818cf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/f5d6839d417fcfa154c5263a11f5e81c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431030/fadf0c72834491903d72f4a7bb0b88a7.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T02:49"
+}
