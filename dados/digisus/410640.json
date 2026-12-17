@@ -1,0 +1,519 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/3cb66d777d7c5068a76f28fce00a60d7.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2022-12-20",
+   "formato": "exercicio",
+   "data_registro": "2022-12-20"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/c86305d554fd44fa8b48dc7dae2325c3.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-01-18",
+   "formato": "exercicio",
+   "data_registro": "2023-01-18"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/1336d0bc403f7b73ec5f35af3a3949c2.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-02-27",
+   "formato": "exercicio",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/c0944daae8a3b2484e117f8081663ccc.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-02-27",
+   "formato": "exercicio",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/6f755b2abe1194180322d3edc566f686.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-02-27",
+   "formato": "periodo",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/a1f700e95907c2ec75a462d95016c264.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-02-27",
+   "formato": "periodo",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/fd6ecee5560dd45d40fffec22e63ef3f.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-03-21",
+   "formato": "exercicio",
+   "data_registro": "2023-03-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/0191c969922b80d5a3374177f1019f21.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-03-21",
+   "formato": "exercicio",
+   "data_registro": "2023-03-21"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/9b3ec5117d4a1b0f4c3c7aece20c7b54.pdf",
+   "secretario": "GRAZIELA ANDRADE OLCHANESKI",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-03-21",
+   "formato": "exercicio",
+   "data_registro": "2023-03-21"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/97c93bf9c618f5aaf336531951276afa.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-10-20",
+   "formato": "exercicio",
+   "data_registro": "2023-10-20"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/9fcf3de6dfd76b874128f25febe399c2.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-10-20",
+   "formato": "exercicio",
+   "data_registro": "2023-10-20"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/1f34d7ea0cb32a03b8ba02c90e0aa1b2.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-10-31",
+   "formato": "exercicio",
+   "data_registro": "2023-10-31"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/030b6da063d4d5a5d7f842ae5b52fba2.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2023-10-31",
+   "formato": "exercicio",
+   "data_registro": "2023-10-31"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-10-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/0f70854ccbbbf1b0a032250b9fc76f9e.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-01-26",
+   "formato": "exercicio",
+   "data_registro": "2024-01-26"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/10eb1d1fb0a1e728081c8bb7f0387342.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-03-26",
+   "formato": "exercicio",
+   "data_registro": "2024-03-26"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/79e5faa806c3889f4e8a5a47b1de087a.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-07-02",
+   "formato": "exercicio",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/109c8551189da47a337280c20e02b565.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-07-02",
+   "formato": "exercicio",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/0ce83c9f1156e45d2c830a36d5ab7790.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-07-02",
+   "formato": "periodo",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/257086d6881fd50f32d43024b7c202bf.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-07-02",
+   "formato": "periodo",
+   "data_registro": "2024-07-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/5406c10e1fc8a829357baa1dc8401d98.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-09-04",
+   "formato": "exercicio",
+   "data_registro": "2024-09-04"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/0aec1a0cadfb24c4504c07e63a19885b.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-09-04",
+   "formato": "periodo",
+   "data_registro": "2024-09-04"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/6c403053b84547b9d0091aad95ba0dfb.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-09-04",
+   "formato": "periodo",
+   "data_registro": "2024-09-04"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/b154a6c96a84b5ad73e91ff8056d6790.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-11-21",
+   "formato": "periodo",
+   "data_registro": "2024-11-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/fd0d9636cdfa05cece5985bb2f252081.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2024-11-21",
+   "formato": "periodo",
+   "data_registro": "2024-11-21"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/d0e27a0acd3224b6a01f5c5f9598398b.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2025-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-03-20"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/ea1a908b2d98edaa844f4a4062d03901.pdf",
+   "secretario": "AMIN JOSE HANNOUCHE",
+   "prefeito": "AMIN JOSE HANNOUCHE",
+   "data_consulta": "2025-03-20",
+   "formato": "periodo",
+   "data_registro": "2025-03-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/9fc893147a0a196ef4b8379b4b985840.pdf",
+   "secretario": "RAPHAEL DIAS SAMPAIO",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/c672b13055bbc01edf497aa9d966c66f.pdf",
+   "secretario": "RAPHAEL DIAS SAMPAIO",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/69cd85d74ecd5558b43158f258268ad0.pdf",
+   "secretario": "RAPHAEL DIAS SAMPAIO",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2025-07-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/2a6a9c4e03e4db2bd90fc2e4ce961f4b.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/bacf9d6a56472f0c6860fe46611dcb38.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/6042f7a17b6a0cfe50b453f63c9c47bb.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2025-10-10",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/5d529d6a03d3825c31ebe71a086d0ccb.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/a96fac2275c41db92eff65652a9ad010.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/66b4b6e4535bdbd249c82ada65d42140.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/2af0f61b81a30ae454e762f08d0fce04.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-03-10",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/5f738834103246d74b9cd33457f4f1cd.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/8a0b1d67e193b3b51b4bbc60e8ec82bd.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/ee3663b52ba593f730412943dbc390b0.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/b76ec8b0783f248bd900c58c346c4202.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/064c16eb2d35a5674bdd3f98bf5e3caa.pdf",
+   "secretario": "CLAUDIANE DE ANDRADE",
+   "prefeito": "RAPHAEL DIAS SAMPAIO",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/0191c969922b80d5a3374177f1019f21.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/10eb1d1fb0a1e728081c8bb7f0387342.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/2af0f61b81a30ae454e762f08d0fce04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/5d529d6a03d3825c31ebe71a086d0ccb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/66b4b6e4535bdbd249c82ada65d42140.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/9b3ec5117d4a1b0f4c3c7aece20c7b54.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/b154a6c96a84b5ad73e91ff8056d6790.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/fd0d9636cdfa05cece5985bb2f252081.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410640/fd6ecee5560dd45d40fffec22e63ef3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/030b6da063d4d5a5d7f842ae5b52fba2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/064c16eb2d35a5674bdd3f98bf5e3caa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/0aec1a0cadfb24c4504c07e63a19885b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/0ce83c9f1156e45d2c830a36d5ab7790.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/0f70854ccbbbf1b0a032250b9fc76f9e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/109c8551189da47a337280c20e02b565.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/1336d0bc403f7b73ec5f35af3a3949c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/1f34d7ea0cb32a03b8ba02c90e0aa1b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/257086d6881fd50f32d43024b7c202bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/2a6a9c4e03e4db2bd90fc2e4ce961f4b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/3cb66d777d7c5068a76f28fce00a60d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/5406c10e1fc8a829357baa1dc8401d98.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/5f738834103246d74b9cd33457f4f1cd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/6042f7a17b6a0cfe50b453f63c9c47bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/69cd85d74ecd5558b43158f258268ad0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/6c403053b84547b9d0091aad95ba0dfb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/6f755b2abe1194180322d3edc566f686.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/79e5faa806c3889f4e8a5a47b1de087a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/8a0b1d67e193b3b51b4bbc60e8ec82bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/97c93bf9c618f5aaf336531951276afa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/9fc893147a0a196ef4b8379b4b985840.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/9fcf3de6dfd76b874128f25febe399c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/a1f700e95907c2ec75a462d95016c264.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/a96fac2275c41db92eff65652a9ad010.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/b76ec8b0783f248bd900c58c346c4202.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/bacf9d6a56472f0c6860fe46611dcb38.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/c0944daae8a3b2484e117f8081663ccc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/c672b13055bbc01edf497aa9d966c66f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/c86305d554fd44fa8b48dc7dae2325c3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/d0e27a0acd3224b6a01f5c5f9598398b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/ea1a908b2d98edaa844f4a4062d03901.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410640/ee3663b52ba593f730412943dbc390b0.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T04:24"
+}

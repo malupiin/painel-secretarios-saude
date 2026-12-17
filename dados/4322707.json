@@ -1,0 +1,80 @@
+{
+ "municipio": "Vera Cruz",
+ "uf": "RS",
+ "ibge": "4322707",
+ "diarios": 1151,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Luiz Alberto da Silva Freitas",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-26",
+   "ultima_assinatura": "2026-11-17",
+   "n_publicacoes": 151,
+   "dias_com_assinatura": 44,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4322707/2025-02-26/f5a768d22d084cda0a447b446266da2f54b3590f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4322707/2026-11-17/4aab77ceb546f191f636a9abd788f65cb762c2e8.pdf",
+   "data_entrada": "2025-02-26",
+   "data_saida": "2026-11-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-02-26",
+     "trecho": "igente, esta seja devidamente Homologada e Publicada. Luiz Alberto da Silva Freitas Secretária Municipal de Saúde Decreto Municipal nº 7.",
+     "url": "https://data.queridodiario.ok.org.br/4322707/2025-02-26/f5a768d22d084cda0a447b446266da2f54b3590f.pdf"
+    },
+    {
+     "data": "2026-11-17",
+     "trecho": "ação vigente, esta seja devidamente Homologada e Publicada. LUIZ ALBERTO DA SILVA FREITAS Secretário Municipal de Saúde Decreto Nº 7.669/2025 O Prefeito,",
+     "url": "https://data.queridodiario.ok.org.br/4322707/2026-11-17/4aab77ceb546f191f636a9abd788f65cb762c2e8.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Clair Tornquist",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-18",
+   "ultima_assinatura": "2025-01-27",
+   "n_publicacoes": 89,
+   "dias_com_assinatura": 17,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4322707/2023-04-18/255e7886f45d711de1da2c3d9ba9e32c37ccc7d9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4322707/2025-01-27/d462a36ec18ba9cbdb4087bdc11235d444f4a4b5.pdf",
+   "data_entrada": "2023-04-18",
+   "data_saida": "2025-01-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-04-18",
+     "trecho": " VERA CRUZ Claudério Ferreira VICE-PREFEITO DO MUNICÍPIO DE VERA CRUZ Clair Tornquist SECRETÁRIA MUNICIPAL DE SAÚDE Douglas Stumm PRESIDENTE DO CONS",
+     "url": "https://data.queridodiario.ok.org.br/4322707/2023-04-18/255e7886f45d711de1da2c3d9ba9e32c37ccc7d9.pdf"
+    },
+    {
+     "data": "2025-01-27",
+     "trecho": "o, instituído na legislação vigente, esta seja devidamente Homologada e Publicada. CLAIR TORNQUIST Secretária Municipal de Saúde Decreto Municipal nº 6.607/2021 O Pre",
+     "url": "https://data.queridodiario.ok.org.br/4322707/2025-01-27/d462a36ec18ba9cbdb4087bdc11235d444f4a4b5.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T04:08"
+ }
+}
