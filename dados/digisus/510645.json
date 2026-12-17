@@ -1,0 +1,396 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/0cb036c671ad0910b30a8aca39ae9139.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2022-09-20",
+   "formato": "periodo",
+   "data_registro": "2022-09-20"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/148d46435278e4a947f41399e3c4cb6a.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2022-09-30",
+   "formato": "exercicio",
+   "data_registro": "2022-09-30"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/e4d983f42b9a4fbe10846c02d1aa757d.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2022-09-30",
+   "formato": "periodo",
+   "data_registro": "2022-09-30"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-01-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/310f380653bb74bba1f9c9ce27437753.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2023-01-31",
+   "formato": "exercicio",
+   "data_registro": "2023-01-31"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/0f0158c715987c8e684bd507c7f5fa52.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2023-01-31",
+   "formato": "exercicio",
+   "data_registro": "2023-01-31"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/bd057e3da69cdfa25f1f4aaed09525bc.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/04292fc70e482883503832cecab4b805.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/7e6f6a3b742d61921746ffe3a1195e15.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-01-08",
+   "formato": "exercicio",
+   "data_registro": "2024-01-08"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-01-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/ca4c56adf1c70bdf3f6bd2459481384b.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/f60936f36fa0e5961afff413a146934e.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/a09d845d98dfcefa9027b30dfd2c0691.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/4c171b664a2ca968190692564a1ca08c.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-03-22",
+   "formato": "exercicio",
+   "data_registro": "2024-03-22"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/98b2365ecad22def86f631520f9bcb9f.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-03-22",
+   "formato": "exercicio",
+   "data_registro": "2024-03-22"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/ce32eb588b8c94c5ff7afc2d145ed57d.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-05-31",
+   "formato": "exercicio",
+   "data_registro": "2024-05-31"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/3c8c01415d4214b53e20bedf18fcd5e6.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-05-31",
+   "formato": "exercicio",
+   "data_registro": "2024-05-31"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/fb185f30cd2ae1d06baf7f967f87fbf6.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-09-11",
+   "formato": "exercicio",
+   "data_registro": "2024-09-11"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-01-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/072bdbe689d2a5b51419f7e9596ed31c.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-09-11",
+   "formato": "exercicio",
+   "data_registro": "2024-09-11"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/9b6b1c5b522a36058c1f2788020fcc97.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-11-25",
+   "formato": "periodo",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/9a9ee1a9dd3f72bd15a926b139ede893.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-11-25",
+   "formato": "periodo",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/cf8b4b748204dde29dd0f5df9a87b8e8.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2024-11-25",
+   "formato": "periodo",
+   "data_registro": "2024-11-25"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/00361638d0a68679cb7540d4faf7d0b3.pdf",
+   "secretario": "ADRIANO ALVES DOS SANTOS",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2025-03-03",
+   "formato": "periodo",
+   "data_registro": "2025-03-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/d5bc25fb5104b7d3905c093dae158a9f.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/504b8e5ec6ad4bcb53e42ccc0d2ad77d.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2025-05-14",
+   "formato": "periodo",
+   "data_registro": "2025-05-14"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/a85774ce22b9305ac6568ba885858d88.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "DENIO PEIXOTO RIBEIRO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/614a8a2fc9b912d39d6a478bada70c2a.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "DENIO PEIXOTO RIBEIRO",
+   "data_consulta": "2025-08-08",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/787c531abd7bc11371a262fa4339b1e4.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/e9bae945f68e44217b749fcd3c60e837.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/f96503526a9e83b70df8080a55829bc3.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/943b7b6fc2943aae5af4b2984123fe14.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/af954fcc19e6e5a0febfed147cda4004.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/d7d9ddb8b53ac5eef7da6718cb6b0333.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-07-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/198b63d705a0db4f266e4eebebe44060.pdf",
+   "secretario": "JULIO CESAR SILVA",
+   "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
+   "data_consulta": "2026-07-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/04292fc70e482883503832cecab4b805.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/0f0158c715987c8e684bd507c7f5fa52.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/310f380653bb74bba1f9c9ce27437753.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/7e6f6a3b742d61921746ffe3a1195e15.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/9a9ee1a9dd3f72bd15a926b139ede893.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/9b6b1c5b522a36058c1f2788020fcc97.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/af954fcc19e6e5a0febfed147cda4004.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/cf8b4b748204dde29dd0f5df9a87b8e8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510645/e9bae945f68e44217b749fcd3c60e837.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/00361638d0a68679cb7540d4faf7d0b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/072bdbe689d2a5b51419f7e9596ed31c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/0cb036c671ad0910b30a8aca39ae9139.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/148d46435278e4a947f41399e3c4cb6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/198b63d705a0db4f266e4eebebe44060.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/3c8c01415d4214b53e20bedf18fcd5e6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/4c171b664a2ca968190692564a1ca08c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/504b8e5ec6ad4bcb53e42ccc0d2ad77d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/614a8a2fc9b912d39d6a478bada70c2a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/787c531abd7bc11371a262fa4339b1e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/943b7b6fc2943aae5af4b2984123fe14.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/98b2365ecad22def86f631520f9bcb9f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/a09d845d98dfcefa9027b30dfd2c0691.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/a85774ce22b9305ac6568ba885858d88.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/bd057e3da69cdfa25f1f4aaed09525bc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/ca4c56adf1c70bdf3f6bd2459481384b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/ce32eb588b8c94c5ff7afc2d145ed57d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/d5bc25fb5104b7d3905c093dae158a9f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/d7d9ddb8b53ac5eef7da6718cb6b0333.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/e4d983f42b9a4fbe10846c02d1aa757d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/f60936f36fa0e5961afff413a146934e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/f96503526a9e83b70df8080a55829bc3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/fb185f30cd2ae1d06baf7f967f87fbf6.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T00:39"
+}

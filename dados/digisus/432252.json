@@ -1,0 +1,330 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/9917fb39ff36b8d18a61b1283d16d22b.pdf",
+   "secretario": "JUCIMAR DE FATIMA DA SILVA DUTRA",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-03-01",
+   "formato": "exercicio",
+   "data_registro": "2023-03-01"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/cb0fd8289217edff45a259a8abd5970f.pdf",
+   "secretario": "JUCIMAR DE FATIMA DA SILVA DUTRA",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-03-01",
+   "formato": "exercicio",
+   "data_registro": "2023-03-01"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/177f252b92e758e03d42e3125ce5de47.pdf",
+   "secretario": "JUCIMAR DE FATIMA DA SILVA DUTRA",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-06-26",
+   "formato": "exercicio",
+   "data_registro": "2023-06-26"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/3a8a7ec88bde68e246a37a2063ab6100.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-09-05",
+   "formato": "exercicio",
+   "data_registro": "2023-09-05"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/fa95b55cb44936b2fa9a7e7c75c3a19d.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-09-05",
+   "formato": "exercicio",
+   "data_registro": "2023-09-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/0837868de58c4d1a1a834bf18a5ab97d.pdf",
+   "secretario": "JUCIMAR DE FATIMA DA SILVA DUTRA",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-10-19",
+   "formato": "exercicio",
+   "data_registro": "2023-10-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/1903169219b2f7acaa4a2fac4a3c11d9.pdf",
+   "secretario": "JUCIMAR DE FATIMA DA SILVA DUTRA",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2023-10-19",
+   "formato": "exercicio",
+   "data_registro": "2023-10-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/1333a3e87208604aad63c5444bbb90b5.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-02-16",
+   "formato": "exercicio",
+   "data_registro": "2024-02-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/3e37f91a558901f1e382cc0b57116475.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-02-16",
+   "formato": "exercicio",
+   "data_registro": "2024-02-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/b032dd997760f9f3023e0a425bfb4df2.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-02-16",
+   "formato": "exercicio",
+   "data_registro": "2024-02-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/b4d06c1d88cc893d6b86b9d9cb7f1a61.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-02-16",
+   "formato": "exercicio",
+   "data_registro": "2024-02-16"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/eb555a6ed6f6f2510b5f021e99cc2ccf.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-11-14",
+   "formato": "exercicio",
+   "data_registro": "2024-11-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/3c0bd24a829314210e2e4d84d51c3ba6.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-11-14",
+   "formato": "exercicio",
+   "data_registro": "2024-11-14"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c888205050079df01f292e8c0ba72e6d.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-11-26",
+   "formato": "exercicio",
+   "data_registro": "2024-11-26"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/82da39a7b5a1e858b72f01b34a4af987.pdf",
+   "secretario": "GABRIEL DETTENBORN DE MELLO",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2024-11-26",
+   "formato": "exercicio",
+   "data_registro": "2024-11-26"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/a018bb733f9116e4ed9a36600a857c1e.pdf",
+   "secretario": "NATALIA SOUZA BAUERMANN",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2025-02-17",
+   "formato": "exercicio",
+   "data_registro": "2025-02-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/3b3d7e49179f238e19b4a87be82f232c.pdf",
+   "secretario": "NATALIA SOUZA BAUERMANN",
+   "prefeito": "CARLOS GUSTAVO SCHUCH",
+   "data_consulta": "2025-02-17",
+   "formato": "exercicio",
+   "data_registro": "2025-02-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/366b91f904a44dba28ce2cfbce000e14.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c0ebc39822e3c2420f7e4365b02d1280.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2025-10-01",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c51edeae640c7584dc7d800b995c48a6.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/a321e587595b3b9c036d344d1c7ebfea.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-02-03",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/bd3bd44a489bc3f151f9d127ee721a24.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/291bf09b33227161bb55b0740a6011eb.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/1a4f6ad0d90a804864fb721bc051dba8.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c04849834c370e08c0740ab74ba4e7eb.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-06-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/a321629c95dc3a7018cff1b8dbba1def.pdf",
+   "secretario": "SANDRA DE MELLO DA SILVA",
+   "prefeito": "RICARDO FROEMMING",
+   "data_consulta": "2026-10-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/291bf09b33227161bb55b0740a6011eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/3b3d7e49179f238e19b4a87be82f232c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/9917fb39ff36b8d18a61b1283d16d22b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/b032dd997760f9f3023e0a425bfb4df2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/b4d06c1d88cc893d6b86b9d9cb7f1a61.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/bd3bd44a489bc3f151f9d127ee721a24.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/432252/cb0fd8289217edff45a259a8abd5970f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/0837868de58c4d1a1a834bf18a5ab97d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/1333a3e87208604aad63c5444bbb90b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/177f252b92e758e03d42e3125ce5de47.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/1903169219b2f7acaa4a2fac4a3c11d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/1a4f6ad0d90a804864fb721bc051dba8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/366b91f904a44dba28ce2cfbce000e14.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/3a8a7ec88bde68e246a37a2063ab6100.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/3c0bd24a829314210e2e4d84d51c3ba6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/3e37f91a558901f1e382cc0b57116475.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/82da39a7b5a1e858b72f01b34a4af987.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/a018bb733f9116e4ed9a36600a857c1e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/a321629c95dc3a7018cff1b8dbba1def.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/a321e587595b3b9c036d344d1c7ebfea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c04849834c370e08c0740ab74ba4e7eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c0ebc39822e3c2420f7e4365b02d1280.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c51edeae640c7584dc7d800b995c48a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/c888205050079df01f292e8c0ba72e6d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/eb555a6ed6f6f2510b5f021e99cc2ccf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432252/fa95b55cb44936b2fa9a7e7c75c3a19d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T00:53"
+}

@@ -1,0 +1,396 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/f887200758bdbb0f0d37eda67d3bc1b3.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/1a67a49e76245bf18df43728e4d47a7e.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-02",
+   "formato": "periodo",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/1706f0a746c1a4e0d464d8336a0f45af.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-02",
+   "formato": "periodo",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/6b2c6f597feb9b71c1233223d1d782b1.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-04",
+   "formato": "exercicio",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/8c279d2507c4c939ef30dd1a53aa95ae.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-04",
+   "formato": "periodo",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/87fc1b862943c67977ee63f2f2f86284.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-04",
+   "formato": "periodo",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/028536c5fbb3723782fdc7e3b72792e4.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-01-04",
+   "formato": "periodo",
+   "data_registro": "2023-01-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/b277532e0705f3e019937bb1346a04dc.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-04-27",
+   "formato": "exercicio",
+   "data_registro": "2023-04-27"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/4afab6d39e44e0fe45cdb733b0580b2b.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-04-27",
+   "formato": "periodo",
+   "data_registro": "2023-04-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/21d15a04ccee4f23661fb73ee546e227.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-04-27",
+   "formato": "periodo",
+   "data_registro": "2023-04-27"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/6889c29817105d48a3e9f15f47d7b922.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-04-27",
+   "formato": "periodo",
+   "data_registro": "2023-04-27"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/9823c767159ed1f2ced24abe68131731.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-08-16",
+   "formato": "exercicio",
+   "data_registro": "2023-08-16"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/55471c287d0d9a404aebe43dfdd002ca.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-08-16",
+   "formato": "exercicio",
+   "data_registro": "2023-08-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/87631b0dbda2ac20c3775bac2e22fade.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-09-18",
+   "formato": "exercicio",
+   "data_registro": "2023-09-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f8f15863872f72d7d9d7f5c279888d85.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2023-09-18",
+   "formato": "exercicio",
+   "data_registro": "2023-09-18"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/29cc26caae700b639f76b7c7e050cf3f.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2025-12-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/49ebe55f2fbaf6c78cfb3622b8177600.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2025-12-01",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/191cf56cd8d50a86da0ac531d551f404.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/114a138a280d0427cb077c67de2280b7.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/b5f0df2ca9451ae3880a9c680bc960f6.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/8ca3277f670cdf5c4ff955902f6ea9cf.pdf",
+   "secretario": "CAROLINE SPRICIGO FARIA",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/71965c8a6d6c797c91b256afd2ebb8e0.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/bd7b72ec0a9688417a4ec79f93449c89.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-10-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f0adbcce44d2286c7784f25c944e01f7.pdf",
+   "secretario": "CAROLINE SPRICIGO FARIA",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-10-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/dfeb346f8e5ce4f2883d66ac9cd8f820.pdf",
+   "secretario": "ODAILTON RESENDE SANTEIRO",
+   "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
+   "data_consulta": "2025-05-25",
+   "formato": "periodo",
+   "data_registro": "2025-05-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/b4160de89aceb85283550f9dc9e70bd1.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2025-12-01",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/09160580bf961aed81e7c90f568ae7d5.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2025-12-01",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/c2ba03d8712c76bc44bfd7167428a0b4.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/3094d448e833dd11483e225d2322019c.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2026-04-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/0988794cf8f32d53c889fc74746f13bb.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f33cfd406356969af5403f9f3de33012.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/5de3c68daa1e86a2c0372217c7b71934.pdf",
+   "secretario": "RUBERLAN DA SILVA REZENDE",
+   "prefeito": "VILSON BIGUELINI",
+   "data_consulta": "2026-09-12",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/028536c5fbb3723782fdc7e3b72792e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/114a138a280d0427cb077c67de2280b7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/1706f0a746c1a4e0d464d8336a0f45af.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/1a67a49e76245bf18df43728e4d47a7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/3094d448e833dd11483e225d2322019c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/87fc1b862943c67977ee63f2f2f86284.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/dfeb346f8e5ce4f2883d66ac9cd8f820.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510270/f887200758bdbb0f0d37eda67d3bc1b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/09160580bf961aed81e7c90f568ae7d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/0988794cf8f32d53c889fc74746f13bb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/191cf56cd8d50a86da0ac531d551f404.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/21d15a04ccee4f23661fb73ee546e227.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/29cc26caae700b639f76b7c7e050cf3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/49ebe55f2fbaf6c78cfb3622b8177600.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/4afab6d39e44e0fe45cdb733b0580b2b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/55471c287d0d9a404aebe43dfdd002ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/5de3c68daa1e86a2c0372217c7b71934.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/6889c29817105d48a3e9f15f47d7b922.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/6b2c6f597feb9b71c1233223d1d782b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/71965c8a6d6c797c91b256afd2ebb8e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/87631b0dbda2ac20c3775bac2e22fade.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/8c279d2507c4c939ef30dd1a53aa95ae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/8ca3277f670cdf5c4ff955902f6ea9cf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/9823c767159ed1f2ced24abe68131731.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/b277532e0705f3e019937bb1346a04dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/b4160de89aceb85283550f9dc9e70bd1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/b5f0df2ca9451ae3880a9c680bc960f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/bd7b72ec0a9688417a4ec79f93449c89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/c2ba03d8712c76bc44bfd7167428a0b4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f0adbcce44d2286c7784f25c944e01f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f33cfd406356969af5403f9f3de33012.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f8f15863872f72d7d9d7f5c279888d85.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T00:43"
+}

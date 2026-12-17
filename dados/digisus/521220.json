@@ -1,0 +1,404 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/03c4b369d8c7620edcc244886fbc4cce.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2022-11-19",
+   "formato": "exercicio",
+   "data_registro": "2022-11-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/e83f00905e691c06b79cb59f3ef07107.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2022-11-21",
+   "formato": "exercicio",
+   "data_registro": "2022-11-21"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/d8c7fb6e2d1b212baf1cf91b729f5147.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2022-11-21",
+   "formato": "periodo",
+   "data_registro": "2022-11-21"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/7fa3f57a3e41c9af53c154d7683c0e62.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2023-04-20",
+   "formato": "exercicio",
+   "data_registro": "2023-04-20"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/8e17e5a286ddff5be491a2edd895998e.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2023-08-03",
+   "formato": "exercicio",
+   "data_registro": "2023-08-03"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/f9d702c53dd7246fe68e1fbc9eae5308.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2023-08-03",
+   "formato": "exercicio",
+   "data_registro": "2023-08-03"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/e319c4c3712cf83dcae29fb28ca3bc72.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2023-08-21",
+   "formato": "exercicio",
+   "data_registro": "2023-08-21"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/073e076f101d3190439a077dcde56cfa.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2023-08-21",
+   "formato": "exercicio",
+   "data_registro": "2023-08-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/37f210e3a9962864877bea584b928ed1.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2024-02-19",
+   "formato": "exercicio",
+   "data_registro": "2024-02-19"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/aae8bbb1e7327fa74589fb98dca85ac5.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2024-02-19",
+   "formato": "exercicio",
+   "data_registro": "2024-02-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/d1879f036d0395fb840cd438b7ff3ab0.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2024-04-09",
+   "formato": "exercicio",
+   "data_registro": "2024-04-09"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/bd7d6d096aad7a48d6e63c0c2973ed39.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2024-04-09",
+   "formato": "exercicio",
+   "data_registro": "2024-04-09"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/334d6be4b31023e1242a3c0a9f890a7a.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2024-04-14",
+   "formato": "exercicio",
+   "data_registro": "2024-04-14"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/5d36090887fad7728ad633b49d675c02.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2024-04-14",
+   "formato": "exercicio",
+   "data_registro": "2024-04-14"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/f2e5c457c16107ca47a747bbabbe22b6.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/7e7df7e8c7448120c88368954c9d1323.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/77e32137e170eb3739716b1c379fa8a6.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-02-19",
+   "formato": "exercicio",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/a8c0720eea48b5f06477e8a9cbc8d98d.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/7e001e3e87327f20376c2d9640c44805.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/253bd10e634850bb28fc0d396950d8b1.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-02-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/112a19748b8311c5bb11b0fd87b77e10.pdf",
+   "secretario": "ELIANE ROSA REBOUCAS",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-03-26",
+   "formato": "periodo",
+   "data_registro": "2025-03-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-08-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/243cb567e701fb2e0192928fe951f868.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "WILSON DA SILVA SANTOS",
+   "data_consulta": "2025-08-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/595242eba4a88b8df79def7aa9c48249.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "WILSON DA SILVA SANTOS",
+   "data_consulta": "2025-08-17",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/555550f402debb2d9b5bea8e5ee53aa2.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2025-09-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/6033f3620a8830cc84736b8655647d03.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "WILSON DA SILVA SANTOS",
+   "data_consulta": "2026-01-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/f53eb342c5c5f8a96d09c7e6cd6df181.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "WILSON DA SILVA SANTOS",
+   "data_consulta": "2026-01-20",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/36d3c1a217c44945607c89d4307c7b44.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2026-05-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/0b6e2690b85445b5a6d64fd9728af805.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2026-05-01",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/e34da1463d1408cb2fd617a424947985.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2026-06-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/ff82083a2468e99d81aecaf869cbe14f.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2026-06-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/2553efefe66be30cedc0653cdaf06d2f.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2026-12-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/c77ec995a3c1d54587b655a05cedd05e.pdf",
+   "secretario": "ANTONIO CARLOS DE BARROS ESPINDOLA",
+   "prefeito": "MARIA IDALI DA SILVA BONTEMPO",
+   "data_consulta": "2026-12-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/0b6e2690b85445b5a6d64fd9728af805.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/253bd10e634850bb28fc0d396950d8b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/334d6be4b31023e1242a3c0a9f890a7a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/36d3c1a217c44945607c89d4307c7b44.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/5d36090887fad7728ad633b49d675c02.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/77e32137e170eb3739716b1c379fa8a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/8e17e5a286ddff5be491a2edd895998e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521220/f9d702c53dd7246fe68e1fbc9eae5308.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/03c4b369d8c7620edcc244886fbc4cce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/073e076f101d3190439a077dcde56cfa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/112a19748b8311c5bb11b0fd87b77e10.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/243cb567e701fb2e0192928fe951f868.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/2553efefe66be30cedc0653cdaf06d2f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/37f210e3a9962864877bea584b928ed1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/555550f402debb2d9b5bea8e5ee53aa2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/595242eba4a88b8df79def7aa9c48249.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/6033f3620a8830cc84736b8655647d03.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/7e001e3e87327f20376c2d9640c44805.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/7e7df7e8c7448120c88368954c9d1323.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/7fa3f57a3e41c9af53c154d7683c0e62.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/a8c0720eea48b5f06477e8a9cbc8d98d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/aae8bbb1e7327fa74589fb98dca85ac5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/bd7d6d096aad7a48d6e63c0c2973ed39.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/c77ec995a3c1d54587b655a05cedd05e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/d1879f036d0395fb840cd438b7ff3ab0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/d8c7fb6e2d1b212baf1cf91b729f5147.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/e319c4c3712cf83dcae29fb28ca3bc72.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/e34da1463d1408cb2fd617a424947985.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/e83f00905e691c06b79cb59f3ef07107.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/f2e5c457c16107ca47a747bbabbe22b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/f53eb342c5c5f8a96d09c7e6cd6df181.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521220/ff82083a2468e99d81aecaf869cbe14f.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T00:33"
+}
