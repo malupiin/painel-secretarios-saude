@@ -6,80 +6,97 @@
 <title>Rotatividade de secretários de saúde</title>
 <meta name="description" content="Painel público de monitoramento da rotatividade de secretários municipais de saúde no Brasil, desde 2023, com dados do SIOPS (Ministério da Saúde) e dos diários oficiais municipais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d6170,#a3a7b8);--line:light-dark(#dfe1e8,#2a2c3d);--soft:light-dark(#f3f4f8,#161827);--acc:light-dark(#1d2bd8,#8f98ff);--int:light-dark(#b86e0b,#f0b04f);--ok:light-dark(#0b7a45,#5fd39a)}
+:root{color-scheme:light;--bg:#f4f8fa;--card:#ffffff;--ink:#1b2a35;--mute:#4f6473;--line:#d6e2e9;--soft:#eaf3f6;--acc:#0a6c8c;--acc-2:#e3f1f6;--green:#1f8a5b;--int:#b86a00;--ok:#1f8a5b;--top:#0a6c8c}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "Open Sans",Arial,Helvetica,sans-serif;overflow-x:clip}
 .scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+.topo{background:var(--top);color:#fff;border-bottom:5px solid var(--green)}
+.topo .in{max-width:1240px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px}
+.topo svg{flex:none}
+.topo b{display:block;font-size:19px;font-weight:800;line-height:1.2}
+.topo span{display:block;font-size:14px;font-weight:600;opacity:.9}
 main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
-h1,h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
-h1{font-size:clamp(30px,4.6vw,48px);max-width:22ch}
-h2{font-size:26px;margin:44px 0 14px}
-.lede{color:var(--mute);max-width:70ch;margin:12px 0 0}
-a{color:var(--acc)}
-.panel{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin:28px 0 8px;padding:16px;background:var(--soft);border-radius:10px}
-label{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-bottom:4px}
-input,select,button{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;min-height:44px;padding:8px 10px;width:100%}
-input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+h1,h2{font-family:inherit;font-weight:800;line-height:1.15;margin:0;color:var(--ink)}
+h1{font-size:clamp(26px,3.6vw,38px);max-width:30ch}
+h2{font-size:22px;margin:44px 0 14px;padding-left:12px;border-left:5px solid var(--green)}
+.lede{color:var(--mute);max-width:75ch;margin:12px 0 0;font-size:17px}
+a{color:var(--acc);font-weight:600}
+.panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin:26px 0 8px;padding:20px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:8px;box-shadow:0 2px 6px rgba(10,60,80,.06)}
+label{display:block;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:5px}
+input,select,button{font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:6px;min-height:46px;padding:8px 10px;width:100%}
+input:hover,select:hover{border-color:#a9c4d1}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #f2b400;outline-offset:1px}
 .presets{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
-.presets button,.act button,.act a.btn{width:auto;cursor:pointer;padding:8px 14px}
-.act a.btn{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:7px;text-decoration:none;color:var(--ink)}
+.presets button,.act button,.act a.btn{width:auto;cursor:pointer;padding:8px 16px;font-weight:700}
+.presets button{border-radius:99px;background:var(--acc-2);border-color:var(--acc-2);color:var(--acc)}
+.act button,.act a.btn{background:var(--acc);border-color:var(--acc);color:#fff}
+.act button:hover,.act a.btn:hover{background:#085a75}
+.act a.btn{display:inline-flex;align-items:center;min-height:46px;border:2px solid var(--acc);border-radius:6px;text-decoration:none}
+.act #copiar{background:#fff;color:var(--acc)}
 .presets button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
-.msg{margin:18px 0;padding:14px 16px;border-left:4px solid var(--int);background:var(--soft);border-radius:0 8px 8px 0}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:26px 0 6px;border-top:2px solid var(--ink)}
-.kpis div{padding:14px 14px 4px 0}
-.kpis b{display:block;font-family:Spectral,serif;font-size:40px;line-height:1.05;font-weight:600}
-.kpis b.nm{font-size:22px;line-height:1.2;padding-top:8px}
-.kpis span{font-size:13px;color:var(--mute)}
+.msg{margin:18px 0;padding:14px 16px;border-left:5px solid var(--int);background:#fff6e5;border-radius:0 8px 8px 0;font-weight:600}
+#res,#ranking{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 22px;margin-top:22px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 6px}
+.kpis div{padding:14px 16px;background:var(--soft);border-radius:8px;border-top:4px solid var(--acc)}
+.kpis div:nth-child(2){border-top-color:var(--green)}.kpis div:nth-child(3){border-top-color:#5aa6c2}.kpis div:nth-child(4){border-top-color:var(--int)}
+.kpis b{display:block;font-size:36px;line-height:1.1;font-weight:800;color:var(--acc)}
+.kpis b.nm{font-size:20px;line-height:1.25;padding-top:6px;color:var(--ink)}
+.kpis span{font-size:14px;font-weight:600;color:var(--mute)}
 .axis,.row{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr)}
-.axis{font-size:13px;color:var(--mute)}
+.axis{font-size:13px;font-weight:700;color:var(--mute)}
 .ticks{position:relative;height:22px}
 .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.row{align-items:center;border-top:1px solid var(--line);min-height:48px}
-.who{padding:6px 10px 6px 0;font-weight:500;line-height:1.25}
-.who small{display:block;font-weight:400;color:var(--mute);font-size:13px}
-.track{position:relative;height:48px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%)}
-.bar{position:absolute;top:13px;height:22px;border-radius:4px;background:var(--acc);min-width:4px}
+.row{align-items:center;border-top:1px solid var(--line);min-height:50px}
+.who{padding:6px 10px 6px 0;font-weight:700;line-height:1.25}
+.who small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.track{position:relative;height:50px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%)}
+.bar{position:absolute;top:14px;height:22px;border-radius:4px;background:var(--acc);min-width:4px}
 .bar.int{background:var(--int)}
-.bar.apx{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--acc) 45%,transparent) 0 4px,transparent 4px 8px);border-radius:0}
-.legend{display:flex;gap:18px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.bar.apx{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--acc) 40%,transparent) 0 4px,transparent 4px 8px);border-radius:0}
+.legend{display:flex;gap:18px;font-size:13px;font-weight:600;color:var(--mute);margin-top:10px;flex-wrap:wrap}
 .legend i{display:inline-block;width:14px;height:10px;border-radius:2px;background:var(--acc);margin-right:6px;vertical-align:middle}
-.legend i.int{background:var(--int)}.legend i.apx{background:repeating-linear-gradient(135deg,var(--acc) 0 3px,color-mix(in srgb,var(--acc) 60%,transparent) 3px 6px)}
+.legend i.int{background:var(--int)}.legend i.apx{background:repeating-linear-gradient(135deg,var(--acc) 0 3px,color-mix(in srgb,var(--acc) 50%,transparent) 3px 6px)}
 .act{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
 .act span{font-size:14px;color:var(--mute)}
 table{border-collapse:collapse;width:100%;font-size:15px}
-th{text-align:left;font-size:13px;font-weight:600;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px 8px 0;vertical-align:bottom}
-td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
-td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
-.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok);white-space:nowrap}
-.tag.int{background:color-mix(in srgb,var(--int) 18%,transparent);color:var(--int)}
-.tag.apx{background:var(--soft);color:var(--mute);font-weight:500}
-.src{font-size:13px;color:var(--mute)}
-.rank button{all:unset;cursor:pointer;color:var(--acc);text-decoration:underline}
-.rank .barra{height:8px;background:var(--acc);border-radius:4px;margin-top:4px}
-details{margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
-summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+th{text-align:left;font-size:13px;font-weight:800;color:var(--acc);background:var(--acc-2);border-bottom:2px solid var(--acc);padding:10px 10px 10px 8px;vertical-align:bottom;text-transform:uppercase;letter-spacing:.02em}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 8px;vertical-align:top}
+tbody tr:nth-child(even){background:#f8fbfc}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:#e2f4ea;color:var(--ok);white-space:nowrap}
+.tag.int{background:#fdf0dc;color:var(--int)}
+.tag.apx{background:var(--soft);color:var(--mute);font-weight:600}
+.src{font-size:13px;color:var(--mute);font-weight:500}
+.rank button{all:unset;cursor:pointer;color:var(--acc);font-weight:700;text-decoration:underline}
+.rank .barra{height:8px;background:var(--green);border-radius:4px;margin-top:4px}
+details{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 14px}
+summary{cursor:pointer;font-weight:800;color:var(--acc);min-height:46px;display:flex;align-items:center}
 details li{margin:6px 0;max-width:85ch}
-footer{margin-top:30px;font-size:13px;color:var(--mute)}
-#carregando{color:var(--mute);margin:28px 0}
-.trocas{margin:20px 0;padding:14px 18px;border:2px solid var(--acc);border-radius:10px}
-.trocas h2{margin:0 0 4px}
+footer{margin-top:30px;font-size:13px;font-weight:600;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+#carregando{color:var(--mute);font-weight:600;margin:28px 0}
+.trocas{margin:20px 0;padding:16px 20px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);border-radius:8px}
+.trocas h2{margin:0 0 4px;border:0;padding:0}
 .trocas ul{margin:8px 0 0;padding-inline-start:18px}
 .trocas li{margin:6px 0}
-.trocas button{font:inherit;font-weight:600;background:none;border:0;padding:0;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:auto;width:auto}
-@media(max-width:820px){.panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel .grow{grid-column:1/-1}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.axis,.row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+.trocas button{font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:auto;width:auto}
+@media(max-width:820px){.panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel .grow{grid-column:1/-1}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.axis,.row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}#res,#ranking,details{padding-inline:14px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:700}.stack td:empty{display:none}}
 </style>
 </head>
 <body>
+<header class="topo"><div class="in">
+  <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#fff"/><path d="M16 8h8v8h8v8h-8v8h-8v-8H8v-8h8z" fill="#1f8a5b"/></svg>
+  <div><b>Painel de Secretários Municipais de Saúde</b><span>Rotatividade no cargo desde 2023 · dados públicos oficiais</span></div>
+</div></header>
 <main>
 <h1 id="titulo">Rotatividade de secretários municipais de saúde no Brasil</h1>
 <p class="lede" id="lede">Quem ocupou o cargo de secretário(a) municipal de saúde desde 2023 em todos os municípios do Brasil, segundo os registros oficiais do Ministério da Saúde (DigiSUS e SIOPS) e os diários oficiais municipais.</p>
 
 <form class="panel" id="f" autocomplete="off">
-  <div class="grow"><label for="mun">Município</label><input id="mun" list="lista" placeholder="Digite o nome do município"><datalist id="lista"></datalist></div>
-  <div><label for="uf">Estado (UF)</label><select id="uf"><option value="">Todas</option></select></div>
+  <div class="grow"><label for="uf">Estado (UF)</label><select id="uf"><option value="">Todos os estados</option></select></div>
+  <div class="grow"><label for="mun" id="mun-l">Município</label><input id="mun" list="lista" placeholder="Digite o nome do município"><datalist id="lista"></datalist><select id="munsel" aria-labelledby="mun-l" hidden></select></div>
   <div><label for="de">De</label><input id="de" type="date" min="2023-01-01"></div>
   <div><label for="ate">Até</label><input id="ate" type="date" min="2023-01-01"></div>
   <div class="presets" role="group" aria-label="Períodos prontos">
@@ -158,7 +175,23 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(
 const tempo = n => n < 60 ? `${n} dias` : n < 730 ? `${Math.round(n/30.44)} meses` : `${(n/365.25).toFixed(1).replace('.', ',')} anos`;
 const presets = {tudo: ['2023-01-01', HOJE], g2124: ['2023-01-01', '2024-12-31'], g2528: ['2025-01-01', HOJE],
   '12m': [`${hd.getFullYear()-1}-${pad(hd.getMonth()+1)}-${pad(hd.getDate())}`, HOJE]};
-let D = [], FONTES = [], atual = null, linhas = [];
+let D = [], FONTES = [], atual = null, linhas = [], ufLista = null;
+const UFS = {AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins'};
+
+// Com UF escolhida, o campo Município vira uma lista com todas as cidades do estado;
+// sem UF, continua sendo um campo de busca com sugestões do Brasil inteiro.
+function syncMun(m) {
+  const uf = $('uf').value, sel = $('munsel');
+  $('mun').hidden = !!uf; sel.hidden = !uf;
+  $('mun-l').htmlFor = uf ? 'munsel' : 'mun';
+  if (uf !== ufLista) {
+    ufLista = uf;
+    const cid = D.filter(x => !uf || x.uf === uf).sort((a, b) => a.municipio.localeCompare(b.municipio, 'pt-BR'));
+    if (uf) { sel.innerHTML = `<option value="">Selecione entre os ${cid.length.toLocaleString('pt-BR')} municípios de ${esc(UFS[uf] || uf)}</option>` + cid.map(x => `<option value="${x.ibge}">${esc(x.municipio)}</option>`).join(''); $('lista').innerHTML = ''; }
+    else $('lista').innerHTML = cid.map(x => `<option value="${esc(x.municipio)} / ${x.uf}">`).join('');
+  }
+  if (uf) sel.value = m && m.uf === uf ? m.ibge : '';
+}
 
 function lerHash() { const h = decodeURIComponent(location.hash.slice(1)); return D.find(m => m.ibge === h) || null; }
 function achar() {
@@ -173,9 +206,9 @@ function render() {
   const [de, ate] = periodo();
   for (const b of document.querySelectorAll('.presets button')) b.setAttribute('aria-pressed', presets[b.dataset.p][0] === de && presets[b.dataset.p][1] === ate);
   try { localStorage.setItem('rot-sec-saude', JSON.stringify({mun: $('mun').value, uf: $('uf').value, de, ate})); } catch (e) {}
-  $('lista').innerHTML = D.filter(m => !$('uf').value || m.uf === $('uf').value).map(m => `<option value="${esc(m.municipio)} / ${m.uf}">`).join('');
   ranking(de, ate);
   const m = achar(); atual = m;
+  syncMun(m);
   if (!m) {
     $('res').hidden = true;
     const q = $('mun').value.trim();
@@ -250,7 +283,9 @@ $('copiar').addEventListener('click', async () => {
 });
 $('rk').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); scrollTo({top: 0, behavior: 'smooth'}); });
 for (const b of document.querySelectorAll('.presets button')) b.addEventListener('click', () => { [$('de').value, $('ate').value] = presets[b.dataset.p]; render(); });
-for (const id of ['mun', 'uf', 'de', 'ate']) $(id).addEventListener('change', render);
+for (const id of ['mun', 'de', 'ate']) $(id).addEventListener('change', render);
+$('uf').addEventListener('change', () => { const m = achar(); if (!m || m.uf !== $('uf').value) $('mun').value = ''; render(); });
+$('munsel').addEventListener('change', e => { const m = D.find(x => x.ibge === e.target.value); $('mun').value = m ? `${m.municipio} / ${m.uf}` : ''; render(); });
 $('mun').addEventListener('input', () => { if (achar()) render(); });
 $('f').addEventListener('submit', e => { e.preventDefault(); render(); });
 addEventListener('hashchange', () => { const m = lerHash(); if (m) { $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); } });
@@ -265,7 +300,7 @@ $('trocas-l').addEventListener('click', e => { const b = e.target.closest('butto
 
 fetch('dados.json').then(r => r.json()).then(j => {
   D = j.municipios; FONTES = j.fontes;
-  $('uf').insertAdjacentHTML('beforeend', [...new Set(D.map(m => m.uf))].sort().map(u => `<option>${u}</option>`).join(''));
+  $('uf').insertAdjacentHTML('beforeend', [...new Set(D.map(m => m.uf))].sort().map(u => `<option value="${u}">${u} — ${esc(UFS[u] || u)}</option>`).join(''));
   trocasRecentes(j.trocas);
   $('carregando').hidden = true;
   $('de').max = $('ate').max = HOJE;
