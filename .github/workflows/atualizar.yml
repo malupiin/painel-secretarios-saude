@@ -104,7 +104,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      # usa o código mais recente do main (não o da hora do agendamento): uma execução que
+      # ficou horas na fila não publica com regras de consolidação antigas
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements-coleta.txt
