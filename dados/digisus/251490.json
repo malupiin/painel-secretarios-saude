@@ -1,0 +1,725 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/324ba555ec3374e09976729144ddefd6.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2022-07-12",
+   "formato": "exercicio",
+   "data_registro": "2022-07-12"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5dbe2f2ebda1d1926c0bdace53727bac.pdf",
+   "secretario": "OTANILDE TRINDADE DE MORAIS LIMA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2022-09-05",
+   "formato": "exercicio",
+   "data_registro": "2022-09-05"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/fab27ff8903232dc150a40eefbe39533.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/224f21a361a0698934a6f71e0184fa56.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-01-17",
+   "formato": "exercicio",
+   "data_registro": "2023-01-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/2b2df5b086f7eae09efe877d277b3987.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-02-03",
+   "formato": "exercicio",
+   "data_registro": "2023-02-03"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/a54107b76783f35bf310c77d7bd6b76d.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-02-03",
+   "formato": "exercicio",
+   "data_registro": "2023-02-03"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/23dd47e569b2f2717e5b71ee58aea9d8.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-02-03",
+   "formato": "exercicio",
+   "data_registro": "2023-02-03"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/ffabb8407f42d7deba0a97593a60e4ad.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5b8625009f430d0db4fbf19328aef43a.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5fb5081f527209d37fb5b5f12887dbc5.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/f5ccf0288d9d009489bfc13c615e61d5.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/7f2e6359c26d5e6338ef4e23fa02af1c.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/888adc8f4a0b24aaa372951790fe2151.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/17c692108cefb6b6b2e5f6e16801725a.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5b52539ec9b0b6020da07ad442349131.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/a067c447bb38f36b4888f0fe0dff433d.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-01-20",
+   "formato": "exercicio",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-12-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/8a99b8ae4cd13d1a67f52f9541db8858.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-01-20",
+   "formato": "periodo",
+   "data_registro": "2024-01-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/e1c3847ca513ada71c7257c873bc45d3.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-06-03",
+   "formato": "exercicio",
+   "data_registro": "2024-06-03"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/853d62872b99eab01e8d1f76fc7c9b44.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-06-03",
+   "formato": "exercicio",
+   "data_registro": "2024-06-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/16c40fa15d6e08daa6f9c2b43d855ed4.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-10-03",
+   "formato": "exercicio",
+   "data_registro": "2024-10-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/581a245e933795a9cc274fcef0970d3f.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-10-03",
+   "formato": "periodo",
+   "data_registro": "2024-10-03"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/302a5e6b51f1a0ced18a033a6ad4d10d.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/29cca3ffac8fbb9ff793633cb5a7c415.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-10-23",
+   "formato": "periodo",
+   "data_registro": "2024-10-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/9d81c70f07471d70b472a96abd93660f.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2024-10-23",
+   "formato": "periodo",
+   "data_registro": "2024-10-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/bd14bd6e24e1c547a5ae49610aa548c2.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2025-05-20",
+   "formato": "exercicio",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/79e9e7ac61031380603ef3eeecbbe8b8.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/d04599216433606c074c0d09c12fa447.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "UMBERTO JEFFERSON DE MORAIS LIMA",
+   "data_consulta": "2025-05-20",
+   "formato": "periodo",
+   "data_registro": "2025-05-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/053182e5e98c94f48fa91e5c686a43f1.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/095b52a4eb58bb4da09eefcb979bb8a2.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/85e2de8a18636e3fd6e7421fa18abbf4.pdf",
+   "secretario": "FRANCISCO DAS CHAGAS ALVES PEREIRA",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-09-04",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/f1576016a00cd299e14d5bf18ea1de8b.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/0c0eef186106a605148fa4d65328b35c.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/f88d74b463d181c4617cf81bddc1c93d.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/4eb249c6a2b1ffc53e6904d3ec81fe79.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/462331554f036c1f50a1a8f0d6479c0b.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2025-11-27",
+   "formato": "periodo",
+   "data_registro": "2025-11-27",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/a7d865f2417b27c96862d05b24f169fb.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/336de59188031a51b95c8d36ba609495.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/eb5431fdf167e55ac42ab35c5d3736ad.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/3627240436d55ec90a8dd98a821684f6.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-01-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/143a44c1a2afb7b86223c5bcb0210cd3.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/2aa472c69060fe8827e5bde0cad01b05.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/048f52f570f19cbb32fb3efd81b8c5a0.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/75871da3150d94da73b9f09808be2736.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/ec33b914759bff90ff036faf9139df3a.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/9f9f350c72e8ca6ec3527d46d09225df.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/ff3d301cb0b9235511892b525ea0d6c5.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/d5f99a2090e943ba40c131d2abbda1e0.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/3273f2ac42c6b9c9fe6e503d641c44ad.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/c7f441a02384ab34bdc5186c49b34ef3.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/bb8629b15f6c60e9a37ae9d94c7483c2.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/a6d0f86f854ca80d2b581b377278fe8e.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/d5362a5f691df4f7f9a267320552c92c.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/592818341215bc1f16255892b6dacfd8.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/beb1171770c72652ddd08f92f84c0ca2.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/54377f53f6358edf0b29558fea64fcc2.pdf",
+   "secretario": "VANILDA GAMBARRA DE MEDEIROS LOPES",
+   "prefeito": "FRANCISCO DAS CHAGAS LOPES DE SOUZA FILHO",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/0c0eef186106a605148fa4d65328b35c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/23dd47e569b2f2717e5b71ee58aea9d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/29cca3ffac8fbb9ff793633cb5a7c415.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/2b2df5b086f7eae09efe877d277b3987.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/462331554f036c1f50a1a8f0d6479c0b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/4eb249c6a2b1ffc53e6904d3ec81fe79.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/8a99b8ae4cd13d1a67f52f9541db8858.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/9d81c70f07471d70b472a96abd93660f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/a067c447bb38f36b4888f0fe0dff433d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/a54107b76783f35bf310c77d7bd6b76d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/f1576016a00cd299e14d5bf18ea1de8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/251490/f88d74b463d181c4617cf81bddc1c93d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/048f52f570f19cbb32fb3efd81b8c5a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/053182e5e98c94f48fa91e5c686a43f1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/095b52a4eb58bb4da09eefcb979bb8a2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/143a44c1a2afb7b86223c5bcb0210cd3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/16c40fa15d6e08daa6f9c2b43d855ed4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/17c692108cefb6b6b2e5f6e16801725a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/224f21a361a0698934a6f71e0184fa56.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/2aa472c69060fe8827e5bde0cad01b05.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/302a5e6b51f1a0ced18a033a6ad4d10d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/324ba555ec3374e09976729144ddefd6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/3273f2ac42c6b9c9fe6e503d641c44ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/336de59188031a51b95c8d36ba609495.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/3627240436d55ec90a8dd98a821684f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/54377f53f6358edf0b29558fea64fcc2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/581a245e933795a9cc274fcef0970d3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/592818341215bc1f16255892b6dacfd8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5b52539ec9b0b6020da07ad442349131.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5b8625009f430d0db4fbf19328aef43a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5dbe2f2ebda1d1926c0bdace53727bac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/5fb5081f527209d37fb5b5f12887dbc5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/75871da3150d94da73b9f09808be2736.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/79e9e7ac61031380603ef3eeecbbe8b8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/7f2e6359c26d5e6338ef4e23fa02af1c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/853d62872b99eab01e8d1f76fc7c9b44.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/85e2de8a18636e3fd6e7421fa18abbf4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/888adc8f4a0b24aaa372951790fe2151.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/9f9f350c72e8ca6ec3527d46d09225df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/a6d0f86f854ca80d2b581b377278fe8e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/a7d865f2417b27c96862d05b24f169fb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/bb8629b15f6c60e9a37ae9d94c7483c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/bd14bd6e24e1c547a5ae49610aa548c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/beb1171770c72652ddd08f92f84c0ca2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/c7f441a02384ab34bdc5186c49b34ef3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/d04599216433606c074c0d09c12fa447.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/d5362a5f691df4f7f9a267320552c92c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/d5f99a2090e943ba40c131d2abbda1e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/e1c3847ca513ada71c7257c873bc45d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/eb5431fdf167e55ac42ab35c5d3736ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/ec33b914759bff90ff036faf9139df3a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/f5ccf0288d9d009489bfc13c615e61d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/fab27ff8903232dc150a40eefbe39533.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/ff3d301cb0b9235511892b525ea0d6c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251490/ffabb8407f42d7deba0a97593a60e4ad.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T09:12"
+}

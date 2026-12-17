@@ -64,10 +64,18 @@ def _get(url: str, params: dict | None = None, tentativas: int = 5, binario: boo
     raise RuntimeError(f"DigiSUS não respondeu: {url} {params}")
 
 
-def listar_relatorios(uf: str, ibge6: str) -> list[dict]:
+def listar_relatorios(uf: str, ibge6: str, falhas: list | None = None) -> list[dict]:
+    """Relatórios do município desde 2023. Se a lista de um ciclo falhar (o servidor devolve
+    erro 500 para alguns municípios), segue com os outros ciclos e anota a falha em `falhas`."""
     docs = {}
     for fase in FASES:
-        d = _get(API, {"co_fase": fase, "sg_uf": uf, "co_municipio_ibge": ibge6})
+        try:
+            d = _get(API, {"co_fase": fase, "sg_uf": uf, "co_municipio_ibge": ibge6})
+        except RuntimeError:
+            if falhas is None:
+                raise
+            falhas.append(fase)
+            continue
         for p in (d or {}).get("projetos") or []:
             tipo = p["tipo"]["ds_projeto_tipo"]
             if "RDQA" not in tipo and tipo != "RAG":
@@ -167,7 +175,11 @@ def coletar_municipio(uf: str, ibge6: str) -> int:
     if atual.get("versao_leitor", 1) < VERSAO_LEITOR:  # relê PDFs que a versão anterior não entendeu
         lidos &= {r["url"] for r in atual["retratos"]}
         atual["versao_leitor"] = VERSAO_LEITOR
-    novos = [d for d in listar_relatorios(uf, ibge6) if d["url"] not in lidos]
+    falhas = []
+    novos = [d for d in listar_relatorios(uf, ibge6, falhas) if d["url"] not in lidos]
+    if len(falhas) == len(FASES):
+        raise RuntimeError("DigiSUS não devolveu a lista de relatórios de nenhum ciclo")
+    atual["ciclos_com_erro"] = falhas  # município volta para o início da fila na próxima execução
     with ThreadPoolExecutor(4) as ex:
         for doc, ret in zip(novos, ex.map(ler_pdf, novos)):
             lidos.add(doc["url"])
@@ -201,7 +213,7 @@ def main():
         if not arq.exists():
             return (0, "")
         d = json.loads(arq.read_text(encoding="utf-8"))
-        if d.get("versao_leitor", 1) < VERSAO_LEITOR:  # lido por versão antiga do leitor: refazer
+        if d.get("versao_leitor", 1) < VERSAO_LEITOR or d.get("ciclos_com_erro"):  # refazer
             return (0, "")
         return (1, d.get("atualizado_em", ""))
 

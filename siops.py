@@ -121,6 +121,12 @@ def coletar_atual(ufs: list[str], saida: Path) -> list[dict]:
         obtidas += extra
         log(f"  {uf}: {len(obtidas)} municípios, {sum(1 for l in obtidas if l['secretario_saude'])} com secretário")
         linhas += obtidas
+    # alguns municípios aparecem duas vezes no SIOPS com nomes diferentes (ex.: Lindóia/SP):
+    # fica a primeira linha, na ordem da página, para o histórico não alternar a cada coleta
+    unicas = {}
+    for l in linhas:
+        unicas.setdefault(l["ibge6"], l)
+    linhas = list(unicas.values())
     for l in linhas:
         l["data_coleta"] = hoje.isoformat()
     campos = CAMPOS + ["data_coleta"]

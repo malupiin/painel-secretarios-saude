@@ -88,15 +88,65 @@ def depurar_retratos(rs: list[dict]) -> list[dict]:
     return saida
 
 
+_FIM_QUAD = {"1": "04-30", "2": "08-31", "3": "12-31"}
+
+
+def fim_referencia(r: dict) -> str | None:
+    """Último dia do período a que o relatório se refere (RDQA: quadrimestre; RAG: ano)."""
+    if r.get("periodo_ref"):
+        return r["periodo_ref"][1]
+    m = re.search(r"(\d)º RDQA (\d{4})", r["documento"])
+    if m:
+        return f"{m.group(2)}-{_FIM_QUAD[m.group(1)]}"
+    m = re.search(r"RAG (\d{4})", r["documento"])
+    return f"{m.group(1)}-12-31" if m else None
+
+
+_INI_QUAD = {"1": "01-01", "2": "05-01", "3": "09-01"}
+
+
+def inicio_referencia(r: dict) -> str | None:
+    if r.get("periodo_ref"):
+        return r["periodo_ref"][0]
+    m = re.search(r"(\d)º RDQA (\d{4})", r["documento"])
+    if m:
+        return f"{m.group(2)}-{_INI_QUAD[m.group(1)]}"
+    m = re.search(r"RAG (\d{4})", r["documento"])
+    return f"{m.group(1)}-01-01" if m else None
+
+
+def datar_retratos(rs: list[dict]) -> list[dict]:
+    """Define a data a que cada retrato se refere. Relatórios gerados com atraso (consulta mais
+    de 90 dias depois do fim do período) trazem quem estava cadastrado NO PERÍODO — vários
+    relatórios de anos diferentes gerados no mesmo dia mostram nomes diferentes. Nesses casos o
+    retrato vale para o fim do período. Para um mesmo período, vale o relatório emitido por último."""
+    saida = {}
+    for r in rs:
+        ini = inicio_referencia(r)
+        if ini and r["data_consulta"] < ini:
+            continue  # consulta anterior ao próprio período do relatório: retrato velho copiado pelo sistema
+        data = r.get("data_registro", r["data_consulta"])
+        fim = fim_referencia(r)
+        if fim and r["data_consulta"] > (para_data(fim) + timedelta(days=90)).isoformat():
+            data = fim
+        r = dict(r, data_registro=data)
+        chave = (data, fim or data)
+        if chave not in saida or (r["emissao"], r["data_consulta"]) >= (saida[chave]["emissao"], saida[chave]["data_consulta"]):
+            saida[chave] = r
+    return sorted(saida.values(), key=lambda r: (r["data_registro"], r["emissao"]))
+
+
 def carregar_retratos() -> dict[str, list[dict]]:
     """Retratos datados de quem era o(a) secretário(a): relatórios do DigiSUS (histórico)
     + histórico de coletas do cadastro do SIOPS (monitoramento a partir da 1ª coleta)."""
     por_mun = defaultdict(list)
     for arq in (DADOS / "digisus").glob("*.json"):
-        for r in depurar_retratos(json.loads(arq.read_text(encoding="utf-8"))["retratos"]):
+        for r in datar_retratos(depurar_retratos(json.loads(arq.read_text(encoding="utf-8"))["retratos"])):
             ref = r.get("periodo_ref")
             doc = (f"{r['documento']} (cadastro do período {br(ref[0])} a {br(ref[1])}, consultado em {br(r['data_consulta'])})"
                    if ref and r.get("formato") == "periodo" else
+                   f"{r['documento']} (cadastro do período, consultado em {br(r['data_consulta'])})"
+                   if r["data_registro"] != r.get("data_consulta") else
                    f"{r['documento']} (consulta ao cadastro em {br(r['data_consulta'])})")
             por_mun[arq.stem].append({"data": r.get("data_registro", r["data_consulta"]), "nome": corrigir(r["secretario"]),
                                       "prefeito": corrigir(r["prefeito"]), "fonte": "digisus", "doc": doc, "url": r["url"]})

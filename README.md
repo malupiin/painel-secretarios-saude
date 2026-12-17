@@ -28,6 +28,13 @@ relatório). Quando o município corrige o cadastro depois, prevalece a informa�
 sobre aquele período. Acentos perdidos no cadastro ("JOS¿") são restaurados pela tabela
 `dados/correcoes_acentos.json`; palavras ambíguas ficam como no original.
 
+**Relatórios gerados com atraso:** quando a consulta ao cadastro é feita mais de 90 dias depois
+do fim do período do relatório, o nome vale para o período (vários relatórios de anos diferentes
+gerados no mesmo dia trazem nomes diferentes), e o retrato é datado no fim do período. Para um
+mesmo período vale o relatório emitido por último. Retratos com consulta anterior ao início do
+próprio período (cópias antigas feitas pelo sistema) são descartados. No SIOPS, município listado
+duas vezes fica com a primeira linha da página.
+
 **Limitações:** SIOPS/DigiSUS são preenchidos pelos próprios municípios (pode haver atraso
 na atualização do cadastro); substitutos interinos curtos só aparecem quando há diário oficial.
 
