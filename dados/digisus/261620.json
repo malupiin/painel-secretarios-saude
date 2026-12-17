@@ -1,0 +1,392 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2024-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/287afa14822b5c70599b0a2988e0e352.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-04-29",
+   "formato": "exercicio",
+   "data_registro": "2024-04-29"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2025-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/f6c8bf4ef272fd47a894ff1fa1074dc2.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-04-29",
+   "formato": "exercicio",
+   "data_registro": "2024-04-29"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/fcc407704ca77d94ec9bb13fe638b7d8.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-17",
+   "formato": "exercicio",
+   "data_registro": "2024-05-17"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/f9be54424795074798eb27788d8f6192.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-17",
+   "formato": "periodo",
+   "data_registro": "2024-05-17"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2024-05-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/5d03815411d2066ac2b3d8c267fc15f9.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-19",
+   "formato": "exercicio",
+   "data_registro": "2024-05-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/bde6923d7f8012d7c81a2cb29760f6f4.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-19",
+   "formato": "periodo",
+   "data_registro": "2024-05-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/41316ccfec578713b0d5ceff76ed8aaf.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-19",
+   "formato": "periodo",
+   "data_registro": "2024-05-19"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/f543a53495d97c62825fbb5f8e6eda16.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-19",
+   "formato": "periodo",
+   "data_registro": "2024-05-19"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/fd5184dfdd7af3817e9e36585cc88415.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-25",
+   "formato": "exercicio",
+   "data_registro": "2024-05-25"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/d7287e961a6b496ba158fa827d82d453.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2024-05-25",
+   "formato": "periodo",
+   "data_registro": "2024-05-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/961a498446dbc560cee3f65bfaf9a6b1.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/4a52e30198b4afc7438298e50abe399a.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/bddeda1c0291d0be591396ba352cf069.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2025-10-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/181c97f18f0c98233d016e14c8dc1967.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/8a32eadf2486b058c8cfa1f84b311a35.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2025-11-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/7b4e5a51906946bf37951c0d7c53bada.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/9cd543330343d1c41b6c7714185ae446.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/0bb2646d84d348e4816d008401afaa89.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-11-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/52803a8af58e66637052b758360c790b.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/6a34d1f2722386b57f9af55d1b23f416.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/e2db3586d87a81eab3b5faec6104ac8d.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/3d791924a925ddfd758ae75a565e37dd.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/0fb3c9700f4cf8e77df2ffdec4829331.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/be5b41ada5a2cff4067033e2ed9c4ca8.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/3c6575c4b9fce4b8c9a38e6c852f44bd.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-04-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/4f666ded0cc89a07febc17e099fbf063.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ROMERO LEAL FERREIRA",
+   "data_consulta": "2025-06-28",
+   "formato": "periodo",
+   "data_registro": "2025-06-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/7f12d61f64251f83c5681c20751e70fc.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/fba8ada8ac3a7231cdee1e6c4e90c1cd.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/8f4069253a2a6481d0d59b7d72c1304e.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/22012bad115b47c9aa46af03aed178ee.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-09-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/1966b130179f4881cc3066ecc82db21c.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/1b925b955d79de863d9b21eb93868fb6.pdf",
+   "secretario": "ELIDIO FERREIRA DE MOURA FILHO",
+   "prefeito": "ISRAEL FERREIRA DE ANDRADE",
+   "data_consulta": "2026-04-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/22012bad115b47c9aa46af03aed178ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/4f666ded0cc89a07febc17e099fbf063.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/52803a8af58e66637052b758360c790b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/8f4069253a2a6481d0d59b7d72c1304e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/d7287e961a6b496ba158fa827d82d453.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/f9be54424795074798eb27788d8f6192.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/fcc407704ca77d94ec9bb13fe638b7d8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/261620/fd5184dfdd7af3817e9e36585cc88415.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/0bb2646d84d348e4816d008401afaa89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/0fb3c9700f4cf8e77df2ffdec4829331.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/181c97f18f0c98233d016e14c8dc1967.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/1966b130179f4881cc3066ecc82db21c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/1b925b955d79de863d9b21eb93868fb6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/287afa14822b5c70599b0a2988e0e352.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/3c6575c4b9fce4b8c9a38e6c852f44bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/3d791924a925ddfd758ae75a565e37dd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/41316ccfec578713b0d5ceff76ed8aaf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/4a52e30198b4afc7438298e50abe399a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/5d03815411d2066ac2b3d8c267fc15f9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/6a34d1f2722386b57f9af55d1b23f416.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/7b4e5a51906946bf37951c0d7c53bada.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/7f12d61f64251f83c5681c20751e70fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/8a32eadf2486b058c8cfa1f84b311a35.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/961a498446dbc560cee3f65bfaf9a6b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/9cd543330343d1c41b6c7714185ae446.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/bddeda1c0291d0be591396ba352cf069.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/bde6923d7f8012d7c81a2cb29760f6f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/be5b41ada5a2cff4067033e2ed9c4ca8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/e2db3586d87a81eab3b5faec6104ac8d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/f543a53495d97c62825fbb5f8e6eda16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/f6c8bf4ef272fd47a894ff1fa1074dc2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261620/fba8ada8ac3a7231cdee1e6c4e90c1cd.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T05:32"
+}
