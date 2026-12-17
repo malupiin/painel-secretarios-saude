@@ -373,6 +373,8 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
 
 
 # ----------------------------------------------------------------------------- trocas recentes
+JANELA_TROCA = 120  # dias: o cadastro do município pode demorar alguns meses para ser atualizado
+
 def registrar_trocas(base: list[dict]) -> list[dict]:
     """Compara quem está em cargo agora com o estado salvo na execução anterior e acrescenta
     cada troca nova em dados/trocas.json (com a data em que foi detectada). Municípios que
@@ -390,7 +392,10 @@ def registrar_trocas(base: list[dict]) -> list[dict]:
             continue
         novo_estado[m["ibge"]] = {"nome": p["nome"], "desde": p["data_entrada"]}
         ant = estado.get(m["ibge"])
-        if ant and ant.get("nome") and not _parecidos(ant["nome"], p["nome"]):
+        # só é troca nova se a entrada do novo nome for recente: mudanças com data antiga são
+        # releituras do histórico (ex.: um diário ou relatório antigo lido agora), não trocas
+        recente = (p.get("entrada_desde") or p["data_entrada"]) >= (HOJE - timedelta(days=JANELA_TROCA)).isoformat()
+        if ant and ant.get("nome") and recente and not _parecidos(ant["nome"], p["nome"]):
             trocas.append({"ibge": m["ibge"], "municipio": m["municipio"], "uf": m["uf"],
                            "anterior": ant["nome"], "novo": p["nome"], "data_troca": p["data_entrada"],
                            "troca_desde": p.get("entrada_desde"), "precisao": p["precisao"],

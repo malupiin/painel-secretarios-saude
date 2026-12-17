@@ -38,7 +38,7 @@ em trechos de diários são mascarados.
 ## Aviso de trocas na tela inicial
 
 A cada consolidação, `consolidar.py` compara quem está em cargo em cada município com o estado
-da execução anterior (`dados/estado_em_cargo.json`). Toda troca nova vai para `dados/trocas.json`
+da execução anterior (`dados/estado_em_cargo.json`). Toda troca nova (com data de entrada do novo nome nos últimos 120 dias, para não confundir releituras do histórico com trocas) vai para `dados/trocas.json`
 (município, UF, secretário anterior e novo, data da troca e data em que foi detectada). O painel
 mostra no topo da tela inicial as trocas **detectadas nos últimos 5 dias**, com o município e a
 data da troca; depois disso o aviso some sozinho (o filtro é feito no navegador). Brasília e
