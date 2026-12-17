@@ -1,0 +1,392 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/a8819e60d493a025956f21c6c996d064.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "JOSE DONIZETE ISALBERTI",
+   "data_consulta": "2022-05-18",
+   "formato": "exercicio",
+   "data_registro": "2022-05-18"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/fb1569eb6f7e5f8fdf7704cdd2d3e61d.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/d9bd8ebbea692aa41572f9f7d82893cf.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-01-10",
+   "formato": "periodo",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-06-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/4fd7a9a15a91127b3a915bc4b0136820.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/27227b49751e7abae5a13bce06370c7d.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/238102f44d6449af3e5d6a4ccda6f376.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-02-16",
+   "formato": "exercicio",
+   "data_registro": "2023-02-16"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/a555873af7bf2179898a608e226ba51e.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-06-13",
+   "formato": "exercicio",
+   "data_registro": "2023-06-13"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/c39a391a3354b3b46cca65c055ceee42.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-06-13",
+   "formato": "exercicio",
+   "data_registro": "2023-06-13"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/d74299648ce326b1da7b31750ee938d3.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-09-26",
+   "formato": "exercicio",
+   "data_registro": "2023-09-26"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/467beff9cef649b5d09e991e02e91d20.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/0698dfa7d13917220d89677c0f48e5ca.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/f74629a84930d51aaff7089ea4c6ce5a.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/41f829dd94aa93032f8ea341abc2e011.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2023-10-25",
+   "formato": "exercicio",
+   "data_registro": "2023-10-25"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/4d46c0182656fc3be64c197c5dc3952d.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2024-07-10",
+   "formato": "exercicio",
+   "data_registro": "2024-07-10"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/01b5dcada31538f376d946668dbe44e6.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2024-11-05",
+   "formato": "exercicio",
+   "data_registro": "2024-11-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/99f1916fc00f06bd4d69f5745eb4d38d.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2024-11-18",
+   "formato": "exercicio",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/25bb37ab9256244f0159bca6b4d2d2f1.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2024-11-18",
+   "formato": "exercicio",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/6bfca8319c093de4a1e1f8d9c4f43956.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2024-11-18",
+   "formato": "exercicio",
+   "data_registro": "2024-11-18"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/a4b862b85eaa284e8b10bb8fbf5d3d8b.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2025-05-05",
+   "formato": "exercicio",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/23a745d77da55440e9c93f412709ab67.pdf",
+   "secretario": "BRUNO CESAR DE FREITAS RIBEIRO",
+   "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
+   "data_consulta": "2025-05-05",
+   "formato": "exercicio",
+   "data_registro": "2025-05-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/0eb4d49bb22e366da9b37886388d5cc9.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2025-06-17",
+   "formato": "exercicio",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/a5c7535b68c7db7ea934248948a6df98.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2025-06-17",
+   "formato": "exercicio",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/582c686b6c575972f56315f7dabf3981.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/1f1a39bd270a3fe990eb157f984a92af.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/09ba7c0afcc2086752ba274017e046c5.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/a2a53813cbd2c9bdcffb27bddbeaeeeb.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-03-02",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/38e2cec95eae9d4506f0a4e40ab3960c.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/4cb5d6a28558c97954cbbc79b7b561ce.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-03-12",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/358f5499ccac3584e066428bdd8dd5b0.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-07-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/8f1f90fbbc0601c7bfb191af8c1d1443.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-07-20",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/9029cf2f2722cb9cba86a060c6fb89ae.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-10-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/d37e088d7a567ae01857b8cb692ec186.pdf",
+   "secretario": "SIMONE TAVARES MAGRI",
+   "prefeito": "RILDO BERNARDES DE CAMARGO",
+   "data_consulta": "2026-10-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/238102f44d6449af3e5d6a4ccda6f376.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/23a745d77da55440e9c93f412709ab67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/4cb5d6a28558c97954cbbc79b7b561ce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/4fd7a9a15a91127b3a915bc4b0136820.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/a4b862b85eaa284e8b10bb8fbf5d3d8b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/a555873af7bf2179898a608e226ba51e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412580/c39a391a3354b3b46cca65c055ceee42.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/01b5dcada31538f376d946668dbe44e6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/0698dfa7d13917220d89677c0f48e5ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/09ba7c0afcc2086752ba274017e046c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/0eb4d49bb22e366da9b37886388d5cc9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/1f1a39bd270a3fe990eb157f984a92af.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/25bb37ab9256244f0159bca6b4d2d2f1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/27227b49751e7abae5a13bce06370c7d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/358f5499ccac3584e066428bdd8dd5b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/38e2cec95eae9d4506f0a4e40ab3960c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/41f829dd94aa93032f8ea341abc2e011.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/467beff9cef649b5d09e991e02e91d20.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/4d46c0182656fc3be64c197c5dc3952d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/582c686b6c575972f56315f7dabf3981.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/6bfca8319c093de4a1e1f8d9c4f43956.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/8f1f90fbbc0601c7bfb191af8c1d1443.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/9029cf2f2722cb9cba86a060c6fb89ae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/99f1916fc00f06bd4d69f5745eb4d38d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/a2a53813cbd2c9bdcffb27bddbeaeeeb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/a5c7535b68c7db7ea934248948a6df98.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/a8819e60d493a025956f21c6c996d064.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/d37e088d7a567ae01857b8cb692ec186.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/d74299648ce326b1da7b31750ee938d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/d9bd8ebbea692aa41572f9f7d82893cf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/f74629a84930d51aaff7089ea4c6ce5a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/fb1569eb6f7e5f8fdf7704cdd2d3e61d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:04"
+}

@@ -1,0 +1,111 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/3b3f13abfdefac1799300bf8017c898d.pdf",
+   "secretario": "OSVILAIR BEZERRA DE BARROS",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2023-02-27",
+   "formato": "exercicio",
+   "data_registro": "2023-02-27"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/a6575402d1257e3a5a9c2c51e92fd684.pdf",
+   "secretario": "OSVILAIR BEZERRA DE BARROS",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/2f5655aecef9c7b8b32e2106b68ad9f7.pdf",
+   "secretario": "OSVILAIR BEZERRA DE BARROS",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/622ef9ab4a6998bcd56522b4674f9a58.pdf",
+   "secretario": "OSVILAIR BEZERRA DE BARROS",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/5b4bbe05b8f8f379ccae60cc55712f0a.pdf",
+   "secretario": "OSVILAIR BEZERRA DE BARROS",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2024-03-27",
+   "formato": "exercicio",
+   "data_registro": "2024-03-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/20eb1fe76c5da0367a62df40b8f2da75.pdf",
+   "secretario": "ELISANGELA LIMA PRAZINHO",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/a1b6b44f27e5f38ce0e0cb51fab4edb7.pdf",
+   "secretario": "ELISANGELA LIMA PRAZINHO",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/bcc30f9f5063707bc0dcd11145f1e779.pdf",
+   "secretario": "ELISANGELA LIMA PRAZINHO",
+   "prefeito": "MANUILSON ANDRADE SANTOS",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/51f52995ef413d26cf29be2fb18b052d.pdf",
+   "secretario": "ELISANGELA LIMA PRAZINHO",
+   "prefeito": "ALEXANDRE GILBERTO SOBREIRA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/3b3f13abfdefac1799300bf8017c898d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/51f52995ef413d26cf29be2fb18b052d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/5b4bbe05b8f8f379ccae60cc55712f0a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270210/bcc30f9f5063707bc0dcd11145f1e779.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/20eb1fe76c5da0367a62df40b8f2da75.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/2f5655aecef9c7b8b32e2106b68ad9f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/622ef9ab4a6998bcd56522b4674f9a58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/a1b6b44f27e5f38ce0e0cb51fab4edb7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/a6575402d1257e3a5a9c2c51e92fd684.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T06:04"
+}
