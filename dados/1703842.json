@@ -1,0 +1,48 @@
+{
+ "municipio": "Campos Lindos",
+ "uf": "TO",
+ "ibge": "1703842",
+ "diarios": 230,
+ "primeiro_diario": "2023-01-10",
+ "ultimo_diario": "2025-04-02",
+ "periodos": [
+  {
+   "nome": "Corinto Gomes Santos Junior",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-13",
+   "ultima_assinatura": "2023-04-13",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1703842/2023-01-13/210dc626d2fdd8e371f88a50f5d8f65a746c8a0c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1703842/2023-04-13/4d998228be8308dbbb2bfce148ce569ad7e602d8.pdf",
+   "data_entrada": "2023-01-13",
+   "data_saida": "2023-04-13",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-13",
+     "trecho": "s Gil, nº 80 – Centro – fone (63) 98513-2457– CEP: 77.777-000. Corinto Gomes Santos Junior- Secretário de Saúde. Campos Lindos- TO, 13 DE JANEIRO DE 20",
+     "url": "https://data.queridodiario.ok.org.br/1703842/2023-01-13/210dc626d2fdd8e371f88a50f5d8f65a746c8a0c.pdf"
+    },
+    {
+     "data": "2023-04-13",
+     "trecho": ": SUSANA GONZALEZ NUNES – ME. CAMPOS LINDOS 05 DE ABRIL DE 2023. Corinto Gomes dos Santos Júnior Secretário Municipal de Saúde Powered by TCPDF (www.tcpdf.org) http",
+     "url": "https://data.queridodiario.ok.org.br/1703842/2023-04-13/4d998228be8308dbbb2bfce148ce569ad7e602d8.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T09:42"
+ }
+}

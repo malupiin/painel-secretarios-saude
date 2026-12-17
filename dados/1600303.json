@@ -1,0 +1,48 @@
+{
+ "municipio": "Macapá",
+ "uf": "AP",
+ "ibge": "1600303",
+ "diarios": 512,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-01-09",
+ "periodos": [
+  {
+   "nome": "Erica Aranha de Sousa Aymore",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-01",
+   "ultima_assinatura": "2023-03-16",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 7,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1600303/2023-03-01/2b399b05c6b5ca0f75c5818afc452689e8a843bb.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1600303/2023-03-16/1239f3423529caafd5f707480f57d8812c18f279.pdf",
+   "data_entrada": "2023-03-01",
+   "data_saida": "2023-03-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-01",
+     "trecho": "J a c in th o Fleu ry jj Secretário Municipal de Agricultura - SEMAG Erica Aranha de Sousa Aymore Secretária Municipal de Saúde - SEMSA C ás s io C le id s e n R ab",
+     "url": "https://data.queridodiario.ok.org.br/1600303/2023-03-01/2b399b05c6b5ca0f75c5818afc452689e8a843bb.pdf"
+    },
+    {
+     "data": "2023-03-16",
+     "trecho": "ardo Jacintho Fleury Secretário Municipal de Agricultura - S E M A G Erica Aranha de Sousa Aymore Secretária Municipal de Saúde - S EM S A Cássio Cleidsen Rabelo Cruz",
+     "url": "https://data.queridodiario.ok.org.br/1600303/2023-03-16/1239f3423529caafd5f707480f57d8812c18f279.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T09:43"
+ }
+}

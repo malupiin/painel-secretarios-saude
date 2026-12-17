@@ -1,0 +1,85 @@
+{
+ "municipio": "Pugmil",
+ "uf": "TO",
+ "ibge": "1718451",
+ "diarios": 532,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-10-30",
+ "periodos": [
+  {
+   "nome": "Aurora Alves do Nascimento Figueiredo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-09-04",
+   "ultima_assinatura": "2025-10-13",
+   "n_publicacoes": 21,
+   "dias_com_assinatura": 12,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1718451/2023-09-04/aabe022ba4b8fdcc89bf701ed3b35174f2f7dc45.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1718451/2025-10-13/c5dc277c2cdc57b7621e61df523e0c244e9a5852.pdf",
+   "data_entrada": "2023-09-04",
+   "data_saida": "2025-10-13",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-09-04",
+     "trecho": "ELA BARBOSA CABRAL CARNEIRO SECRETÁRIA MUNICIPAL DE EDUCAÇÃO AURORA ALVES DO NASCIMENTO FIGUEIREDO SECRETÁRIA MUNICIPAL DE SAÚDE JHONIZETE ROCHA DA SILVA SECRETÁRIO MU",
+     "url": "https://data.queridodiario.ok.org.br/1718451/2023-09-04/aabe022ba4b8fdcc89bf701ed3b35174f2f7dc45.pdf"
+    },
+    {
+     "data": "2025-10-13",
+     "trecho": "AL DE SAÚDE DE PUGMIL-TO. Pugmil-TO, 13 de outubro de 2025. AURORA ALVES DO NASCIMENTO FIGUEIREDO Secretária Municipal de Saúde DOTAÇÃO ORÇAMENTÁRIA NATUREZA DA DESPE",
+     "url": "https://data.queridodiario.ok.org.br/1718451/2025-10-13/c5dc277c2cdc57b7621e61df523e0c244e9a5852.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "AURORA ALVES DO NASCIMENTO FIGUEIREDO",
+   "trecho": "o Municipal DECRETO N.º 0008/2025, DE 3 DE JANEIRO DE 2025 “Nomeia Secretária de Saúde”. O PREFEITO MUNICIPAL DE PUGMIL – ESTADO DO TOCANTINS, no uso das atribuições legais conferidas pelo Art. 95, inciso II da Lei Orgânica Municipal, DECRETA: Art. 1º - Fica nomeada AURORA ALVES DO NASCIMENTO FIGUEIREDO no cargo de Secretária de Saúde. Art. 2º - Este Decreto entra em vigor na data de sua publicação. Gabinete do P",
+   "url": "https://data.queridodiario.ok.org.br/1718451/2025-01-03/df1973d4e026f3a74b4160a78a95467719460218.pdf"
+  },
+  {
+   "data": "2025-08-11",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "PATRICIA DA CONCEIÇÃO VIEIRA",
+   "trecho": " Lei Orgânica do Município de Pugmil, DECRETA: Art. 1º Fica nomeado PATRICIA DA CONCEIÇÃO VIEIRA no cargo efetivo de ENFERMEIRO, com lotação na Secretária Municipal de Saúde, por ter sido aprovado em concurso público de que trata o edital nº. 001/2024. ",
+   "url": "https://data.queridodiario.ok.org.br/1718451/2025-08-11/e41b89bc8cb1a2cdd5e8bbf0a90bf33af9565226.pdf"
+  },
+  {
+   "data": "2025-09-17",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "YELLEN OLIVEIRA CORDEIRO",
+   "trecho": " Lei Orgânica do Município de Pugmil, DECRETA: Art. 1º Fica nomeado YELLEN OLIVEIRA CORDEIRO o cargo efetivo de ODONTOLÓGA, com lotação na Secretária de Saúde, por ter sido aprovado em concurso público de que trata o edital nº. 001/2024. ",
+   "url": "https://data.queridodiario.ok.org.br/1718451/2025-09-17/a910825fcee38613a2c158c8ae09bb0059763582.pdf"
+  },
+  {
+   "data": "2025-10-16",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ANA CLÁUDIA MAGALHÃES SANTOS",
+   "trecho": " Lei Orgânica do Município de Pugmil, DECRETA: Art. 1º Fica nomeado ANA CLÁUDIA MAGALHÃES SANTOS o cargo efetivo de ENFERMEIRO, com lotação na Secretária de Saúde, por ter sido aprovado em concurso público de que trata o edital nº. 001/2024. ",
+   "url": "https://data.queridodiario.ok.org.br/1718451/2025-10-16/02e0002d596bff6b55989203d30f3c17bb34089e.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T09:55"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "municipio": "Tartarugalzinho",
+ "uf": "AP",
+ "ibge": "1600709",
+ "diarios": 688,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-01-29",
+ "periodos": [
+  {
+   "nome": "Lilian Cordeiro de Abreu",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-13",
+   "ultima_assinatura": "2026-01-29",
+   "n_publicacoes": 603,
+   "dias_com_assinatura": 594,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1600709/2023-04-13/d06dbc88ea6987f630d71bcf035ee0bef384d314.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1600709/2026-01-29/d09c06f3c7d593a23616ea21f6c151f0dbb80671.pdf",
+   "data_entrada": "2023-04-13",
+   "data_saida": "2026-01-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-04-13",
+     "trecho": " Social SAMUEL DOS SANTOS SILVA Secretario Municipal de Educação LILIAN CORDEIRO DE ABREU Secretária Municipal de Saúde EVANILCE TALLYNY AMORIM DE SOUZA Se",
+     "url": "https://data.queridodiario.ok.org.br/1600709/2023-04-13/d06dbc88ea6987f630d71bcf035ee0bef384d314.pdf"
+    },
+    {
+     "data": "2026-01-29",
+     "trecho": " Social SAMUEL DOS SANTOS SILVA Secretário Municipal de Educação LILIAN CORDEIRO DE ABREU Secretária Municipal de Saúde EVANILCE TALLYNY AMORIM DE SOUZA Se",
+     "url": "https://data.queridodiario.ok.org.br/1600709/2026-01-29/d09c06f3c7d593a23616ea21f6c151f0dbb80671.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Cristhiano Henrique de Sousa Assunção",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2023-04-12",
+   "n_publicacoes": 59,
+   "dias_com_assinatura": 59,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1600709/2023-01-03/c3aa40e30a5e38ee06487cb6827cd79c9dda6afe.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1600709/2023-04-12/3910d8d316f9788a9e027923c691816224ad81f1.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2023-04-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": "UEL DOS SANTOS SILVA Secretario Municipal de Educação CRISTHIANO HENRIQUE DE SOUSA ASSUNÇÃO Secretária Municipal de Saúde LUCINELMA SILVA DE SOUZA Secretária",
+     "url": "https://data.queridodiario.ok.org.br/1600709/2023-01-03/c3aa40e30a5e38ee06487cb6827cd79c9dda6afe.pdf"
+    },
+    {
+     "data": "2023-04-12",
+     "trecho": "UEL DOS SANTOS SILVA Secretario Municipal de Educação CRISTHIANO HENRIQUE DE SOUSA ASSUNÇÃO Secretária Municipal de Saúde EVANILCE TALLYNY AMORIM DE SOUZA Se",
+     "url": "https://data.queridodiario.ok.org.br/1600709/2023-04-12/3910d8d316f9788a9e027923c691816224ad81f1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T10:55"
+ }
+}

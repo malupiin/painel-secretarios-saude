@@ -1,0 +1,85 @@
+{
+ "municipio": "Lagoa da Confusão",
+ "uf": "TO",
+ "ibge": "1711902",
+ "diarios": 654,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-10-31",
+ "periodos": [
+  {
+   "nome": "Ricardo Messias Beserra Fonseca",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-04-15",
+   "ultima_assinatura": "2025-06-04",
+   "n_publicacoes": 22,
+   "dias_com_assinatura": 9,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1711902/2024-04-15/036202ac4e3c97b0adc20f2bc2268469ac989cc3.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1711902/2025-06-04/936349d485fb2aa20401be05c262ed7387a466f1.pdf",
+   "data_entrada": "2024-04-15",
+   "data_saida": "2025-06-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-04-15",
+     "trecho": "nna Flávia Lino Cardoso Secretária Municipal de Assistência Social Ricardo Messias Beserra Fonseca Secretário Municipal de Saúde Maria do Socorro Gonçalves da Cruz Sec",
+     "url": "https://data.queridodiario.ok.org.br/1711902/2024-04-15/036202ac4e3c97b0adc20f2bc2268469ac989cc3.pdf"
+    },
+    {
+     "data": "2025-06-04",
+     "trecho": "ão – TO, 04 de junho de 2025. REGISTRE-SE, PUBLIQUE-SE, CUMPRA-SE RICARDO MESSIAS BESERRA FONSECA Secretário Municipal de Saúde 2025-06-04T18:07:20-0300 Imprensa ",
+     "url": "https://data.queridodiario.ok.org.br/1711902/2025-06-04/936349d485fb2aa20401be05c262ed7387a466f1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-03-26",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "IODETE COELHO DE OLIVEIRA",
+   "trecho": "Orgânica de Lagoa da Confusão – TO, DECRETA: Art. 1º - Fica exonerada a senhora IODETE COELHO DE OLIVEIRA, do cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, lotada na Secretaria Municipal de Saúde de Lagoa da Confusão – TO. Art. 2º - E",
+   "url": "https://data.queridodiario.ok.org.br/1711902/2024-03-26/afd2aca6d7764d35458f9a45e9eaa7227cee13fb.pdf"
+  },
+  {
+   "data": "2024-04-05",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "IODETE COELHO DE OLIVEIRA",
+   "trecho": "Orgânica de Lagoa da Confusão – TO, DECRETA: Art. 1º - Fica exonerada a senhora IODETE COELHO DE OLIVEIRA, do cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, lotada na Secretaria Municipal de Saúde de Lagoa da Confusão – TO. Art. 2º - E",
+   "url": "https://data.queridodiario.ok.org.br/1711902/2024-04-05/46bfe9012b47a42c878abe974c81c8a03a913558.pdf"
+  },
+  {
+   "data": "2024-06-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RAQUEL BARROS GONÇALVES",
+   "trecho": " Lei Orgânica de Lagoa da Confusão – TO, DECRETA: Art. 1º - Nomeia a Senhora RAQUEL BARROS GONÇALVES, para exercer o cargo de GERENTE DE SAÚDE, lotado na Secretária Municipal de Saúde de Lagoa da Confusão – TO, a partir de 03 de junho de 2024. Art. 2º - Este Decr",
+   "url": "https://data.queridodiario.ok.org.br/1711902/2024-06-24/c8d9ca75d34153ec6f1a3f37f9259169b41fa6ef.pdf"
+  },
+  {
+   "data": "2024-08-22",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ROBERTA VIEIRA MARTINS",
+   "trecho": " Lei Orgânica de Lagoa da Confusão – TO, DECRETA: Art. 1º - Nomeia a Senhora ROBERTA VIEIRA MARTINS para exercer o cargo de Gerente de Saúde, lotado na Secretária Municipal de Saúde de Lagoa da Confusão – TO, a partir de 19 (dezenove) de agosto de 2024. Art. 2º",
+   "url": "https://data.queridodiario.ok.org.br/1711902/2024-08-22/6dedf5bb3e22e0bf90e6f33192da1dfda04753e4.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T09:43"
+ }
+}
