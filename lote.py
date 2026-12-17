@@ -20,11 +20,13 @@ from pathlib import Path
 
 import raspador as R
 
+TODAS_UFS = ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT", "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"]
+
 DADOS = Path(__file__).with_name("dados")
 
 
 def alvos(ufs: list[str], shard: int, shards: int, dias_atualizacao: int) -> list[dict]:
-    with (DADOS / "municipios_sudeste.csv").open(encoding="utf-8") as f:
+    with (DADOS / "municipios.csv").open(encoding="utf-8") as f:
         ms = [m for m in csv.DictReader(f) if m["uf"] in ufs and m["querido_diario_nivel"] not in ("", "0")]
     ms = [m for i, m in enumerate(sorted(ms, key=lambda m: m["ibge7"])) if i % shards == shard]
     fila = []
@@ -43,7 +45,7 @@ def alvos(ufs: list[str], shard: int, shards: int, dias_atualizacao: int) -> lis
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--ufs", nargs="+", default=["MG", "ES", "RJ", "SP"])
+    ap.add_argument("--ufs", nargs="+", default=TODAS_UFS)
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
     ap.add_argument("--max-minutos", type=float, default=320)

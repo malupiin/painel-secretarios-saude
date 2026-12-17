@@ -1,0 +1,565 @@
+{
+ "retratos": [
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/a77a4c9271c9aeeaba42e50ae3a9d2ee.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-01-24",
+   "formato": "exercicio",
+   "data_registro": "2023-01-24"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/7185e12c58afcb334c0427548506cab9.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-01-24",
+   "formato": "exercicio",
+   "data_registro": "2023-01-24"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/d40f01c9897e1d7520fbd46d457a0aeb.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-01-24",
+   "formato": "periodo",
+   "data_registro": "2023-01-24"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/0c08f982e611ffe158e37bd469dae20e.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/435b8d03b7ee7aec7fbd3cd2e339e280.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-02-01",
+   "formato": "exercicio",
+   "data_registro": "2023-02-01"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/2fbb5feff5d23ed28fa15bbf2827468b.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-06-13",
+   "formato": "exercicio",
+   "data_registro": "2023-06-13"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-07-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/c388d03370397b00870dde8cf5fea527.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-06-13",
+   "formato": "exercicio",
+   "data_registro": "2023-06-13"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/46aca07b6c0428c0857d887e3edd3029.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/57a59323f2c786c6dc9f61d854462550.pdf",
+   "secretario": "SEBASTIAO VIEIRA ROSA",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2023-09-04",
+   "formato": "exercicio",
+   "data_registro": "2023-09-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/3baead8b91dee43baa4eaada5dfd138d.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-01-04",
+   "formato": "exercicio",
+   "data_registro": "2024-01-04"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/fa2abdc6471e17b7d10f5a5ec92d1023.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-01-04",
+   "formato": "exercicio",
+   "data_registro": "2024-01-04"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/4e4e4d9d7ee50d6f1d135dac35e8158e.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-03-07",
+   "formato": "exercicio",
+   "data_registro": "2024-03-07"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/fd57c018bdae3f6819fb71dd33ebd363.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-03-07",
+   "formato": "exercicio",
+   "data_registro": "2024-03-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/0e8e9defee4aa8352875687113262256.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-06-19",
+   "formato": "exercicio",
+   "data_registro": "2024-06-19"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1477d084f8feca85cf2aac51afd9d072.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-07-17",
+   "formato": "exercicio",
+   "data_registro": "2024-07-17"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/fae379eb3d88ee912473dae8c339da7b.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-07-17",
+   "formato": "exercicio",
+   "data_registro": "2024-07-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/652b9f354cc54e46a6215874ea9527b8.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-11-08",
+   "formato": "exercicio",
+   "data_registro": "2024-11-08"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1a16cfa75bfcec2aeb27ccd59833cf83.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2024-11-08",
+   "formato": "exercicio",
+   "data_registro": "2024-11-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/0906d6ed42976e9b112800c8df9050d0.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-03-06",
+   "formato": "exercicio",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/f4a76613a2eceeab5930acae8b054445.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-03-06",
+   "formato": "exercicio",
+   "data_registro": "2025-03-06"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/baf46dd6989a7d0f9b974359972ecea9.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-06-17",
+   "formato": "exercicio",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/e2d8d43e4e07bfd20061d8c42372bf57.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-06-17",
+   "formato": "periodo",
+   "data_registro": "2025-06-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/7c06cc5fdf8626a086cd836090dde3b2.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/93c3f1a6940741240106c8873c5bc229.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/0e5b7d718c42283de166e71b898e2c37.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2025-09-22",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1faf0efe14b55246d29c0e6200b32715.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/38f098ba3caebe5436df5c0bff078e51.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/2da5c6a96aa972a23152dff10a010b9e.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/7d49263307d23700684c3dda706c5e52.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/8eaccbe7f5d155b408deab964b7567ad.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-06-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/b27da6e47ec17fad86418556c6fa864c.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-06-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/3e6fbe51a61959d2bc2cc8a524b756e1.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/4148f38cb299e236da7a994f3c0e084d.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/ba400c80055f282c0287c2597faa505a.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/a4b50ac07ed2a269a4437c240c2d3944.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/ebd0e2f219176667bdc66005d8fa72a9.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/0bb85128942deca64151ec671c3278c3.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/5fe22c391a35647b1ceb89dda7623756.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-07-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/045c092461597c9bddd93f8d4692eb33.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/939c12e2b985b694c2925de420a8dc65.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1f2c003abd2b6efb4af712ff197b3293.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/2b16a6ec1ce0ac7c67abb6a729ce2094.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/d993c2cfbd6f4de027625ef94fc77599.pdf",
+   "secretario": "SEBASTIAO FERNANDES NUNES",
+   "prefeito": "EDSON GUIMARAES DE FARIA",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/0906d6ed42976e9b112800c8df9050d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/0c08f982e611ffe158e37bd469dae20e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/2da5c6a96aa972a23152dff10a010b9e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/435b8d03b7ee7aec7fbd3cd2e339e280.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/4e4e4d9d7ee50d6f1d135dac35e8158e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/7d49263307d23700684c3dda706c5e52.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/f4a76613a2eceeab5930acae8b054445.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521770/fd57c018bdae3f6819fb71dd33ebd363.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/045c092461597c9bddd93f8d4692eb33.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/0bb85128942deca64151ec671c3278c3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/0e5b7d718c42283de166e71b898e2c37.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/0e8e9defee4aa8352875687113262256.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1477d084f8feca85cf2aac51afd9d072.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1a16cfa75bfcec2aeb27ccd59833cf83.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1f2c003abd2b6efb4af712ff197b3293.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/1faf0efe14b55246d29c0e6200b32715.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/2b16a6ec1ce0ac7c67abb6a729ce2094.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/2fbb5feff5d23ed28fa15bbf2827468b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/38f098ba3caebe5436df5c0bff078e51.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/3baead8b91dee43baa4eaada5dfd138d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/3e6fbe51a61959d2bc2cc8a524b756e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/4148f38cb299e236da7a994f3c0e084d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/46aca07b6c0428c0857d887e3edd3029.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/57a59323f2c786c6dc9f61d854462550.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/5fe22c391a35647b1ceb89dda7623756.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/652b9f354cc54e46a6215874ea9527b8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/7185e12c58afcb334c0427548506cab9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/7c06cc5fdf8626a086cd836090dde3b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/8eaccbe7f5d155b408deab964b7567ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/939c12e2b985b694c2925de420a8dc65.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/93c3f1a6940741240106c8873c5bc229.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/a4b50ac07ed2a269a4437c240c2d3944.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/a77a4c9271c9aeeaba42e50ae3a9d2ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/b27da6e47ec17fad86418556c6fa864c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/ba400c80055f282c0287c2597faa505a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/baf46dd6989a7d0f9b974359972ecea9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/c388d03370397b00870dde8cf5fea527.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/d40f01c9897e1d7520fbd46d457a0aeb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/d993c2cfbd6f4de027625ef94fc77599.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/e2d8d43e4e07bfd20061d8c42372bf57.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/ebd0e2f219176667bdc66005d8fa72a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/fa2abdc6471e17b7d10f5a5ec92d1023.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/fae379eb3d88ee912473dae8c339da7b.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-16T23:38"
+}

@@ -50,13 +50,13 @@ def tabela(m: dict, ini: date, fim: date) -> pd.DataFrame:
     return df
 
 
-st.title("Rotatividade de secretários municipais de saúde — Sudeste")
+st.title("Rotatividade de secretários municipais de saúde — Brasil")
 st.caption("Fontes oficiais: SIOPS (Ministério da Saúde) e Diários Oficiais municipais (Querido Diário). Desde 01/01/2023.")
 
 base = carregar()
 c1, c2, c3 = st.columns([1, 3, 3])
 with c1:
-    uf = st.selectbox("UF", ["MG", "ES", "RJ", "SP"], index=3)
+    uf = st.selectbox("UF", ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT", "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"], index=25)
 with c2:
     nomes = sorted(m["municipio"] for m in base if m["uf"] == uf)
     municipio = st.selectbox("Município", nomes, index=None, placeholder="Digite para buscar…")

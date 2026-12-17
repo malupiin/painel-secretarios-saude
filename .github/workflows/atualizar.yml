@@ -1,8 +1,10 @@
 name: Raspagem e painel
 
-# A cada 6 horas: coleta o cadastro atual do SIOPS (registra trocas), continua a coleta
-# histórica do DigiSUS e a raspagem dos diários oficiais de onde parou, consolida a base,
-# salva no repositório e publica o painel no GitHub Pages.
+# A cada 6 horas, para todos os municípios do Brasil: coleta o cadastro atual do SIOPS
+# (registra trocas), continua a coleta histórica do DigiSUS e a raspagem dos diários oficiais
+# de onde parou, atualiza a lista de municípios (IBGE/Querido Diário), consolida a base,
+# registra as trocas de secretário (aviso na tela inicial por 5 dias), salva no repositório
+# e publica o painel no GitHub Pages.
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -10,10 +12,10 @@ on:
     inputs:
       ufs:
         description: "UFs (separadas por espaço)"
-        default: "MG ES RJ SP"
+        default: "AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO"
   push:
     branches: [main]
-    paths: ["painel_template.html", "consolidar.py", "gerar_painel.py", "dados/secretarios_saude.json", ".github/workflows/atualizar.yml"]
+    paths: ["painel_template.html", "consolidar.py", "gerar_painel.py", ".github/workflows/atualizar.yml"]
 
 permissions:
   contents: write
@@ -26,7 +28,7 @@ concurrency:
 
 env:
   PYTHONUNBUFFERED: "1"
-  UFS: ${{ github.event.inputs.ufs || 'MG ES RJ SP' }}
+  UFS: ${{ github.event.inputs.ufs || 'AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO' }}
 
 jobs:
   siops:
@@ -57,7 +59,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements-coleta.txt
-      - run: python digisus.py --ufs $UFS --shard ${{ matrix.shard }} --shards 8 --max-minutos 75
+      - run: python digisus.py --ufs $UFS --shard ${{ matrix.shard }} --shards 8 --max-minutos 80
       - name: Separar arquivos alterados
         if: always()
         run: |
@@ -115,6 +117,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { pattern: "diarios-*", path: ., merge-multiple: true }
         continue-on-error: true
+      - run: python municipios.py
       - run: python consolidar.py && python gerar_painel.py
       - name: Salvar dados no repositório
         run: |

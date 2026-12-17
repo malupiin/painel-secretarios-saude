@@ -17,7 +17,7 @@ Guardamos apenas: município, código IBGE, nome do(a) secretário(a) de saúde 
 prefeito(a). Endereços, telefones e e-mails NÃO são armazenados.
 
 Uso:
-    python siops.py                       # cadastro atual do Sudeste (MG, ES, RJ, SP)
+    python siops.py                       # cadastro atual de todas as UFs
     python siops.py --ufs SP RJ
 """
 from __future__ import annotations
@@ -147,7 +147,7 @@ def coletar_atual(ufs: list[str], saida: Path) -> list[dict]:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--ufs", nargs="+", default=SUDESTE)
+    ap.add_argument("--ufs", nargs="+", default=sorted(UF_COD))
     ap.add_argument("--saida", default="dados/siops")
     a = ap.parse_args()
     todas = coletar_atual([u.upper() for u in a.ufs], Path(a.saida))

@@ -1,0 +1,101 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2024-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/b198fa4feea44a5f395d85ecfeb9dd21.pdf",
+   "secretario": "CLEITON GONCALVES MARTINS",
+   "prefeito": "CLEITON GONÇALVES MARTINS",
+   "data_consulta": "2023-05-08",
+   "formato": "exercicio",
+   "data_registro": "2023-05-08"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-09-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/15619289f4ccff2971db653ea00404b3.pdf",
+   "secretario": "CLEITON GONCALVES MARTINS",
+   "prefeito": "CLEITON GONÇALVES MARTINS",
+   "data_consulta": "2024-06-20",
+   "formato": "exercicio",
+   "data_registro": "2024-06-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/3dfacec6bfbbafc20c51aa09ee4d3a8c.pdf",
+   "secretario": "GILVANIR CARDOSO DOS REIS",
+   "prefeito": "GILVANIR CARDOSO DOS REIS",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-09-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/42d2ae193612678154c96a2348a54253.pdf",
+   "secretario": "CLEITON GONCALVES MARTINS",
+   "prefeito": "CLEITON GONÇALVES MARTINS",
+   "data_consulta": "2025-05-19",
+   "formato": "periodo",
+   "data_registro": "2025-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/68ac647634c15650526c317851a2321a.pdf",
+   "secretario": "GILVANIR CARDOSO DOS REIS",
+   "prefeito": "GILVANIR CARDOSO DOS REIS",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/60f38043f8b92b0146f7697adb5eb5f6.pdf",
+   "secretario": "TATIELLE DE SOUSA CARDOSO",
+   "prefeito": "GILVANIR CARDOSO DOS REIS",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/c2955e8ed51fd52c9196cef4e1e836b5.pdf",
+   "secretario": "TATIELLE DE SOUSA CARDOSO",
+   "prefeito": "GILVANIR CARDOSO DOS REIS",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/15619289f4ccff2971db653ea00404b3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/42d2ae193612678154c96a2348a54253.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/b198fa4feea44a5f395d85ecfeb9dd21.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/521980/c2955e8ed51fd52c9196cef4e1e836b5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/3dfacec6bfbbafc20c51aa09ee4d3a8c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/60f38043f8b92b0146f7697adb5eb5f6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/68ac647634c15650526c317851a2321a.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-16T23:35"
+}

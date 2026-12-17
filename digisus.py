@@ -22,6 +22,7 @@ import argparse
 import csv
 import io
 import json
+import logging
 import re
 import sys
 import time
@@ -31,6 +32,9 @@ from pathlib import Path
 
 import requests
 from pypdf import PdfReader
+
+logging.disable(logging.WARNING)  # pypdf avisa muito sobre o miolo zerado dos PDFs parciais
+TODAS_UFS = ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT", "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"]
 
 API = "https://digisusgmp.saude.gov.br/v1.5/transparencia/downloads/list"
 FASES = (2, 9)  # ciclos municipais de gestão 2022–2025 e 2026–2029 (a fase 7 é o ciclo dos estados)
@@ -86,12 +90,46 @@ PREF_RE = re.compile(r"Prefeito\(a\)\s+(.+)")
 DATA_RE = re.compile(r"Data da consulta:\s*(\d{2})/(\d{2})/(\d{4})")
 
 
+CABECA, CAUDA = 393_216, 196_608  # bytes baixados do início e do fim de cada PDF
+
+
+def _parcial(url: str) -> bytes | None:
+    """Baixa só o início (páginas 1–8, onde fica o quadro 1.3) e o fim (xref, catálogo, fontes)
+    do PDF e preenche o meio com zeros, mantendo os offsets. Os relatórios têm ~1,5 MB e o
+    quadro aparece nas primeiras páginas: isso reduz o download em ~70%."""
+    for i in range(4):
+        try:
+            r = SESS.get(url, headers={**HEAD, "Range": f"bytes=0-{CABECA - 1}"}, timeout=120)
+            if r.status_code == 200:
+                return r.content  # servidor ignorou o Range: veio o arquivo inteiro
+            if r.status_code == 404:
+                return None
+            if r.status_code != 206:
+                raise requests.RequestException(r.status_code)
+            total = int(r.headers["Content-Range"].rsplit("/", 1)[1])
+            if total <= CABECA + CAUDA:
+                return _get(url, binario=True)
+            c = SESS.get(url, headers={**HEAD, "Range": f"bytes=-{CAUDA}"}, timeout=120)
+            if c.status_code != 206:
+                raise requests.RequestException(c.status_code)
+            return r.content + b"\0" * (total - CABECA - CAUDA) + c.content
+        except (requests.RequestException, KeyError, ValueError):
+            time.sleep(3 * (i + 1))
+    return None
+
+
 def ler_pdf(doc: dict) -> dict | None:
-    pdf = _get(doc["url"], binario=True)
-    if not pdf:
-        return None
+    pdf = _parcial(doc["url"])
+    r = _interpretar(pdf, doc) if pdf else None
+    if r is None:  # quadro não encontrado no pedaço baixado: baixa o PDF inteiro
+        pdf = _get(doc["url"], binario=True)
+        r = _interpretar(pdf, doc) if pdf else None
+    return r
+
+
+def _interpretar(pdf: bytes, doc: dict) -> dict | None:
     try:
-        leitor = PdfReader(io.BytesIO(pdf))
+        leitor = PdfReader(io.BytesIO(pdf), strict=False)
         capa = leitor.pages[0].extract_text() or ""
         if "MUNICÍPIO:" not in capa.upper():  # relatório estadual: ignora
             return None
@@ -144,14 +182,15 @@ def coletar_municipio(uf: str, ibge6: str) -> int:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--ufs", nargs="+", default=["MG", "ES", "RJ", "SP"])
+    ap.add_argument("--ufs", nargs="+", default=TODAS_UFS)
     ap.add_argument("--municipios", nargs="*", help="códigos IBGE de 6 dígitos")
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
     ap.add_argument("--max-minutos", type=float, default=10_000)
     ap.add_argument("--dias-atualizacao", type=int, default=7)
+    ap.add_argument("--reverso", action="store_true", help="começa pelo fim da fila (coleta local em paralelo ao Actions)")
     a = ap.parse_args()
-    with (Path(__file__).with_name("dados") / "municipios_sudeste.csv").open(encoding="utf-8") as f:
+    with (Path(__file__).with_name("dados") / "municipios.csv").open(encoding="utf-8") as f:
         ms = [m for m in csv.DictReader(f) if m["uf"] in [u.upper() for u in a.ufs]]
     if a.municipios:
         ms = [m for m in ms if m["ibge6"] in a.municipios]
@@ -167,6 +206,9 @@ def main():
         return (1, d.get("atualizado_em", ""))
 
     fila = sorted(ms, key=prioridade)
+    if a.reverso:
+        fila = sorted(ms, key=lambda m: (prioridade(m)[0], m['ibge6']), reverse=False)
+        fila = [m for m in fila if prioridade(m)[0] == 0][::-1] + [m for m in fila if prioridade(m)[0] == 1]
     t0, feitos = time.time(), 0
     log(f"DigiSUS: {len(fila)} municípios na fila (fatia {a.shard + 1}/{a.shards})")
     for m in fila:

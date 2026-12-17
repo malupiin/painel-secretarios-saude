@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "1. Coletar SIOPS (Sudeste)",
+      "name": "1. Coletar SIOPS (Brasil)",
       "type": "debugpy",
       "request": "launch",
       "program": "siops.py",

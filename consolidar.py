@@ -50,10 +50,15 @@ FONTES = [
      "url": "https://queridodiario.org.br",
      "o_que_fornece": "Atos de nomeação, designação e exoneração; assinaturas diárias; interinos e substituições.",
      "precisao": "Dia exato (data do ato ou da publicação)."},
-    {"id": "ibge", "nome": "Códigos de municípios (IBGE)", "url": "https://www.ibge.gov.br/explica/codigos-dos-municipios.php",
-     "o_que_fornece": "Código, nome e UF dos 1.668 municípios do Sudeste.", "precisao": "—"},
+    {"id": "ibge", "nome": "Códigos de municípios (IBGE)", "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+     "o_que_fornece": "Código, nome e UF de todos os municípios do Brasil (lista atualizada automaticamente).", "precisao": "—"},
 ]
 
+
+SEM_SECRETARIA_MUNICIPAL = {
+    "5300108": "Brasília não tem secretaria municipal de saúde: a gestão é da Secretaria de Estado de Saúde do Distrito Federal.",
+    "2607604": "Fernando de Noronha é distrito estadual administrado por Pernambuco e não tem secretaria municipal de saúde.",
+}
 
 _ACENTOS = json.loads((Path(__file__).with_name("dados") / "correcoes_acentos.json").read_text(encoding="utf-8"))
 
@@ -241,7 +246,7 @@ def ordenar(periodos: list[dict]) -> list[dict]:
 
 # ----------------------------------------------------------------------------- pipeline
 def consolidar() -> list[dict]:
-    with (DADOS / "municipios_sudeste.csv").open(encoding="utf-8") as f:
+    with (DADOS / "municipios.csv").open(encoding="utf-8") as f:
         municipios = list(csv.DictReader(f))
     retratos = carregar_retratos()
     siops_atual = carregar_siops_atual()
@@ -257,6 +262,8 @@ def consolidar() -> list[dict]:
         aviso = ""
         if not (DADOS / "digisus" / f"{m['ibge6']}.json").exists():
             aviso = "Histórico do DigiSUS ainda não coletado para este município (coleta em andamento)."
+        if m["ibge7"] in SEM_SECRETARIA_MUNICIPAL:
+            aviso = SEM_SECRETARIA_MUNICIPAL[m["ibge7"]]
         base.append({
             "ibge": m["ibge7"], "municipio": m["municipio"], "uf": m["uf"],
             "status": "ok" if periodos else "sem_dados", "fontes": fontes, "aviso": aviso,
@@ -349,7 +356,7 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
 
     mt = wb.create_sheet("Metodologia")
     for linha in [
-        f"Base gerada em {datetime.now():%d/%m/%Y %H:%M}. Período: 01/01/2023 até {HOJE:%d/%m/%Y}. Região Sudeste (MG, ES, RJ, SP).",
+        f"Base gerada em {datetime.now():%d/%m/%Y %H:%M}. Período: 01/01/2023 até {HOJE:%d/%m/%Y}. Todos os municípios do Brasil.",
         "Ordem: dentro de cada município, a lista vai do(a) secretário(a) mais atual (ordem 1) ao mais antigo.",
         "DigiSUS: cada RDQA/RAG traz o(a) 'Secretário(a) de Saúde em Exercício' e a data da consulta ao cadastro. Registros "
         "seguidos com o mesmo nome formam um período; a troca ocorreu entre o último registro de uma pessoa e o primeiro da seguinte "
@@ -365,12 +372,44 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
     wb.save(caminho)
 
 
+# ----------------------------------------------------------------------------- trocas recentes
+def registrar_trocas(base: list[dict]) -> list[dict]:
+    """Compara quem está em cargo agora com o estado salvo na execução anterior e acrescenta
+    cada troca nova em dados/trocas.json (com a data em que foi detectada). Municípios que
+    entram na base pela primeira vez não geram aviso (não há com quem comparar)."""
+    arq_estado, arq_trocas = DADOS / "estado_em_cargo.json", DADOS / "trocas.json"
+    estado = json.loads(arq_estado.read_text(encoding="utf-8")) if arq_estado.exists() else {}
+    trocas = json.loads(arq_trocas.read_text(encoding="utf-8")) if arq_trocas.exists() else []
+    agora = datetime.now().isoformat(timespec="minutes")
+    novo_estado = {}
+    for m in base:
+        p = next((x for x in m["periodos"] if x["em_cargo"] and x["tipo"] == "Titular"), None)
+        if not p:
+            if m["ibge"] in estado:
+                novo_estado[m["ibge"]] = estado[m["ibge"]]  # sem informação hoje: mantém o último conhecido
+            continue
+        novo_estado[m["ibge"]] = {"nome": p["nome"], "desde": p["data_entrada"]}
+        ant = estado.get(m["ibge"])
+        if ant and ant.get("nome") and not _parecidos(ant["nome"], p["nome"]):
+            trocas.append({"ibge": m["ibge"], "municipio": m["municipio"], "uf": m["uf"],
+                           "anterior": ant["nome"], "novo": p["nome"], "data_troca": p["data_entrada"],
+                           "troca_desde": p.get("entrada_desde"), "precisao": p["precisao"],
+                           "fonte": p["fonte_entrada"], "detectado_em": agora})
+    arq_estado.write_text(json.dumps(novo_estado, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    limite = (HOJE - timedelta(days=365)).isoformat()  # guarda um ano de avisos
+    trocas = [t for t in trocas if t["detectado_em"] >= limite]
+    arq_trocas.write_text(json.dumps(trocas, ensure_ascii=False, indent=1), encoding="utf-8")
+    return trocas
+
+
 def main():
     base = consolidar()
+    trocas = registrar_trocas(base)
     (DADOS / "secretarios_saude.json").write_text(json.dumps(base, ensure_ascii=False, indent=1), encoding="utf-8")
     gerar_excel(base, DADOS / "secretarios_saude.xlsx")
     SITE.mkdir(exist_ok=True)
-    painel = {"gerado_em": datetime.now().isoformat(timespec="minutes"), "fontes": FONTES, "municipios": base}
+    painel = {"gerado_em": datetime.now().isoformat(timespec="minutes"), "fontes": FONTES, "municipios": base,
+              "trocas": [t for t in trocas if t["detectado_em"] >= (HOJE - timedelta(days=30)).isoformat()]}
     (SITE / "dados.json").write_text(json.dumps(painel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     shutil.copy(DADOS / "secretarios_saude.xlsx", SITE / "secretarios_saude.xlsx")
     com = sum(1 for m in base if m["periodos"])

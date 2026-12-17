@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rotatividade de secretários de saúde</title>
-<meta name="description" content="Painel público de monitoramento da rotatividade de secretários municipais de saúde no Sudeste, desde 2023, com dados do SIOPS (Ministério da Saúde) e dos diários oficiais municipais.">
+<meta name="description" content="Painel público de monitoramento da rotatividade de secretários municipais de saúde no Brasil, desde 2023, com dados do SIOPS (Ministério da Saúde) e dos diários oficiais municipais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -63,18 +63,23 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 details li{margin:6px 0;max-width:85ch}
 footer{margin-top:30px;font-size:13px;color:var(--mute)}
 #carregando{color:var(--mute);margin:28px 0}
+.trocas{margin:20px 0;padding:14px 18px;border:2px solid var(--acc);border-radius:10px}
+.trocas h2{margin:0 0 4px}
+.trocas ul{margin:8px 0 0;padding-inline-start:18px}
+.trocas li{margin:6px 0}
+.trocas button{font:inherit;font-weight:600;background:none;border:0;padding:0;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:auto;width:auto}
 @media(max-width:820px){.panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel .grow{grid-column:1/-1}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.axis,.row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
 </head>
 <body>
 <main>
-<h1 id="titulo">Rotatividade de secretários municipais de saúde no Sudeste</h1>
-<p class="lede" id="lede">Quem ocupou o cargo de secretário(a) municipal de saúde desde 2023 nos 1.668 municípios de MG, ES, RJ e SP, segundo os registros oficiais do Ministério da Saúde (DigiSUS e SIOPS) e os diários oficiais municipais.</p>
+<h1 id="titulo">Rotatividade de secretários municipais de saúde no Brasil</h1>
+<p class="lede" id="lede">Quem ocupou o cargo de secretário(a) municipal de saúde desde 2023 em todos os municípios do Brasil, segundo os registros oficiais do Ministério da Saúde (DigiSUS e SIOPS) e os diários oficiais municipais.</p>
 
 <form class="panel" id="f" autocomplete="off">
   <div class="grow"><label for="mun">Município</label><input id="mun" list="lista" placeholder="Digite o nome do município"><datalist id="lista"></datalist></div>
-  <div><label for="uf">Estado (UF)</label><select id="uf"><option value="">Todas</option><option>ES</option><option>MG</option><option>RJ</option><option>SP</option></select></div>
+  <div><label for="uf">Estado (UF)</label><select id="uf"><option value="">Todas</option></select></div>
   <div><label for="de">De</label><input id="de" type="date" min="2023-01-01"></div>
   <div><label for="ate">Até</label><input id="ate" type="date" min="2023-01-01"></div>
   <div class="presets" role="group" aria-label="Períodos prontos">
@@ -84,6 +89,12 @@ footer{margin-top:30px;font-size:13px;color:var(--mute)}
     <button type="button" data-p="12m">Últimos 12 meses</button>
   </div>
 </form>
+
+<section id="trocas" class="trocas" hidden aria-live="polite">
+  <h2>Trocas recentes no cargo</h2>
+  <p class="src">Mudanças de secretário(a) de saúde detectadas nos últimos 5 dias. Clique no município para ver a linha do tempo.</p>
+  <ul id="trocas-l"></ul>
+</section>
 
 <p id="carregando">Carregando a base de dados…</p>
 <div id="aviso" class="msg" hidden></div>
@@ -97,7 +108,7 @@ footer{margin-top:30px;font-size:13px;color:var(--mute)}
   <h2>Planilha</h2>
   <div class="act">
     <button type="button" id="baixar">Baixar planilha deste município (.xlsx)</button>
-    <a class="btn" href="secretarios_saude.xlsx" download>Baixar base completa do Sudeste (.xlsx)</a>
+    <a class="btn" href="secretarios_saude.xlsx" download>Baixar base completa do Brasil (.xlsx)</a>
     <button type="button" id="copiar">Copiar tabela</button>
     <span id="st" role="status"></span>
   </div>
@@ -169,8 +180,8 @@ function render() {
     $('res').hidden = true;
     const q = $('mun').value.trim();
     $('aviso').hidden = !q;
-    if (q) $('aviso').textContent = `Não encontrei “${q}”${$('uf').value ? ' em ' + $('uf').value : ''} entre os 1.668 municípios do Sudeste. Confira a grafia ou escolha na lista.`;
-    $('titulo').textContent = 'Rotatividade de secretários municipais de saúde no Sudeste';
+    if (q) $('aviso').textContent = `Não encontrei “${q}”${$('uf').value ? ' em ' + $('uf').value : ''} entre os ${D.length.toLocaleString('pt-BR')} municípios do Brasil. Confira a grafia ou escolha na lista.`;
+    $('titulo').textContent = 'Rotatividade de secretários municipais de saúde no Brasil';
     return;
   }
   if (location.hash.slice(1) !== m.ibge) history.replaceState(null, '', '#' + m.ibge);
@@ -215,7 +226,7 @@ function ranking(de, ate) {
     return {m, n: tit.length, now: m.periodos.find(p => p.em_cargo)};
   }).filter(r => r.n > 1).sort((a, b) => b.n - a.n || a.m.municipio.localeCompare(b.m.municipio)).slice(0, 20);
   const max = rows[0]?.n || 1;
-  $('rk-h').textContent = `Onde mais se trocou de secretário${uf ? ' em ' + uf : ' no Sudeste'}`;
+  $('rk-h').textContent = `Onde mais se trocou de secretário${uf ? ' em ' + uf : ' no Brasil'}`;
   const comDados = D.filter(m => (!uf || m.uf === uf) && m.periodos.length).length;
   $('rk-sub').textContent = `20 municípios com mais titulares entre ${br(de)} e ${br(ate)}, entre ${comDados.toLocaleString('pt-BR')} com dados. Clique para abrir.`;
   $('rk').tBodies[0].innerHTML = rows.map(r => `<tr><td><button type="button" data-ibge="${r.m.ibge}">${esc(r.m.municipio)} / ${r.m.uf}</button></td><td class="n">${r.n}<div class="barra" style="width:${r.n / max * 100}%"></div></td><td class="n">${r.n - 1}</td><td>${esc(r.now?.nome || '—')}</td></tr>`).join('');
@@ -244,8 +255,18 @@ $('mun').addEventListener('input', () => { if (achar()) render(); });
 $('f').addEventListener('submit', e => { e.preventDefault(); render(); });
 addEventListener('hashchange', () => { const m = lerHash(); if (m) { $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); } });
 
+function trocasRecentes(lista) {
+  const lim = new Date(hd); lim.setDate(lim.getDate() - 5);
+  const t = (lista || []).filter(x => new Date(x.detectado_em) >= lim).sort((a, b) => b.detectado_em.localeCompare(a.detectado_em));
+  $('trocas').hidden = !t.length;
+  $('trocas-l').innerHTML = t.map(x => `<li><button type="button" data-ibge="${esc(x.ibge)}">${esc(x.municipio)} / ${esc(x.uf)}</button> — troca em <b>${x.troca_desde && x.precisao !== 'dia' ? 'entre ' + br(x.troca_desde) + ' e ' + br(x.data_troca) : br(x.data_troca)}</b>: ${esc(x.anterior)} → <b>${esc(x.novo)}</b> <span class="src">(detectada em ${br(x.detectado_em.slice(0, 10))})</span></li>`).join('');
+}
+$('trocas-l').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); if (!m) return; $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); $('res').scrollIntoView({behavior: 'smooth'}); });
+
 fetch('dados.json').then(r => r.json()).then(j => {
   D = j.municipios; FONTES = j.fontes;
+  $('uf').insertAdjacentHTML('beforeend', [...new Set(D.map(m => m.uf))].sort().map(u => `<option>${u}</option>`).join(''));
+  trocasRecentes(j.trocas);
   $('carregando').hidden = true;
   $('de').max = $('ate').max = HOJE;
   let e = {}; try { e = JSON.parse(localStorage.getItem('rot-sec-saude') || '{}'); } catch (x) {}

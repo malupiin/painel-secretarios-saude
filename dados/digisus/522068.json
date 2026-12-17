@@ -1,0 +1,134 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-11-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/38a25935d11847c9e2b7b5c0a0fbca36.pdf",
+   "secretario": "VIRGINIA ANGELICA DE ARAUJO PRATES",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2023-05-01",
+   "formato": "exercicio",
+   "data_registro": "2023-05-01"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/37807f781ac377715bfba08ae1c4405c.pdf",
+   "secretario": "VIRGINIA ANGELICA DE ARAUJO PRATES",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2023-05-02",
+   "formato": "periodo",
+   "data_registro": "2023-05-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/8f381b089952404913cbd7d896e3c519.pdf",
+   "secretario": "VIRGINIA ANGELICA DE ARAUJO PRATES",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2023-05-02",
+   "formato": "periodo",
+   "data_registro": "2023-05-02"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-04-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/a51c9ec9fff31ab30752390a5007e39d.pdf",
+   "secretario": "VIRGINIA ANGELICA DE ARAUJO PRATES",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2023-05-02",
+   "formato": "periodo",
+   "data_registro": "2023-05-02"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2025-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/d6b8307a49504e2d9662fcd3690be909.pdf",
+   "secretario": "LOURIVALDO FERREIRA DOS SANTOS",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2025-02-05",
+   "formato": "exercicio",
+   "data_registro": "2025-02-05"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/97ddb430c159744d8222544490bc01b1.pdf",
+   "secretario": "LOURIVALDO FERREIRA DOS SANTOS",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2026-02-02",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-05-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/2cd2e9822102626bde0753359342d425.pdf",
+   "secretario": "LOURIVALDO FERREIRA DOS SANTOS",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2025-05-02",
+   "formato": "exercicio",
+   "data_registro": "2025-05-02"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-02-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/9377b4850d1f04ade1c6c32b13dfa9fc.pdf",
+   "secretario": "LOURIVALDO FERREIRA DOS SANTOS",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/62dbd3103873a3538aa85bdea2b668ca.pdf",
+   "secretario": "LOURIVALDO FERREIRA DOS SANTOS",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2026-02-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/7e4046f4d074f1cd1ce20a74b8d09a5d.pdf",
+   "secretario": "LOURIVALDO FERREIRA DOS SANTOS",
+   "prefeito": "ILDETE GOMES FERREIRA",
+   "data_consulta": "2026-03-16",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/2cd2e9822102626bde0753359342d425.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/38a25935d11847c9e2b7b5c0a0fbca36.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/7e4046f4d074f1cd1ce20a74b8d09a5d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/522068/d6b8307a49504e2d9662fcd3690be909.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/37807f781ac377715bfba08ae1c4405c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/62dbd3103873a3538aa85bdea2b668ca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/8f381b089952404913cbd7d896e3c519.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/9377b4850d1f04ade1c6c32b13dfa9fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/97ddb430c159744d8222544490bc01b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/a51c9ec9fff31ab30752390a5007e39d.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-16T23:26"
+}

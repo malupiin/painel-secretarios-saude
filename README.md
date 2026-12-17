@@ -1,8 +1,8 @@
-# Painel de rotatividade de secretários municipais de saúde — Sudeste
+# Painel de rotatividade de secretários municipais de saúde — Brasil
 
 Painel público (sem login, sem instalação) que mostra quem ocupou o cargo de
-**Secretário(a) Municipal de Saúde** em cada um dos **1.668 municípios do Sudeste**
-(MG, ES, RJ, SP) **de 2023 até hoje**, do mais atual para o mais antigo, com data de
+**Secretário(a) Municipal de Saúde** em **todos os 5.571 municípios do Brasil**
+(27 UFs) **de 2023 até hoje**, do mais atual para o mais antigo, com data de
 entrada, data de saída (ou **Em cargo**) e a fonte oficial de cada informação.
 
 - **Painel:** GitHub Pages deste repositório (`https://<usuário>.github.io/painel-secretarios-saude/`)
@@ -15,8 +15,8 @@ entrada, data de saída (ou **Em cargo**) e a fonte oficial de cada informação
 |---|---|---|---|
 | **DigiSUS Gestor – Módulo Planejamento** (RDQA e RAG) — <https://digisusgmp.saude.gov.br/v1.5/transparencia/downloads> | Ministério da Saúde | Cada relatório quadrimestral/anual traz o quadro *"1.3 Informações da Gestão"* com o(a) **Secretário(a) de Saúde em Exercício** e o(a) Prefeito(a), copiado do SIOPS na data da consulta. São retratos históricos datados para **todos** os municípios. | Entre dois registros (a troca ocorreu entre o último registro de um e o primeiro do seguinte) |
 | **SIOPS – Cadastro de gestores** — <http://siops.datasus.gov.br/consconselho.php> | Ministério da Saúde / DATASUS | Secretário(a) e Prefeito(a) **atualmente** cadastrados em cada município. Coletado a cada 6 h; toda troca é gravada em `dados/siops/historico.csv` com a data em que foi percebida. | Dia da coleta (o SIOPS só mostra o cadastro vigente) |
-| **Diários Oficiais municipais** via Querido Diário — <https://queridodiario.org.br> | Prefeituras (agregado pela Open Knowledge Brasil) | Atos de nomeação, designação e exoneração e assinaturas "NOME – Secretário(a) Municipal de Saúde". Cobre 357 municípios do Sudeste. | Dia exato do ato |
-| **Códigos IBGE** | IBGE | Identificação e lista dos municípios | — |
+| **Diários Oficiais municipais** via Querido Diário — <https://queridodiario.org.br> | Prefeituras (agregado pela Open Knowledge Brasil) | Atos de nomeação, designação e exoneração e assinaturas "NOME – Secretário(a) Municipal de Saúde". Cobre cerca de 950 municípios do Brasil. | Dia exato do ato |
+| **Códigos IBGE** — <https://servicodados.ibge.gov.br/api/v1/localidades/municipios> | IBGE | Lista oficial dos municípios, atualizada a cada execução (municípios novos entram sozinhos) | — |
 
 Prioridade na consolidação: Diário Oficial (dia exato) → DigiSUS (intervalo) → SIOPS (situação atual).
 Cada linha da planilha informa as fontes usadas e os links dos documentos de origem.
@@ -35,20 +35,37 @@ na atualização do cadastro); substitutos interinos curtos só aparecem quando 
 políticos). Telefones, e-mails e endereços do SIOPS não são armazenados; CPFs que aparecem
 em trechos de diários são mascarados.
 
+## Aviso de trocas na tela inicial
+
+A cada consolidação, `consolidar.py` compara quem está em cargo em cada município com o estado
+da execução anterior (`dados/estado_em_cargo.json`). Toda troca nova vai para `dados/trocas.json`
+(município, UF, secretário anterior e novo, data da troca e data em que foi detectada). O painel
+mostra no topo da tela inicial as trocas **detectadas nos últimos 5 dias**, com o município e a
+data da troca; depois disso o aviso some sozinho (o filtro é feito no navegador). Brasília e
+Fernando de Noronha não têm secretaria municipal de saúde e aparecem com um aviso explicando isso.
+
 ## Como funciona
 
 ```
+municipios.py → dados/municipios.csv                              (IBGE + cobertura do Querido Diário)
 siops.py      → dados/siops/cadastro_atual.csv + historico.csv   (cadastro atual, trocas)
 digisus.py    → dados/digisus/<ibge6>.json                        (retratos históricos RDQA/RAG)
 lote.py       → dados/<ibge7>.json + dados/extratos/              (diários oficiais; usa raspador.py)
-consolidar.py → dados/secretarios_saude.{json,xlsx} + site/dados.json
+consolidar.py → dados/secretarios_saude.{json,xlsx} + site/dados.json + dados/trocas.json
 gerar_painel.py → site/index.html (a partir de painel_template.html)
 ```
 
 O workflow `.github/workflows/atualizar.yml` roda **a cada 6 horas** (ou manualmente em
 *Actions → Raspagem e painel → Run workflow*): SIOPS, 8 fatias paralelas do DigiSUS e 8 do
-Querido Diário, cada uma continuando de onde a anterior parou; depois consolida, salva os
-dados no repositório e publica o painel no GitHub Pages.
+Querido Diário, cada uma continuando de onde a anterior parou; depois atualiza a lista de
+municípios, consolida, registra as trocas, salva os dados no repositório e publica o painel no
+GitHub Pages. Municípios já coletados são revisitados a cada 7 dias (DigiSUS e diários) e o SIOPS
+de todos é conferido a cada 6 horas, então qualquer mudança entra sozinha.
+
+O DigiSUS baixa só o início e o fim de cada PDF (onde ficam o quadro "1.3 Informações da Gestão"
+e o índice do arquivo), cerca de 1/3 do tamanho; se o quadro não for encontrado, baixa o PDF
+inteiro. Para acelerar uma coleta grande, dá para rodar fatias localmente pela outra ponta da fila:
+`python digisus.py --shard 0 --shards 12 --reverso` (uma por fatia) e depois dar push em `dados/`.
 
 ## Rodar no VS Code
 
