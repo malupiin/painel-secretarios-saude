@@ -1,0 +1,38 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291040/498f08ac82885a91ff47716aca9231ae.pdf",
+   "secretario": "RITA DE CASSIA CABRAL OLIVEIRA",
+   "prefeito": "PEDRO ALVES DE LACERDA SOBRINHO",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291040/00920ddf5138106694d3123d4bf4015c.pdf",
+   "secretario": "RITA DE CASSIA CABRAL OLIVEIRA",
+   "prefeito": "PEDRO ALVES DE LACERDA SOBRINHO",
+   "data_consulta": "2026-06-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291040/00920ddf5138106694d3123d4bf4015c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/291040/498f08ac82885a91ff47716aca9231ae.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:41"
+}

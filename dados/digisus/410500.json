@@ -1,0 +1,408 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/ed563ba520ec525aa6491858e3f182d0.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2022-07-19",
+   "formato": "exercicio",
+   "data_registro": "2022-07-19"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-08-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/04c8a9e62370d6f388b26c68bf29f791.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2022-11-09",
+   "formato": "exercicio",
+   "data_registro": "2022-11-09"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/3c3dafbc3bfb9eef48556228c1b51dd2.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2022-11-09",
+   "formato": "periodo",
+   "data_registro": "2022-11-09"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/951cbf0caa03b709e5d0348dae127e94.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-08-01",
+   "formato": "exercicio",
+   "data_registro": "2023-08-01"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/cee7be77978efee977da40548eef44aa.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-08-01",
+   "formato": "exercicio",
+   "data_registro": "2023-08-01"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/dc2586ba1ec548bcb14e4b4839802fb2.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-08-01",
+   "formato": "exercicio",
+   "data_registro": "2023-08-01"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/8ec1b88cc1d046ebe45c91e42d20ef54.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-08-01",
+   "formato": "exercicio",
+   "data_registro": "2023-08-01"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/4914aa98a844b5a35260be8d547f0c26.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-10-18",
+   "formato": "exercicio",
+   "data_registro": "2023-10-18"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/958e4f276c4babd209b2dae89adb59d9.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-10-18",
+   "formato": "exercicio",
+   "data_registro": "2023-10-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/f952b95357781296fb1750ad553da878.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-10-18",
+   "formato": "exercicio",
+   "data_registro": "2023-10-18"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/288862ff1497738b857fefbdac47dfaf.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2023-10-18",
+   "formato": "exercicio",
+   "data_registro": "2023-10-18"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/22f67c08d2e33873c37bbfd03c86af69.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/e72afe9c4ceabbdb1edd35e57122871e.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/db7b18eb01fad55e2a56f469a5ec390a.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/ec16b03511632e73f61ff21a76cdedfb.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-07-09",
+   "formato": "exercicio",
+   "data_registro": "2024-07-09"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/ef41fa65247511d303a86805af319bc8.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d22689137d5c6bb835c5137747ba6c63.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/3f97ce6c0deb7f93199eede65e5f8890.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-12-03",
+   "formato": "exercicio",
+   "data_registro": "2024-12-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/4bbaabaac7e2eeda789c7e8c7978086f.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2024-12-03",
+   "formato": "exercicio",
+   "data_registro": "2024-12-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/2a48955b952bbe6d594020fc43d6ffb8.pdf",
+   "secretario": "ADEMAR LUIZ BURCKHARDT",
+   "prefeito": "MOISES APARECIDO DE SOUZA",
+   "data_consulta": "2025-04-08",
+   "formato": "exercicio",
+   "data_registro": "2025-04-08"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/3bd17fd41b112619991543b37a18c4e6.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2025-11-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d6ae00fa8d2aefe48eece624d86f2bfa.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2025-11-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/bacdad1ea29424f9c48925979462aa1f.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2025-11-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-11-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d9d7fefedac59c3216e3e1a58aed7e99.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2025-10-13",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/73e43308051e48b5514a83e6920a8ccd.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/489f480b8f9165f3b858746c6a1c9f1a.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/bfd9bfdf294a0cb03d61892565dfb271.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/404c9668d0a81eb22e92ec3dcd6046d3.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-03-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/649a7cf449422836c56594f275aeb8b0.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/1f28d213b60dbf1873b665bef59507bd.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/647ccccdd486f09188277704efbdd29b.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-09-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d7786774eb590219bb1d8f1df27228fd.pdf",
+   "secretario": "MARINEUZA FATIMA PESSOLI",
+   "prefeito": "ADEMAR LUIZ BURCKHARDT",
+   "data_consulta": "2026-09-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/3f97ce6c0deb7f93199eede65e5f8890.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/404c9668d0a81eb22e92ec3dcd6046d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/4bbaabaac7e2eeda789c7e8c7978086f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/8ec1b88cc1d046ebe45c91e42d20ef54.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/bfd9bfdf294a0cb03d61892565dfb271.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/cee7be77978efee977da40548eef44aa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410500/db7b18eb01fad55e2a56f469a5ec390a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/04c8a9e62370d6f388b26c68bf29f791.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/1f28d213b60dbf1873b665bef59507bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/22f67c08d2e33873c37bbfd03c86af69.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/288862ff1497738b857fefbdac47dfaf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/2a48955b952bbe6d594020fc43d6ffb8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/3bd17fd41b112619991543b37a18c4e6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/3c3dafbc3bfb9eef48556228c1b51dd2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/489f480b8f9165f3b858746c6a1c9f1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/4914aa98a844b5a35260be8d547f0c26.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/647ccccdd486f09188277704efbdd29b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/649a7cf449422836c56594f275aeb8b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/73e43308051e48b5514a83e6920a8ccd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/951cbf0caa03b709e5d0348dae127e94.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/958e4f276c4babd209b2dae89adb59d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/bacdad1ea29424f9c48925979462aa1f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d22689137d5c6bb835c5137747ba6c63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d6ae00fa8d2aefe48eece624d86f2bfa.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d7786774eb590219bb1d8f1df27228fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/d9d7fefedac59c3216e3e1a58aed7e99.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/dc2586ba1ec548bcb14e4b4839802fb2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/e72afe9c4ceabbdb1edd35e57122871e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/ec16b03511632e73f61ff21a76cdedfb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/ed563ba520ec525aa6491858e3f182d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/ef41fa65247511d303a86805af319bc8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410500/f952b95357781296fb1750ad553da878.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:54"
+}

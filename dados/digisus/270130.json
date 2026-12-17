@@ -1,0 +1,56 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/4546e3a0801e2dcc536bac61a145d548.pdf",
+   "secretario": "TAMARA ROBERTA FLORENCIO DA SILVA",
+   "prefeito": "LUCILA REGIA ALBUQUERQUE TOLEDO",
+   "data_consulta": "2023-03-30",
+   "formato": "exercicio",
+   "data_registro": "2023-03-30"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/5add2a899f0a0a79800916445fd55133.pdf",
+   "secretario": "GABRIELLA MONTE DE OMENA SURUAGY DO AMARAL",
+   "prefeito": "LUCILA REGIA ALBUQUERQUE TOLEDO",
+   "data_consulta": "2024-04-26",
+   "formato": "exercicio",
+   "data_registro": "2024-04-26"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/e50fd70ed69018783c891c6fbcea3810.pdf",
+   "secretario": "GABRIELLA MONTE DE OMENA SURUAGY DO AMARAL",
+   "prefeito": "LUCILA REGIA ALBUQUERQUE TOLEDO",
+   "data_consulta": "2025-04-29",
+   "formato": "exercicio",
+   "data_registro": "2025-04-29"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/3ab51351928a25d2374166b99504257b.pdf",
+   "secretario": "MARIA APARECIDA DO NASCIMENTO SILVA",
+   "prefeito": "LUCILA REGIA ALBUQUERQUE TOLEDO",
+   "data_consulta": "2026-04-27",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/3ab51351928a25d2374166b99504257b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/4546e3a0801e2dcc536bac61a145d548.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/5add2a899f0a0a79800916445fd55133.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/e50fd70ed69018783c891c6fbcea3810.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:55"
+}

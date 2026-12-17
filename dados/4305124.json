@@ -1,0 +1,90 @@
+{
+ "municipio": "Cerrito",
+ "uf": "RS",
+ "ibge": "4305124",
+ "diarios": 895,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Elisângela Sena Rochel",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-05-23",
+   "ultima_assinatura": "2025-09-11",
+   "n_publicacoes": 40,
+   "dias_com_assinatura": 26,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4305124/2024-05-23/e794df0c9783b0ecc1924d68dec4af8e5805dd40.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4305124/2025-09-11/122bbec669e4df8fe0ae9305fc0aeb925d15f007.pdf",
+   "data_entrada": "2024-05-23",
+   "data_saida": "2025-09-11",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-05-23",
+     "trecho": "s - Thuany Gonçalves Gowert Cerrito, 22 de maio de 2024. Elisângela Sena Rochel Secretária de Saúde Douglas Rodrigues da Silveira P",
+     "url": "https://data.queridodiario.ok.org.br/4305124/2024-05-23/e794df0c9783b0ecc1924d68dec4af8e5805dd40.pdf"
+    },
+    {
+     "data": "2025-09-11",
+     "trecho": "ratos nº 67/2025 e nº 68/2025. Art. 2º Designar como Gestora, a servidora Elisangela Sena Rochel, Secretária de Saúde, matrícula nº 1628, responsável pela ",
+     "url": "https://data.queridodiario.ok.org.br/4305124/2025-09-11/122bbec669e4df8fe0ae9305fc0aeb925d15f007.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Geral Maria Luiza Martins Colvara",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2024-01-16",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/4305124/2023-01-04/4e0acfd3b75c3c139aa1a7ec23d42240d2234366.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/4305124/2024-01-16/82e2650271f8bf95fa349ba29fb3f6fa50bf6c83.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2024-04-08",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (08/04/2024)",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "001, conforme C.I. nº 967-2024/Gabinete, Resolve: Art. 1º - Exonerar a servidora Maria Luiza Martins Colvara, matrícula 1406, do cargo de Secretária de Saúde – CC – 05, a contar desta data. Art. 2º - Revogar as disposições em contrário, ",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/4305124/2024-04-08/96bae8ff443b988207010363dee8baed4fb5eca4.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": "a nº 419/2022, de 02 de janeiro de 2023 a 17 de janeiro de 2023; - Maria Luiza Martins Colvara, Secretária de Saúde – CC- 05, matrícula 1406, 09 (nove) di",
+     "url": "https://data.queridodiario.ok.org.br/4305124/2023-01-04/4e0acfd3b75c3c139aa1a7ec23d42240d2234366.pdf"
+    },
+    {
+     "data": "2024-01-16",
+     "trecho": ": Art. 1º - Suspender o período de gozo de férias da servidora Maria Luiza Martins Colvara, Secretária de Saúde – CC – 05, matrícula 1406, relativas ao",
+     "url": "https://data.queridodiario.ok.org.br/4305124/2024-01-16/82e2650271f8bf95fa349ba29fb3f6fa50bf6c83.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-04-08",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Maria Luiza Martins Colvara",
+   "trecho": "001, conforme C.I. nº 967-2024/Gabinete, Resolve: Art. 1º - Exonerar a servidora Maria Luiza Martins Colvara, matrícula 1406, do cargo de Secretária de Saúde – CC – 05, a contar desta data. Art. 2º - Revogar as disposições em contrário, ",
+   "url": "https://data.queridodiario.ok.org.br/4305124/2024-04-08/96bae8ff443b988207010363dee8baed4fb5eca4.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T07:37"
+ }
+}

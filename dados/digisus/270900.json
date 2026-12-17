@@ -1,0 +1,56 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/de93762d9528dbb7e99c8139c8ac6ec3.pdf",
+   "secretario": "KEYLLA FABRICIA VALENCA SILVA FALCAO",
+   "prefeito": "WILMARIO VALENÇA SILVA JUNIOR",
+   "data_consulta": "2023-01-06",
+   "formato": "exercicio",
+   "data_registro": "2023-01-06"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/8a02835e4f4a770722cd540544c7dbbd.pdf",
+   "secretario": "KEYLLA FABRICIA VALENCA SILVA FALCAO",
+   "prefeito": "WILMARIO VALENÇA SILVA JUNIOR",
+   "data_consulta": "2024-03-30",
+   "formato": "exercicio",
+   "data_registro": "2024-03-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-03-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/33ce325331ef99500e37f1c782cdffa9.pdf",
+   "secretario": "TACIANO BARBOSA DOS SANTOS",
+   "prefeito": "WILMARIO VALENÇA SILVA JUNIOR",
+   "data_consulta": "2025-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-03-31"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/de85da8e4e5b00624c4b7bb1d4d7ab93.pdf",
+   "secretario": "ELYSON JOANDSON FERREIRA FONSECA",
+   "prefeito": "JUVENIL LOPES DE OLIVEIRA",
+   "data_consulta": "2026-03-31",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-10-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/33ce325331ef99500e37f1c782cdffa9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/8a02835e4f4a770722cd540544c7dbbd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/de85da8e4e5b00624c4b7bb1d4d7ab93.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270900/de93762d9528dbb7e99c8139c8ac6ec3.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:51"
+}

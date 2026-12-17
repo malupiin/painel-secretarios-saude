@@ -1,0 +1,56 @@
+{
+ "retratos": [
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/e472f13bd70a5936b4876e3678526ff4.pdf",
+   "secretario": "EPITACIO CORREIA DE FARIAS JUNIOR",
+   "prefeito": "RONALDO PEREIRA LOPES",
+   "data_consulta": "2023-02-21",
+   "formato": "exercicio",
+   "data_registro": "2023-02-21"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/6ad5fbbf1e6696defe5ef4244b4a87d2.pdf",
+   "secretario": "WANINNA PRISCYLLA SANTOS MENDONCA",
+   "prefeito": "RONALDO PEREIRA LOPES",
+   "data_consulta": "2024-03-29",
+   "formato": "exercicio",
+   "data_registro": "2024-03-29"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/e7de437c24cf11daa74b1977bb02fcad.pdf",
+   "secretario": "WANINNA PRISCYLLA SANTOS MENDONCA",
+   "prefeito": "RONALDO PEREIRA LOPES",
+   "data_consulta": "2025-03-30",
+   "formato": "exercicio",
+   "data_registro": "2025-03-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/798f254e519622dcf2ee0b2a68d627c5.pdf",
+   "secretario": "WANINNA PRISCYLLA SANTOS MENDONCA",
+   "prefeito": "RONALDO PEREIRA LOPES",
+   "data_consulta": "2026-03-05",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/6ad5fbbf1e6696defe5ef4244b4a87d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/798f254e519622dcf2ee0b2a68d627c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/e472f13bd70a5936b4876e3678526ff4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270670/e7de437c24cf11daa74b1977bb02fcad.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T07:52"
+}
