@@ -1,0 +1,417 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/f0405132abea3fcbca4dfeaafeadf2f4.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2022-05-20",
+   "formato": "exercicio",
+   "data_registro": "2022-05-20"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c34ef676623ef16655e000c8125dd1d9.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2022-09-15",
+   "formato": "exercicio",
+   "data_registro": "2022-09-15"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-02-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/cf4e0c62c3c01201452d47aab8c5c2e7.pdf",
+   "secretario": "CLEDIANE DA LUZ VARGAS PINTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/832314e8b48bbb7344dafe8b8fb99dba.pdf",
+   "secretario": "CLEDIANE DA LUZ VARGAS PINTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-02-23",
+   "formato": "exercicio",
+   "data_registro": "2023-02-23"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/5b4402bf1b6a887821c3d047abcaea96.pdf",
+   "secretario": "CLEDIANE DA LUZ VARGAS PINTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-02-23",
+   "formato": "exercicio",
+   "data_registro": "2023-02-23"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/b81587894dd474f028cf5df957124982.pdf",
+   "secretario": "CLEDIANE DA LUZ VARGAS PINTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-04-04",
+   "formato": "exercicio",
+   "data_registro": "2023-04-04"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-04-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/66cb82dd280cfa1fb6193f20a5a149ff.pdf",
+   "secretario": "CLEDIANE DA LUZ VARGAS PINTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-04-04",
+   "formato": "exercicio",
+   "data_registro": "2023-04-04"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-06-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/ceb396fc1fdee07a76c4f3271be3937d.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-06-15",
+   "formato": "exercicio",
+   "data_registro": "2023-06-15"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-09-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/2a2b317f9117915671671a7979b85926.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-06-15",
+   "formato": "exercicio",
+   "data_registro": "2023-06-15"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c783d2ec74c170f09e996e23f1941dd4.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/e589d74294ce28f25da9f16ad304597c.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-09-21",
+   "formato": "exercicio",
+   "data_registro": "2023-09-21"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/a817a50273a1af7869c560899b59ea30.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-12-12",
+   "formato": "exercicio",
+   "data_registro": "2023-12-12"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/26f9a846f9c3c828f1eeeaf9ba2e3e95.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-12-12",
+   "formato": "exercicio",
+   "data_registro": "2023-12-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/d3cd209143ba2f3c4052167f5f0cb000.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-12-12",
+   "formato": "exercicio",
+   "data_registro": "2023-12-12"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/24165ea46b9f26352065906e6da11f6f.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2023-12-12",
+   "formato": "exercicio",
+   "data_registro": "2023-12-12"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-02-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/47cd4f0ccedc852176f0a9bae570a78e.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/007a70cba37b2aef013f53ab6e48d192.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-01-11",
+   "formato": "exercicio",
+   "data_registro": "2024-01-11"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/74bf4b59764c39bf16192c5650bf48b0.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-02-27",
+   "formato": "exercicio",
+   "data_registro": "2024-02-27"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-03-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/2a3d0c86c81f3462f8d3f3c960f6e503.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-02-27",
+   "formato": "exercicio",
+   "data_registro": "2024-02-27"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/fb0d2db2e3c6bc5b5758717fcb2676f9.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-05-15",
+   "formato": "exercicio",
+   "data_registro": "2024-05-15"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/38911c204f607b7c7520acac3156c5c8.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-05-15",
+   "formato": "exercicio",
+   "data_registro": "2024-05-15"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/a9069659f110eea4321c088a3df1b4c2.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-09-03",
+   "formato": "exercicio",
+   "data_registro": "2024-09-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/423326c0e0d2417f1db7e41ccb60fca2.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-09-03",
+   "formato": "exercicio",
+   "data_registro": "2024-09-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/0e3c2cba7631603ca8504386c5875fcc.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-09-03",
+   "formato": "periodo",
+   "data_registro": "2024-09-03"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/37804c20b5a753577f3733cabf5d4d4b.pdf",
+   "secretario": "EBERSON JOSE SAGGIORATTO",
+   "prefeito": "MARIO ROBERTO UTZIG FILHO",
+   "data_consulta": "2024-09-03",
+   "formato": "periodo",
+   "data_registro": "2024-09-03"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/8c99f569d3c8d19e47ad5399f950591c.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2025-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/f5e7a4c959cb0999f5e3cff6c282a2bd.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2025-04-30",
+   "formato": "periodo",
+   "data_registro": "2025-04-30"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/428bbbd35b08c31bf38667ec004bd481.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2025-05-26",
+   "formato": "exercicio",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/bf603ad76ac74411b7a82bb6f2c12fc7.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2025-05-26",
+   "formato": "exercicio",
+   "data_registro": "2025-05-26"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/1fc831cde9bac769d0ad238d5db7746d.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/65ac7448515c214664e03b880f652865.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/06c045b818b45b978b88e435f6fde189.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c8b522c0431967bdb4801b4268232934.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/b8b1447f7dccbe2eac66635efa948868.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c107b41e2b376eb928e19ee1689064c4.pdf",
+   "secretario": "MARIVANE BASANELLA KUHN",
+   "prefeito": "LEANDRO CARAFFINI VENERAL",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/1fc831cde9bac769d0ad238d5db7746d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/24165ea46b9f26352065906e6da11f6f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/2a3d0c86c81f3462f8d3f3c960f6e503.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/5b4402bf1b6a887821c3d047abcaea96.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/65ac7448515c214664e03b880f652865.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/74bf4b59764c39bf16192c5650bf48b0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/832314e8b48bbb7344dafe8b8fb99dba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431670/d3cd209143ba2f3c4052167f5f0cb000.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/007a70cba37b2aef013f53ab6e48d192.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/06c045b818b45b978b88e435f6fde189.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/0e3c2cba7631603ca8504386c5875fcc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/26f9a846f9c3c828f1eeeaf9ba2e3e95.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/2a2b317f9117915671671a7979b85926.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/37804c20b5a753577f3733cabf5d4d4b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/38911c204f607b7c7520acac3156c5c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/423326c0e0d2417f1db7e41ccb60fca2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/428bbbd35b08c31bf38667ec004bd481.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/47cd4f0ccedc852176f0a9bae570a78e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/66cb82dd280cfa1fb6193f20a5a149ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/8c99f569d3c8d19e47ad5399f950591c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/a817a50273a1af7869c560899b59ea30.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/a9069659f110eea4321c088a3df1b4c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/b81587894dd474f028cf5df957124982.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/b8b1447f7dccbe2eac66635efa948868.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/bf603ad76ac74411b7a82bb6f2c12fc7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c107b41e2b376eb928e19ee1689064c4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c34ef676623ef16655e000c8125dd1d9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c783d2ec74c170f09e996e23f1941dd4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/c8b522c0431967bdb4801b4268232934.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/ceb396fc1fdee07a76c4f3271be3937d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/cf4e0c62c3c01201452d47aab8c5c2e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/e589d74294ce28f25da9f16ad304597c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/f0405132abea3fcbca4dfeaafeadf2f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/f5e7a4c959cb0999f5e3cff6c282a2bd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431670/fb0d2db2e3c6bc5b5758717fcb2676f9.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T01:51"
+}

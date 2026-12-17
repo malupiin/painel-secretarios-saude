@@ -1,0 +1,580 @@
+{
+ "retratos": [
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/709bde1ee08f7a553091a3d6987a3e01.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-09-20",
+   "formato": "exercicio",
+   "data_registro": "2022-09-20"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/4106527d7a70783af5bab2ec45f55aeb.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-09-20",
+   "formato": "exercicio",
+   "data_registro": "2022-09-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/133a4784140530451b707ef0a4bbc6ab.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-09-20",
+   "formato": "periodo",
+   "data_registro": "2022-09-20"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/63a2595ca07595a8cc8ce580142b84e1.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-09-20",
+   "formato": "periodo",
+   "data_registro": "2022-09-20"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-02-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/b6796528be01f08faf92253f3942478a.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-10-27",
+   "formato": "exercicio",
+   "data_registro": "2022-10-27"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/5205a38b2015ea571ef56d785fc59766.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-10-27",
+   "formato": "exercicio",
+   "data_registro": "2022-10-27"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-05-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/e3429cc2fc1ecffb4215b78198df91fc.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-10-27",
+   "formato": "exercicio",
+   "data_registro": "2022-10-27"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-09-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/25f90d4a9fa0ef7024215f9676c5939d.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2022-10-27",
+   "formato": "periodo",
+   "data_registro": "2022-10-27"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-05-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/76737857891e605c5efb45e00c6a04d3.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-01-13",
+   "formato": "exercicio",
+   "data_registro": "2023-01-13"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-05-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/718581c263077e27d7eda24d03b99d63.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-01-23",
+   "formato": "exercicio",
+   "data_registro": "2023-01-23"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/130422719285730a4c86248b4d9d53db.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-01-23",
+   "formato": "exercicio",
+   "data_registro": "2023-01-23"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/3d99bbbbac8b42b7ab57ddf5a83d9a05.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/1a85edf8e533522a244f07f7eab35ae3.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/9c03fc836f6e04cc8e4445c85ff96a79.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-06-05",
+   "formato": "exercicio",
+   "data_registro": "2023-06-05"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/d1f15a2c228c4818ea93f171199441eb.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-09-19",
+   "formato": "exercicio",
+   "data_registro": "2023-09-19"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-11-14",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/92a532dd7684f429bbcbadcbdb0a2ba3.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-09-19",
+   "formato": "exercicio",
+   "data_registro": "2023-09-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/c862aa799a6fd31efcb83a77dd659f58.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-12-05",
+   "formato": "exercicio",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/7b2bc0a1cd874fcb13b4fefcd1edfd73.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2023-12-05",
+   "formato": "exercicio",
+   "data_registro": "2023-12-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-06-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/b4087b69a8e86ec305794759ebfe5ff5.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-01-16",
+   "formato": "exercicio",
+   "data_registro": "2024-01-16"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/392c724f00954f0625662fb77d77c024.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-06-07",
+   "formato": "exercicio",
+   "data_registro": "2024-06-07"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/616989a265d5ed283463e1bc5af99363.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-06-07",
+   "formato": "exercicio",
+   "data_registro": "2024-06-07"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/cd090cfe88a75d7fab3fbda495ea4efc.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/05e7360fdf57beac670eca693b51424e.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-06-17",
+   "formato": "exercicio",
+   "data_registro": "2024-06-17"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-10-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/52b81eea715500acc5b11378aeac7f1d.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-07-30",
+   "formato": "exercicio",
+   "data_registro": "2024-07-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/1de61a0f13eae56d7e31720417545d6e.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-10-25",
+   "formato": "exercicio",
+   "data_registro": "2024-10-25"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/ad7775d9cde725b0bb3c8fc46183d70a.pdf",
+   "secretario": "FRANCIANO RENATO PEREGO",
+   "prefeito": "HEMERSON LOUREN¿O MAXIMO",
+   "data_consulta": "2024-10-25",
+   "formato": "exercicio",
+   "data_registro": "2024-10-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/782b4ea7496760763449da78824cb7f4.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-07-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/172f22bcf995a590e0b370c567b9c440.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-07-07",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/4c165c5a6c0640a055457db28d2cdd0a.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-09-20",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/31c1fc5d3938dae974fc3b815dafecce.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/021a63b3d1e51b12a89641ff9f051f43.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/11b24b2af06aa969c77bb8258de154c8.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/0acbeada027791f305d3b96adade8d1b.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2025-10-16",
+   "formato": "periodo",
+   "data_registro": "2025-10-16",
+   "periodo_ref": [
+    "2025-08-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/1044a7b70a9bab25a91666d243e19605.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/099e4bdc28edde2470177e9e85e2d9cc.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/bc41722cb0cd100a9077a694f36e3626.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/6f51ed96ca27b6fa32ed41fac17543b1.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/8cf2bd0c13e2193d3446d878ea268ad2.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-08-25",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/0cf174b30fa2c26570107e9ce101dc09.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-03-17",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/846727baf0917c5bb5489a1ad8d42dd9.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-06-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-11",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/5383e3c208e2e3bde4f890e6b2d81d7a.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2026-02-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/e8dbcebd211b6932ef54840def6ef2d5.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2026-02-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-09-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/062b03b70f8dcfebc3d2707536c9f153.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-02-26",
+   "formato": "periodo",
+   "data_registro": "2026-02-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/0690f7c0b92dc0551e4ecc7925b34e54.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-08-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-11",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-11-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/8ee2e69ba025aeb97852f96bbb1d6833.pdf",
+   "secretario": "MARA LEMOS MARTINS",
+   "prefeito": "RODRIGO LUIZ BENASSI",
+   "data_consulta": "2026-08-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-11",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/05e7360fdf57beac670eca693b51424e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/099e4bdc28edde2470177e9e85e2d9cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/0cf174b30fa2c26570107e9ce101dc09.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/1044a7b70a9bab25a91666d243e19605.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/130422719285730a4c86248b4d9d53db.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/6f51ed96ca27b6fa32ed41fac17543b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/718581c263077e27d7eda24d03b99d63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/8cf2bd0c13e2193d3446d878ea268ad2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/b4087b69a8e86ec305794759ebfe5ff5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/bc41722cb0cd100a9077a694f36e3626.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/cd090cfe88a75d7fab3fbda495ea4efc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510320/ff161ccc11b73eaa0cdce4e66620aa6c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/021a63b3d1e51b12a89641ff9f051f43.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/062b03b70f8dcfebc3d2707536c9f153.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/0690f7c0b92dc0551e4ecc7925b34e54.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/0acbeada027791f305d3b96adade8d1b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/11b24b2af06aa969c77bb8258de154c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/133a4784140530451b707ef0a4bbc6ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/172f22bcf995a590e0b370c567b9c440.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/1a85edf8e533522a244f07f7eab35ae3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/1de61a0f13eae56d7e31720417545d6e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/25f90d4a9fa0ef7024215f9676c5939d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/31c1fc5d3938dae974fc3b815dafecce.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/392c724f00954f0625662fb77d77c024.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/3d99bbbbac8b42b7ab57ddf5a83d9a05.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/4106527d7a70783af5bab2ec45f55aeb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/4c165c5a6c0640a055457db28d2cdd0a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/5205a38b2015ea571ef56d785fc59766.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/52b81eea715500acc5b11378aeac7f1d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/5383e3c208e2e3bde4f890e6b2d81d7a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/616989a265d5ed283463e1bc5af99363.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/63a2595ca07595a8cc8ce580142b84e1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/709bde1ee08f7a553091a3d6987a3e01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/76737857891e605c5efb45e00c6a04d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/782b4ea7496760763449da78824cb7f4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/7b2bc0a1cd874fcb13b4fefcd1edfd73.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/846727baf0917c5bb5489a1ad8d42dd9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/8ee2e69ba025aeb97852f96bbb1d6833.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/92a532dd7684f429bbcbadcbdb0a2ba3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/9c03fc836f6e04cc8e4445c85ff96a79.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/ad7775d9cde725b0bb3c8fc46183d70a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/b6796528be01f08faf92253f3942478a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/c862aa799a6fd31efcb83a77dd659f58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/d1f15a2c228c4818ea93f171199441eb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/e3429cc2fc1ecffb4215b78198df91fc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/e8dbcebd211b6932ef54840def6ef2d5.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T01:52"
+}
