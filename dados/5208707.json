@@ -1,0 +1,272 @@
+{
+ "municipio": "Goiânia",
+ "uf": "GO",
+ "ibge": "5208707",
+ "diarios": 1030,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-15",
+ "periodos": [
+  {
+   "nome": "Luiz Gaspar Machado Pellizzer",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-02",
+   "ultima_assinatura": "2026-12-15",
+   "n_publicacoes": 3854,
+   "dias_com_assinatura": 410,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5208707/2025-01-02/efb057e12b003deb45768aa9c889258e7fc3cf94.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5208707/2026-12-15/54e5eb29dfae3639735aaccd1567813a2709d994.pdf",
+   "data_entrada": "2025-01-01",
+   "data_saida": "2026-12-15",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (01/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "ei Complementar nº 382, de 30 de dezembro de 2024, resolve: NOMEAR LUIZ GASPAR MACHADO PELLIZZER, CPF nº ***.758.061-**, para exercer o cargo em comissão de Secretário Municipal de Saúde, a partir da data da publicação, ficando condicionada a eficácia deste provimen",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/5208707/2025-01-01/7100d458f47df18568078ab3cc7f7f5ea533adf9.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-02",
+     "trecho": " sua consideração, Excelentissimo Senhor Prefeito. Respeitosamente, LUIZ GASPAR MACHADO PELLIZZER Secretário Municipal de Saúde VALDIVINO JOSÉ DE OLIVEIRA Secretário ",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2025-01-02/efb057e12b003deb45768aa9c889258e7fc3cf94.pdf"
+    },
+    {
+     "data": "2026-12-15",
+     "trecho": "NDERSON CARLOS PEREIRA DOS SANTOS REGIS Diretor Executivo da COMFAPE LUIZ GASPAR MACHADO PELLIZZER Secretário Municipal de Saúde Município de Goiânia - Interveniente ",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-15/54e5eb29dfae3639735aaccd1567813a2709d994.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Pedro Guilherme Gioia de Moraes",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-12-09",
+   "ultima_assinatura": "2024-12-16",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5208707/2024-12-09/2b3196ae4bbd2cdf17e2c91eef8e23ff0add1c8f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5208707/2024-12-16/77e970386188ee0b887204d27b2f303f3236f3ff.pdf",
+   "data_entrada": "2024-12-09",
+   "data_saida": "2024-12-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (16/12/2024)",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "Lei Complementar nº 335, de 1º de janeiro de 2021, resolve: EXONERAR, a pedido, PEDRO GUILHERME GIOIA DE MORAES, matrícula nº 1309757, CPF nº ***.194.491-**, do cargo em comissão de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 16 de dezembro de 2024. MÁRCIO DE PAU",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/5208707/2024-12-16/77e970386188ee0b887204d27b2f303f3236f3ff.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-12-09",
+     "trecho": "a da assinatura eletrônica Documento assinado eletronicamente por Pedro Guilherme Gioia de Moraes, Secretário Municipal de Saúde, em 05/12/2024, às 15:27, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-12-09/2b3196ae4bbd2cdf17e2c91eef8e23ff0add1c8f.pdf"
+    },
+    {
+     "data": "2024-12-16",
+     "trecho": "a, 12 de dezembro de 2024. Documento assinado eletronicamente por Pedro Guilherme Gioia de Moraes, Secretário Municipal de Saúde, em 12/12/2024, às 17:27, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-12-16/77e970386188ee0b887204d27b2f303f3236f3ff.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Cynara Mathias Costa",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-12-02",
+   "ultima_assinatura": "2024-12-05",
+   "n_publicacoes": 12,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5208707/2024-12-02/80b7afdf0c912ca825a827926847a0f833a7c3c0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5208707/2024-12-05/b401eb22dfa16cac498f33f8f5db628b3fa47f19.pdf",
+   "data_entrada": "2024-12-02",
+   "data_saida": "2024-12-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (04/12/2024)",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "art. 115, da Lei Orgânica do Município de Goiânia, resolve: EXONERAR, a pedido, CYNARA MATHIAS COSTA, matrícula nº 458805, CPF nº ***.403.211-**, do cargo em comissão de Secretária Municipal de Saúde, a partir da data da publicação. Goiânia, 4 de dezembro de 2024. ROGÉRIO CRUZ P",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/5208707/2024-12-04/f433969354cdf8cdb378dbd234af639baa9546d0.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-12-02",
+     "trecho": "nia, na data da assinatura eletrônica Documento assinado eletronicamente por Cynara Mathias Costa, Secretária Municipal de Saúde, em 28/11/2024, às 17:47, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-12-02/80b7afdf0c912ca825a827926847a0f833a7c3c0.pdf"
+    },
+    {
+     "data": "2024-12-05",
+     "trecho": " Saúde, data da assinatura eletrônica Documento assinado eletronicamente por Cynara Mathias Costa, Secretária Municipal de Saúde, em 04/12/2024, às 10:02, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-12-05/b401eb22dfa16cac498f33f8f5db628b3fa47f19.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Quesede Ayres Henrique",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2024-07-10",
+   "ultima_assinatura": "2024-08-15",
+   "n_publicacoes": 92,
+   "dias_com_assinatura": 20,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5208707/2024-07-10/30f9e5a39575d747ced546c914531f1a1d24c12b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5208707/2024-08-15/783d204b8849a292560ad42ff6a54bf308518f43.pdf",
+   "data_entrada": "2024-07-10",
+   "data_saida": "2024-08-15",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Wilson Modesto Pollara",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-07-10",
+     "trecho": "verno Federal, endereço: www.gov.br/compras. Goiânia, 04 de julho de 2024. Quesede Ayres Henrique Secretário Municipal de Saúde - Interino Decreto nº 2533/2024 Docum",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-07-10/30f9e5a39575d747ced546c914531f1a1d24c12b.pdf"
+    },
+    {
+     "data": "2024-08-15",
+     "trecho": "a, na data da assinatura eletrônica Documento assinado eletronicamente por Quesede Ayres Henrique, Secretário Municipal de Saúde, em 12/08/2024, às 13:17, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-08-15/783d204b8849a292560ad42ff6a54bf308518f43.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Wilson Modesto Pollara",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-10-04",
+   "ultima_assinatura": "2024-11-29",
+   "n_publicacoes": 1470,
+   "dias_com_assinatura": 199,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5208707/2023-10-04/c2278f8e740758c86ff2171f551d7a3340b7b243.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5208707/2024-11-29/9baadb270deb235de9fb6c5d43f8103c91b03104.pdf",
+   "data_entrada": "2023-10-02",
+   "data_saida": "2024-11-27",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/10/2023)",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (27/11/2024)",
+   "observacao": "",
+   "ato_nomeacao": "2021, e o Decreto nº 046, de 7 de janeiro de 2021, resolve: NOMEAR WILSON MODESTO POLLARA, CPF nº ***.***.***-**, para exercer o cargo, em comissão, de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 02 de outubro de 2023. ROGÉRIO CRUZ P",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/5208707/2023-10-02/965a3f0e28c0d02b2fff5a732921e05b54975cb4.pdf",
+   "ato_exoneracao": " art. 115 da Lei Orgânica do Município de Goiânia, resolve: EXONERAR WILSON MODESTO POLLARA, matrícula nº 200204601, CPF nº ***.708.308- **, do cargo em comissão de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 27 de novembro de 2024. ROGÉRIO CRUZ ",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/5208707/2024-11-27/fe27b11c42fa745df94ea1584e27eb7be3e31b05.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-10-04",
+     "trecho": "oiânia. Art. 2º Esta Portaria entra em vigor na data de sua publicação. Wilson Modesto Pollara Secretário Municipal de Saúde Goiânia, 04 de outubro de 2023. P",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2023-10-04/c2278f8e740758c86ff2171f551d7a3340b7b243.pdf"
+    },
+    {
+     "data": "2024-11-29",
+     "trecho": " Wilson Modesto Pollara Secretário Documento assinado eletronicamente por Wilson Modesto Pollara, Secretário Municipal de Saúde, em 25/11/2024, às 14:38, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2024-11-29/9baadb270deb235de9fb6c5d43f8103c91b03104.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Durval Ferreira Fonseca Pedroso",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-05",
+   "ultima_assinatura": "2023-10-03",
+   "n_publicacoes": 660,
+   "dias_com_assinatura": 107,
+   "url_primeira": "https://data.queridodiario.ok.org.br/5208707/2023-01-05/43e4d4296ce00449ace23d48ed0ffcbea4784bef.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/5208707/2023-10-03/a2a791a8c12fa0c131ed23e1faec46118da73b6e.pdf",
+   "data_entrada": "2023-01-05",
+   "data_saida": "2023-10-02",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (02/10/2023)",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "art. 115, da Lei Orgânica do Município de Goiânia, resolve: EXONERAR, a pedido, DURVAL FERREIRA FONSECA PEDROSO, matrícula nº 1438468, CPF nº ***.***.***-**, do cargo, em comissão, de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 02 de outubro de 2023. ROGÉRIO CRUZ P",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/5208707/2023-10-02/965a3f0e28c0d02b2fff5a732921e05b54975cb4.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-05",
+     "trecho": "a, 21 de dezembro de 2022. Documento assinado eletronicamente por Durval Ferreira Fonseca Pedroso, Secretário Municipal de Saúde, em 04/01/2023, às 11:46, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2023-01-05/43e4d4296ce00449ace23d48ed0ffcbea4784bef.pdf"
+    },
+    {
+     "data": "2023-10-03",
+     "trecho": "nia, 16 de agosto de 2023. Documento assinado eletronicamente por Durval Ferreira Fonseca Pedroso, Secretário Municipal de Saúde, em 02/10/2023, às 07:20, conforme art.",
+     "url": "https://data.queridodiario.ok.org.br/5208707/2023-10-03/a2a791a8c12fa0c131ed23e1faec46118da73b6e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-10-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "DURVAL FERREIRA FONSECA PEDROSO",
+   "trecho": "art. 115, da Lei Orgânica do Município de Goiânia, resolve: EXONERAR, a pedido, DURVAL FERREIRA FONSECA PEDROSO, matrícula nº 1438468, CPF nº ***.***.***-**, do cargo, em comissão, de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 02 de outubro de 2023. ROGÉRIO CRUZ P",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2023-10-02/965a3f0e28c0d02b2fff5a732921e05b54975cb4.pdf"
+  },
+  {
+   "data": "2023-10-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "WILSON MODESTO POLLARA",
+   "trecho": "2021, e o Decreto nº 046, de 7 de janeiro de 2021, resolve: NOMEAR WILSON MODESTO POLLARA, CPF nº ***.***.***-**, para exercer o cargo, em comissão, de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 02 de outubro de 2023. ROGÉRIO CRUZ P",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2023-10-02/965a3f0e28c0d02b2fff5a732921e05b54975cb4.pdf"
+  },
+  {
+   "data": "2024-07-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "QUESEDE HENRIQUE AYRES",
+   "trecho": ", e o contido no Processo SEI nº 24.1.000001682-2, resolve: NOMEAR, interinamente, QUESEDE HENRIQUE AYRES, matrícula nº 2001910, CPF nº ***.502.106-**, no cargo, em comissão, de Secretário Municipal de Saúde, por 90 (noventa) dias, devido ao afastamento do titular em cumprimento à decis",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2024-07-01/334cbee8ff8d8da280c5ed730fe891ac8a25b3cb.pdf"
+  },
+  {
+   "data": "2024-11-27",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "WILSON MODESTO POLLARA",
+   "trecho": " art. 115 da Lei Orgânica do Município de Goiânia, resolve: EXONERAR WILSON MODESTO POLLARA, matrícula nº 200204601, CPF nº ***.708.308- **, do cargo em comissão de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 27 de novembro de 2024. ROGÉRIO CRUZ ",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2024-11-27/fe27b11c42fa745df94ea1584e27eb7be3e31b05.pdf"
+  },
+  {
+   "data": "2024-12-04",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "CYNARA MATHIAS COSTA",
+   "trecho": "art. 115, da Lei Orgânica do Município de Goiânia, resolve: EXONERAR, a pedido, CYNARA MATHIAS COSTA, matrícula nº 458805, CPF nº ***.403.211-**, do cargo em comissão de Secretária Municipal de Saúde, a partir da data da publicação. Goiânia, 4 de dezembro de 2024. ROGÉRIO CRUZ P",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2024-12-04/f433969354cdf8cdb378dbd234af639baa9546d0.pdf"
+  },
+  {
+   "data": "2024-12-16",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "PEDRO GUILHERME GIOIA DE MORAES",
+   "trecho": "Lei Complementar nº 335, de 1º de janeiro de 2021, resolve: EXONERAR, a pedido, PEDRO GUILHERME GIOIA DE MORAES, matrícula nº 1309757, CPF nº ***.194.491-**, do cargo em comissão de Secretário Municipal de Saúde, a partir da data da publicação. Goiânia, 16 de dezembro de 2024. MÁRCIO DE PAU",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2024-12-16/77e970386188ee0b887204d27b2f303f3236f3ff.pdf"
+  },
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LUIZ GASPAR MACHADO PELLIZZER",
+   "trecho": "ei Complementar nº 382, de 30 de dezembro de 2024, resolve: NOMEAR LUIZ GASPAR MACHADO PELLIZZER, CPF nº ***.758.061-**, para exercer o cargo em comissão de Secretário Municipal de Saúde, a partir da data da publicação, ficando condicionada a eficácia deste provimen",
+   "url": "https://data.queridodiario.ok.org.br/5208707/2025-01-01/7100d458f47df18568078ab3cc7f7f5ea533adf9.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T01:17"
+ }
+}

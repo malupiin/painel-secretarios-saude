@@ -1,0 +1,411 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/60a2a87a4db195ba0b7f5caf8990ce5e.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "ARIVALDO MEDEIROS DE SANTANA",
+   "data_consulta": "2022-07-18",
+   "formato": "exercicio",
+   "data_registro": "2022-07-18"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-03-05",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/ddac9761229bef805a7bc29e946d48dd.pdf",
+   "secretario": "SARA VIEIRA FREIRE",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/1b2f0805eeb52cfa2ef73813064b4ede.pdf",
+   "secretario": "SARA VIEIRA FREIRE",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-02-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/7a580d7b831940b8d888b6b5837c3589.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-05-05",
+   "formato": "exercicio",
+   "data_registro": "2023-05-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/95c121fdc8c744150f2f2788609470f7.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-05-05",
+   "formato": "exercicio",
+   "data_registro": "2023-05-05"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/addc50386451edb5128f299e2c4bb810.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-05-05",
+   "formato": "exercicio",
+   "data_registro": "2023-05-05"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/137819b945c24a5926547b5e79875428.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-09-29",
+   "formato": "exercicio",
+   "data_registro": "2023-09-29"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/74c8d8bed3b5dd8e0ac677e4e4e61b0e.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2023-09-29",
+   "formato": "exercicio",
+   "data_registro": "2023-09-29"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-03-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/8eb876bd7c3b4f2769499ed7c6827c0c.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-01",
+   "formato": "exercicio",
+   "data_registro": "2024-02-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/0bb420a6e57b60d3b903eaa9a4534a76.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-01",
+   "formato": "exercicio",
+   "data_registro": "2024-02-01"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/009c4d382b58faabcf906cd8635546c3.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-01",
+   "formato": "exercicio",
+   "data_registro": "2024-02-01"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/68b469274b4195906dbac233f08e3491.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-01",
+   "formato": "exercicio",
+   "data_registro": "2024-02-01"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/3a88edff38e7c55bb342c9f6e40ebf40.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/2ff37c2915a4ed1cac47ee66532f3842.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/35ac27c6bf553c40260c1555d7fe8f35.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-02-20",
+   "formato": "exercicio",
+   "data_registro": "2024-02-20"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/e85c38a3fe4897b144571291803686ac.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-04-05",
+   "formato": "exercicio",
+   "data_registro": "2024-04-05"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/09623bcce1758da379b6f3f97496438c.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-04-05",
+   "formato": "exercicio",
+   "data_registro": "2024-04-05"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/c9f65dd1fa348238a319cf554497c35b.pdf",
+   "secretario": "JACKSON RIBEIRO DA SILVA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-07-24",
+   "formato": "periodo",
+   "data_registro": "2024-07-24"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-07",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/f979c91ba27511a076663e304ae7e0da.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-11-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/24962994ba6827b0a8256e3b339596e0.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2024-10-21",
+   "formato": "exercicio",
+   "data_registro": "2024-10-21"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-04-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/60685c6c7378542324681f552c1f3945.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-08-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/0e8a98abcc47c60da00ccd5e15a92290.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-08-25",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-08-01",
+    "2024-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-08-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/bd9d8b5dc42f459f653021eb4777679e.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-04-09",
+   "formato": "periodo",
+   "data_registro": "2025-04-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/5401df118df89823e86cd5a958233819.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-06-09",
+   "formato": "periodo",
+   "data_registro": "2025-06-09"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/cfa35e22db9ee80fdd5ae231b449ef64.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-06-09",
+   "formato": "periodo",
+   "data_registro": "2025-06-09"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/dcdeb65ed20083ed616e5faa01e6edca.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-10-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/9e7cc7c34a9669c1812335a5de2b808e.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2025-10-17",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-04-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/1dbd96e06dd4f7244762a204d461698f.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2026-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-07-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/bbc7f01a030b30788b21c7d845e47659.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2026-04-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/fa8f7f0ae26cf29e383ee328ae520996.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/2600ab3e6e014c9852c1964b4a1c0a30.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2026-06-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-13",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/75c39093bf578433d01c59d190ca2d4c.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/0ac0bb5727b5ebc0453e56a77429bb63.pdf",
+   "secretario": "ARLENE DE SOUZA OLIVEIRA",
+   "prefeito": "IVANILDO VILELA DA SILVA",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/1dbd96e06dd4f7244762a204d461698f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/2ff37c2915a4ed1cac47ee66532f3842.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/35ac27c6bf553c40260c1555d7fe8f35.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/3a88edff38e7c55bb342c9f6e40ebf40.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/bbc7f01a030b30788b21c7d845e47659.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510729/bd9d8b5dc42f459f653021eb4777679e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/009c4d382b58faabcf906cd8635546c3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/09623bcce1758da379b6f3f97496438c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/0ac0bb5727b5ebc0453e56a77429bb63.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/0bb420a6e57b60d3b903eaa9a4534a76.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/0e8a98abcc47c60da00ccd5e15a92290.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/137819b945c24a5926547b5e79875428.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/1b2f0805eeb52cfa2ef73813064b4ede.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/24962994ba6827b0a8256e3b339596e0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/2600ab3e6e014c9852c1964b4a1c0a30.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/5401df118df89823e86cd5a958233819.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/60685c6c7378542324681f552c1f3945.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/60a2a87a4db195ba0b7f5caf8990ce5e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/68b469274b4195906dbac233f08e3491.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/74c8d8bed3b5dd8e0ac677e4e4e61b0e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/75c39093bf578433d01c59d190ca2d4c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/7a580d7b831940b8d888b6b5837c3589.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/8eb876bd7c3b4f2769499ed7c6827c0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/95c121fdc8c744150f2f2788609470f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/9e7cc7c34a9669c1812335a5de2b808e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/addc50386451edb5128f299e2c4bb810.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/c9f65dd1fa348238a319cf554497c35b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/cfa35e22db9ee80fdd5ae231b449ef64.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/dcdeb65ed20083ed616e5faa01e6edca.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/ddac9761229bef805a7bc29e946d48dd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/e85c38a3fe4897b144571291803686ac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/f979c91ba27511a076663e304ae7e0da.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/fa8f7f0ae26cf29e383ee328ae520996.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T01:19"
+}

@@ -1,0 +1,406 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/b4ef691580a86942d9896f12c9bfccf8.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-06",
+   "formato": "exercicio",
+   "data_registro": "2023-01-06"
+  },
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/7eb1403eb79cc2145e773bcbd2c928d7.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-06",
+   "formato": "exercicio",
+   "data_registro": "2023-01-06"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-01-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/0e730a1e897dea8abc24b42e71f63565.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/9717cf0164be7a81be397db765bb2b13.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "2º RDQA 2022",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/fa95317ef1ada81dda0279354981d026.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/800726066fcf346dfbff95d0a6953d67.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-10",
+   "formato": "exercicio",
+   "data_registro": "2023-01-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-03-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/6fadeee0e9ae8db4b85f58dc840e0226.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-31",
+   "formato": "exercicio",
+   "data_registro": "2023-01-31"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-08-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/0f7b468201d6841c8306b5caba1b9f35.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-01-31",
+   "formato": "exercicio",
+   "data_registro": "2023-01-31"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-12-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/4b068d1dc10703cee89ad08b968970a6.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-02-28",
+   "formato": "exercicio",
+   "data_registro": "2023-02-28"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-12-12",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/40fabd9b8a9623c3bbf4422fa63ed0c5.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-10-16",
+   "formato": "exercicio",
+   "data_registro": "2023-10-16"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2024-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/a9d1c8bd989b39f423fe47598048d85d.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-10-16",
+   "formato": "exercicio",
+   "data_registro": "2023-10-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-03-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/b52f9b821c5a6ba07817a4bddd6e22a3.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-12-12",
+   "formato": "exercicio",
+   "data_registro": "2023-12-12"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-07-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/41829ec69d10eda23ecc0362e638cf3e.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2023-12-12",
+   "formato": "exercicio",
+   "data_registro": "2023-12-12"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/ffcc5cf334dead7a41fa4c0bdea89334.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-12-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/58819327e2c801e460cf5f8ceff5761b.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2024-01-15",
+   "formato": "exercicio",
+   "data_registro": "2024-01-15"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/222a305c2af6bae809ff3f766af56f03.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2024-05-22",
+   "formato": "exercicio",
+   "data_registro": "2024-05-22"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/7f6bd26240383e8a4e2ec4617127d376.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2024-05-22",
+   "formato": "exercicio",
+   "data_registro": "2024-05-22"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/d3abe29ff8184c6b8791264aa01e1586.pdf",
+   "secretario": "HERNANDES ORTIZ",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2024-08-08",
+   "formato": "exercicio",
+   "data_registro": "2024-08-08"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-04-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/fef40b7854637f557ec4ae051aaab2d1.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-03",
+   "formato": "exercicio",
+   "data_registro": "2025-01-03"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-07-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/71fc60f69e49b71e830132223217d5ba.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-03",
+   "formato": "periodo",
+   "data_registro": "2025-01-03"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-04-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/0b5bc3761d9dab41a4843eded960b860.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-07",
+   "formato": "exercicio",
+   "data_registro": "2025-01-07"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-02-10",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/badd4a2fce39ddabcbd38a78003e5e04.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-09",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/1b3c1d600bf8425578073e7ba312d778.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/2f1df5446325a4def31e064d0566acfd.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/2c1aaa1ffbf9d06e67072db07c457bd9.pdf",
+   "secretario": "LUIZ EDUARDO DE PAULA GONCALVES",
+   "prefeito": "JOSÉ GILBERTO GARCIA",
+   "data_consulta": "2025-01-14",
+   "formato": "periodo",
+   "data_registro": "2025-01-14"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-05-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/44d9cba057a31fb38a40d48ad465e558.pdf",
+   "secretario": "JOZELI CHULLI DA SILVA MARTINS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2025-03-25",
+   "formato": "exercicio",
+   "data_registro": "2025-03-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/ec8230b85387082643aaa278c704bb7e.pdf",
+   "secretario": "JOZELI CHULLI DA SILVA MARTINS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2025-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-03-25"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-07-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/2eac56cd7c5869d5e3f946b8a963c0d6.pdf",
+   "secretario": "JOZELI CHULLI DA SILVA MARTINS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2025-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-03-25"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-10-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/f07ca858b241008f3853e3ad2be8fdc4.pdf",
+   "secretario": "JOZELI CHULLI DA SILVA MARTINS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-04",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/b76afa91c17fd46fbec168263764d22d.pdf",
+   "secretario": "JOZELI CHULLI DA SILVA MARTINS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2025-10-29",
+   "formato": "periodo",
+   "data_registro": "2025-07-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-07-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-29",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/ba8329e22612ac92b1d441f43623dd38.pdf",
+   "secretario": "HERMES JOSE DOS SANTOS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2026-03-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-06-08",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/ad7327e538cf0a1ee550caa0729a7e7e.pdf",
+   "secretario": "HERMES JOSE DOS SANTOS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2026-03-30",
+   "formato": "periodo",
+   "data_registro": "2026-03-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/e207101268fac7e0929eb2f4c0a147ed.pdf",
+   "secretario": "HERMES JOSE DOS SANTOS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-10-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/d00425e294cfdde3c1de7828eb3b1d67.pdf",
+   "secretario": "HERMES JOSE DOS SANTOS",
+   "prefeito": "LEANDRO FERREIRA LUIZ FEDOSSI",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/0f7b468201d6841c8306b5caba1b9f35.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/2c1aaa1ffbf9d06e67072db07c457bd9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/2f1df5446325a4def31e064d0566acfd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/58819327e2c801e460cf5f8ceff5761b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/6fadeee0e9ae8db4b85f58dc840e0226.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/71fc60f69e49b71e830132223217d5ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/fef40b7854637f557ec4ae051aaab2d1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500620/ffcc5cf334dead7a41fa4c0bdea89334.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/0b5bc3761d9dab41a4843eded960b860.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/0e730a1e897dea8abc24b42e71f63565.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/1b3c1d600bf8425578073e7ba312d778.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/222a305c2af6bae809ff3f766af56f03.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/2eac56cd7c5869d5e3f946b8a963c0d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/40fabd9b8a9623c3bbf4422fa63ed0c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/41829ec69d10eda23ecc0362e638cf3e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/44d9cba057a31fb38a40d48ad465e558.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/4b068d1dc10703cee89ad08b968970a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/7eb1403eb79cc2145e773bcbd2c928d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/7f6bd26240383e8a4e2ec4617127d376.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/800726066fcf346dfbff95d0a6953d67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/9717cf0164be7a81be397db765bb2b13.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/a9d1c8bd989b39f423fe47598048d85d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/ad7327e538cf0a1ee550caa0729a7e7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/b4ef691580a86942d9896f12c9bfccf8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/b52f9b821c5a6ba07817a4bddd6e22a3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/b76afa91c17fd46fbec168263764d22d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/ba8329e22612ac92b1d441f43623dd38.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/badd4a2fce39ddabcbd38a78003e5e04.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/d00425e294cfdde3c1de7828eb3b1d67.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/d3abe29ff8184c6b8791264aa01e1586.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/e207101268fac7e0929eb2f4c0a147ed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/ec8230b85387082643aaa278c704bb7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/f07ca858b241008f3853e3ad2be8fdc4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/fa95317ef1ada81dda0279354981d026.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T01:01"
+}

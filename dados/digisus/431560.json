@@ -1,0 +1,431 @@
+{
+ "retratos": [
+  {
+   "documento": "1º RDQA 2022",
+   "emissao": "2023-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/1ac32f37098690d59272bfcec82fcb4d.pdf",
+   "secretario": "MAICON DE BARROS LEMOS",
+   "prefeito": "ALEXANDRE DUARTE LINDENMEYER",
+   "data_consulta": "2022-05-19",
+   "formato": "exercicio",
+   "data_registro": "2022-05-19"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2025-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/daea010c04b7ab16905fffd4f62bb9cb.pdf",
+   "secretario": "MAICON DE BARROS LEMOS",
+   "prefeito": "ALEXANDRE DUARTE LINDENMEYER",
+   "data_consulta": "2022-05-19",
+   "formato": "exercicio",
+   "data_registro": "2022-05-19"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/837db8906692fe5df61334a0d54410ba.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2022-09-08",
+   "formato": "periodo",
+   "data_registro": "2022-09-08"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/e0ae405be6e84bcd983ab48d8126ec0d.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2022",
+   "emissao": "2023-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/04a66bc6846a821b8f02751fa7b23a4d.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-01-02",
+   "formato": "exercicio",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/2b04323955b16064bcfa6f413b09837d.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-01-02",
+   "formato": "periodo",
+   "data_registro": "2023-01-02"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-07-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/f459453a5fcddcc8830bf381851ba905.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "RAG 2022",
+   "emissao": "2023-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/df00fc4973aabf3485a8c790360b2732.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-02-10",
+   "formato": "exercicio",
+   "data_registro": "2023-02-10"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/41cd5d7136d287a9ef7d9e27af51dd9d.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "1º RDQA 2023",
+   "emissao": "2023-11-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/a1182f4773501ebff6b786f23092283b.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-07-11",
+   "formato": "exercicio",
+   "data_registro": "2023-07-11"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2023-10-31",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/0b40af3b075ae54c3b848f45d3cff577.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-10-16",
+   "formato": "exercicio",
+   "data_registro": "2023-10-16"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2024-02-01",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/11eb2ea0022a6948a50a74b405cde0ec.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2023-10-16",
+   "formato": "exercicio",
+   "data_registro": "2023-10-16"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-04-26",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/a3ee49b07ffb79b07b99fedde906249b.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-01-05",
+   "formato": "exercicio",
+   "data_registro": "2024-01-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-04-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/b7c0813724539f98cd05288cb72a7a8d.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-01-05",
+   "formato": "exercicio",
+   "data_registro": "2024-01-05"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/f03ce7830663c2ce672cadb231288964.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-01-05",
+   "formato": "exercicio",
+   "data_registro": "2024-01-05"
+  },
+  {
+   "documento": "RAG 2023",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/ff4d64937e898ad7eee9befd512e78b6.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-01-05",
+   "formato": "exercicio",
+   "data_registro": "2024-01-05"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-09-06",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/819104de60287cf4f748537bf0ba3424.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-05-02",
+   "formato": "exercicio",
+   "data_registro": "2024-05-02"
+  },
+  {
+   "documento": "1º RDQA 2024",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/1b425bf09292c071ada8493b4abaf288.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-05-02",
+   "formato": "exercicio",
+   "data_registro": "2024-05-02"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/424ada8759d8bb4122c45a6586bfb90a.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2024-12-02",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/bebe92a0393216ad6ab8a97d26caf461.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-09-18",
+   "formato": "exercicio",
+   "data_registro": "2024-09-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-02-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/dc923abf79bd2092d104c3d93539e62d.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-11-30",
+   "formato": "exercicio",
+   "data_registro": "2024-11-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-03-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/361854b8565b357cc2b74326efd060f5.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-11-30",
+   "formato": "exercicio",
+   "data_registro": "2024-11-30"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2025-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/37ecb5101fa591b236d568d081d54bf8.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-11-30",
+   "formato": "exercicio",
+   "data_registro": "2024-11-30"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2025-06-03",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/bcd7f92512321df16186880d1827fe08.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2024-11-30",
+   "formato": "exercicio",
+   "data_registro": "2024-11-30"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/505ab264c3f0e991843639ca329491ae.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2025-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-02-23"
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/9f997d0f775550d1bdefd764ba228fa9.pdf",
+   "secretario": "ZELIONARA PEREIRA BRANCO",
+   "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
+   "data_consulta": "2025-02-23",
+   "formato": "periodo",
+   "data_registro": "2025-02-23"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/8d98feaae356c1ea2aa10c5108f406a1.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/8f03fecbc7826e94f76af268e6ff1eac.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2025-09-30",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/8a7b6d11c070489ecf18c18f91811ae0.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-05-17",
+   "formato": "periodo",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-01-27",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/49d2e36918d080924e19ec421d5895a4.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-05-17",
+   "formato": "periodo",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/28019a47e4e984970d9dbb7956f2bd16.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-05-17",
+   "formato": "periodo",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-03-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/cf36ed4285692eec05210d11a4cd38ab.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-05-17",
+   "formato": "periodo",
+   "data_registro": "2025-05-17"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/714eef916920dfbeca11abc278409b6e.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/92fbd58fe077d7d0e4a858f2ec65b9df.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-03-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/aeeb30e07d2a33fa5aa2ca0874632cea.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2025-06-03",
+   "formato": "periodo",
+   "data_registro": "2025-06-03"
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-05-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/95f5f72facacd3bb4c04a67dd667fc8e.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-09-28",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/481659009e79a606b5b7bb5a48c9c128.pdf",
+   "secretario": "JULIANA ACOSTA SANTORUM",
+   "prefeito": "DARLENE TORRADA PEREIRA",
+   "data_consulta": "2026-07-08",
+   "formato": "periodo",
+   "data_registro": "2026-07-08",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  }
+ ],
+ "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/361854b8565b357cc2b74326efd060f5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/505ab264c3f0e991843639ca329491ae.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/9f997d0f775550d1bdefd764ba228fa9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/b7c0813724539f98cd05288cb72a7a8d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/bcd7f92512321df16186880d1827fe08.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/df00fc4973aabf3485a8c790360b2732.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/f459453a5fcddcc8830bf381851ba905.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/431560/ff4d64937e898ad7eee9befd512e78b6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/04a66bc6846a821b8f02751fa7b23a4d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/0b40af3b075ae54c3b848f45d3cff577.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/11eb2ea0022a6948a50a74b405cde0ec.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/1ac32f37098690d59272bfcec82fcb4d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/1b425bf09292c071ada8493b4abaf288.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/28019a47e4e984970d9dbb7956f2bd16.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/2b04323955b16064bcfa6f413b09837d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/37ecb5101fa591b236d568d081d54bf8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/41cd5d7136d287a9ef7d9e27af51dd9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/424ada8759d8bb4122c45a6586bfb90a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/481659009e79a606b5b7bb5a48c9c128.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/49d2e36918d080924e19ec421d5895a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/714eef916920dfbeca11abc278409b6e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/819104de60287cf4f748537bf0ba3424.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/837db8906692fe5df61334a0d54410ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/8a7b6d11c070489ecf18c18f91811ae0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/8d98feaae356c1ea2aa10c5108f406a1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/8f03fecbc7826e94f76af268e6ff1eac.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/92fbd58fe077d7d0e4a858f2ec65b9df.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/95f5f72facacd3bb4c04a67dd667fc8e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/a1182f4773501ebff6b786f23092283b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/a3ee49b07ffb79b07b99fedde906249b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/aeeb30e07d2a33fa5aa2ca0874632cea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/bebe92a0393216ad6ab8a97d26caf461.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/cf36ed4285692eec05210d11a4cd38ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/daea010c04b7ab16905fffd4f62bb9cb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/dc923abf79bd2092d104c3d93539e62d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/e0ae405be6e84bcd983ab48d8126ec0d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/f03ce7830663c2ce672cadb231288964.pdf"
+ ],
+ "versao_leitor": 2,
+ "atualizado_em": "2026-12-17T01:25"
+}
