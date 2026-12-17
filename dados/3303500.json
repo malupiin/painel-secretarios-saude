@@ -1,0 +1,58 @@
+{
+ "municipio": "Nova Iguaçu",
+ "uf": "RJ",
+ "ibge": "3303500",
+ "diarios": 1062,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Luiz Carlos Nobre Cavalcanti",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-05",
+   "ultima_assinatura": "2026-12-15",
+   "n_publicacoes": 1521,
+   "dias_com_assinatura": 468,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3303500/2023-01-05/7712a7be3efb0f2ff323e2180ff13f0e72d0b67a.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3303500/2026-12-15/51b2b570e2f9c682e2e609aca5fb4be3ebe79999.pdf",
+   "data_entrada": "2023-01-05",
+   "data_saida": "2026-12-15",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-05",
+     "trecho": " partir da sua publicação. Nova Iguaçu, 03 de janeiro de 2023. LUIZ CARLOS NOBRE CAVALCANTI Secretário Municipal de Saúde Id. 00027/2023 SEÇÃO 3 – LICI",
+     "url": "https://data.queridodiario.ok.org.br/3303500/2023-01-05/7712a7be3efb0f2ff323e2180ff13f0e72d0b67a.pdf"
+    },
+    {
+     "data": "2026-12-15",
+     "trecho": "tos processuais. Nova Iguaçu – RJ, 11 de dezembro de 2026. LUIZ CARLOS NOBRE CAVALCANTI SECRETÁRIO MUNICIPAL DE SAÚDE Id. 08005/2026 NOTIFICAÇÃO",
+     "url": "https://data.queridodiario.ok.org.br/3303500/2026-12-15/51b2b570e2f9c682e2e609aca5fb4be3ebe79999.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LUIZ CARLOS NOBRE CAVALCANTI",
+   "trecho": "ribui- ções que lhe confere a legislação em vigor, RESOLVE: Nomear LUIZ CARLOS NOBRE CAVALCANTI, para ocupar o cargo em comissão de Secretário Municipal de Saúde, símbolo SM (1875), da Se- cretaria Municipal de Saúde, a contar de 01/01/2025.",
+   "url": "https://data.queridodiario.ok.org.br/3303500/2025-01-02/0a4d2e8116a0f9e1bd0ad7cca097b30e289908de.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T21:20"
+ }
+}

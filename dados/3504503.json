@@ -1,0 +1,58 @@
+{
+ "municipio": "Avaré",
+ "uf": "SP",
+ "ibge": "3504503",
+ "diarios": 1369,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-14",
+ "periodos": [
+  {
+   "nome": "Roslindo Wilson Machado",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2026-12-14",
+   "n_publicacoes": 2998,
+   "dias_com_assinatura": 649,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3504503/2023-01-03/1adfa8f21e30ca83a6fe856987f81c9f15ec9c06.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3504503/2026-12-14/d7ff5ca09e5f11e3ffa2d6d71b5a2b73ac7a14dc.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2026-12-14",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": "s): 15528,15543,25121/2022 Valor: R$ 4.971,72 Avaré, 03 de janeiro de 2.023 Roslindo Wilson Machado Secretário Municipal de Saúde JUSTIFICATIVA (inversão de ordem cronol",
+     "url": "https://data.queridodiario.ok.org.br/3504503/2023-01-03/1adfa8f21e30ca83a6fe856987f81c9f15ec9c06.pdf"
+    },
+    {
+     "data": "2026-12-14",
+     "trecho": "ica nº. 010/2026 – Processo nº. 285/2026. Homologado em: 03/12/2026. Roslindo Wilson Machado – Secretário Municipal de Saúde, no uso das atribuições que lhe são con",
+     "url": "https://data.queridodiario.ok.org.br/3504503/2026-12-14/d7ff5ca09e5f11e3ffa2d6d71b5a2b73ac7a14dc.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ROSLINDO WILSON MACHADO",
+   "trecho": "º 2248 Prefeito: Joselyr B. Costa Silvestre Artigo 1º. Fica nomeado, a partir de 01 de janeiro de 2025, o Sr. ROSLINDO WILSON MACHADO, para exercer as atribuições do cargo de SECRETÁRIO MUNICIPAL DE SAÚDE nos termos do Anexo III, da Lei Complementar nº 126, de 02 de junho de 2010, al",
+   "url": "https://data.queridodiario.ok.org.br/3504503/2025-01-01/479e5537bc9dbb527fa19165fc70b94a2a1bec43.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T21:41"
+ }
+}

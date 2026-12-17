@@ -1,0 +1,48 @@
+{
+ "municipio": "Piranguinho",
+ "uf": "MG",
+ "ibge": "3151008",
+ "diarios": 647,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-14",
+ "periodos": [
+  {
+   "nome": "Mariana Rangel Gonzaga Ribeiro",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-17",
+   "ultima_assinatura": "2026-12-14",
+   "n_publicacoes": 20,
+   "dias_com_assinatura": 12,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3151008/2023-04-17/109e3490b3b5ed3680124c1da37f8ce2268fa418.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3151008/2026-12-14/a10824b2201e6a8c8059a358875745cfd60fa1ed.pdf",
+   "data_entrada": "2023-04-17",
+   "data_saida": "2026-12-14",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-04-17",
+     "trecho": "pela Lei Orgânica Municipal, DECRETA: Art. 1º Fica nomeado, Mariana Rangel Gonzaga Ribeiro, Secretária Municipal de Saúde e Promoção Social como gestora do Fun",
+     "url": "https://data.queridodiario.ok.org.br/3151008/2023-04-17/109e3490b3b5ed3680124c1da37f8ce2268fa418.pdf"
+    },
+    {
+     "data": "2026-12-14",
+     "trecho": "de do Município de Piranguinho, com os seguintes membros: I - Mariana Rangel Gonzaga Ribeiro - Secretária Municipal de Saúde e Promoção Social II – Sabrina Pires ",
+     "url": "https://data.queridodiario.ok.org.br/3151008/2026-12-14/a10824b2201e6a8c8059a358875745cfd60fa1ed.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T01:34"
+ }
+}

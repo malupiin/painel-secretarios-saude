@@ -1,0 +1,99 @@
+{
+ "municipio": "Águas de São Pedro",
+ "uf": "SP",
+ "ibge": "3500600",
+ "diarios": 1149,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-15",
+ "periodos": [
+  {
+   "nome": "Leticia Salvador",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-27",
+   "ultima_assinatura": "2026-12-11",
+   "n_publicacoes": 186,
+   "dias_com_assinatura": 117,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3500600/2023-06-27/ebe9ca27b24dc6dca0bd3e73722f15d1abe4a1f5.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3500600/2026-12-11/34da4e135d2e4e507d9dde82e15e7665d565625f.pdf",
+   "data_entrada": "2023-06-27",
+   "data_saida": "2026-12-11",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-06-27",
+     "trecho": " junho do ano de dois mil e vinte e três. JOÃO VICTOR BARBOZA Prefeito Municipal LETICIA SALVADOR Secretária de Saúde PORTARIA Nº 226 - DE 26 DE JUNHO DE 20",
+     "url": "https://data.queridodiario.ok.org.br/3500600/2023-06-27/ebe9ca27b24dc6dca0bd3e73722f15d1abe4a1f5.pdf"
+    },
+    {
+     "data": "2026-12-11",
+     "trecho": " dois mil e vinte e seis. JOÃO VICTOR BARBOZA Prefeito Municipal LETICIA SALVADOR Secretária de Saúde LETICIA SALVADOR:29 631673855",
+     "url": "https://data.queridodiario.ok.org.br/3500600/2026-12-11/34da4e135d2e4e507d9dde82e15e7665d565625f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Edison Xavier",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-05",
+   "ultima_assinatura": "2023-06-06",
+   "n_publicacoes": 41,
+   "dias_com_assinatura": 18,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3500600/2023-01-05/9a1f6af320bf13efba4525774d7f426c9cf77c3f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3500600/2023-06-06/4b85bbbef0b9878c87305b901e4c95214a984caf.pdf",
+   "data_entrada": "2023-01-05",
+   "data_saida": "2023-06-06",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-05",
+     "trecho": "e janeiro do ano de dois mil e vinte e três. JOÃO VICTOR BARBOZA Prefeito Municipal EDISON XAVIER Secretário de Saúde PORTARIA Nº 2 - DE 04 DE JANEIRO DE 20",
+     "url": "https://data.queridodiario.ok.org.br/3500600/2023-01-05/9a1f6af320bf13efba4525774d7f426c9cf77c3f.pdf"
+    },
+    {
+     "data": "2023-06-06",
+     "trecho": " de junho do ano de dois mil e vinte e três. JOÃO VICTOR BARBOZA Prefeito Municipal EDISON XAVIER Secretário de Saúde 06/06/2023 D ocum ento assinado po",
+     "url": "https://data.queridodiario.ok.org.br/3500600/2023-06-06/4b85bbbef0b9878c87305b901e4c95214a984caf.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-06-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "Letícia Salvador",
+   "trecho": "refeito Municipal PORTARIA Nº 208 - DE 06 DE JUNHO DE 2023. Designa a servidora efetiva Letícia Salvador para exercer cargo de Secretária de Saúde. JOÃO VICTOR BARBOZA Prefeito do Município da Estância Hidromineral de Águas de",
+   "url": "https://data.queridodiario.ok.org.br/3500600/2023-06-07/50659372ce2a9f4d297485c3993341ceb35edafc.pdf"
+  },
+  {
+   "data": "2023-06-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "Letícia Salvador",
+   "trecho": "ções que lhe são conferidas por Lei. R E S O L V E: Art. 1º Designar a servidora efetiva Letícia Salvador portadora do CPF: ***.***.***-**, e PASEP: 126.18220.26/0, para exercer o cargo de Secretária de Saúde, provimento em comissão, referência “C-6”. Art. 2º A Secretaria de Administraçã",
+   "url": "https://data.queridodiario.ok.org.br/3500600/2023-06-07/50659372ce2a9f4d297485c3993341ceb35edafc.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T21:27"
+ }
+}

@@ -1,0 +1,807 @@
+{
+ "municipio": "Saquarema",
+ "uf": "RJ",
+ "ibge": "3305505",
+ "diarios": 951,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Antonio Peres Alves",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-27",
+   "ultima_assinatura": "2026-12-16",
+   "n_publicacoes": 334,
+   "dias_com_assinatura": 329,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-02-27/ba924193c1a2918db39aa33ce5dba0afef335910.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2026-12-16/23d36b40078aa77e2117855e9a1e052feda5396d.pdf",
+   "data_entrada": "2025-02-27",
+   "data_saida": "2026-12-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-02-27",
+     "trecho": " Ricardo de Almeida Pereira Secretário Municipal de Relações Institucionais Antonio Peres Alves Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-02-27/ba924193c1a2918db39aa33ce5dba0afef335910.pdf"
+    },
+    {
+     "data": "2026-12-16",
+     "trecho": "Guilherme Ferreira Oliveira Secretário Municipal de Relações Institucionais Antonio Peres Alves Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-12-16/23d36b40078aa77e2117855e9a1e052feda5396d.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-08-20",
+   "ultima_assinatura": "2026-08-21",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2026-08-20/4bd1184ced30aa72e774daccbe58c9b3324e54da.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2026-08-21/4bb4af9fbd64cfba2fff73b2c961383f06275768.pdf",
+   "data_entrada": "2026-08-20",
+   "data_saida": "2026-08-21",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-08-20",
+     "trecho": "0; ND 3.3.90.39.19.00; Fonte 1600. Saquarema, 13 de agosto de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO 2º TERMO ADITIVO DE PRORR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-08-20/4bd1184ced30aa72e774daccbe58c9b3324e54da.pdf"
+    },
+    {
+     "data": "2026-08-21",
+     "trecho": "; ND 4.4.90.52.29.00; Fonte 1635. Saquarema, 10 de agosto de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO CONTRATO N° 050/2026 Proc",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-08-21/4bb4af9fbd64cfba2fff73b2c961383f06275768.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-05-29",
+   "ultima_assinatura": "2026-06-01",
+   "n_publicacoes": 15,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2026-05-29/196b24a76393981124a6f487393e499d4cc82875.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2026-06-01/bd691697102551cdeebd1f2b801a2f49e478603b.pdf",
+   "data_entrada": "2026-05-29",
+   "data_saida": "2026-06-01",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-05-29",
+     "trecho": "o de 2026 Valor Total: R$ 168.919,97. Saquarema, 4 de maio de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. 41 Cola Composição: Acetato De ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-05-29/196b24a76393981124a6f487393e499d4cc82875.pdf"
+    },
+    {
+     "data": "2026-06-01",
+     "trecho": ".121; ND 3.3.50.43.01.00.00; FR 1501. Saquarema, 12 de maio de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO TERMO DE DESTITUIÇÃO E ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-06-01/bd691697102551cdeebd1f2b801a2f49e478603b.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-05-07",
+   "ultima_assinatura": "2026-05-12",
+   "n_publicacoes": 34,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2026-05-07/18aa7ab2a81876bbedd55d74bcd9e8903d92e5a3.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2026-05-12/f9f35d978858c0bfce655b98c5ce9752c7f23bf2.pdf",
+   "data_entrada": "2026-05-07",
+   "data_saida": "2026-05-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-05-07",
+     "trecho": "74, inciso V, da Lei nº 14.133/2021. Saquarema, 9 de abril de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO CONTRATO DE LOCAÇÃO DE IM",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-05-07/18aa7ab2a81876bbedd55d74bcd9e8903d92e5a3.pdf"
+    },
+    {
+     "data": "2026-05-12",
+     "trecho": "arantia Valor Total: R$ 348.532,00. Saquarema, 13 de abril de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DA ATA DE REGISTRO DE PREÇOS",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-05-12/f9f35d978858c0bfce655b98c5ce9752c7f23bf2.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2026-03-24",
+   "ultima_assinatura": "2026-03-25",
+   "n_publicacoes": 12,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2026-03-24/42fce5b00c94db2b36cb11c549121a2b9a695931.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2026-03-25/c90f38fc5aa8d3b9cf22c0c9c9a8367027032032.pdf",
+   "data_entrada": "2026-03-24",
+   "data_saida": "2026-03-25",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-03-24",
+     "trecho": " 142, foram declarados fracassados. Saquarema, 10 de março de 2026. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO 6º TERMO ADITIVO DE PRORR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-03-24/42fce5b00c94db2b36cb11c549121a2b9a695931.pdf"
+    },
+    {
+     "data": "2026-03-25",
+     "trecho": "I da Lei Federal nº 14.133/2021. Saquarema, 30 de dezembro de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. *Omitido do Diário Oficial de Saquarem",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2026-03-25/c90f38fc5aa8d3b9cf22c0c9c9a8367027032032.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-10-17",
+   "ultima_assinatura": "2025-10-20",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-10-17/6183e810cdfd07292282a125d0ba840edaff460c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-10-20/5e7cac26171e2ada9f5d83fc07e9ef492d75f0bb.pdf",
+   "data_entrada": "2025-10-17",
+   "data_saida": "2025-10-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-10-17",
+     "trecho": "ND 3.3.90.30.01.00; Fonte 150002. Saquarema, 13 de outubro de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO 3º TERMO ADITIVO DE PRORR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-10-17/6183e810cdfd07292282a125d0ba840edaff460c.pdf"
+    },
+    {
+     "data": "2025-10-20",
+     "trecho": ", inciso V da Lei nº 14.133/2021. Saquarema, 26 de setembro de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO 1º TERMO ADITIVO DO CONTR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-10-20/5e7cac26171e2ada9f5d83fc07e9ef492d75f0bb.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-10-01",
+   "ultima_assinatura": "2025-10-03",
+   "n_publicacoes": 20,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-10-01/b55a2a71af43b402e6c0f03345457e4b024fb725.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-10-03/1e6ae55e3cd51b49ed00fa7f22fd9d35b678e50f.pdf",
+   "data_entrada": "2025-10-01",
+   "data_saida": "2025-10-03",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-10-01",
+     "trecho": " inciso V, da Lei nº 14.133/2021. Saquarema, 10 de setembro de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO CONTRATO DE LOCAÇÃO DE IM",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-10-01/b55a2a71af43b402e6c0f03345457e4b024fb725.pdf"
+    },
+    {
+     "data": "2025-10-03",
+     "trecho": "Saquarema Fabricio Simões Veloso Secretário de Saúde de Araruama João Alberto Teixeira de Oliveira Secretário de Saúde de Saquarema Nataly da Rocha Queiroz, S",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-10-03/1e6ae55e3cd51b49ed00fa7f22fd9d35b678e50f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-09-19",
+   "ultima_assinatura": "2025-09-22",
+   "n_publicacoes": 15,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-09-19/e0bcde2f14dc1312359d819d08e9d276ac443c18.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-09-22/66a6348e6399712645bf2fc139c2bd06092c7655.pdf",
+   "data_entrada": "2025-09-19",
+   "data_saida": "2025-09-22",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-09-19",
+     "trecho": "quarema Valor Total: R$ 28.859,48. Saquarema, 25 de agosto de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DA ATA DE REGISTRO DE PREÇOS",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-09-19/e0bcde2f14dc1312359d819d08e9d276ac443c18.pdf"
+    },
+    {
+     "data": "2025-09-22",
+     "trecho": " ND 3.3.90.39.10.00; Fonte 163500. Saquarema, 18 de agosto de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO TERMO DE DESIG- NAÇÃO DE G",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-09-22/66a6348e6399712645bf2fc139c2bd06092c7655.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-07-29",
+   "ultima_assinatura": "2025-07-30",
+   "n_publicacoes": 13,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-07-29/557a834482117ecd561023d2caf63aa8859f0e5f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-07-30/f80a41091b1b8cd7b6d683299fe301104e7fd6d8.pdf",
+   "data_entrada": "2025-07-29",
+   "data_saida": "2025-07-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-07-29",
+     "trecho": "o V, da Lei Federal nº 14.133/2021. Saquarema, 18 de junho de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO 1º TERMO ADITIVO DO CONTR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-07-29/557a834482117ecd561023d2caf63aa8859f0e5f.pdf"
+    },
+    {
+     "data": "2025-07-30",
+     "trecho": "remenses. Valor Total: R$ 5.117,25. Saquarema, 17 de junho de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DA ATA DE REGISTRO DE PREÇOS",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-07-30/f80a41091b1b8cd7b6d683299fe301104e7fd6d8.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-06-17",
+   "ultima_assinatura": "2025-06-18",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-06-17/70756451cfd2e32460c7032ca634b6892f03380c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-06-18/683c69805d8301ac1077c089c544ab250626b560.pdf",
+   "data_entrada": "2025-06-17",
+   "data_saida": "2025-06-18",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Antonio Peres Alves",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-06-17",
+     "trecho": "5 III da Lei Federal nº 14.133/2021. Saquarema, 27 de maio de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRAT",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-06-17/70756451cfd2e32460c7032ca634b6892f03380c.pdf"
+    },
+    {
+     "data": "2025-06-18",
+     "trecho": "5; ND 3.3.90.30.02.00; Fonte 163500. Saquarema, 29 de maio de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO TERMO DE DESIG- NAÇÃO DE G",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-06-18/683c69805d8301ac1077c089c544ab250626b560.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Antonio Peres Alves",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-02-06",
+   "ultima_assinatura": "2025-02-12",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-02-06/76cc4baf6273b16859a1444fe71fdf965e5c9adf.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-02-12/67c76c7979284f95d3c064bfff8319b06a75278f.pdf",
+   "data_entrada": "2025-02-06",
+   "data_saida": "2025-02-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de João Alberto Teixeira Oliveira",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-02-06",
+     "trecho": " Ricardo de Almeida Pereira Secretário Municipal de Relações Institucionais Antonio Peres Alves Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-02-06/76cc4baf6273b16859a1444fe71fdf965e5c9adf.pdf"
+    },
+    {
+     "data": "2025-02-12",
+     "trecho": " Ricardo de Almeida Pereira Secretário Municipal de Relações Institucionais Antonio Peres Alves Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-02-12/67c76c7979284f95d3c064bfff8319b06a75278f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Antonio Peres Alves",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-01-06",
+   "ultima_assinatura": "2025-01-30",
+   "n_publicacoes": 18,
+   "dias_com_assinatura": 17,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2025-01-06/6d899460efa0705e3b6783bff02fcab3ffde94fd.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-01-30/ff86deef45a7b6f6a4452be77b7a02cf46e1d326.pdf",
+   "data_entrada": "2025-01-06",
+   "data_saida": "2025-01-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de João Alberto Teixeira Oliveira",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-06",
+     "trecho": " Ricardo de Almeida Pereira Secretário Municipal de Relações Institucionais Antonio Peres Alves Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-01-06/6d899460efa0705e3b6783bff02fcab3ffde94fd.pdf"
+    },
+    {
+     "data": "2025-01-30",
+     "trecho": " Ricardo de Almeida Pereira Secretário Municipal de Relações Institucionais Antonio Peres Alves Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-01-30/ff86deef45a7b6f6a4452be77b7a02cf46e1d326.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-08-09",
+   "ultima_assinatura": "2025-02-26",
+   "n_publicacoes": 288,
+   "dias_com_assinatura": 127,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-08-09/5c67a2751c9d80ad4c0fc1ba535bc8b4e196f1ea.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2025-02-26/56fbdebd079846a904da1cc15bae22b3b92a89f9.pdf",
+   "data_entrada": "2023-08-09",
+   "data_saida": "2025-02-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-08-09",
+     "trecho": "0.39.37.00; Fonte 150002. Data da Assinatura: 28 de julho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DO TERMO DE DES- TITUIÇÃO E D",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-08-09/5c67a2751c9d80ad4c0fc1ba535bc8b4e196f1ea.pdf"
+    },
+    {
+     "data": "2025-02-26",
+     "trecho": "tame como licitação fracassada. Saquarema, 24 de fevereiro de 2025. João Alberto Teixeira Oliveira Secretário Municipal de Saúde. EXTRATO DO 1º TERMO DE APOSTILAMENTO",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2025-02-26/56fbdebd079846a904da1cc15bae22b3b92a89f9.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-07-27",
+   "ultima_assinatura": "2023-07-28",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-07-27/8259fe02297e4f7d664b1a45de20db16bd4e7af5.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-07-28/094106661070757ad9d123119d3fca1f2108b939.pdf",
+   "data_entrada": "2023-07-27",
+   "data_saida": "2023-07-28",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-07-27",
+     "trecho": "90.30.05.00; Fonte 150100. Data da Assinatura: 11 de julho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE TERMO DE DESIGNAÇÃO DE ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-07-27/8259fe02297e4f7d664b1a45de20db16bd4e7af5.pdf"
+    },
+    {
+     "data": "2023-07-28",
+     "trecho": "elefone: (22) 2655-6400, ramal 215. Saquarema, 27 de julho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DO TERMO DE RATIFICO DE DISP",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-07-28/094106661070757ad9d123119d3fca1f2108b939.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-07-17",
+   "ultima_assinatura": "2023-07-19",
+   "n_publicacoes": 17,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-07-17/587bd13707b3cb510814e02e4db6c198da9dcc08.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-07-19/ba6c478e0b4e1b8993f04500f6c8a00fe13e7b71.pdf",
+   "data_entrada": "2023-07-17",
+   "data_saida": "2023-07-19",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-07-17",
+     "trecho": "o I, da Lei Federal nº 8.666/93. Saquarema, 14 de julho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE CONTRATO N° 036/2023",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-07-17/587bd13707b3cb510814e02e4db6c198da9dcc08.pdf"
+    },
+    {
+     "data": "2023-07-19",
+     "trecho": ", ambos da Lei Federal nº 8.666/93. Saquarema, 24 de maio de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE 3º TERMO ADITIVO AO CONTR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-07-19/ba6c478e0b4e1b8993f04500f6c8a00fe13e7b71.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-07-07",
+   "ultima_assinatura": "2023-07-12",
+   "n_publicacoes": 17,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-07-07/4eb5bc4a34424d0f26d77349f96d541a6f344e54.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-07-12/813cc6c9c92c60332a6570da3f72cb4e59d8931b.pdf",
+   "data_entrada": "2023-07-07",
+   "data_saida": "2023-07-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-07-07",
+     "trecho": "0.32.07.00; Fonte 163500. Data da Assinatura: 22 de junho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE CONTRATO N° 033/2023 Proc",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-07-07/4eb5bc4a34424d0f26d77349f96d541a6f344e54.pdf"
+    },
+    {
+     "data": "2023-07-12",
+     "trecho": "ciso X, da Lei Federal nº 8.666/93. Saquarema, 22 de junho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE CONTRATO DE LOCAÇÃO DE ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-07-12/813cc6c9c92c60332a6570da3f72cb4e59d8931b.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-06-26",
+   "ultima_assinatura": "2023-06-27",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-06-26/896d0e1176e85ec6c72052688b84a267bcbecc56.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-06-27/74b8c44611f68b95114fea8de112d11e6af951f9.pdf",
+   "data_entrada": "2023-06-26",
+   "data_saida": "2023-06-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-26",
+     "trecho": "lefone: (22) 2655-6400, ramal 215. Saquarema, 23 de junho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE CONTRATO N° 138/2023 Proc",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-06-26/896d0e1176e85ec6c72052688b84a267bcbecc56.pdf"
+    },
+    {
+     "data": "2023-06-27",
+     "trecho": "0.32.07.00; Fonte 163500. Data da Assinatura: 15 de junho de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE TERMO DE DESIGNAÇÃO DE ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-06-27/74b8c44611f68b95114fea8de112d11e6af951f9.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-05-22",
+   "ultima_assinatura": "2023-05-26",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-05-22/1e3dd57a99cdfe35616fee47ab7f2b37c3bd3593.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-05-26/225adff537ed0981d1e1c883422005378194297f.pdf",
+   "data_entrada": "2023-05-22",
+   "data_saida": "2023-05-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-22",
+     "trecho": "Telefone: (22) 2655-6400, ramal 215. Saquarema, 19 de maio de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. COMISSÃO ESPECIAL DE PREGÃO - AVISO ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-05-22/1e3dd57a99cdfe35616fee47ab7f2b37c3bd3593.pdf"
+    },
+    {
+     "data": "2023-05-26",
+     "trecho": ".90.39.10.00; Fonte 150002. Data da Assinatura: 15 de maio de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DO 1º TERMO ADITIVO DE SUPR",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-05-26/225adff537ed0981d1e1c883422005378194297f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-04-11",
+   "ultima_assinatura": "2023-04-17",
+   "n_publicacoes": 23,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-04-11/db63f4629c156a6613451670f5f43e54937cb19c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-04-17/5f3f9558e445acec823ed715f0237548c7190047.pdf",
+   "data_entrada": "2023-04-11",
+   "data_saida": "2023-04-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-04-11",
+     "trecho": "0.52.42.00; Fonte 162100. Data da Assinatura: 24 de março de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE TERMO DE DESIGNAÇÃO DE ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-04-11/db63f4629c156a6613451670f5f43e54937cb19c.pdf"
+    },
+    {
+     "data": "2023-04-17",
+     "trecho": "e- centos e noventa e cinco reais). Saquarema, 12 de abril de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE CONTRATO N° 022/2023 Proc",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-04-17/5f3f9558e445acec823ed715f0237548c7190047.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-04-03",
+   "ultima_assinatura": "2023-04-04",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-04-03/449d5e9b9a99a0da73f1bb49adac09ee0da83578.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-04-04/b86eec961813a0f12fec3f31bcd4c9fffc3c8618.pdf",
+   "data_entrada": "2023-04-03",
+   "data_saida": "2023-04-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-04-03",
+     "trecho": "0.39.06.00; Fonte 163500. Data da Assinatura: 15 de março de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE TERMO DE DESIGNAÇÃO DE ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-04-03/449d5e9b9a99a0da73f1bb49adac09ee0da83578.pdf"
+    },
+    {
+     "data": "2023-04-04",
+     "trecho": " reais e noventa e sete centavos). Saquarema, 20 de março de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE 6º TERMO ADITIVO DE ACRÉS",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-04-04/b86eec961813a0f12fec3f31bcd4c9fffc3c8618.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-03-24",
+   "ultima_assinatura": "2023-03-28",
+   "n_publicacoes": 16,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-03-24/742fdd8ca129a908e02e745319f6c2f935beff09.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-03-28/a5f264932e4cbc8d5faab6bbdecbda6989c47246.pdf",
+   "data_entrada": "2023-03-24",
+   "data_saida": "2023-03-28",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-24",
+     "trecho": ".52.99.00; Fonte 162100. Data da Assinatura: 09 de março de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE TERMO DE DESIGNAÇÃO DE ",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-03-24/742fdd8ca129a908e02e745319f6c2f935beff09.pdf"
+    },
+    {
+     "data": "2023-03-28",
+     "trecho": ".20.00; Fonte 163500. Data da Assinatura: 27 de fevereiro de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde EXTRATO DE TERMO DE DESTITUIÇÃO E DES",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-03-28/a5f264932e4cbc8d5faab6bbdecbda6989c47246.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Alberto Teixeira Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-02-03",
+   "ultima_assinatura": "2023-02-06",
+   "n_publicacoes": 13,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-02-03/020c1923e27d569cee08cb799f402670e80af06c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-02-06/01c52fdaa0b9ecd698b9d354761cde384557f612.pdf",
+   "data_entrada": "2023-02-03",
+   "data_saida": "2023-02-06",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de José Carlos Martins",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-03",
+     "trecho": ".30.99.00. Fonte 1635. Data da Assinatura: 15 de dezembro de 2022. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE CONTRATO N° 070/2022 Proc",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-02-03/020c1923e27d569cee08cb799f402670e80af06c.pdf"
+    },
+    {
+     "data": "2023-02-06",
+     "trecho": "9.10.00; Fonte 163500. Data da Assinatura: 31 de janeiro de 2023. João Alberto Teixeira Oliveira. Secretário Municipal de Saúde. EXTRATO DE TERMO DE DESIGNAÇÃO DE FI",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-02-06/01c52fdaa0b9ecd698b9d354761cde384557f612.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "José Carlos Martins",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2023-08-04",
+   "n_publicacoes": 114,
+   "dias_com_assinatura": 98,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3305505/2023-01-02/d56a1c68e6a1d77edd17f85f701fe5daff5adab1.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3305505/2023-08-04/c1ec8e7b31ff846f5e0e8328f8b4066e778f27a3.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2023-08-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "unicipal de Gabinete Patrícia dos Reis Silva Secretário Municipal de Governo José Carlos Martins Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-01-02/d56a1c68e6a1d77edd17f85f701fe5daff5adab1.pdf"
+    },
+    {
+     "data": "2023-08-04",
+     "trecho": "unicipal de Gabinete Patrícia dos Reis Silva Secretário Municipal de Governo José Carlos Martins Secretário Municipal de Saúde João Alberto Teixeira Oliveira Secretá",
+     "url": "https://data.queridodiario.ok.org.br/3305505/2023-08-04/c1ec8e7b31ff846f5e0e8328f8b4066e778f27a3.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-08-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "JOAO ALBERTO TEI",
+   "trecho": "7 e 68, VI, da Lei Orgânica do Mu- nicípio, RESOLVE Art. 1º Exonerar JOAO ALBERTO TEI- XEIRA OLIVEIRA, matrícula nº 80101, do cargo comissionado de SECRETÁRIO MUNICIPAL DE SAÚDE, vinculado à Se- cretaria Municipal de Saúde, produzindo seus efeitos a partir ",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2024-08-02/048d08ef40bfdf24ca39e2cab8efd242d846c673.pdf"
+  },
+  {
+   "data": "2024-08-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RAFAEL ALMARÁZ LAU",
+   "trecho": " OFICIAL DO MUNICÍPIO DE SAQUAREMA nicípio, RESOLVE Art. 1º Nomear RAFAEL ALMARÁZ LAU- RIA, ao cargo de AGENTE PÚBLICO na função de SECRETÁRIO MUNICIPAL DE SAÚDE, Símbolo SM, vinculado à Se- cretaria Municipal de Saúde, produzindo seus efeit",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2024-08-02/048d08ef40bfdf24ca39e2cab8efd242d846c673.pdf"
+  },
+  {
+   "data": "2024-08-10",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "João Alberto Teixeira Oliveira",
+   "trecho": "elo art. 67 e 68, VI, da Lei Orgânica do Município; RESOLVE Nomear João Alberto Teixeira Oliveira para exercer o cargo de agente político de Secretário Municipal de Saúde, Símbolo SM, vinculado à Secretaria Municipal de Saúde, a partir desta data. Re",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2024-08-10/934788a1cd3bba28f9c350e130c0797c79619740.pdf"
+  },
+  {
+   "data": "2024-12-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "João Alberto Teixeira Oliveira",
+   "trecho": "elo art. 67 e 68, VI, da Lei Orgânica do Município; RESOLVE Exonerar João Alberto Teixeira Oliveira, matrícula nº 80101, do cargo de agente político de Secretário Municipal de Saúde, Símbolo SM, a partir desta data. Registre-se, publique-se e cumpra-se. Saquare",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2024-12-31/84da72dba8da01e38e1271df76817c06c962c492.pdf"
+  },
+  {
+   "data": "2024-12-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "João Alberto Teixeira Oliveira",
+   "trecho": "elo art. 67 e 68, VI, da Lei Orgânica do Município; RESOLVE Exonerar João Alberto Teixeira Oliveira, matrícula nº 80101, do cargo de agente político de Secretário Municipal de Saúde, Símbolo SM, a partir desta data. Registre-se, publique-se e cumpra-se. Saquare",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2024-12-31/84da72dba8da01e38e1271df76817c06c962c492.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "João Alberto Teixeira Oliveira",
+   "trecho": "elo art. 67 e 68, VI, da Lei Orgânica do Município; RESOLVE Nomear João Alberto Teixeira Oliveira, para exercer o cargo de agente político de Secretário Municipal de Saúde, Símbolo SM, a partir desta data. Registre-se, publique-se e cumpra-se. Saquare",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2025-01-02/81562dafb2f70bcc8c7b15c27c0a8152226342cf.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T21:27"
+ }
+}

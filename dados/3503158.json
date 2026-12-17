@@ -1,0 +1,48 @@
+{
+ "municipio": "Arapeí",
+ "uf": "SP",
+ "ibge": "3503158",
+ "diarios": 211,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2026-12-09",
+ "periodos": [
+  {
+   "nome": "Elias de Aguiar Júnior",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-27",
+   "ultima_assinatura": "2026-09-22",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3503158/2023-01-27/8b460e6d58a6048e913266bf9a64c49f3f9ecd53.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3503158/2026-09-22/c739d0bfe33188e4062e682a4dd62526a0dcd37e.pdf",
+   "data_entrada": "2023-01-27",
+   "data_saida": "2026-09-22",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-27",
+     "trecho": "pei, 26 de Janeiro de 2023 Renê Lúcio Gonçalves - Prefeito Municipal Elias de Aguiar Júnior – Secretário Municipal de Saúde Edição Nº 88, Sexta-feira, 27 de J",
+     "url": "https://data.queridodiario.ok.org.br/3503158/2023-01-27/8b460e6d58a6048e913266bf9a64c49f3f9ecd53.pdf"
+    },
+    {
+     "data": "2026-09-22",
+     "trecho": "í, 22 de Setembro de 2026. Renê Lúcio Gonçalves - Prefeito Municipal Elias de Aguiar Júnior – Secretário Municipal de Saúde Edição Nº 285, Terça-feira, 22 de ",
+     "url": "https://data.queridodiario.ok.org.br/3503158/2026-09-22/c739d0bfe33188e4062e682a4dd62526a0dcd37e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-16",
+  "gerado_em": "2026-12-16T21:28"
+ }
+}
