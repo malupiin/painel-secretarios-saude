@@ -1,0 +1,48 @@
+{
+ "municipio": "Peritoró",
+ "uf": "MA",
+ "ibge": "2108454",
+ "diarios": 365,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-07-10",
+ "periodos": [
+  {
+   "nome": "Maysa Regina Neves Gonçalves",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-03",
+   "ultima_assinatura": "2025-07-10",
+   "n_publicacoes": 399,
+   "dias_com_assinatura": 267,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2108454/2023-04-03/5fa17954e5f135539298befe340cfb679820363e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2108454/2025-07-10/6e9ae465949be6b6990b59a5c999f0201c99e82f.pdf",
+   "data_entrada": "2023-04-03",
+   "data_saida": "2025-07-10",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-04-03",
+     "trecho": "Contrato nº. 021_2/2021, firmado entre as partes. SIGNATÁRIOS: MAÍSA REGINA NEVES GONÇALVES – Secretária Municipal de Saúde, pelo CONTRATANTE e MÁRCIO H E N R I Q ",
+     "url": "https://data.queridodiario.ok.org.br/2108454/2023-04-03/5fa17954e5f135539298befe340cfb679820363e.pdf"
+    },
+    {
+     "data": "2025-07-10",
+     "trecho": "l LIDIVAM ALVES MONTEIRO Secretário Municipal de Governo MAYSA REGINA NEVES GONÇALVES Secretária Municipal de Saúde DOUGLAS ALMEIDA PEREIRA Secretári",
+     "url": "https://data.queridodiario.ok.org.br/2108454/2025-07-10/6e9ae465949be6b6990b59a5c999f0201c99e82f.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T08:31"
+ }
+}

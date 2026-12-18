@@ -1,0 +1,99 @@
+{
+ "municipio": "Viana",
+ "uf": "MA",
+ "ibge": "2112803",
+ "diarios": 421,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-01-27",
+ "periodos": [
+  {
+   "nome": "Loyane Coutinho de Santana",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-02-02",
+   "ultima_assinatura": "2024-11-26",
+   "n_publicacoes": 19,
+   "dias_com_assinatura": 16,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2112803/2024-02-02/4ada87099218d5b32d74b0875b642c35d99e9ba2.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2112803/2024-11-26/ded283b62cea7ddc84840df2404c0a1a8a938d0c.pdf",
+   "data_entrada": "2024-01-02",
+   "data_saida": "2024-11-26",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/01/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " VIII, da Lei Orgânica do Município, R E S O L V E Art. 1º. NOMEAR LOYANE COUTINHO DE SANTANA, inscrita no Cadastro de Pessoa Física sob o nº ***.***.***-**, para o cargo comissionado de Secretária Municipal de Saúde, vinculado à Secretaria Municipal de Saúde, órgão integrante da Estrutura Admin",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2112803/2024-01-02/9357ac54488f166cd80174168dfee736fb3830fc.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-02-02",
+     "trecho": "sessenta e sete centavos). Viana - MA, 01 de fevereiro de 2024. Loyane Coutinho de Santana, Secretária de Saúde. Publicado por: MARIA DE JESUS GOMES D",
+     "url": "https://data.queridodiario.ok.org.br/2112803/2024-02-02/4ada87099218d5b32d74b0875b642c35d99e9ba2.pdf"
+    },
+    {
+     "data": "2024-11-26",
+     "trecho": "ção 05/2024, de 16 de julho de 2024, nos termos da legislação vigente. Loyane Coutinho de Santana Secretária Municipal de Saúde Viana-MA Publicado por: CHRISTIAN SILV",
+     "url": "https://data.queridodiario.ok.org.br/2112803/2024-11-26/ded283b62cea7ddc84840df2404c0a1a8a938d0c.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Partes Janaira Silva Sá",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-19",
+   "ultima_assinatura": "2024-01-26",
+   "n_publicacoes": 47,
+   "dias_com_assinatura": 28,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2112803/2023-01-19/cc26992a4aac82f8a09cb2306e0aa13244743560.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2112803/2024-01-26/7dbe4d3bd5f1edf429b0a3b591cedf3ff15ce124.pdf",
+   "data_entrada": "2023-01-19",
+   "data_saida": "2024-01-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-19",
+     "trecho": "iro de 2023, nos termos da legislação vigente. _________________________________ Janaira Silva Sá Secretária Municipal de Saúde Viana-MA RESOLUÇÃO CMS Nº 02/2023 DE ",
+     "url": "https://data.queridodiario.ok.org.br/2112803/2023-01-19/cc26992a4aac82f8a09cb2306e0aa13244743560.pdf"
+    },
+    {
+     "data": "2024-01-26",
+     "trecho": "itenta e três reais e nove centavos). Viana - MA, 25 de janeiro de 2024. Janaira Silva Sá - Secretária Municipal de Saúde. Publicado por: MARIA DE JESUS GOMES D",
+     "url": "https://data.queridodiario.ok.org.br/2112803/2024-01-26/7dbe4d3bd5f1edf429b0a3b591cedf3ff15ce124.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Cadastro de Pessoa Física",
+   "trecho": " VIII, da Lei Orgânica do Município, R E S O L V E Art. 1º. EXONERAR a servidora JANAIRA SILVA SÁ, inscrita no Cadastro de Pessoa Física sob o nº ***.***.***-**, do cargo comissionado de Secretária Municipal de Saúde, vinculado à Secretaria Municipal de Saúde, órgão integrante da Estrutura Admin",
+   "url": "https://data.queridodiario.ok.org.br/2112803/2024-01-02/9357ac54488f166cd80174168dfee736fb3830fc.pdf"
+  },
+  {
+   "data": "2024-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LOYANE COUTINHO DE SANTANA",
+   "trecho": " VIII, da Lei Orgânica do Município, R E S O L V E Art. 1º. NOMEAR LOYANE COUTINHO DE SANTANA, inscrita no Cadastro de Pessoa Física sob o nº ***.***.***-**, para o cargo comissionado de Secretária Municipal de Saúde, vinculado à Secretaria Municipal de Saúde, órgão integrante da Estrutura Admin",
+   "url": "https://data.queridodiario.ok.org.br/2112803/2024-01-02/9357ac54488f166cd80174168dfee736fb3830fc.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T08:31"
+ }
+}

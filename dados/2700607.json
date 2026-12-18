@@ -1,0 +1,76 @@
+{
+ "municipio": "Barra de São Miguel",
+ "uf": "AL",
+ "ibge": "2700607",
+ "diarios": 543,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-11-24",
+ "periodos": [
+  {
+   "nome": "Laryssa Custódio da Silva Mota",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-07-07",
+   "ultima_assinatura": "2024-08-14",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-07-07/048a34ff1ab86f17e354ef09069f45a31c92829e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-08-14/ee37138462e84753e51bd1e5868f11edaf5c4b46.pdf",
+   "data_entrada": "2023-07-07",
+   "data_saida": "2024-11-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (27/11/2024)",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "e em cumprimento a Lei Orgânica Municipal RESOLVE Art. 1º – Exonerar, a pedido, a Senhora LARYSSA CUSTÓDIO DA SILVA MOTA, brasileira, inscrita sob o CPF de Nº ***.***.***-**, no cargo em comissão de SECRETÁRIA MUNICIPAL DE SAÚDE CC01, junto à Secretaria Municipal de Saúde do Município da Barra de São Miguel",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/2700000/2024-11-27/53fee896c5c3d228599996b6e5d7cbcb764de7d9.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-07-07",
+     "trecho": "Edital. Barra de São Miguel - Alagoas, 07 de julho de 2023. LARYSSA CUSTÓDIO DA SILVA MOTA Secretária Municipal de Saúde ANEXO I DECLARAÇÃO DE CIÊNCIA E",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-07-07/048a34ff1ab86f17e354ef09069f45a31c92829e.pdf"
+    },
+    {
+     "data": "2024-08-14",
+     "trecho": "umpra-se. Barra de São Miguel/AL, 12 de agosto de 2024. LARYSSA CUSTÓDIO DA SILVA MOTA Secretária Municipal de Saúde Publicado por: Daniele Marques Dos S",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-08-14/ee37138462e84753e51bd1e5868f11edaf5c4b46.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-11-27",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "LARYSSA CUSTÓDIO DA SILVA MOTA",
+   "trecho": "e em cumprimento a Lei Orgânica Municipal RESOLVE Art. 1º – Exonerar, a pedido, a Senhora LARYSSA CUSTÓDIO DA SILVA MOTA, brasileira, inscrita sob o CPF de Nº ***.***.***-**, no cargo em comissão de SECRETÁRIA MUNICIPAL DE SAÚDE CC01, junto à Secretaria Municipal de Saúde do Município da Barra de São Miguel",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-11-27/53fee896c5c3d228599996b6e5d7cbcb764de7d9.pdf"
+  },
+  {
+   "data": "2024-11-27",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "FLEURANGE GUSMÃO AGRA COSTA",
+   "trecho": "e em cumprimento a Lei Orgânica Municipal RESOLVE Art. 1º – Nomear a Senhora FLEURANGE GUSMÃO AGRA COSTA, brasileira, inscrita sob o CPF de Nº ***.***.***-**, no cargo em comissão de SECRETÁRIA MUNICIPAL DE SAÚDE CC01, junto à Secretaria Municipal de Saúde do Município da Barra de São Miguel",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-11-27/53fee896c5c3d228599996b6e5d7cbcb764de7d9.pdf"
+  },
+  {
+   "data": "2025-01-15",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Ana Paula Costa Ribeiro Leite",
+   "trecho": "eridas pela Lei Orgânica deste município; RESOLVE Art. 1º – NOMEAR a Sra. Ana Paula Costa Ribeiro Leite, brasileira, inscrita no CPF/MF sob o nº ***.***.***-**, no cargo em comissão de SECRETÁRIA MUNICIPAL DE SAÚDE, CC01, junto à Secretaria Municipal de Saúde do Município da Barra de São Migue",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-15/8bfb661ad469df5710dfaa2ebde299e86bc87a05.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T10:32"
+ }
+}

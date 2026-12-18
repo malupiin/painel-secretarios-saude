@@ -1,0 +1,58 @@
+{
+ "municipio": "Crateús",
+ "uf": "CE",
+ "ibge": "2304103",
+ "diarios": 686,
+ "primeiro_diario": "2023-01-01",
+ "ultimo_diario": "2026-01-27",
+ "periodos": [
+  {
+   "nome": "Edypo de Sousa Carlos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-09-06",
+   "ultima_assinatura": "2025-12-10",
+   "n_publicacoes": 31,
+   "dias_com_assinatura": 22,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2304103/2024-09-06/04d52b5227e602ae153e544c1c7bbd74fafb54bf.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2304103/2025-12-10/8e60efc9037fb26ca9e3e185bf088f898e770e28.pdf",
+   "data_entrada": "2024-09-06",
+   "data_saida": "2025-12-10",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-09-06",
+     "trecho": " de Saúde do Município de Crateús/CE, em 06 de setembro de 2024. EDYPO DE SOUSA CARLOS Secretário de Saúde do Município de Crateús *************",
+     "url": "https://data.queridodiario.ok.org.br/2304103/2024-09-06/04d52b5227e602ae153e544c1c7bbd74fafb54bf.pdf"
+    },
+    {
+     "data": "2025-12-10",
+     "trecho": ". A reabertura dos prazos será comunicada nos meios oficiais de publicação. Edypo de Sousa Carlos, Secretário Municipal de Saúde. Crateús/CE, 10 de dezembro de 2025. ",
+     "url": "https://data.queridodiario.ok.org.br/2304103/2025-12-10/8e60efc9037fb26ca9e3e185bf088f898e770e28.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "EDYPO DE SOUSA CARLOS",
+   "trecho": "e acordo com a Lei Orgânica do Município, RESOLVE Art. 1º - Nomear o(a) Sr(a) EDYPO DE SOUSA CARLOS, portador(a) do CPF n º ***.545.353-**, para exercer a Função de Secretário Municipal De Saúde, Lotado(a) na Secretaria Municipal de Saúde de Crateús-CE, conforme estabelece ",
+   "url": "https://data.queridodiario.ok.org.br/2304103/2025-01-03/04bdc05572f8385e01a3a0d7bf074b77d5be1d4a.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T09:22"
+ }
+}

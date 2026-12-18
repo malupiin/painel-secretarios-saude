@@ -1,0 +1,76 @@
+{
+ "municipio": "Miracema do Tocantins",
+ "uf": "TO",
+ "ibge": "1713205",
+ "diarios": 413,
+ "primeiro_diario": "2023-01-16",
+ "ultimo_diario": "2025-02-25",
+ "periodos": [
+  {
+   "nome": "Kássia Mariana Melo Xavier Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-15",
+   "ultima_assinatura": "2025-02-18",
+   "n_publicacoes": 44,
+   "dias_com_assinatura": 25,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1713205/2023-03-15/f190f1983a7cdd570317ac027ec3a1352db7b598.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1713205/2025-02-18/8eb3553846ce4874f80a0ea8cfb939ee25488100.pdf",
+   "data_entrada": "2023-02-10",
+   "data_saida": "2025-02-18",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (10/02/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "17/08/2023 em Miracema do Tocantins - TO. 4/6 Art.1º - Fica NOMEADA a senhora KÁSSIA MARIANA MELO XAVIER SILVA, RG nº 700.917 SSP/TO e CPF nº ***.***.***-**, para o exercício do cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, com vencimentos e vantagens inerentes ao cargo. Art. 2º - Este decreto entra e",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/1713205/2023-02-10/696a10124914b4e915bf0c590c38e78389b51758.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-03-15",
+     "trecho": ", 13 de Março de 2023. Publique-se. Registre-se. Cumpra-se. KÁSSIA MARIANA MELO XAVIER SILVA Secretária Municipal de Saúde Decreto Municipal nº. 066/2023 PORTAR",
+     "url": "https://data.queridodiario.ok.org.br/1713205/2023-03-15/f190f1983a7cdd570317ac027ec3a1352db7b598.pdf"
+    },
+    {
+     "data": "2025-02-18",
+     "trecho": "__ Miracema do Tocantins, 18 de fevereiro de 2025. Kassia Mariana Melo Xavier Silva Secretária Municipal de Saúde DECRETO MUNICIPAL N°002/2025 Powered ",
+     "url": "https://data.queridodiario.ok.org.br/1713205/2025-02-18/8eb3553846ce4874f80a0ea8cfb939ee25488100.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-02-10",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "KÁSSIA MARIANA MELO XAVIER SILVA",
+   "trecho": "17/08/2023 em Miracema do Tocantins - TO. 4/6 Art.1º - Fica NOMEADA a senhora KÁSSIA MARIANA MELO XAVIER SILVA, RG nº 700.917 SSP/TO e CPF nº ***.***.***-**, para o exercício do cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, com vencimentos e vantagens inerentes ao cargo. Art. 2º - Este decreto entra e",
+   "url": "https://data.queridodiario.ok.org.br/1713205/2023-02-10/696a10124914b4e915bf0c590c38e78389b51758.pdf"
+  },
+  {
+   "data": "2023-02-10",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "KÁSSIA MARIANA MELO XAVIER SILVA",
+   "trecho": " Municipal DECRETO Nº 067/2023, de 10 de fevereiro de 2023. Designar servidor RESOLVE: Designar KÁSSIA MARIANA MELO XAVIER SILVA, brasileira, solteira, Assitente Social, portadora RG nº 700.917 SSP/TO e CPF nº ***.***.***-**, ocupante do cargo de Secretária Municipal de Saúde e ROBLEDES LOPES GALVÃO, brasileiro, casado, ocupante do cargo de Secretário Mu",
+   "url": "https://data.queridodiario.ok.org.br/1713205/2023-02-10/696a10124914b4e915bf0c590c38e78389b51758.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "KÁSSIA MARIANA MELO XAVIER SILVA",
+   "trecho": "tribuições legais e constitucionais, DECRETA: Art.1º - Fica NOMEADA a senhora KÁSSIA MARIANA MELO XAVIER SILVA, RG nº 700.917 SSP/TO e CPF nº ***.***.***-**, para o exercício do cargo de SECRETÁRIA MUNICIPAL DE SAÚDE , com vencimentos e vantagens inerentes ao cargo. quinta-feira, 02 de janeiro d",
+   "url": "https://data.queridodiario.ok.org.br/1713205/2025-01-02/5bcc55efd629c3ac0163f5f941ef04666d236cc0.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T07:17"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "municipio": "Bom Lugar",
+ "uf": "MA",
+ "ibge": "2102077",
+ "diarios": 1329,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-01-29",
+ "periodos": [
+  {
+   "nome": "Vaique Machado Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-11",
+   "ultima_assinatura": "2026-01-29",
+   "n_publicacoes": 309,
+   "dias_com_assinatura": 145,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2102077/2023-01-11/bf5c29a188a34470ed3224038508fb3857569cfa.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2102077/2026-01-29/041e15fdf9fa11bfb64d55ef22e213afecc48b43.pdf",
+   "data_entrada": "2023-01-11",
+   "data_saida": "2026-01-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-11",
+     "trecho": "E DE RECURSO: 1500100200 – Receita de Impos. E Trans. – Saúde. SIGNATÁRIOS: Vaique Machado Santos, Secretário Municipal de Saúde, CPF nº 045.068.573 -05, pela Contratan",
+     "url": "https://data.queridodiario.ok.org.br/2102077/2023-01-11/bf5c29a188a34470ed3224038508fb3857569cfa.pdf"
+    },
+    {
+     "data": "2026-01-29",
+     "trecho": "Maranhão, em 26 de janeiro de 2026. ______________________________________ VAIQUE MACHADO SANTOS SECRETÁRIO MUNICIPAL DE SAÚDE aDOM DOM assinado eletronicamente por",
+     "url": "https://data.queridodiario.ok.org.br/2102077/2026-01-29/041e15fdf9fa11bfb64d55ef22e213afecc48b43.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "VAIQUE MACHADO SANTOS",
+   "trecho": "rmidade com a Lei Orgânica do Município. RESOLVE: Art. 1° - NOMEAR, o Sr.º VAIQUE MACHADO SANTOS, CPF: ***.***.***-** e RG: 030976782010-2 SESP/MA, para exercer o Cargo de SECRETÁRIO MUNICIPAL DE SAÚDE E SANEAMENTO, conforme Plano de Cargos em Comissão, deste Município, a partir d",
+   "url": "https://data.queridodiario.ok.org.br/2102077/2025-01-03/01addd2e2b3e5f1d48be06179c9c21839a0a0521.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T08:30"
+ }
+}

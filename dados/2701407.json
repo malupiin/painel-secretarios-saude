@@ -1,0 +1,48 @@
+{
+ "municipio": "Campo Alegre",
+ "uf": "AL",
+ "ibge": "2701407",
+ "diarios": 596,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-11-26",
+ "periodos": [
+  {
+   "nome": "Maria Jasllinny de Araújo Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-02-16",
+   "ultima_assinatura": "2026-09-21",
+   "n_publicacoes": 15,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-02-16/d1367a3cf0bfbd522075386eacd07ce8c79fba16.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-09-21/2b2ef641562c6d7794cd279080dc4c49787c2b55.pdf",
+   "data_entrada": "2026-02-16",
+   "data_saida": "2026-09-21",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-02-16",
+     "trecho": "AULINE DE FATIMA PEREIRA ALBUQUERQUE Prefeito(a) Municipal MARIA JASLLINNY DE ARAÚJO SANTOS Secretária Municipal de Saúde Gestor do Contrato Publicado por: ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-02-16/d1367a3cf0bfbd522075386eacd07ce8c79fba16.pdf"
+    },
+    {
+     "data": "2026-09-21",
+     "trecho": "AULINE DE FATIMA PEREIRA ALBUQUERQUE Prefeito(a) Municipal MARIA JASLLINNY DE ARAÚJO SANTOS Secretária Municipal de Saúde Gestor de Contrato Publicado por: ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-09-21/2b2ef641562c6d7794cd279080dc4c49787c2b55.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T10:32"
+ }
+}

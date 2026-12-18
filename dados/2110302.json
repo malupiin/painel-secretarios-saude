@@ -1,0 +1,80 @@
+{
+ "municipio": "Santo Antônio dos Lopes",
+ "uf": "MA",
+ "ibge": "2110302",
+ "diarios": 868,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-15",
+ "periodos": [
+  {
+   "nome": "Juventude e Trabalho Blenda Cristina Costa Araújo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-21",
+   "ultima_assinatura": "2026-12-08",
+   "n_publicacoes": 13,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2110302/2025-01-21/0d6fde84fdaca5a341986b720196c991d3190674.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2110302/2026-12-08/eb83cbd130ed45c7d43db57d1c6ddc9d6f19bda0.pdf",
+   "data_entrada": "2025-01-21",
+   "data_saida": "2026-12-08",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-21",
+     "trecho": "a, Subelemento 3.3.90.39.05, no valor de R$ 78.000,00. - Blenda Cristina Costa Araújo - Secretária Municipal de Saúde e Saneamento. Código identificador: 82",
+     "url": "https://data.queridodiario.ok.org.br/2110302/2025-01-21/0d6fde84fdaca5a341986b720196c991d3190674.pdf"
+    },
+    {
+     "data": "2026-12-08",
+     "trecho": "ho; Inoan Silva da Fonseca - Secretário Municipal De Educação; Blenda Cristina Costa Araújo - Secretária Municipal De Saúde E Saneamento. Código identificador: 82",
+     "url": "https://data.queridodiario.ok.org.br/2110302/2026-12-08/eb83cbd130ed45c7d43db57d1c6ddc9d6f19bda0.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Contratante Maria Lima da Silva Neres",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2024-11-26",
+   "n_publicacoes": 131,
+   "dias_com_assinatura": 85,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2110302/2023-01-04/c92b41f25b125a7e9b42a1deb4e9a73b0599fefa.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2110302/2024-11-26/a4072546f114913fd2af7c640376ada96026dcc9.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2024-11-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": "3.3.90.30.00; 1500100200; 1600000000. i) Signatários: pela Contratante, Maria Lima da Silva Neres, Secretária Municipal de Saúde e Saneamento e pela Contratada, Raf",
+     "url": "https://data.queridodiario.ok.org.br/2110302/2023-01-04/c92b41f25b125a7e9b42a1deb4e9a73b0599fefa.pdf"
+    },
+    {
+     "data": "2024-11-26",
+     "trecho": " Transf. SUS Bloco de Manutenção i) Signatários: pela Contratante, Maria Lima da Silva Neres, Secretária Municipal de Saúde e Saneamento e pela Contratada, Thiago ",
+     "url": "https://data.queridodiario.ok.org.br/2110302/2024-11-26/a4072546f114913fd2af7c640376ada96026dcc9.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T08:30"
+ }
+}

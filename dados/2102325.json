@@ -1,0 +1,80 @@
+{
+ "municipio": "Buriticupu",
+ "uf": "MA",
+ "ibge": "2102325",
+ "diarios": 1639,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-01-28",
+ "periodos": [
+  {
+   "nome": "Chrystiane Piancó Lima",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-28",
+   "ultima_assinatura": "2026-01-26",
+   "n_publicacoes": 62,
+   "dias_com_assinatura": 30,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2102325/2025-01-28/f926cfba9351891539e748b8ef58e0a5ac635a48.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2102325/2026-01-26/a01245a4992b75dc71f70b0d98e938aacfeb5aac.pdf",
+   "data_entrada": "2025-01-28",
+   "data_saida": "2026-01-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-28",
+     "trecho": "o, CEP: 65.393-000. Buriticupu/MA. Buriticupu – MA 22 de janeiro de 2025. Chrystiane Pianco Lima, Secretária Municipal de Saúde. SECRETARIA MUNICIPAL DE EDUCAÇÃO - LI",
+     "url": "https://data.queridodiario.ok.org.br/2102325/2025-01-28/f926cfba9351891539e748b8ef58e0a5ac635a48.pdf"
+    },
+    {
+     "data": "2026-01-26",
+     "trecho": "e BURITICUPU, Estado do Maranhão. BURITICUPU - MA, 30 de outubro de 2025. Chrystiane Pianco Lima, Secretária Municipal de Saúde. BURITICUPU, Estado do Maranhão, 30 de",
+     "url": "https://data.queridodiario.ok.org.br/2102325/2026-01-26/a01245a4992b75dc71f70b0d98e938aacfeb5aac.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Vandecleber Freitas Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-24",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 82,
+   "dias_com_assinatura": 32,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2102325/2023-03-24/4085089cf20dac54070d12c4bbb4633df5a90f01.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2102325/2024-12-30/a42158a989e567e80c99f85847b6e2a27f250611.pdf",
+   "data_entrada": "2023-03-24",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-24",
+     "trecho": " VI, do mesmo diploma legal. Buriticupu/MA, 27 de fevereiro de 2023. Vandecleber Freitas Silva, Secretário Municipal de Saúde. aDOM Assinado eletronicamente por: J",
+     "url": "https://data.queridodiario.ok.org.br/2102325/2023-03-24/4085089cf20dac54070d12c4bbb4633df5a90f01.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "icipal de Saúde. BURITICUPU, Estado do Maranhão, 30 de dezembro 2024. Vandecleber Freitas Silva Secretário Municipal de Saúde SECRETARIA MUNICIPAL DE EDUCAÇÃO - ADI",
+     "url": "https://data.queridodiario.ok.org.br/2102325/2024-12-30/a42158a989e567e80c99f85847b6e2a27f250611.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T08:10"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "municipio": "Caucaia",
+ "uf": "CE",
+ "ibge": "2303709",
+ "diarios": 765,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-01-28",
+ "periodos": [
+  {
+   "nome": "Moacir de Sousa Soares",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-13",
+   "ultima_assinatura": "2026-01-23",
+   "n_publicacoes": 615,
+   "dias_com_assinatura": 85,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2303709/2025-01-13/b0b507c307b2f9f684899a6fe315cffdbf16b241.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2303709/2026-01-23/3075ba8750d8fc281d8548c20a62c9cb9016832e.pdf",
+   "data_entrada": "2025-01-01",
+   "data_saida": "2026-01-23",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (01/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "efeito Municipal. PORTARIA Nº 09, DE 1º DE JANEIRO DE 2025. Nomeia MOACIR DE SOUSA SOARES para o cargo de provimento em comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, na forma que indica. O PREFEITO MUNICIPAL DE CAUCAIA, no uso das atribuições q",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2303709/2025-01-01/278ec50683e1907dc396dd223271c037ac27d894.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-13",
+     "trecho": "SE E CUMPRA-SE. SECRETARIA MUNICIPAL DE SAÚDE, em 08 de janeiro de 2025. Moacir de Sousa Soares - Secretário Municipal de Saúde. PORTARIA Nº 18, 10 DE JANEIRO ",
+     "url": "https://data.queridodiario.ok.org.br/2303709/2025-01-13/b0b507c307b2f9f684899a6fe315cffdbf16b241.pdf"
+    },
+    {
+     "data": "2026-01-23",
+     "trecho": "se. GABINETE DO SECRETÁRIO MUNICIPAL DE SAÚDE, em 20 de janeiro de 2026. MOACIR DE SOUSA SOARES - SECRETÁRIO MUNICIPAL DE SAÚDE. LUCIANA NARA SARAIVA DE AMORIM - SEC",
+     "url": "https://data.queridodiario.ok.org.br/2303709/2026-01-23/3075ba8750d8fc281d8548c20a62c9cb9016832e.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Zózimo Luís de Medeiros Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2024-12-31",
+   "n_publicacoes": 863,
+   "dias_com_assinatura": 191,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2303709/2023-01-04/c166c3d0922556c4e96df2feac8e095a8654dda6.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2303709/2024-12-31/fde27c73595e95990268e790af132c9ce8b0763c.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2024-12-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": "BINETE DO SECRETARIO MUNICIPAL DE SAÚDE, em 02 de janeiro de 2023. ZÓZIMO LUÍS DE MEDEIROS SILVA - Secretário Municipal de Saúde. ANA CLÁUDIA FERREIRA MOURA - Secretár",
+     "url": "https://data.queridodiario.ok.org.br/2303709/2023-01-04/c166c3d0922556c4e96df2feac8e095a8654dda6.pdf"
+    },
+    {
+     "data": "2024-12-31",
+     "trecho": "INTE DO SECRETÁRIO MUNICIPAL DE SAÚDE, em 30 de dezembro de 2024. ZÓZIMO LUIS DE MEDEIROS SILVA - SECRETÁRIO MUNICIPAL DE SAÚDE. ANEXO ÚNICO DA PORTARIA Nº 408 DE 3",
+     "url": "https://data.queridodiario.ok.org.br/2303709/2024-12-31/fde27c73595e95990268e790af132c9ce8b0763c.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "MOACIR DE SOUSA SOARES",
+   "trecho": "efeito Municipal. PORTARIA Nº 09, DE 1º DE JANEIRO DE 2025. Nomeia MOACIR DE SOUSA SOARES para o cargo de provimento em comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, na forma que indica. O PREFEITO MUNICIPAL DE CAUCAIA, no uso das atribuições q",
+   "url": "https://data.queridodiario.ok.org.br/2303709/2025-01-01/278ec50683e1907dc396dd223271c037ac27d894.pdf"
+  },
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "MOACIR DE SOUSA SOARES",
+   "trecho": "da Lei Orgânica do Município de Caucaia. RESOLVE: Art. 1º - NOMEAR, a partir de 1º de janeiro de 2025, MOACIR DE SOUSA SOARES no cargo de provimento em comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, simbologia DS-1, criado pela Lei Complementar nº 94, de 23 de dezembro de 2021",
+   "url": "https://data.queridodiario.ok.org.br/2303709/2025-01-01/278ec50683e1907dc396dd223271c037ac27d894.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T08:33"
+ }
+}
