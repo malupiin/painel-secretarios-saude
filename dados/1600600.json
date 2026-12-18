@@ -1,0 +1,112 @@
+{
+ "municipio": "Santana",
+ "uf": "AP",
+ "ibge": "1600600",
+ "diarios": 954,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-08-10",
+ "periodos": [
+  {
+   "nome": "Daniel dos Santos Freire",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-06-10",
+   "ultima_assinatura": "2026-08-10",
+   "n_publicacoes": 648,
+   "dias_com_assinatura": 497,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1600600/2024-06-10/d896293561ac27dc292ebe1f38fbb839c7b6ffb7.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1600600/2026-08-10/fc9df0665de50022aa042caa76e47edc75dfe14a.pdf",
+   "data_entrada": "2024-06-10",
+   "data_saida": "2026-08-10",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-06-10",
+     "trecho": "ministração MARCIA ELIANE DE SOUZA JESUS Secretário Municipal de Fazenda DANIEL DOS SANTOS FREIRE Secretário Municipal de Saúde PLINIO SILVA DA LUZ Secretário Municip",
+     "url": "https://data.queridodiario.ok.org.br/1600600/2024-06-10/d896293561ac27dc292ebe1f38fbb839c7b6ffb7.pdf"
+    },
+    {
+     "data": "2026-08-10",
+     "trecho": "stração ISRAEL MONTEIRO DA SILVA JUNIOR Secretário Municipal de Fazenda DANIEL DOS SANTOS FREIRE Secretário Municipal de Saúde PLINIO SILVA DA LUZ Secretária Municip",
+     "url": "https://data.queridodiario.ok.org.br/1600600/2026-08-10/fc9df0665de50022aa042caa76e47edc75dfe14a.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Joel Nogueira Rodrigues",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-04",
+   "ultima_assinatura": "2024-06-07",
+   "n_publicacoes": 310,
+   "dias_com_assinatura": 276,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1600600/2023-04-04/6194524996ba73d368a7f06b3b4e0bc5cb57165b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1600600/2024-06-07/da31e11d5018cfc7f9ed27d3f66899524ebff275.pdf",
+   "data_entrada": "2023-04-04",
+   "data_saida": "2024-06-07",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-04-04",
+     "trecho": "icipal de Administração ARIENZO LIMA GÓES Secretário Municipal de Fazenda JOEL NOGUEIRA RODRIGUES Secretária Municipal de Saúde ITHIARA GUEDES DAS VIRGENS MADUREIRA S",
+     "url": "https://data.queridodiario.ok.org.br/1600600/2023-04-04/6194524996ba73d368a7f06b3b4e0bc5cb57165b.pdf"
+    },
+    {
+     "data": "2024-06-07",
+     "trecho": "dministração MARCIA ELIANE DE SOUZA JESUS Secretário Municipal de Fazenda JOEL NOGUEIRA RODRIGUES Secretário Municipal de Saúde PLINIO SILVA DA LUZ Secretário Municip",
+     "url": "https://data.queridodiario.ok.org.br/1600600/2024-06-07/da31e11d5018cfc7f9ed27d3f66899524ebff275.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Amarilson Guilherme do Amaral",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2023-04-03",
+   "n_publicacoes": 69,
+   "dias_com_assinatura": 63,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1600600/2023-01-02/70211873a630e8a629718b865571e47ffd30f93f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1600600/2023-04-03/aa387fe52f8b4f9735f2b3591da527ea58d7d748.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2023-04-03",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "anos ANDERSON RICARDO ALMEIDA FEIO Secretário Municipal de Educação AMARILSON GUILHERME DO AMARAL Secretária Municipal de Saúde ITHIARA GUEDES DAS VIRGENS MADUREIRA S",
+     "url": "https://data.queridodiario.ok.org.br/1600600/2023-01-02/70211873a630e8a629718b865571e47ffd30f93f.pdf"
+    },
+    {
+     "data": "2023-04-03",
+     "trecho": "anos ANDERSON RICARDO ALMEIDA FEIO Secretário Municipal de Educação AMARILSON GUILHERME DO AMARAL Secretária Municipal de Saúde ITHIARA GUEDES DAS VIRGENS MADUREIRA S",
+     "url": "https://data.queridodiario.ok.org.br/1600600/2023-04-03/aa387fe52f8b4f9735f2b3591da527ea58d7d748.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T14:37"
+ }
+}

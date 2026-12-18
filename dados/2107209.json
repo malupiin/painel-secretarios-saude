@@ -1,0 +1,58 @@
+{
+ "municipio": "Nina Rodrigues",
+ "uf": "MA",
+ "ibge": "2107209",
+ "diarios": 552,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-06-19",
+ "periodos": [
+  {
+   "nome": "Jorge de Jorge Fonseca de Oliveira Neto",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-19",
+   "ultima_assinatura": "2024-08-30",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 9,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2107209/2023-01-19/eda97a7d978c3e519fcc583fbd0803791822c2e9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2107209/2024-08-30/dde60eec45c4a6f0dce2f836636fd70433d4d52f.pdf",
+   "data_entrada": "2023-01-19",
+   "data_saida": "2024-08-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-19",
+     "trecho": " assinada pelas partes. Nina Rodrigues/MA, 10 de Janeiro de 2023 Jorge Fonseca de Oliveira Neto Secretário Municipal de Saúde de Nina Rodrgues/MA Gerenciador EMPR",
+     "url": "https://data.queridodiario.ok.org.br/2107209/2023-01-19/eda97a7d978c3e519fcc583fbd0803791822c2e9.pdf"
+    },
+    {
+     "data": "2024-08-30",
+     "trecho": "sinada pelas partes. Nina Rodrigues/MA, 27 de Agosto de 2024 Jorge Fonseca de Oliveira Neto Secretário Municipal de Saúde de Nina Rodrgues/MA Órgão Gerenciador ",
+     "url": "https://data.queridodiario.ok.org.br/2107209/2024-08-30/dde60eec45c4a6f0dce2f836636fd70433d4d52f.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "PATRICIA MARIA FURTADO BACELLAR COUTO BRAGA",
+   "trecho": " e constantes na Lei Orgânica do Município. RESOLVE: Art.1º Nomear aSenhoraPATRICIA MARIA FURTADO BACELLAR COUTO BRAGA,CPF: ***.***.***-**, para exercer o cargo de provimento em comissão de Secretária Municipal de Saúde do município de Nina Rodrigues. Art.2º Esta portaria entra em vigor na data de ",
+   "url": "https://data.queridodiario.ok.org.br/2107209/2025-01-06/486181483894bbb87c7e4411d18c6210d31c9358.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T13:25"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "municipio": "Turilândia",
+ "uf": "MA",
+ "ibge": "2112456",
+ "diarios": 649,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-07-10",
+ "periodos": [
+  {
+   "nome": "Cristina Oeiras Modesto",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2025-07-10",
+   "n_publicacoes": 713,
+   "dias_com_assinatura": 563,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2112456/2023-01-02/87694ea6a433f5636b61d2ba04245fd9c1e1ef38.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2112456/2025-07-10/49b1f36be660edcdd9b437c533ee8d143359bfbf.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2025-07-10",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": " JOÃO DE DEUS SOARES DOS SANTOS Secretário Municipal de Pesca CRISTINA OEIRAS MODESTO Secretária Municipal de Saúde e Saneamento WIDYSON VALTER FERREIR",
+     "url": "https://data.queridodiario.ok.org.br/2112456/2023-01-02/87694ea6a433f5636b61d2ba04245fd9c1e1ef38.pdf"
+    },
+    {
+     "data": "2025-07-10",
+     "trecho": "CA DE ALMEIDA ARAÚJO E ARAÚJO Secretária Municipal de Defesa Civil CRISTINA OEIRAS MODESTO Secretária Municipal de Saúde e Saneamento QUINTA-FEIRA, 10 DE",
+     "url": "https://data.queridodiario.ok.org.br/2112456/2025-07-10/49b1f36be660edcdd9b437c533ee8d143359bfbf.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "CRISTINA OEIRAS MODESTO",
+   "trecho": "ia-MA, no uso de suas atribuições legais. RESOLVE: Art. 1º- Nomear a Sra. CRISTINA OEIRAS MODESTO, CPF nº ***.***.***-**, RG: 074702022021-2, Órgão Expedidor: SSP/MA, para exercer, a partir de 03 de janeiro de 2025, o cargo público de Provimento em Comissão de SECRETÁRIA MUNICIPAL DE SAÚDE E SANEAMENTO, lotado no Prédio da Sececretaria de Saúde e Saneamento.. Art. 2º-",
+   "url": "https://data.queridodiario.ok.org.br/2112456/2025-01-03/e629bac32e782f1f05c8388adc30b3aa22e86193.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T14:34"
+ }
+}

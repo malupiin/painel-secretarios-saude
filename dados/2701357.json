@@ -1,0 +1,48 @@
+{
+ "municipio": "Campestre",
+ "uf": "AL",
+ "ibge": "2701357",
+ "diarios": 259,
+ "primeiro_diario": "2023-01-10",
+ "ultimo_diario": "2026-10-07",
+ "periodos": [
+  {
+   "nome": "Ednaldo Trajano da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-08",
+   "ultima_assinatura": "2024-02-26",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-03-08/fb71ed9bfa20397cd5489aabbc82ef2534743c0a.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-02-26/df005829047a3c32b472bbcd4a79ccf247c31829.pdf",
+   "data_entrada": "2023-03-08",
+   "data_saida": "2024-02-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-08",
+     "trecho": "ício financeiro. Campestre, Alagoas, 09 de Janeiro de 2023. EDNALDO TRAJANO DA SILVA Secretário de Saúde Publicado por: Maria Betânia Leite ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-03-08/fb71ed9bfa20397cd5489aabbc82ef2534743c0a.pdf"
+    },
+    {
+     "data": "2024-02-26",
+     "trecho": "ício financeiro. Campestre, Alagoas, 12 de janeiro de 2024. EDNALDO TRAJANO DA SILVA Secretário de Saúde Publicado por: Maria Betânia Leite V",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-02-26/df005829047a3c32b472bbcd4a79ccf247c31829.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T16:52"
+ }
+}

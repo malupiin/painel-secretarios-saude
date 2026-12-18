@@ -1,0 +1,48 @@
+{
+ "municipio": "Teresina",
+ "uf": "PI",
+ "ibge": "2211001",
+ "diarios": 752,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-12-05",
+ "periodos": [
+  {
+   "nome": "Mun. de Economia Solidária de Teresina",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2025-12-05",
+   "n_publicacoes": 5150,
+   "dias_com_assinatura": 718,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2211001/2023-01-02/73480871bb8c2b8f818b0722429cb4caa3f63e0f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2211001/2025-12-05/4a1df5463055254ecd917af78d580f3194ef59ed.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2025-12-05",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "a Municipal de Políticas Públicas para Mulheres Secretário Mun. de Economia Solidária de Teresina Secretário Municipal de Saúde Fundação Hospitalar de Teresina Presi",
+     "url": "https://data.queridodiario.ok.org.br/2211001/2023-01-02/73480871bb8c2b8f818b0722429cb4caa3f63e0f.pdf"
+    },
+    {
+     "data": "2025-12-05",
+     "trecho": "a Municipal de Políticas Públicas para Mulheres Secretário Mun. de Economia Solidária de Teresina Secretário Municipal de Saúde Fundação Hospitalar de Teresina Presi",
+     "url": "https://data.queridodiario.ok.org.br/2211001/2025-12-05/4a1df5463055254ecd917af78d580f3194ef59ed.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T13:22"
+ }
+}

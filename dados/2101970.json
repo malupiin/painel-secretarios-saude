@@ -1,0 +1,80 @@
+{
+ "municipio": "Boa Vista do Gurupi",
+ "uf": "MA",
+ "ibge": "2101970",
+ "diarios": 193,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-07",
+ "periodos": [
+  {
+   "nome": "Valney Sousa de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-04-14",
+   "ultima_assinatura": "2026-09-18",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2101970/2026-04-14/5e0f0e900d413b3048b38f3ff0a152e3e017a798.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2101970/2026-09-18/9d8b56e1decebfae86f69e9e637f956e01de8735.pdf",
+   "data_entrada": "2026-04-14",
+   "data_saida": "2026-09-18",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-04-14",
+     "trecho": "ISTA DO GURUPI | ANO II | EDIÇÃO Nº 21/2026 Valney Sousa De Oliveira Secretário Municipal de Saúde 004/2026 PELA BENEFICIÁRIA ",
+     "url": "https://data.queridodiario.ok.org.br/2101970/2026-04-14/5e0f0e900d413b3048b38f3ff0a152e3e017a798.pdf"
+    },
+    {
+     "data": "2026-09-18",
+     "trecho": "setembro de 2026. _______________________________________________ VALNEY SOUSA DE OLIVEIRA SECRETÁRIO MUNICIPAL DE SAÚDE SEXTA – FEIRA 18 DE SETEMB",
+     "url": "https://data.queridodiario.ok.org.br/2101970/2026-09-18/9d8b56e1decebfae86f69e9e637f956e01de8735.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Robert Anderson dos Remédios Amorim",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-06-25",
+   "ultima_assinatura": "2024-10-30",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2101970/2024-06-25/7eb35970083bd70c99976e4e18f9c970fd77cbfe.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2101970/2024-10-30/d1663727e2d5ef7372bdf197ea5f6947badeaf9e.pdf",
+   "data_entrada": "2024-06-25",
+   "data_saida": "2024-10-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-06-25",
+     "trecho": "Gomes do Nascimento, Secretário Municipal de Administração; Robert Anderson dos Remédios Amorim, Secretário Municipal de Saúde; Isley Soares Silva, Secretário Munic",
+     "url": "https://data.queridodiario.ok.org.br/2101970/2024-06-25/7eb35970083bd70c99976e4e18f9c970fd77cbfe.pdf"
+    },
+    {
+     "data": "2024-10-30",
+     "trecho": "ão 072/2022 ________________________________________ Robert Anderson dos Remédios Amorim Secretário Municipal de Saúde 004/2023 _______________________",
+     "url": "https://data.queridodiario.ok.org.br/2101970/2024-10-30/d1663727e2d5ef7372bdf197ea5f6947badeaf9e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T14:57"
+ }
+}

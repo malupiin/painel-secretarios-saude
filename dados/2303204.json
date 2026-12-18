@@ -1,0 +1,80 @@
+{
+ "municipio": "Caririaçu",
+ "uf": "CE",
+ "ibge": "2303204",
+ "diarios": 529,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-01-29",
+ "periodos": [
+  {
+   "nome": "Emerson da Silva Xavier",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-07",
+   "ultima_assinatura": "2026-01-29",
+   "n_publicacoes": 43,
+   "dias_com_assinatura": 21,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2303204/2025-02-07/e93052acb8c419b1ac2025087a7f604ae6fe3eec.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2303204/2026-01-29/c9c37c214e3f6152fc9bf89c1df4782d43898448.pdf",
+   "data_entrada": "2025-02-07",
+   "data_saida": "2026-01-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-02-07",
+     "trecho": "autorização do Gestor da Parceria, valer-se de apoio técnico de terceiros. EMERSON DA SILVA XAVIER Secretário Municipal de Saúde Caririaçu - CE aDOM DOM assinado ele",
+     "url": "https://data.queridodiario.ok.org.br/2303204/2025-02-07/e93052acb8c419b1ac2025087a7f604ae6fe3eec.pdf"
+    },
+    {
+     "data": "2026-01-29",
+     "trecho": "TANTE: EMERSON DA SILVA XAVIER. Caririaçu-CE, Em 29 de Dezembro de 2025. Emerson da Silva Xavier - Secretário Municipal de Saúde. aDOM DOM assinado eletronicamente p",
+     "url": "https://data.queridodiario.ok.org.br/2303204/2026-01-29/c9c37c214e3f6152fc9bf89c1df4782d43898448.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Maysa Kelly Leite de Lavor",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-17",
+   "ultima_assinatura": "2025-01-20",
+   "n_publicacoes": 91,
+   "dias_com_assinatura": 44,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2303204/2023-01-17/b9ec55350c718ead550e9c3292a76f08506c2ac7.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2303204/2025-01-20/b76d9441173f650a995b15e62395a0c75708d8e1.pdf",
+   "data_entrada": "2023-01-17",
+   "data_saida": "2025-01-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-17",
+     "trecho": "SA KELLY LEITE DE LAVOR. Caririaçu-Ceará, Em 16 de Janeiro de 2023. Maysa Kelly Leite de Lavor - Secretária Municipal de Saúde aDOM Assinado eletronicamente por: j",
+     "url": "https://data.queridodiario.ok.org.br/2303204/2023-01-17/b9ec55350c718ead550e9c3292a76f08506c2ac7.pdf"
+    },
+    {
+     "data": "2025-01-20",
+     "trecho": "YSA KELLY LEITE DE LAVOR. Caririaçu-Ceará, Em 26 de Dezembro de 2024. Maysa Kelly Leite de Lavor - Secretária Municipal de Saúde. aDOM DOM assinado eletronicamente po",
+     "url": "https://data.queridodiario.ok.org.br/2303204/2025-01-20/b76d9441173f650a995b15e62395a0c75708d8e1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T14:42"
+ }
+}

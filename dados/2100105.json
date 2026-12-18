@@ -1,0 +1,48 @@
+{
+ "municipio": "Afonso Cunha",
+ "uf": "MA",
+ "ibge": "2100105",
+ "diarios": 266,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-02-12",
+ "periodos": [
+  {
+   "nome": "Marly Almeida da Silva Vieira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-26",
+   "ultima_assinatura": "2024-09-04",
+   "n_publicacoes": 14,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2100105/2023-01-26/7d995a075306bf589dd0b95c38062dcdbf71fe86.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2100105/2024-09-04/94386cfff7f121c5d4f43511ce0be36b3a947f60.pdf",
+   "data_entrada": "2023-01-26",
+   "data_saida": "2024-09-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-26",
+     "trecho": "ÚDE e ABYHELLES SOARES VIANA pela Empresa Contratada. Publique-se: MARLI ALMEIDA DA SILVA VIEIRA. SECRETÁRIA MUNICIPAL DE SAÚDE. PORTARIA Nº 006/2023 – GAB. PREF.",
+     "url": "https://data.queridodiario.ok.org.br/2100105/2023-01-26/7d995a075306bf589dd0b95c38062dcdbf71fe86.pdf"
+    },
+    {
+     "data": "2024-09-04",
+     "trecho": "a empresa contratada. Afonso Cunha – MA, 06 de FEVEREIRO de 2023. MARLY ALMEIDA DA SILVA VIEIRA. Secretária Municipal de Saúde. EXTRATO DE ADITIVO EXTRATO D",
+     "url": "https://data.queridodiario.ok.org.br/2100105/2024-09-04/94386cfff7f121c5d4f43511ce0be36b3a947f60.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T14:41"
+ }
+}
