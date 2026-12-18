@@ -1,0 +1,48 @@
+{
+ "municipio": "Maranhãozinho",
+ "uf": "MA",
+ "ibge": "2106375",
+ "diarios": 347,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-03-24",
+ "periodos": [
+  {
+   "nome": "Contratante Maria Eliseth Satil Viana",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-04",
+   "ultima_assinatura": "2023-05-26",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2106375/2023-04-04/0aaa165694acc68d831583139ac0cf87fd3794b9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2106375/2023-05-26/e73be5116e09fdec4ee8e6779ece5ea960621a24.pdf",
+   "data_entrada": "2023-04-04",
+   "data_saida": "2023-05-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-04-04",
+     "trecho": "ATURA DO CONTRATO: 03 DE ABRIL DE 2023. ASSINATURAS: PELA CONTRATANTE: MARIA ELISETH SATIL VIANA, SECRETÁRIA MUNICIPAL DE SAÚDE, PELA CONTRATADA: ANTÔNIO DA SILVA MELO",
+     "url": "https://data.queridodiario.ok.org.br/2106375/2023-04-04/0aaa165694acc68d831583139ac0cf87fd3794b9.pdf"
+    },
+    {
+     "data": "2023-05-26",
+     "trecho": "INATURA DO CONTRATO: 25 de maio de 2023. ASSINATURAS: PELO CONTRATANTE: MARIA ELISETH SATIL VIANA, Secretária Municipal de Saúde; PELA CONTRATADA: JOSE W. D. DOS SANT",
+     "url": "https://data.queridodiario.ok.org.br/2106375/2023-05-26/e73be5116e09fdec4ee8e6779ece5ea960621a24.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:59"
+ }
+}

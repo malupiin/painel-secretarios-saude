@@ -1,0 +1,48 @@
+{
+ "municipio": "Tocantinópolis",
+ "uf": "TO",
+ "ibge": "1721208",
+ "diarios": 405,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-10-30",
+ "periodos": [
+  {
+   "nome": "Maria da Conceição Marinho de Farias Rêgo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-29",
+   "ultima_assinatura": "2025-02-26",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1721208/2025-01-29/31e62dba2efd1281e6efcd0edad5b561fe9db79e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1721208/2025-02-26/134f56617085ea537c9e9e29f1391d0b8b349241.pdf",
+   "data_entrada": "2025-01-29",
+   "data_saida": "2025-02-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-29",
+     "trecho": "2025. Tocantinópolis/TO, 29 de janeiro de 2025. Maria da Conceição Marinho de Farias Rêgo Secretária Municipal de Saúde PREFEITURA DE TOCANTINÓPOLIS -TO ",
+     "url": "https://data.queridodiario.ok.org.br/1721208/2025-01-29/31e62dba2efd1281e6efcd0edad5b561fe9db79e.pdf"
+    },
+    {
+     "data": "2025-02-26",
+     "trecho": "112. Tocantinópolis-TO, 26 de fevereiro de 2025. Maria da Conceição Marinho de Farias Rêgo Secretária Municipal de Saúde de Tocantinópolis PREFEITURA DE ",
+     "url": "https://data.queridodiario.ok.org.br/1721208/2025-02-26/134f56617085ea537c9e9e29f1391d0b8b349241.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:42"
+ }
+}

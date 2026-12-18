@@ -1,0 +1,131 @@
+{
+ "municipio": "Gurupi",
+ "uf": "TO",
+ "ibge": "1709500",
+ "diarios": 642,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-08-14",
+ "periodos": [
+  {
+   "nome": "Luana Nunes Garcia",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-08-01",
+   "ultima_assinatura": "2025-08-14",
+   "n_publicacoes": 1468,
+   "dias_com_assinatura": 329,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1709500/2023-08-01/dcd3f0d496042939c08c48fa4b7b7b7b96ed69c6.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1709500/2025-08-14/e057e08250125e70da6431afa9b2b76dc71fe9c0.pdf",
+   "data_entrada": "2023-07-31",
+   "data_saida": "2025-08-14",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (31/07/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "eral e dá outras providências; D E C R E T A: Art. 1º. Fica NOMEADA a Sra. LUANA NUNES GARCIA, para exercer o cargo de Secretária Municipal de Saúde, da Prefeitura Municipal de Gurupi. Art. 2º. Este Decreto entra em vigor na dat",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/1709500/2023-07-31/cfb38b559494d848d0278a27dc193d773505e041.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-08-01",
+     "trecho": " Contratado. Gurupi, Estado do Tocantins, ao 1º dia do mês de agosto de 2023. LUANA NUNES GARCIA Secretária Municipal de Saúde Decreto nº 0933/2023 EXTRATO DE PAGAM",
+     "url": "https://data.queridodiario.ok.org.br/1709500/2023-08-01/dcd3f0d496042939c08c48fa4b7b7b7b96ed69c6.pdf"
+    },
+    {
+     "data": "2025-08-14",
+     "trecho": "binete da Secretaria Municipal de Saúde, aos 14 dias do mês de agosto de 2025. Luana Nunes Garcia Secretária Municipal de Saúde Decreto Municipal nº 0933/2023 EXTRA",
+     "url": "https://data.queridodiario.ok.org.br/1709500/2025-08-14/e057e08250125e70da6431afa9b2b76dc71fe9c0.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Ricardo da Silva de Jesus",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-01-08",
+   "ultima_assinatura": "2025-01-09",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1709500/2025-01-08/bf27753c673c18cfa42efe50cd2411ae6c018ae8.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1709500/2025-01-09/cd11acb2a62997ded85037d61afb0a3ea53eb89f.pdf",
+   "data_entrada": "2025-01-08",
+   "data_saida": "2025-01-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Luana Nunes Garcia",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-08",
+     "trecho": "nicipal de Saúde de Gurupi, aos 07 dias do mês de janeiro de 2025. RICARDO DA SILVA DE JESUS Secretária Municipal de Saúde Decreto N° 0008/2025 SALUSTRIANO ",
+     "url": "https://data.queridodiario.ok.org.br/1709500/2025-01-08/bf27753c673c18cfa42efe50cd2411ae6c018ae8.pdf"
+    },
+    {
+     "data": "2025-01-09",
+     "trecho": " Municipal de Saúde de Guru- pi, aos 07 dias do mês de janeiro de 2025. RICARDO DA SILVA DE JESUS Secretária Municipal de Saúde SALUSTRIANO LUCAS MARQUEZ LEMES Secret",
+     "url": "https://data.queridodiario.ok.org.br/1709500/2025-01-09/cd11acb2a62997ded85037d61afb0a3ea53eb89f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Sinvaldo dos Santos Moraes",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2023-07-26",
+   "n_publicacoes": 97,
+   "dias_com_assinatura": 64,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1709500/2023-01-04/2b03f8d7f204a3daca581195a516029584b58d93.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1709500/2023-07-26/5ad3bd3a490e77bc39bf7ddd415199268c0c9247.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2023-07-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (31/07/2023)",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "ções legais e constitucionais; D E C R E T A: Art. 1º. Fica EXONERADO SINVALDO DOS SANTOS MORAES, do cargo de Secretário Municipal de Saúde, da prefeitura Municipal de Gurupi. Art. 3º. Este Decreto entra em vigor na dat",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/1709500/2023-07-31/cfb38b559494d848d0278a27dc193d773505e041.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": ". Gurupi, Estado do Tocantins, aos 04 dias do mês de janeiro de 2023. SINVALDO DOS SANTOS MORAES Secretário Municipal de Saúde Decreto nº 0873/2022 EXTRATO CONTRATO",
+     "url": "https://data.queridodiario.ok.org.br/1709500/2023-01-04/2b03f8d7f204a3daca581195a516029584b58d93.pdf"
+    },
+    {
+     "data": "2023-07-26",
+     "trecho": "RATA 1% CREME LEIA – SE: Código: 2046 - SULFADIAZINA DE PRATA 1% CREME Sinvaldo dos Santos Moraes Secretário Municipal de Saúde Secretaria Municipal de Saúde Secreta",
+     "url": "https://data.queridodiario.ok.org.br/1709500/2023-07-26/5ad3bd3a490e77bc39bf7ddd415199268c0c9247.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-07-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "SINVALDO DOS SANTOS MORAES",
+   "trecho": "ções legais e constitucionais; D E C R E T A: Art. 1º. Fica EXONERADO SINVALDO DOS SANTOS MORAES, do cargo de Secretário Municipal de Saúde, da prefeitura Municipal de Gurupi. Art. 3º. Este Decreto entra em vigor na dat",
+   "url": "https://data.queridodiario.ok.org.br/1709500/2023-07-31/cfb38b559494d848d0278a27dc193d773505e041.pdf"
+  },
+  {
+   "data": "2023-07-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LUANA NUNES GARCIA",
+   "trecho": "eral e dá outras providências; D E C R E T A: Art. 1º. Fica NOMEADA a Sra. LUANA NUNES GARCIA, para exercer o cargo de Secretária Municipal de Saúde, da Prefeitura Municipal de Gurupi. Art. 2º. Este Decreto entra em vigor na dat",
+   "url": "https://data.queridodiario.ok.org.br/1709500/2023-07-31/cfb38b559494d848d0278a27dc193d773505e041.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:37"
+ }
+}

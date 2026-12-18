@@ -1,0 +1,99 @@
+{
+ "municipio": "Bacabal",
+ "uf": "MA",
+ "ibge": "2101202",
+ "diarios": 458,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-04",
+ "periodos": [
+  {
+   "nome": "Yvanna Lopes Carvalhal de Almeida",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-12",
+   "ultima_assinatura": "2026-11-04",
+   "n_publicacoes": 14,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2101202/2025-02-12/93a0424ad641e1f35acfcb5418b38566a55ed177.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2101202/2026-11-04/30bc9c8497340f3ea8c05afee17a87f2da21874c.pdf",
+   "data_entrada": "2025-01-06",
+   "data_saida": "2026-11-04",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (06/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "o dos Servidores do Município de Bacabal, RESOLVE: Art. 1º. Nomear YVANNA LOPES CARVALHAL DE ALMEIDA para o cargo em comissão de Secretária Municipal de Saúde de Bacabal – Estado do Maranhão. Art. 2º. Esta Portaria entra em vigor na data ",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2101202/2025-01-06/0b2aef5f4c3bf0fb550a839dcb8a2a8e4567aadb.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-02-12",
+     "trecho": "aria municipal de saúde. Bacabal/MA, 11 de Fevereiro de 2025. Yvanna Lopes Carvalhal de Almeida. Secretária Municipal de Saúde de Bacabal/MA. ANEXO I FICHA DE INSCRI",
+     "url": "https://data.queridodiario.ok.org.br/2101202/2025-02-12/93a0424ad641e1f35acfcb5418b38566a55ed177.pdf"
+    },
+    {
+     "data": "2026-11-04",
+     "trecho": " Rede Municipal de Ensino. III – SECRETARIA MUNICIPAL DE SAÚDE a) Titular: Yvanna Lopes Carvalhal – Secretária Municipal de Saúde; b) Suplente: Jocyane Alves da Silva Ca",
+     "url": "https://data.queridodiario.ok.org.br/2101202/2026-11-04/30bc9c8497340f3ea8c05afee17a87f2da21874c.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "James Soares dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-09",
+   "ultima_assinatura": "2024-11-14",
+   "n_publicacoes": 68,
+   "dias_com_assinatura": 44,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2101202/2023-01-09/bf152832e4621ceed30ccf656d3a19ef9fa5fe82.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2101202/2024-11-14/9f2b5c2696ec9bd539e359f579a08881f231cd4e.pdf",
+   "data_entrada": "2023-01-09",
+   "data_saida": "2024-11-14",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-09",
+     "trecho": ".39.00 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA. SIGNATÁRIOS: Sr. JAMES SOARES DOS SANTOS - Secretário Municipal de Saúde, pela CONTRATANTE e o Sr. ANTÔNIO ALVES",
+     "url": "https://data.queridodiario.ok.org.br/2101202/2023-01-09/bf152832e4621ceed30ccf656d3a19ef9fa5fe82.pdf"
+    },
+    {
+     "data": "2024-11-14",
+     "trecho": "TROS SERVIÇOS DE TERCEIROS – PESSOA JURÍDICA. SIGNATÁRIOS: Sr. JAMES SOARES DOS SANTOS – Secretário Municipal de Saúde, pelo LOCATARIO e a empresa RJ PA",
+     "url": "https://data.queridodiario.ok.org.br/2101202/2024-11-14/9f2b5c2696ec9bd539e359f579a08881f231cd4e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "YVANNA LOPES CARVALHAL DE ALMEIDA",
+   "trecho": "o dos Servidores do Município de Bacabal, RESOLVE: Art. 1º. Nomear YVANNA LOPES CARVALHAL DE ALMEIDA para o cargo em comissão de Secretária Municipal de Saúde de Bacabal – Estado do Maranhão. Art. 2º. Esta Portaria entra em vigor na data ",
+   "url": "https://data.queridodiario.ok.org.br/2101202/2025-01-06/0b2aef5f4c3bf0fb550a839dcb8a2a8e4567aadb.pdf"
+  },
+  {
+   "data": "2025-01-16",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "YVANNA LOPES CARVALHAL DE ALMEIDA",
+   "trecho": "que instituiu o Fundo Municipal de Saúde, RESOLVE: Art. 1º. Nomear YVANNA LOPES CARVALHAL DE ALMEIDA, ocupante do cargo de Secretária Municipal de Saúde, como Gestora do Fundo Municipal de Saúde de Bacabal, inscrito no CNPJ Nº 07.18",
+   "url": "https://data.queridodiario.ok.org.br/2101202/2025-01-16/60a85cc6568e6fa864d517da5c4f5d538a2609b7.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:45"
+ }
+}

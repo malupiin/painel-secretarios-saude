@@ -1,0 +1,90 @@
+{
+ "municipio": "Aldeias Altas",
+ "uf": "MA",
+ "ibge": "2100303",
+ "diarios": 402,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2025-01-16",
+ "periodos": [
+  {
+   "nome": "Ciência Tecnologia e Inovação",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-07-08",
+   "ultima_assinatura": "2024-11-12",
+   "n_publicacoes": 30,
+   "dias_com_assinatura": 9,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2100303/2024-07-08/386b4f638cda8e16455419762502906341ebf155.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2100303/2024-11-12/67a83cc03934c9aaadc87effcef399e62e9e0798.pdf",
+   "data_entrada": "2024-07-08",
+   "data_saida": "2024-11-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-07-08",
+     "trecho": "ipal de Administração e Finanças Secretária Municipal de Educação, Ciência, Tecnologia e Inovação Secretária Municipal de Saúde Lei Municipal nº 350/2017 Prefeitura M",
+     "url": "https://data.queridodiario.ok.org.br/2100303/2024-07-08/386b4f638cda8e16455419762502906341ebf155.pdf"
+    },
+    {
+     "data": "2024-11-12",
+     "trecho": "ipal de Administração e Finanças Secretária Municipal de Educação, Ciência, Tecnologia e Inovação Secretária Municipal de Saúde 1.2. Da detentora A empresa NOVA MI",
+     "url": "https://data.queridodiario.ok.org.br/2100303/2024-11-12/67a83cc03934c9aaadc87effcef399e62e9e0798.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Núbia Oliveira da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-23",
+   "ultima_assinatura": "2024-02-26",
+   "n_publicacoes": 12,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2100303/2023-01-23/6084bf0c31cafeeea2509969b00c09c197081114.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2100303/2024-02-26/b1ecb695107e5816d169740178ccf6ddf34fa0e9.pdf",
+   "data_entrada": "2023-01-23",
+   "data_saida": "2024-02-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-23",
+     "trecho": "50 0 R$ 129,0 0 R$ 64.500, 00 Aldeias Altas/MA, 05 de janeiro de 2023. Núbia Oliveira da Silva Secretária Municipal de Saúde Órgão Gerenciador. Bruno de Sousa B",
+     "url": "https://data.queridodiario.ok.org.br/2100303/2023-01-23/6084bf0c31cafeeea2509969b00c09c197081114.pdf"
+    },
+    {
+     "data": "2024-02-26",
+     "trecho": "200 R$ 11,0 0 R$ 2.200,0 0 Aldeias Altas/MA, 22 de fevereiro de 2024.Núbia Oliveira da Silva Secretária Municipal de Saúde ORGÃO GERENCIADOR. Bruno de Sousa Borg",
+     "url": "https://data.queridodiario.ok.org.br/2100303/2024-02-26/b1ecb695107e5816d169740178ccf6ddf34fa0e9.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NUBIA OLIVEIRA DA SILVA",
+   "trecho": "ivo do Município de Aldeias Altas – MA, RESOLVE: Art. 1.º - Nomear a Sra. NUBIA OLIVEIRA DA SILVA para o cargo de Secretário de Saúde do Município de Aldeias Altas - MA. Art. 2.º - Este Decreto entrará em vigor na",
+   "url": "https://data.queridodiario.ok.org.br/2100303/2025-01-02/0a9d4b83873d24175dcb164258d420e6486390c8.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T00:23"
+ }
+}

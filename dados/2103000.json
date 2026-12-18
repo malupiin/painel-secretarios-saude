@@ -1,0 +1,80 @@
+{
+ "municipio": "Caxias",
+ "uf": "MA",
+ "ibge": "2103000",
+ "diarios": 531,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-04-22",
+ "periodos": [
+  {
+   "nome": "Ângelo Augusto Assunção Costa Couto",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-03",
+   "ultima_assinatura": "2025-04-22",
+   "n_publicacoes": 68,
+   "dias_com_assinatura": 47,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2103000/2025-01-03/d1464fb464a43238bf8c6958e53ca218202e2f0c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2103000/2025-04-22/ce571ef1b119be1c9e9c421e2b7655367cd58b9b.pdf",
+   "data_entrada": "2025-01-03",
+   "data_saida": "2025-04-22",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-03",
+     "trecho": " Secretário Municipal De Saúde; NOME CARGO SÍMBOLO Â N G E L O A U G U S T O ASSUNÇÃO COSTA COUTO SECRETÁRIO MUNICIPAL DE SAÚDE ISOLADO Art. 2º. Este Decreto entra em",
+     "url": "https://data.queridodiario.ok.org.br/2103000/2025-01-03/d1464fb464a43238bf8c6958e53ca218202e2f0c.pdf"
+    },
+    {
+     "data": "2025-04-22",
+     "trecho": "io de Administração, Finanças, Planejamento e Gestão Fazendária Ângelo Augusto Assunção Costa Couto Secretário De Saúde Adenilson Dias de Souza Secretário de E",
+     "url": "https://data.queridodiario.ok.org.br/2103000/2025-04-22/ce571ef1b119be1c9e9c421e2b7655367cd58b9b.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Mônica Cristina Melo Santos Gomes",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-17",
+   "ultima_assinatura": "2024-09-16",
+   "n_publicacoes": 12,
+   "dias_com_assinatura": 11,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2103000/2023-02-17/c0d49cc9ff4a3d60309e9084151e76df0578f573.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2103000/2024-09-16/301f65b9ed2e85bcd1b5e8aa4a0b89ec6a66e010.pdf",
+   "data_entrada": "2023-02-17",
+   "data_saida": "2024-09-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-17",
+     "trecho": "S, em 01/02/2023 _______________________________________________ Mônica Cristina Melo Santos Gomes Secretária Municipal de Saúde Decreto 271/2021 COREN MA 75609 ",
+     "url": "https://data.queridodiario.ok.org.br/2103000/2023-02-17/c0d49cc9ff4a3d60309e9084151e76df0578f573.pdf"
+    },
+    {
+     "data": "2024-09-16",
+     "trecho": " autos do Processo Judicial nº 0804834-33.2024.8.10.0029. Mônica Cristina Melo Santos Gomes Secretária Municipal de Saúde Decreto 271/2021 COREN MA 75609 C",
+     "url": "https://data.queridodiario.ok.org.br/2103000/2024-09-16/301f65b9ed2e85bcd1b5e8aa4a0b89ec6a66e010.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:45"
+ }
+}

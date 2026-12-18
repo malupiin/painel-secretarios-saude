@@ -1,0 +1,80 @@
+{
+ "municipio": "Tocantínia",
+ "uf": "TO",
+ "ibge": "1721109",
+ "diarios": 483,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-03-25",
+ "periodos": [
+  {
+   "nome": "Wanderson Barbosa da Costa",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-20",
+   "ultima_assinatura": "2025-03-20",
+   "n_publicacoes": 16,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1721109/2025-02-20/1dc8b5d93b025e9fc48fbc38f6a518c3c1a433f4.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1721109/2025-03-20/ff1941f2e7c9f51e69cd383bedfcc3ed46b3895b.pdf",
+   "data_entrada": "2025-02-20",
+   "data_saida": "2025-03-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-02-20",
+     "trecho": "stado do Tocantins, aos 20 dia do mês de Fevereiro de 2025. WANDERSON BARBOSA DA COSTA Secretário Municipal de Saúde DECRETO Nº 098, de 20 de fevereiro de ",
+     "url": "https://data.queridodiario.ok.org.br/1721109/2025-02-20/1dc8b5d93b025e9fc48fbc38f6a518c3c1a433f4.pdf"
+    },
+    {
+     "data": "2025-03-20",
+     "trecho": "ínia, Estado do Tocantins, aos 20 dia do mês de Março de 2025. WANDERSON BARBOSA DA COSTA Secretário Municipal de Saúde Gestor do Fundo Municipal de saúde PO",
+     "url": "https://data.queridodiario.ok.org.br/1721109/2025-03-20/ff1941f2e7c9f51e69cd383bedfcc3ed46b3895b.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Maria Zenite Cardoso de Moura",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-23",
+   "ultima_assinatura": "2024-11-27",
+   "n_publicacoes": 131,
+   "dias_com_assinatura": 63,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1721109/2023-02-23/aedb87244d8ffa9126f5ade1e3c154da73522812.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1721109/2024-11-27/677041eb217d4261c66715450168ac1893c82483.pdf",
+   "data_entrada": "2023-02-23",
+   "data_saida": "2024-11-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-23",
+     "trecho": "ágrafo 2º, artigo 1º da Lei nº 8.142, de 28 de dezembro de 1990. MARIA ZENITE CARDOSO DE MOURA Secretária municipal de saúde Resolução 002/2023 Dispõe sobre a apr",
+     "url": "https://data.queridodiario.ok.org.br/1721109/2023-02-23/aedb87244d8ffa9126f5ade1e3c154da73522812.pdf"
+    },
+    {
+     "data": "2024-11-27",
+     "trecho": "o 2º, artigo 1º da Lei nº 8.142, de 28 de dezembro de 1990. MARIA ZENITE CARDOSO DE MOURA Secretária municipal de saúde Resolução 013/2024 Tocantínia 13 de No",
+     "url": "https://data.queridodiario.ok.org.br/1721109/2024-11-27/677041eb217d4261c66715450168ac1893c82483.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:42"
+ }
+}

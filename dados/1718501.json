@@ -1,0 +1,76 @@
+{
+ "municipio": "Recursolândia",
+ "uf": "TO",
+ "ibge": "1718501",
+ "diarios": 552,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-10-30",
+ "periodos": [
+  {
+   "nome": "Vena Carla Barbosa da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-01-26",
+   "ultima_assinatura": "2025-08-29",
+   "n_publicacoes": 53,
+   "dias_com_assinatura": 26,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1718501/2024-01-26/f1db431e13f11ee43c4a47986e92e71b640301db.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1718501/2025-08-29/c983644ccae675fc0c3b067e839f5b151b426379.pdf",
+   "data_entrada": "2024-01-08",
+   "data_saida": "2025-08-29",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (08/01/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " inciso I, da Lei Orgânica do Município, RESOLVE: Art. 1º - NOMEAR a Senhora VENA CARLA BARBOSA DA SILVA, para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE E SANEAMENTO. Art. 2º- Esta portaria entra em vigor na data de sua assinatura, ",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/1718501/2024-01-08/09075d9533550690380bd3d69e725621524ee6ab.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-01-26",
+     "trecho": "cer a Relação Municipal de Medicamentos Essenciais - REMUME. VENA CARLA BARBOSA DA SILVA, Secretária Municipal de Saúde, no uso de suas atribuições legais e, ",
+     "url": "https://data.queridodiario.ok.org.br/1718501/2024-01-26/f1db431e13f11ee43c4a47986e92e71b640301db.pdf"
+    },
+    {
+     "data": "2025-08-29",
+     "trecho": "imos direitos da notificante. Recursolândia/TO, 29 de agosto de 2025. VENA CARLA BARBOSA DA SILVA Secretária Municipal de Saúde 2025-08-29T17:52:21-0300 Imprensa ",
+     "url": "https://data.queridodiario.ok.org.br/1718501/2025-08-29/c983644ccae675fc0c3b067e839f5b151b426379.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-01-08",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "VENA CARLA BARBOSA DA SILVA",
+   "trecho": " inciso I, da Lei Orgânica do Município, RESOLVE: Art. 1º - NOMEAR a Senhora VENA CARLA BARBOSA DA SILVA, para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE E SANEAMENTO. Art. 2º- Esta portaria entra em vigor na data de sua assinatura, ",
+   "url": "https://data.queridodiario.ok.org.br/1718501/2024-01-08/09075d9533550690380bd3d69e725621524ee6ab.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": "2025-01-02",
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "VENA CARLA BARBOSA DA SILVA",
+   "trecho": "nferidas pela Lei Orgânica do Município, RESOLVE: Art. 1º - NOMEAR, a partir de 02/01/2025, a Senhora VENA CARLA BARBOSA DA SILVA, para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE E SANEAMENTO. Art. 2º- Esta portaria entra em vigor na data de sua publicação, ",
+   "url": "https://data.queridodiario.ok.org.br/1718501/2025-01-02/c8777f9f6eeb5d5b0dcfb0303a2dc1d6c190b099.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "TOMAR POSSE",
+   "trecho": " e residente à Rua 12 de Outubro, Centro, Recursolândia/TO, nomeada através da Portaria nº 002, de 02 de janeiro de 2025, publicada no Diário Oficial do Município em 02 de janeiro de 2025, para TOMAR POSSE no Cargo de SECRETÁRIA MUNICIPAL DE SAÚDE E SANEAMENTO, onde declarou sua vontade de tomar posse do referido cargo nesta ",
+   "url": "https://data.queridodiario.ok.org.br/1718501/2025-01-02/c8777f9f6eeb5d5b0dcfb0303a2dc1d6c190b099.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-17",
+  "gerado_em": "2026-12-17T23:12"
+ }
+}

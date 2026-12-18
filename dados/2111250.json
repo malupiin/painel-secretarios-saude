@@ -1,0 +1,58 @@
+{
+ "municipio": "São José dos Basílios",
+ "uf": "MA",
+ "ibge": "2111250",
+ "diarios": 466,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2024-12-31",
+ "periodos": [
+  {
+   "nome": "Antonia Caroline Araújo de Assis Moreira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2024-12-20",
+   "n_publicacoes": 95,
+   "dias_com_assinatura": 72,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2111250/2023-01-04/e2b886566e6c2b065eec9e996b4cebc5aa63f049.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2111250/2024-12-20/34e5d29747b053e932a90a0072aacfc990543ed7.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2024-12-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": "ro de 2023 a partir da data de sua assinatura - SIGNATÁRIOS: Antonia Caroline Araújo de Assis – Secretária Municipal de Saúde pela contratante e Antônio Charles ",
+     "url": "https://data.queridodiario.ok.org.br/2111250/2023-01-04/e2b886566e6c2b065eec9e996b4cebc5aa63f049.pdf"
+    },
+    {
+     "data": "2024-12-20",
+     "trecho": "ezembro do ano que for assinado o contrato. - SIGNATÁRIOS: Antonia Caroline Araújo de Assis Moreira Secretária Municipal de Saúde PELA CONTRATANTE E Antônio Charles ",
+     "url": "https://data.queridodiario.ok.org.br/2111250/2024-12-20/34e5d29747b053e932a90a0072aacfc990543ed7.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-02-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ANTONIA CAROLINE ARAUJO DE ASSIS MOREIRA",
+   "trecho": "o Município de São José dos Basílios/MA; RESOLVE: Art. 1º - NOMEAR, a Sraª ANTONIA CAROLINE ARAUJO DE ASSIS MOREIRA, portadora do RG: 037251832009-6 SSP/MA e do CPF nº. ***.***.***-**, para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, DE SÃO JOSÉ DOS BASÍLIOS/MA. Art. 2º - Esta Portaria entra em vigor na data de",
+   "url": "https://data.queridodiario.ok.org.br/2111250/2024-02-01/1713afaf07a1fe81433e7078a6868fd2e32bc7c0.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T03:05"
+ }
+}

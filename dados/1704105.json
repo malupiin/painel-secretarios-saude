@@ -1,0 +1,67 @@
+{
+ "municipio": "Centenário",
+ "uf": "TO",
+ "ibge": "1704105",
+ "diarios": 554,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-10-31",
+ "periodos": [
+  {
+   "nome": "Jânio Soares Martins",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-10",
+   "ultima_assinatura": "2025-10-31",
+   "n_publicacoes": 86,
+   "dias_com_assinatura": 50,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1704105/2023-01-10/421182477330acc5e93ab94e9f4852f9d8355616.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1704105/2025-10-31/09adc9e1ac33f1ef8c258f1ecca7dd9cb8b85e8d.pdf",
+   "data_entrada": "2023-01-10",
+   "data_saida": "2025-10-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-10",
+     "trecho": "3.3.90.35 6. VIGÊNCIA: 31/12/2023 Centenário/TO, 02 de janeiro de 2023 Jânio Soares Martins Secretário Municipal de Saúde EXTRATO DE CONTRATO Nº001 /2023 PROCE",
+     "url": "https://data.queridodiario.ok.org.br/1704105/2023-01-10/421182477330acc5e93ab94e9f4852f9d8355616.pdf"
+    },
+    {
+     "data": "2025-10-31",
+     "trecho": ", Estado do Tocantins, aos 30 (Trinta) dias do mês de outubro do ano de 2025. Jânio Soares Martins Secretário Municipal de Saúde e Saneamento 2025-10-31T17:47:12-03",
+     "url": "https://data.queridodiario.ok.org.br/1704105/2025-10-31/09adc9e1ac33f1ef8c258f1ecca7dd9cb8b85e8d.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-12-30",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Jânio Soares Martins",
+   "trecho": "ão Estadual e Constituição Federal; Decreta: Art. 1º - Fica exonerado a partir de 31 de dezembro de 2024, o Senhor Jânio Soares Martins, Matricula: 944, ocupante do cargo comissionado de Secretário Municipal de Saúde e Saneamento deste Município. Art. 2º O servidor acima mencionado deve retornar",
+   "url": "https://data.queridodiario.ok.org.br/1704105/2024-12-30/6ce0ccff500643068d70b3fc0265401475f8e086.pdf"
+  },
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Jânio Soares Martins",
+   "trecho": "ão Estadual e Constituição Federal. Decreta: Art. 1º - Fica Nomeado a partir de 06 de Janeiro de 2025 o Senhor, Jânio Soares Martins, para exercer o cargo comissionado de Secretário Municipal de Saúde e Saneamento deste Município. Art. 2º - Este Decreto entra em vigor na data de ",
+   "url": "https://data.queridodiario.ok.org.br/1704105/2025-01-06/cb36776afbf7998f218563294ea1e2b44ac7fb19.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T00:23"
+ }
+}

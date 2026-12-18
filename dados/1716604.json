@@ -1,0 +1,48 @@
+{
+ "municipio": "Peixe",
+ "uf": "TO",
+ "ibge": "1716604",
+ "diarios": 186,
+ "primeiro_diario": "2023-01-09",
+ "ultimo_diario": "2025-03-27",
+ "periodos": [
+  {
+   "nome": "Fabiana Pereira do Nascimento",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-03",
+   "ultima_assinatura": "2024-09-24",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1716604/2023-04-03/a4ad577c6dd9d7b6f3c01dec57dcbf221a5684cd.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1716604/2024-09-24/e2cc94a84e31c13f72381cd9f3c05a09abf4aa02.pdf",
+   "data_entrada": "2023-04-03",
+   "data_saida": "2024-09-24",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-04-03",
+     "trecho": "HOMOLOGO, o resultado apresentado em favor dos candidatos; Fabiana Pereira do Nascimento Secretária Municipal de Saúde/ Gestora do Fundo Municipal de Saúde D",
+     "url": "https://data.queridodiario.ok.org.br/1716604/2023-04-03/a4ad577c6dd9d7b6f3c01dec57dcbf221a5684cd.pdf"
+    },
+    {
+     "data": "2024-09-24",
+     "trecho": "VIGÊNCIA: A partir de sua assinatura até 31 de dezembro de 2024. Fabiana Pereira do Nascimento Secretária Municipal de Saúde Powered by TCPDF (www.tcpdf.org) http",
+     "url": "https://data.queridodiario.ok.org.br/1716604/2024-09-24/e2cc94a84e31c13f72381cd9f3c05a09abf4aa02.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:42"
+ }
+}

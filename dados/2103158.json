@@ -1,0 +1,58 @@
+{
+ "municipio": "Centro do Guilherme",
+ "uf": "MA",
+ "ibge": "2103158",
+ "diarios": 299,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2026-04-07",
+ "periodos": [
+  {
+   "nome": "Antônia Edilania Antunes Neco",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-05-22",
+   "ultima_assinatura": "2026-01-23",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 7,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2103158/2025-05-22/33b48cdf12259610f33571da3ae63235aa3f164d.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2103158/2026-01-23/c427d002056f90922accb51834fefd68ceff46a0.pdf",
+   "data_entrada": "2025-05-22",
+   "data_saida": "2026-01-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-05-22",
+     "trecho": "s (PNCP). Centro do Guilherme - MA, 21 de maio de 2025. ANTONIA EDILANIA ANTUNES NECO – Secretária Municipal de Saúde. EXTRATO DA ATA DE REGISTRO EXTRATO",
+     "url": "https://data.queridodiario.ok.org.br/2103158/2025-05-22/33b48cdf12259610f33571da3ae63235aa3f164d.pdf"
+    },
+    {
+     "data": "2026-01-23",
+     "trecho": " FLÁVIO FERREIRA DE SOUSA SECRETÁRIO MUNICIPAL DE EDUCAÇÃO ANTONIA EDILANIA ANTUNES NECO SECRETÁRIA DE SAÚDE LICITAÇÕES EXTRATO DE CONTRATO EX",
+     "url": "https://data.queridodiario.ok.org.br/2103158/2026-01-23/c427d002056f90922accb51834fefd68ceff46a0.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "DILANIA ANTUNES NECO",
+   "trecho": " uso de suas atribuições legais. R E S O L V E: ARTIGO 1º - NOMEAR , a Sra. ANTONIA EDILANIA ANTUNES NECO , portadora do RG Nº 029942022005-9 SSP/MA, inscrita no CPF Nº ***.***.***-**, para ocupar o Cargo de SECRETÁRIA MUNICIPAL DE SAÚDE e SANEAMENTO, e para GESTORA DO FUNDO MUNICIPAL DE SAÚDE – FMS parte integrante",
+   "url": "https://data.queridodiario.ok.org.br/2103158/2025-01-24/b4da5905808db2e501ff2668108068f00fb61d7d.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:46"
+ }
+}

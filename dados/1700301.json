@@ -1,0 +1,48 @@
+{
+ "municipio": "Aguiarnópolis",
+ "uf": "TO",
+ "ibge": "1700301",
+ "diarios": 248,
+ "primeiro_diario": "2023-01-13",
+ "ultimo_diario": "2025-03-31",
+ "periodos": [
+  {
+   "nome": "Jarmondes Carlos da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-24",
+   "ultima_assinatura": "2025-03-27",
+   "n_publicacoes": 37,
+   "dias_com_assinatura": 28,
+   "url_primeira": "https://data.queridodiario.ok.org.br/1700301/2023-01-24/b6c611e57d9607c04e492d1f4b6073d5124462de.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/1700301/2025-03-27/8fb23d32815df6d4849d295b89628baaab1c87e3.pdf",
+   "data_entrada": "2023-01-24",
+   "data_saida": "2025-03-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-24",
+     "trecho": "1.621.000 3.3.90.32/0 7558 Aguiarnópolis – TO, 24 de janeiro de 2023.JARMONDES CARLOS DA SILVA Secretário de Saúde Powered by TCPDF (www.tcpdf.org) http",
+     "url": "https://data.queridodiario.ok.org.br/1700301/2023-01-24/b6c611e57d9607c04e492d1f4b6073d5124462de.pdf"
+    },
+    {
+     "data": "2025-03-27",
+     "trecho": "DE 3.3.90.30 1.500.1002 7610 Aguiarnópolis – TO, 27 de março de 2025. Jarmondes Carlos da Silva Secretário municipal de Saúde EXTRATO DE CONTRATO CONTRATO Nº 02/20",
+     "url": "https://data.queridodiario.ok.org.br/1700301/2025-03-27/8fb23d32815df6d4849d295b89628baaab1c87e3.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T00:54"
+ }
+}

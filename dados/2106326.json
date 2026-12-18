@@ -1,0 +1,58 @@
+{
+ "municipio": "Maracaçumé",
+ "uf": "MA",
+ "ibge": "2106326",
+ "diarios": 613,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-01-28",
+ "periodos": [
+  {
+   "nome": "Luana Cristina Melo de Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2026-01-28",
+   "n_publicacoes": 317,
+   "dias_com_assinatura": 155,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2106326/2023-01-04/23318a54f7a5e735689c00f7cca507da00bd992b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2106326/2026-01-28/3a2707086f7880730db616ef05660b28b613c09b.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2026-01-28",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Designado(a) para responder pela pasta; Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": " - MA, 04 de janeiro de 2023. Registre-se, Publique-se Cumpra-se. LUANA CRISTINA MELO DE OLIVEIRA Secretária Municipal de Saúde CIÊNCIA DO SERVIDOR DESIGNADO Declaro",
+     "url": "https://data.queridodiario.ok.org.br/2106326/2023-01-04/23318a54f7a5e735689c00f7cca507da00bd992b.pdf"
+    },
+    {
+     "data": "2026-01-28",
+     "trecho": "disposições em contrário. Maracaçumé - MA, 28 de janeiro de 2026. LUANA CRISTINA MELO DE OLIVEIRA Secretária Municipal de Saúde CIÊNCIA DA SERVIDORA DESIGNADA Declar",
+     "url": "https://data.queridodiario.ok.org.br/2106326/2026-01-28/3a2707086f7880730db616ef05660b28b613c09b.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LUANA CRISTINA MELO DE OLIVEIRA",
+   "trecho": " lhe confere a Lei Orgknica do Município. RESOLVE: ArW. 1ti NOMEAR a SeQKora LUANA CRISTINA MELO DE OLIVEIRA, CPF: ***. 491.983-**, ao cargo ComLVVLoQado de SECRETÁRIO MUNICIPAL DE SAÚDE do MuQLctpLo de Maracaoump -MA. Art. 2ti Fica delegado a competência a Secretár",
+   "url": "https://data.queridodiario.ok.org.br/2106326/2025-01-02/c411cfa2a49935d74382e9cd7bde388544c24253.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T02:56"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "municipio": "Bom Jardim",
+ "uf": "MA",
+ "ibge": "2102002",
+ "diarios": 833,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-01-29",
+ "periodos": [
+  {
+   "nome": "Wagner de Araújo Varão",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-24",
+   "ultima_assinatura": "2026-01-16",
+   "n_publicacoes": 145,
+   "dias_com_assinatura": 97,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2102002/2023-01-24/d537d30170bf92a792a1f1299f8e35e5ce6799a1.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2102002/2026-01-16/9b034c5ce1bd6fc19b882bb68ec5b9be7b6b3427.pdf",
+   "data_entrada": "2023-01-24",
+   "data_saida": "2026-01-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-24",
+     "trecho": "rência de recursos do Fundo Nacional de Assistência – FNAS SIGNÁTARIOS: WAGNER DE ARAÚJO VARÃO, Secretário Municipal de Saúde . LOCATÁRIO E KEILA DOS SANTOS LIMA L",
+     "url": "https://data.queridodiario.ok.org.br/2102002/2023-01-24/d537d30170bf92a792a1f1299f8e35e5ce6799a1.pdf"
+    },
+    {
+     "data": "2026-01-16",
+     "trecho": " do SUS provenientes do Governo Federal - Bloco de Manutenção SIGNATÁRIOS: WAGNER DE ARAÚJO VARÃO; Secretária Municipal de Saúde - CONTRATANTE e PANDELIK SUPPORTING E",
+     "url": "https://data.queridodiario.ok.org.br/2102002/2026-01-16/9b034c5ce1bd6fc19b882bb68ec5b9be7b6b3427.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-14",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "WAGNER DE ARAÚJO VARÃO",
+   "trecho": "i Orgânica do Município de Bom Jardim/MA, RESOLVE: Art. 1º- Nomear WAGNER DE ARAÚJO VARÃO, CPF N° ***.***.***-**, para ocupar o cargo de provimento em comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, na Secretaria Municipal de Saúde, parte da Estrutura Administrativa do Poder E",
+   "url": "https://data.queridodiario.ok.org.br/2102002/2025-01-14/9ec18dde128e8ead16f7ca6b665a8ee0bc593ee9.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T00:30"
+ }
+}
