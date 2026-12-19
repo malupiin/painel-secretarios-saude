@@ -1,0 +1,80 @@
+{
+ "municipio": "Sobral",
+ "uf": "CE",
+ "ibge": "2312908",
+ "diarios": 949,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-03",
+ "periodos": [
+  {
+   "nome": "Michelle Alves Vasconcelos Ponte",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-27",
+   "ultima_assinatura": "2026-09-15",
+   "n_publicacoes": 57,
+   "dias_com_assinatura": 24,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2312908/2025-01-27/337dc695efc8d319643c3c83a1225cb875d710ea.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2312908/2026-09-15/e11afd843a5eb76a0c1844d0f72004d0a2fa6f46.pdf",
+   "data_entrada": "2025-01-27",
+   "data_saida": "2026-09-15",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-27",
+     "trecho": "Batista Silva Cruz-Presidente do Conselho de Saúde de Sobral. Michelle Alves Vasconcelos Ponte - Secretária de Saúde do Municipal de Sobral. DIÁRIO OFICIAL",
+     "url": "https://data.queridodiario.ok.org.br/2312908/2025-01-27/337dc695efc8d319643c3c83a1225cb875d710ea.pdf"
+    },
+    {
+     "data": "2026-09-15",
+     "trecho": " Conselho Municipal de Saúde de Sobral, de 31 de agosto de 2022. Michelle Alves Vasconcelos Ponte-Secretária de Saúde do Município de Sobral. DIÁRIO OFICI",
+     "url": "https://data.queridodiario.ok.org.br/2312908/2026-09-15/e11afd843a5eb76a0c1844d0f72004d0a2fa6f46.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Leticia Reichel dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-05-17",
+   "ultima_assinatura": "2024-10-22",
+   "n_publicacoes": 22,
+   "dias_com_assinatura": 13,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2312908/2023-05-17/3b0f0f2511bbe414c2c8189255a7b47f944d1b52.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2312908/2024-10-22/880e8c0c249ab59ddea2e1fd0dc4acee06eeb9f2.pdf",
+   "data_entrada": "2023-05-17",
+   "data_saida": "2024-10-22",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-17",
+     "trecho": " Maria Albanita Mont'Alverne de Andrade. Sobral, 17 de maio de 2023. Leticia Reichel dos Santos - SECRETÁRIA MUNICIPAL DE SAÚDE. TERMO DE RESCISÃO UNILATERAL CONTRATU",
+     "url": "https://data.queridodiario.ok.org.br/2312908/2023-05-17/3b0f0f2511bbe414c2c8189255a7b47f944d1b52.pdf"
+    },
+    {
+     "data": "2024-10-22",
+     "trecho": "ifique-se os interessados. Arquive-se. Sobral, 18 de outubro de 2024. LETÍCIA REICHEL DOS SANTOS - Secretária Municipal de Saúde. EXTRATO DO PRIMEIRO ADITIVO AO CONTR",
+     "url": "https://data.queridodiario.ok.org.br/2312908/2024-10-22/880e8c0c249ab59ddea2e1fd0dc4acee06eeb9f2.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T23:33"
+ }
+}

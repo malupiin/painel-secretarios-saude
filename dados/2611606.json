@@ -1,0 +1,67 @@
+{
+ "municipio": "Recife",
+ "uf": "PE",
+ "ibge": "2611606",
+ "diarios": 630,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-10-20",
+ "periodos": [
+  {
+   "nome": "Luciana Caroline Albuquerque D´angelo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2026-10-17",
+   "n_publicacoes": 1039,
+   "dias_com_assinatura": 366,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2611606/2023-01-03/76da0d6355c745bcb9d823f5d9cc96e113267775.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2611606/2026-10-17/7a626bdf0f5f1e4353e2bc7d2cf5dcac1bb7bb55.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2026-10-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": "/PE e PARECER TÉCNICO N° 343/2022 – GRA/CGM). Recife, 30 de dezembro de 2022. LUCIANA ALBUQUERQUE Secretária de Saúde do Município do Recife Secretaria de E",
+     "url": "https://data.queridodiario.ok.org.br/2611606/2023-01-03/76da0d6355c745bcb9d823f5d9cc96e113267775.pdf"
+    },
+    {
+     "data": "2026-10-17",
+     "trecho": "a em vigor na data de sua publicação. Recife, 16 de OUTUBRO de 2026. LUCIANA ALBUQUERQUE D´ÂNGELO Secretária Municipal de Saúde do Recife EXTRATO DO QUARTO TERMO ADIT",
+     "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-17/7a626bdf0f5f1e4353e2bc7d2cf5dcac1bb7bb55.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-12-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "LUCIANA CAROLINE ALBUQUERQUE",
+   "trecho": "FEITO DO RECIFE, no uso de suas atribuições, R E S O L V E: Exonerar, a pedido, LUCIANA CAROLINE ALBUQUERQUE D’ANGELO, CPF nº ***.804.394-**, do cargo de provimento em comissão de Secretária de Saúde, símbolo “SEC”, a contar de 01 de janeiro de 2025. PORTARIA Nº 1465 DE 31 DE DE",
+   "url": "https://data.queridodiario.ok.org.br/2611606/2024-12-31/23065aea2e357f387345fe032d996dd5c4008928.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LUCIANA CAROLINE ALBUQUERQUE",
+   "trecho": "FEITO DO RECIFE, no uso de suas atribuições, R E S O L V E: Nomear LUCIANA CAROLINE ALBUQUERQUE D’ANGELO, CPF nº ***.804.394-**, para exercer o cargo de provimento em comissão de Secretária de Saúde, símbolo “SEC”, a contar de 01 de janeiro de 2025. PORTARIA Nº 006 DE 01 DE JAN",
+   "url": "https://data.queridodiario.ok.org.br/2611606/2025-01-02/8d757ff05fdeff15b11b8e6127b01163bb7d52a0.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T01:26"
+ }
+}

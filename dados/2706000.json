@@ -1,0 +1,48 @@
+{
+ "municipio": "Olivença",
+ "uf": "AL",
+ "ibge": "2706000",
+ "diarios": 370,
+ "primeiro_diario": "2023-01-06",
+ "ultimo_diario": "2026-12-11",
+ "periodos": [
+  {
+   "nome": "João Paulo Porfirio Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-07-05",
+   "ultima_assinatura": "2025-01-27",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 9,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-07-05/b39c437167a2a5632811851161d0ea312ef101d5.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2025-01-27/9650bfbe640e56c7a62f5ec6e9556393f9fb2cf3.pdf",
+   "data_entrada": "2023-07-05",
+   "data_saida": "2025-01-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-07-05",
+     "trecho": "orma da lei. Prefeitura de Olivença/AL, 04 de julho de 2023. JOÃO PAULO PORFIRIO SILVA Secretário Municipal de Saúde Extrato Processo nº: 0310002",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-07-05/b39c437167a2a5632811851161d0ea312ef101d5.pdf"
+    },
+    {
+     "data": "2025-01-27",
+     "trecho": "l na forma da lei. Prefeitura de Olivença/AL, 13 de novembro de 2024. JOÃO PAULO PORFÍRIO Secretário Municipal de Saúde EXTRATOS EXTRATO DO 1º ADITIVO ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-27/9650bfbe640e56c7a62f5ec6e9556393f9fb2cf3.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T02:47"
+ }
+}

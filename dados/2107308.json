@@ -1,0 +1,67 @@
+{
+ "municipio": "Nova Iorque",
+ "uf": "MA",
+ "ibge": "2107308",
+ "diarios": 237,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-07-09",
+ "periodos": [
+  {
+   "nome": "Ana Paula Franco de Castro Diniz",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2025-07-09",
+   "n_publicacoes": 326,
+   "dias_com_assinatura": 229,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2107308/2023-01-02/61f7d2a654dff41896f327f4d3b3c35ba35ca557.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2107308/2025-07-09/79582089a15264d8264159366375f914a0774c2c.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2025-07-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": " ALINE SANTANA DUARTE Secretária Municipal de Educação ANA PAULA FRANCO DE CASTRO DINIZ Secretária Municipal de Saúde RENATA COSTA VIEIRA Secretári",
+     "url": "https://data.queridodiario.ok.org.br/2107308/2023-01-02/61f7d2a654dff41896f327f4d3b3c35ba35ca557.pdf"
+    },
+    {
+     "data": "2025-07-09",
+     "trecho": "ÍLIAM DE JESUS DOS PASSOS Secretária Municipal de Educação ANA PAULA FRANCO DE CASTRO DINIZ Secretária Municipal de Saúde DEBORAH FRANCO DE CASTRO Secre",
+     "url": "https://data.queridodiario.ok.org.br/2107308/2025-07-09/79582089a15264d8264159366375f914a0774c2c.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-04-17",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Thalita Rocha de Sousa Dias",
+   "trecho": "ipal N° 07/2017, de 05 de junho de 2017. RESOLVE: Art. 1º - NOMEAR A SENHORA a Senhora Senhora Thalita Rocha de Sousa Dias, inscrita no CPF nº ***.***.***-** RG nº *********, para o cargo de Diretor(a) UBS lotada na Secretária Municipal de Saúde. Art. 2º - Esta portaria entra em vigor na data de sua publicação, retroagindo ",
+   "url": "https://data.queridodiario.ok.org.br/2107308/2024-04-17/1ffbf5f778e137524255f253d8fded3207dc9d5f.pdf"
+  },
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Ana Paula Franco de Castro Diniz",
+   "trecho": "ipal N° 07/2017, de 05 de junho de 2017. RESOLVE: Art. 1º - NOMEAR o Senhor Ana Paula Franco de Castro Diniz, inscrita no CPF nº ***.***.***-** RG nº 000061443396-7, para exercer o cargo de Secretária Municipal de Saúde, onde deverá prestar os serviços pertinentes ao cargo, a partir de 02 de janeir",
+   "url": "https://data.queridodiario.ok.org.br/2107308/2025-01-03/dec175451a0b9dd369fd6d67bed28edb6d549a41.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T23:49"
+ }
+}

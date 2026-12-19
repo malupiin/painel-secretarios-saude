@@ -1,0 +1,90 @@
+{
+ "municipio": "Pau dos Ferros",
+ "uf": "RN",
+ "ibge": "2409407",
+ "diarios": 759,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-01-28",
+ "periodos": [
+  {
+   "nome": "Mary Kallianne Fernandes de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2026-01-28",
+   "n_publicacoes": 4107,
+   "dias_com_assinatura": 544,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2409407/2023-01-02/179dc55f228a0737be79431971a9c766f9cfc8d2.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2409407/2026-01-28/80032166f7e7bd8cba905f7ff929028dbe490a50.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2026-01-28",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "e. Cumpra-se. MARIANNA ALMEIDA NASCIMENTO PREFEITA MARY KALLIANNE FERNANDES DE OLIVEIRA SECRETÁRIA DE SAÚDE Portaria Nº 02/2023 - SESAU/PMP",
+     "url": "https://data.queridodiario.ok.org.br/2409407/2023-01-02/179dc55f228a0737be79431971a9c766f9cfc8d2.pdf"
+    },
+    {
+     "data": "2026-01-28",
+     "trecho": " sua publicação. Publique-se. Arquive-se. Cumpra-se. MARY KALLIANNE FERNANDES DE OLIVEIRA SECRETÁRIA DE SAÚDE Portaria Nº 103/2026, 28 DE JANEI",
+     "url": "https://data.queridodiario.ok.org.br/2409407/2026-01-28/80032166f7e7bd8cba905f7ff929028dbe490a50.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Jaryslandya Monnyele da Rocha Carneiro Diógenes",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2024-10-30",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 228,
+   "dias_com_assinatura": 31,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2409407/2024-10-30/02079447eb17affa3d9e61e172d668faccda2e9e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2409407/2024-12-30/c85123541924c147984fb289c0fb6ecf5de3ef03.pdf",
+   "data_entrada": "2024-10-30",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Mary Kallianne Fernandes de Oliveira",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-10-30",
+     "trecho": "ação. Publique-se. Arquive-se. Cumpra-se. JARYSLANDYA MONNYELE DA ROCHA CARNEIRO DIÓGENES SECRETÁRIA DE SAÚDE INTERINA Portaria Nº 1471/2024, 30",
+     "url": "https://data.queridodiario.ok.org.br/2409407/2024-10-30/02079447eb17affa3d9e61e172d668faccda2e9e.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "ção. Publique-se. Arquive-se. Cumpra-se. JARYSLANDYA MONNYELE DA ROCHA CARNEIRO DIÓGENES SECRETÁRIA DE SAÚDE INTERINA Portaria Nº 1770/2024, 3",
+     "url": "https://data.queridodiario.ok.org.br/2409407/2024-12-30/c85123541924c147984fb289c0fb6ecf5de3ef03.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "MARY KALLIANNE FERNANDES DE OLIVIERA",
+   "trecho": " no uso de suas atribuições Legais; R E S O L V E: Art.1º - Nomear a Sra. MARY KALLIANNE FERNANDES DE OLIVIERA para a função gratificada de Secretária Municipal de Saúde – SESAU. Art.2º - Esta portaria entrará em vigor na data de sua publicação, rev",
+   "url": "https://data.queridodiario.ok.org.br/2409407/2025-01-02/34c6dc9372dd56b396bdfb8685556a37832b23bb.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-18",
+  "gerado_em": "2026-12-18T22:59"
+ }
+}

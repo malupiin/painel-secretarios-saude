@@ -34,5 +34,41 @@
   "precisao": "dia",
   "fonte": "Diário Oficial — Ato de nomeação no Diário Oficial (17/11/2026)",
   "detectado_em": "2026-12-18T10:37"
+ },
+ {
+  "ibge": "3148004",
+  "municipio": "Patos de Minas",
+  "uf": "MG",
+  "anterior": "Maiara Almeida Araujo da Silva",
+  "novo": "Lindomar Marques Babilonia",
+  "data_troca": "2026-12-18",
+  "troca_desde": "2026-12-15",
+  "precisao": "intervalo",
+  "fonte": "Troca entre 15/12/2026 e 18/12/2026: 1º registro em Cadastro SIOPS coletado em 18/12/2026",
+  "detectado_em": "2026-12-19T03:11"
+ },
+ {
+  "ibge": "4302907",
+  "municipio": "Cacequi",
+  "uf": "RS",
+  "anterior": "Sonia Maria Maretoli dos Anjos",
+  "novo": "Crc: 0",
+  "data_troca": "2026-12-18",
+  "troca_desde": "2026-12-16",
+  "precisao": "intervalo",
+  "fonte": "Troca entre 16/12/2026 e 18/12/2026: 1º registro em Cadastro SIOPS coletado em 18/12/2026",
+  "detectado_em": "2026-12-19T03:11"
+ },
+ {
+  "ibge": "5215207",
+  "municipio": "Novo Brasil",
+  "uf": "GO",
+  "anterior": "Walison Rangel Alves Moreira",
+  "novo": "Anivaldo Goncalves de Lima",
+  "data_troca": "2026-12-18",
+  "troca_desde": "2026-12-16",
+  "precisao": "intervalo",
+  "fonte": "Troca entre 16/12/2026 e 18/12/2026: 1º registro em Cadastro SIOPS coletado em 18/12/2026",
+  "detectado_em": "2026-12-19T03:11"
  }
 ]
