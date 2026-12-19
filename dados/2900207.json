@@ -1,0 +1,58 @@
+{
+ "municipio": "Abaré",
+ "uf": "BA",
+ "ibge": "2900207",
+ "diarios": 893,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-03-12",
+ "periodos": [
+  {
+   "nome": "Raquel Ferraz da Costa",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-07",
+   "ultima_assinatura": "2025-02-25",
+   "n_publicacoes": 28,
+   "dias_com_assinatura": 18,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900207/2023-06-07/2d954f491c1ca53cf03007e0a71cd34f07befb51.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900207/2025-02-25/ea71bc2d3e5c6c2cd9fff0ee76ea9ec722b3c185.pdf",
+   "data_entrada": "2023-06-07",
+   "data_saida": "2025-02-25",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-06-07",
+     "trecho": "Gabinete do Prefeito do Município de Abaré- BA, 07 de Junho de 2023. RAQUEL FERRAZ DA COSTA Secretária Municipal de Saúde FERNANDO JOSÉ TEIXEIRA TOLENTINO ",
+     "url": "https://data.queridodiario.ok.org.br/2900207/2023-06-07/2d954f491c1ca53cf03007e0a71cd34f07befb51.pdf"
+    },
+    {
+     "data": "2025-02-25",
+     "trecho": "r natureza, incidirá multa de até 30%; Abaré-BA, 25 de fevereiro de 2025. Raquel Ferraz Costa Secretário Municipal de Saúde Terça-feira 25 de Fevereiro ",
+     "url": "https://data.queridodiario.ok.org.br/2900207/2025-02-25/ea71bc2d3e5c6c2cd9fff0ee76ea9ec722b3c185.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RAQUEL FERRAZ DA COSTA",
+   "trecho": ", e de acordo com a legislação em vigor; RESOLVE: Art. 1º - Nomear a Sr.ª RAQUEL FERRAZ DA COSTA para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, conforme legislação em vigor. Art. 2° - Esta Portaria entra em vigor na data d",
+   "url": "https://data.queridodiario.ok.org.br/2900207/2025-01-02/f90bf765432d22582d977581526a2721a1d75b47.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T17:26"
+ }
+}

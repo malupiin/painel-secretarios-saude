@@ -1,0 +1,48 @@
+{
+ "municipio": "Branquinha",
+ "uf": "AL",
+ "ibge": "2701100",
+ "diarios": 485,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-10",
+ "periodos": [
+  {
+   "nome": "Nilza Maria Rogério Malta",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-24",
+   "ultima_assinatura": "2026-10-05",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2025-01-24/a5605794fd3148fdd61f3bd6a4c21b147d74cddb.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-10-05/8e3eb60f57b80a1eef6637d054171564cacb0e5a.pdf",
+   "data_entrada": "2025-01-24",
+   "data_saida": "2026-10-05",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-24",
+     "trecho": "obal de R$ 7.019,00 (Sete mil, dezenove reais). Atenciosamente, NILZA MARIA ROGÉRIO MALTA Secretária Municipal de Saúde Publicado por: Ramon Gomes da Sil",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-24/a5605794fd3148fdd61f3bd6a4c21b147d74cddb.pdf"
+    },
+    {
+     "data": "2026-10-05",
+     "trecho": " 2.830,00 (dois mil, oitocentos e trinta reais). Atenciosamente, NILZA MARIA ROGÉRIO MALTA Secretária Municipal de Saúde Publicado por: Ramon Gomes da Silva",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-10-05/8e3eb60f57b80a1eef6637d054171564cacb0e5a.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T14:41"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "municipio": "Lagoa da Canoa",
+ "uf": "AL",
+ "ibge": "2704104",
+ "diarios": 487,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-11-25",
+ "periodos": [
+  {
+   "nome": "Renildo Manoel dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-01-28",
+   "ultima_assinatura": "2026-11-25",
+   "n_publicacoes": 20,
+   "dias_com_assinatura": 12,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-01-28/18ffb8e64f25af213fb80fe528fb3d5793ef97e7.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-11-25/1f6091a87b642150aff0f51dc276b526979750cf.pdf",
+   "data_entrada": "2026-01-28",
+   "data_saida": "2026-11-25",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-01-28",
+     "trecho": "ue-se e Cumpra-se. Lagoa da Canoa - AL, 27 de janeiro de 2026 RENILDO MANOEL DOS SANTOS Secretário Municipal de Saúde Esta Portaria está arquivada de for",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-01-28/18ffb8e64f25af213fb80fe528fb3d5793ef97e7.pdf"
+    },
+    {
+     "data": "2026-11-25",
+     "trecho": " vigor na data de sua publicação. Publique-se, registre-se e cumpra-se. RENILDO MANOEL DOS SANTOS Secretário Municipal de Saúde Publicado por: Renildo Manoel Dos Sant",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-11-25/1f6091a87b642150aff0f51dc276b526979750cf.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T14:59"
+ }
+}

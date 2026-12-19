@@ -1,0 +1,25 @@
+{
+ "municipio": "Estrela de Alagoas",
+ "uf": "AL",
+ "ibge": "2702553",
+ "diarios": 124,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-11-11",
+ "periodos": [],
+ "atos": [
+  {
+   "data": "2026-06-09",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Silva de Araújo",
+   "trecho": "o do art. 37, II da Constituição Federal, RESOLVE: Art.1º - NOMEAR, o Sr. Ezequiel Silva de Araújo, inscrito no CPF nº ***.***.***-**, para exercer o cargo em comissão de Secretário Municipal de Saúde, Simbologia CC-I, do quadro de pessoal pertencente à estrutura do Município de ",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2026-06-09/25f250f3adcb5328eecc8296382cbf425ba2ba0d.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T15:06"
+ }
+}

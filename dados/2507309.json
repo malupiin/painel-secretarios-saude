@@ -1,0 +1,58 @@
+{
+ "municipio": "Jacaraú",
+ "uf": "PB",
+ "ibge": "2507309",
+ "diarios": 478,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-01-28",
+ "periodos": [
+  {
+   "nome": "Fabíola Moura de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-01-31",
+   "ultima_assinatura": "2024-12-16",
+   "n_publicacoes": 10,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2507309/2024-01-31/931b47f496dbcb0f080b26631c42e3bf256c674e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2507309/2024-12-16/9665490c635833b2932240aaf09727bf94919c6b.pdf",
+   "data_entrada": "2024-01-31",
+   "data_saida": "2024-12-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-01-31",
+     "trecho": "TRATIVA / FINANCEIRA AO FUNDO MUNICIPAL DE SAÚDE; DESIGNO os servidores Fabiola Moura de Oliveira, Secretária de Saúde, corno Gestora; e Reinitdo Victor da S",
+     "url": "https://data.queridodiario.ok.org.br/2507309/2024-01-31/931b47f496dbcb0f080b26631c42e3bf256c674e.pdf"
+    },
+    {
+     "data": "2024-12-16",
+     "trecho": "so, que objetiva: Prestação de serviços médicos; DESIGNO as servidoras Fabíola Moura de Oliveira, Secretária de Saúde, como Gestora; e Maria Renata Duarte Fe",
+     "url": "https://data.queridodiario.ok.org.br/2507309/2024-12-16/9665490c635833b2932240aaf09727bf94919c6b.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Daniele Pereira Maciel",
+   "trecho": "conferidas pela Lei Orgânica do Município. RESOLVE: Art. 1º Nomear a Sr.ª Daniele Pereira Maciel no cargo em Comissão de Secretária de Saúde, junto à Secretaria Municipal de Saúde do município de Jacaraú. Art. 2º Esta po",
+   "url": "https://data.queridodiario.ok.org.br/2507309/2025-01-03/f1d38563171b1f907985bbc05048653f91695ec1.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T14:04"
+ }
+}

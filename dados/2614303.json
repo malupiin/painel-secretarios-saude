@@ -1,0 +1,58 @@
+{
+ "municipio": "Moreilândia",
+ "uf": "PE",
+ "ibge": "2614303",
+ "diarios": 205,
+ "primeiro_diario": "2023-01-09",
+ "ultimo_diario": "2026-01-29",
+ "periodos": [
+  {
+   "nome": "Francisca Cyntia Lopes da Cunha",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-16",
+   "ultima_assinatura": "2025-10-20",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2614303/2023-03-16/4a1235db4be0a43ae460b185dd7a6d18e40d7824.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2614303/2025-10-20/64c1a3e99daab8b9ab13c356d56efe9bfac2fa29.pdf",
+   "data_entrada": "2023-03-16",
+   "data_saida": "2025-10-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-16",
+     "trecho": "rt. 57, da Lei nº 8.666/93. Moreilândia-PE, 03 de março de 2023. Francisca Cyntia Lopes da Cunha Secretária de Saúde PREFEITURA MUNICIPAL DE MOREILÂNDIA - ",
+     "url": "https://data.queridodiario.ok.org.br/2614303/2023-03-16/4a1235db4be0a43ae460b185dd7a6d18e40d7824.pdf"
+    },
+    {
+     "data": "2025-10-20",
+     "trecho": " 17 DE OUTUBRO DE 2024. _______________________________________ Francisca Cyntia Lopes Da Cunha Secretária Municipal de Saúde FUNDO MUNICIPAL DE SAÚDE DE MOREILÂNDI",
+     "url": "https://data.queridodiario.ok.org.br/2614303/2025-10-20/64c1a3e99daab8b9ab13c356d56efe9bfac2fa29.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Senhorita Francisca Cyntia Lopes da Cunha",
+   "trecho": "ais, previstas na Lei Orgânica Municipal, Resolve: Art. 1º. Nomear a Senhorita Francisca Cyntia Lopes da Cunha , inscrita no CPF sob o nº ***.***.***-**, portadora de RG nº 200*******404, para exercer o cargo de Secretária Municipal de Saúde do município de Moreilândia/PE. Art. 2° - Esta Portaria entra em vigor a partir",
+   "url": "https://data.queridodiario.ok.org.br/2614303/2025-01-06/ba582112ffbf99d81f6230a669c65a4b871e2c77.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T13:36"
+ }
+}
