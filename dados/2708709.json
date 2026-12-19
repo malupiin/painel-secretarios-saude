@@ -1,0 +1,117 @@
+{
+ "municipio": "São Miguel dos Milagres",
+ "uf": "AL",
+ "ibge": "2708709",
+ "diarios": 349,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-11-23",
+ "periodos": [
+  {
+   "nome": "Joyce Grazielle Gonçalves dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-08-21",
+   "ultima_assinatura": "2026-09-14",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2024-08-21/518a2b041e085d70adae504b2eef7ac1c243dde9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-09-14/71ae3de2cdc04efa3d9e2bb5d32dc56850d96181.pdf",
+   "data_entrada": "2024-08-21",
+   "data_saida": "2026-09-14",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-08-21",
+     "trecho": " São Miguel dos Milagres/AL, 20 de agosto de 2024. JOYCE GRAZIELLE GONÇALVES DOS SANTOS Secretária de Saúde Publicado por: Maryedja Priscilla Sa",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-08-21/518a2b041e085d70adae504b2eef7ac1c243dde9.pdf"
+    },
+    {
+     "data": "2026-09-14",
+     "trecho": " São Miguel dos Milagres/AL, 11 de setembro de 2026. JOYCE GRAZIELLE GONÇALVES DOS SANTOS Secretária de Saúde Publicado por: Maryedja Priscill",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-09-14/71ae3de2cdc04efa3d9e2bb5d32dc56850d96181.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Diego Jonathas Rodrigues dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-10",
+   "ultima_assinatura": "2024-03-21",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-01-10/2af6d49513331b1e080878fe7952ab650fa5cde4.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-03-21/86409a6edbd027a334cb0d8225b1d211d3da0a4d.pdf",
+   "data_entrada": "2023-01-10",
+   "data_saida": "2024-04-01",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (01/04/2024)",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "ribuições que lhe são conferidas por lei. RESOLVE: Art. 1º. Exonerar o Senhor Diego Jonathas Rodrigues dos Santos, incrito sob o CPF nº ***.***.***-**, do Cargo de Secretário Municipal de Saúde, por força da Portaria 201/2024. Art. 2º. Esta Portaria entra em vigor na data ",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/2700000/2024-04-01/df8e63f112212e00686532c70ca096c96100c2da.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-10",
+     "trecho": " São Miguel dos Milagres/AL, 09 de janeiro de 2023 DIEGO JONATHAS RODRIGUES DOS SANTOS Secretário Municipal de Saúde Publicado por: Maryedja Priscill",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-01-10/2af6d49513331b1e080878fe7952ab650fa5cde4.pdf"
+    },
+    {
+     "data": "2024-03-21",
+     "trecho": ". São Miguel dos Milagres/AL, 20 de março de 2024. DIEGO JONATHAS RODRIGUES DOS SANTOS Secretário de Saúde Portaria 03/2021 Publicado por:",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-03-21/86409a6edbd027a334cb0d8225b1d211d3da0a4d.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-04-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Diego Jonathas Rodrigues dos Santos",
+   "trecho": "ribuições que lhe são conferidas por lei. RESOLVE: Art. 1º. Exonerar o Senhor Diego Jonathas Rodrigues dos Santos, incrito sob o CPF nº ***.***.***-**, do Cargo de Secretário Municipal de Saúde, por força da Portaria 201/2024. Art. 2º. Esta Portaria entra em vigor na data ",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-04-01/df8e63f112212e00686532c70ca096c96100c2da.pdf"
+  },
+  {
+   "data": "2024-04-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Joyce Grazielle Gonsalves dos Santos",
+   "trecho": "ribuições que lhe são conferidas por lei. RESOLVE: Art. 1º. Nomeia a senhora, Joyce Grazielle Gonsalves dos Santos, inscrita sob o CPF nº ***.***.***-**, para em comissão exercer o Cargo de Secretária Municipal de Saúde, por força da Portaria 208/2024. Art. 2º. Esta Portaria entra em vigor na data ",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-04-01/df8e63f112212e00686532c70ca096c96100c2da.pdf"
+  },
+  {
+   "data": "2025-01-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Joyce Grazielle",
+   "trecho": "ma 60 GABINETE DO PREFEITO PORTARIA Nº 08/2025 (06/01/2025) Nomeia a Sra. Joyce Grazielle ao cargo de Secretária Municipal de Saúde e da outras providencias. O prefeito do Município de São Miguel dos Milagres, E",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-07/dfcb5f16c0ed409022b980d516be1a58d48b1b2a.pdf"
+  },
+  {
+   "data": "2025-01-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Joyce Grazielle Gonçalves",
+   "trecho": "e suas atribuições que lhe são conferidas por lei. RESOLVE: Nomeia a senhora Joyce Grazielle Gonçalves, portadora do CPF sob nº: ***.***.***-**, para exercer em comissão o cargo de Secretária Municipal de Saúde, por força da portaria 08/2025. Esta portaria entra em vigor na data de sua pub",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-07/dfcb5f16c0ed409022b980d516be1a58d48b1b2a.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T09:25"
+ }
+}

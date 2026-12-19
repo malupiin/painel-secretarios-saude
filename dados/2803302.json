@@ -1,0 +1,67 @@
+{
+ "municipio": "Japaratuba",
+ "uf": "SE",
+ "ibge": "2803302",
+ "diarios": 1039,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Nara Amanda Veiga Barreto",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-10",
+   "ultima_assinatura": "2026-12-17",
+   "n_publicacoes": 198,
+   "dias_com_assinatura": 90,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2803302/2023-01-10/77d34560be0b2a2b116a9914cc4497b02813a25c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2803302/2026-12-17/1a4b62576fa68f51855e4342ffebe1f35f026e98.pdf",
+   "data_entrada": "2023-01-10",
+   "data_saida": "2026-12-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-10",
+     "trecho": " JURÍDICO: _____/2023. Japaratuba/SE, 04 de janeiro 2023 Nara Amanda Veiga Barreto Secretária Municipal de Saúde Esta edição encontra-se no sit",
+     "url": "https://data.queridodiario.ok.org.br/2803302/2023-01-10/77d34560be0b2a2b116a9914cc4497b02813a25c.pdf"
+    },
+    {
+     "data": "2026-12-17",
+     "trecho": "CER JURÍDICO: 117/2026 Japaratuba/SE,17 de dezembro 2026 Nara Amanda Veiga Barreto Secretária Municipal de Saúde quinta-feira, 17 de dezembro d",
+     "url": "https://data.queridodiario.ok.org.br/2803302/2026-12-17/1a4b62576fa68f51855e4342ffebe1f35f026e98.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-12-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "NARA AMANDA VEIGA BARRETO",
+   "trecho": ", junto a Secretaria Municipal de Saúde, neste município. - Exonerar o(a) Senhor(a) NARA AMANDA VEIGA BARRETO, inscrito(a) no CPF sob o nº ***.***.***-**, do Cargo em Comissão de SECRETÁRIA MUNICIPAL DE SAÚDE, junto a Secretaria Municipal de Saúde, neste município. - Exonerar o(a) Senhor",
+   "url": "https://data.queridodiario.ok.org.br/2803302/2024-12-31/b4b8a13a8bfbd4f0459a6d1cc401ea2477f01e4e.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NARA AMANDA VEIGA BARRETO",
+   "trecho": "o. DECRETO nº 13/2025, de 02 de Janeiro de 2025 - Art. 1º - Nomear o(a) Senhor(a) NARA AMANDA VEIGA BARRETO, inscrito(a) no CPF sob o nº ***.***.***-**, para desempenhar o Cargo em Comissão de SECRETÁRIA MUNICIPAL DE SAÚDE, neste município, e gerir o Fundo Municipal de Saúde. DECRETO nº 14/2025, de 02",
+   "url": "https://data.queridodiario.ok.org.br/2803302/2025-01-02/a5bec073fb20f40d0cf635fefddbe1d58c9bd4a0.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T10:02"
+ }
+}

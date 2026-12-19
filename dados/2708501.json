@@ -1,0 +1,80 @@
+{
+ "municipio": "São Luís do Quitunde",
+ "uf": "AL",
+ "ibge": "2708501",
+ "diarios": 310,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2026-11-11",
+ "periodos": [
+  {
+   "nome": "Rones de Oliveira Toledo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-02-12",
+   "ultima_assinatura": "2026-05-21",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-02-12/a9ee0cc731230985d3b9a1b0bb44dae4900718a0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-05-21/cfdc713e8740440a04043e6de69b722babf57f5f.pdf",
+   "data_entrada": "2026-02-12",
+   "data_saida": "2026-05-21",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-02-12",
+     "trecho": "o saoluisdoquitunde.al.gov.br; cplslq@saoluisdoquitunde.al.gov.br RONES DE OLIVEIRA TOLEDO Secretário Municipal De Saúde Publicado por: Luiz José de França S",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-02-12/a9ee0cc731230985d3b9a1b0bb44dae4900718a0.pdf"
+    },
+    {
+     "data": "2026-05-21",
+     "trecho": "rônico saoluisdoquitunde.al.gov.br;cplslq@gmail.com. bnccompas.com. RONES DE OLIVEIRA TOLEDO Secretário Municipal de Saúde Publicado por: Luiz José de França S",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-05-21/cfdc713e8740440a04043e6de69b722babf57f5f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Fabio Jose Monteiro",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-13",
+   "ultima_assinatura": "2024-07-16",
+   "n_publicacoes": 13,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-02-13/5eee0e9f9ba8b3affa6f697609164ccf592938ab.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-07-16/a95aaa1649e6a089957f4f0cb998de76fe711767.pdf",
+   "data_entrada": "2023-02-13",
+   "data_saida": "2024-07-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-13",
+     "trecho": "gov.br; E-mail: cplslq@gmail.com COMPRASNET através da UASG: 982869. FABIO JOSE MONTEIRO Secretário Municipal de Saúde Publicado por: Luiz José de França ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-02-13/5eee0e9f9ba8b3affa6f697609164ccf592938ab.pdf"
+    },
+    {
+     "data": "2024-07-16",
+     "trecho": "cplslq@saoluisdoquitunde.al.gov.br COMPRASNET através da UASG: 982869. FABIO JOSE MONTEIRO Secretário Municipal de saúde Publicado por: Luiz José de França S",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-07-16/a95aaa1649e6a089957f4f0cb998de76fe711767.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T09:27"
+ }
+}

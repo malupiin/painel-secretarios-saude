@@ -1,0 +1,80 @@
+{
+ "municipio": "Canindé de São Francisco",
+ "uf": "SE",
+ "ibge": "2801207",
+ "diarios": 532,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-02-20",
+ "periodos": [
+  {
+   "nome": "Alberto Jorge Franco Vieira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-15",
+   "ultima_assinatura": "2025-01-24",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2801207/2025-01-15/693882285a747d8a00791d4a680b4ffe16842449.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2801207/2025-01-24/2c00461795d87c072b4a18463204c7dd9dceb022.pdf",
+   "data_entrada": "2025-01-15",
+   "data_saida": "2025-01-24",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-15",
+     "trecho": "e 2025. SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE ALBERTO JORGE FRANCO VIEIRA Secretário Municipal de Saúde Esta edição encontra-se no site:",
+     "url": "https://data.queridodiario.ok.org.br/2801207/2025-01-15/693882285a747d8a00791d4a680b4ffe16842449.pdf"
+    },
+    {
+     "data": "2025-01-24",
+     "trecho": "e 2025. SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE ALBERTO JORGE FRANCO VIEIRA Secretário Municipal de Saúde Esta edição encontra-se no site:",
+     "url": "https://data.queridodiario.ok.org.br/2801207/2025-01-24/2c00461795d87c072b4a18463204c7dd9dceb022.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "De Paula Mattos Oliveira Neto",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-01",
+   "ultima_assinatura": "2024-11-07",
+   "n_publicacoes": 53,
+   "dias_com_assinatura": 32,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2801207/2023-06-01/065b3c8c13030084b5c3b122c85ac1a0d5db5792.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2801207/2024-11-07/ed3d8525602df38cc8cec6f81f38b30019a9db44.pdf",
+   "data_entrada": "2023-06-01",
+   "data_saida": "2024-11-07",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-01",
+     "trecho": "3. SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE FRANCISCO DE PAULA MATTOS OLIVEIRA NETO Secretário Municipal de Saúde ÓRGÃO GERENCIADOR LC PRODUTOS HOSPITAL",
+     "url": "https://data.queridodiario.ok.org.br/2801207/2023-06-01/065b3c8c13030084b5c3b122c85ac1a0d5db5792.pdf"
+    },
+    {
+     "data": "2024-11-07",
+     "trecho": "rancisco/SE, 06 de novembro de 2024. FRANCISCO DE PAULA MATTOS OLIVEIRA NETO SECRETÁRIO MUNICIPAL DE SAÚDE Esta edição en",
+     "url": "https://data.queridodiario.ok.org.br/2801207/2024-11-07/ed3d8525602df38cc8cec6f81f38b30019a9db44.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T09:43"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "municipio": "Chã Preta",
+ "uf": "AL",
+ "ibge": "2701902",
+ "diarios": 409,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2026-11-25",
+ "periodos": [
+  {
+   "nome": "Antônio Lima da Silva Júnior",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-29",
+   "ultima_assinatura": "2026-07-21",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 11,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-06-29/0fa56d92b45098609a0a040954961f3366e50fb6.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-07-21/f0d6677e1173d0866fbf8bb205c64df815c9f7fc.pdf",
+   "data_entrada": "2023-06-29",
+   "data_saida": "2026-07-21",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-29",
+     "trecho": "a da Silva Júnior e, pela Contratada, Bruno Broad Rizzo Dorea ANTÔNIO LIMA DA SILVA JÚNIOR Secretário de Saúde Publicado por: Jose Cicero Corre",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-06-29/0fa56d92b45098609a0a040954961f3366e50fb6.pdf"
+    },
+    {
+     "data": "2026-07-21",
+     "trecho": " sessenta centavos). Chã Preta/AL, 20 de julho de 2026. ANTÔNIO LIMA DA SILVA JÚNIOR Secretário Municipal de Saúde Publicado por: Jose Cicero Correia ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-07-21/f0d6677e1173d0866fbf8bb205c64df815c9f7fc.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T08:57"
+ }
+}
