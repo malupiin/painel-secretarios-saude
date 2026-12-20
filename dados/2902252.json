@@ -1,0 +1,67 @@
+{
+ "municipio": "Arataca",
+ "uf": "BA",
+ "ibge": "2902252",
+ "diarios": 925,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Fabricia Moura Costa",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-24",
+   "ultima_assinatura": "2024-07-09",
+   "n_publicacoes": 8,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2902252/2023-02-24/3986e1ee70056f0a4145a419df634f54a301d67c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2902252/2024-07-09/b4c8c317fb15e0afcb7bb66fff13433ad8d4f1e0.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2024-07-09",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/01/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "no uso de suas atribuições legais, DECRETA: Art. 1.º - Fica nomeada a Senhora FABRICIA MOURA COSTA, para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE. Art. 2.º A Secretária perceberá o subsídio conforme previsto no Art. 2º da Lei",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2902252/2023-01-02/e02cbb39a57cae133f36bff964f96d95a7ce516c.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-24",
+     "trecho": "ERNA DE PREVENÇÃO DE ACIDENTES E DE ASSÉDIO CIPA — GESTÃO 2023/2024 A Sra. Fabrícia Moura Costa, Secretária Municipal de Saúde do Município de Arataca (Decreto n° 6",
+     "url": "https://data.queridodiario.ok.org.br/2902252/2023-02-24/3986e1ee70056f0a4145a419df634f54a301d67c.pdf"
+    },
+    {
+     "data": "2024-07-09",
+     "trecho": "o de 2024. FERNANDO MANSUR GONZAGA PREFEITO MUNICIPAL FABRICIA MOURA COSTA SECRETÁRIA MUNICIPAL DE SAÚDE 2024-07-09T10:59:43+0000 I",
+     "url": "https://data.queridodiario.ok.org.br/2902252/2024-07-09/b4c8c317fb15e0afcb7bb66fff13433ad8d4f1e0.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "FABRICIA MOURA COSTA",
+   "trecho": "no uso de suas atribuições legais, DECRETA: Art. 1.º - Fica nomeada a Senhora FABRICIA MOURA COSTA, para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE. Art. 2.º A Secretária perceberá o subsídio conforme previsto no Art. 2º da Lei",
+   "url": "https://data.queridodiario.ok.org.br/2902252/2023-01-02/e02cbb39a57cae133f36bff964f96d95a7ce516c.pdf"
+  },
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "KARITON MAGALHAES BRONZE",
+   "trecho": "no uso de suas atribuições legais, DECRETA: Art. 1.º - Fica nomeado o Senhor KARITON MAGALHAES BRONZE, para o cargo de SECRETÁRIO MUNICIPAL DE SAÚDE. Art. 2.º O Secretário perceberá o subsídio conforme previsto no Art. 5º da Lei",
+   "url": "https://data.queridodiario.ok.org.br/2902252/2025-01-06/1fda3b4dc83c953c40226ca0fcc2bf60956cac4c.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T01:55"
+ }
+}

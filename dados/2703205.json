@@ -1,0 +1,48 @@
+{
+ "municipio": "Igreja Nova",
+ "uf": "AL",
+ "ibge": "2703205",
+ "diarios": 388,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2026-12-03",
+ "periodos": [
+  {
+   "nome": "Diego Malta Moreira Teixeira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-07-03",
+   "ultima_assinatura": "2026-03-20",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2024-07-03/673ea949580733baf06dbb693f1459d5c2f41987.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-03-20/a78e8e4fd9e7eb073008263db969a24f24ecb5d4.pdf",
+   "data_entrada": "2024-07-03",
+   "data_saida": "2026-03-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-07-03",
+     "trecho": "9:00hrs às 12:00 horas. Igreja Nova – AL, 02 de Julho de 2024 DIEGO MALTA MOREIRA TEIXEIRA Secretário Municipal de Saúde Publicado por: Maria Larissa Cajé ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-07-03/673ea949580733baf06dbb693f1459d5c2f41987.pdf"
+    },
+    {
+     "data": "2026-03-20",
+     "trecho": "t. 4º - Esta Portaria entra em vigor na data de sua publicação. DIEGO MALTA MOREIRA TEIXEIRA Secretária Municipal de Saúde Publicado por: Irã Cesar de Araújo B",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-03-20/a78e8e4fd9e7eb073008263db969a24f24ecb5d4.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T23:41"
+ }
+}

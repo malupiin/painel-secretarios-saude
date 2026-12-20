@@ -1,0 +1,48 @@
+{
+ "municipio": "Girau do Ponciano",
+ "uf": "AL",
+ "ibge": "2702900",
+ "diarios": 343,
+ "primeiro_diario": "2023-01-26",
+ "ultimo_diario": "2026-12-10",
+ "periodos": [
+  {
+   "nome": "Iv- Maria Gorete Santos Santana",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-05-26",
+   "ultima_assinatura": "2023-12-22",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-05-26/8ac5fc0ddc2ad52515e585aca117750cbec58fac.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2023-12-22/b5fa256246ecd016c792fef7439e1609acb87e13.pdf",
+   "data_entrada": "2023-05-26",
+   "data_saida": "2023-12-22",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-26",
+     "trecho": "NTOS, Auxiliar de Departamento de Recursos Humanos- membro; IV- MARIA GORETE SANTOS SANTANA, Secretária Municipal de Saúde- membro; e V- QUITERIA BEZERRA CEZ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-05-26/8ac5fc0ddc2ad52515e585aca117750cbec58fac.pdf"
+    },
+    {
+     "data": "2023-12-22",
+     "trecho": ". Intime-se. Girau do Ponciano/AL, 21 de dezembro de 2023. MARIA GORETE SANTOS SANTANA Secretária Municipal de Saúde Publicado por: Franklin de A",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-12-22/b5fa256246ecd016c792fef7439e1609acb87e13.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-19",
+  "gerado_em": "2026-12-19T22:31"
+ }
+}

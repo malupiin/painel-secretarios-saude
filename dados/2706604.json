@@ -1,0 +1,48 @@
+{
+ "municipio": "Paulo Jacinto",
+ "uf": "AL",
+ "ibge": "2706604",
+ "diarios": 233,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2026-11-03",
+ "periodos": [
+  {
+   "nome": "Atender As Necessidades",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-02-07",
+   "ultima_assinatura": "2026-08-26",
+   "n_publicacoes": 36,
+   "dias_com_assinatura": 20,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2024-02-07/386f1eaae7b0db778b3b7179729a94ed118ace23.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-08-26/5c3c0c9f9861794dddbcc26df41572f20e09be95.pdf",
+   "data_entrada": "2024-02-07",
+   "data_saida": "2026-08-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-02-07",
+     "trecho": "PRAS AVISO DE COTAÇÃO - AQUISIÇÃO DE MATERIAIS DE LABORATÓRIO PARA ATENDER AS NECESSIDADES DA SECRETÁRIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE PAULO JACINTO/AL ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-02-07/386f1eaae7b0db778b3b7179729a94ed118ace23.pdf"
+    },
+    {
+     "data": "2026-08-26",
+     "trecho": " SETOR DE COMPRAS AVISO DE COTAÇÃO - AQUISIÇÃO DE ÁGUA MINERAL PARA ATENDER AS NECESSIDADES DA SECRETÁRIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE PAULO JACINTO/AL ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-08-26/5c3c0c9f9861794dddbcc26df41572f20e09be95.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T00:46"
+ }
+}

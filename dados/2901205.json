@@ -1,0 +1,48 @@
+{
+ "municipio": "Anagé",
+ "uf": "BA",
+ "ibge": "2901205",
+ "diarios": 835,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-03-30",
+ "periodos": [
+  {
+   "nome": "Paulo Oliveira Marinho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-13",
+   "ultima_assinatura": "2025-02-04",
+   "n_publicacoes": 174,
+   "dias_com_assinatura": 75,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2901205/2023-01-13/f6c2ad1deb6b8bbeb797141b33380fe379c16a49.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2901205/2025-02-04/1daad523a18ee845302c6b36ad30b1297d76a723.pdf",
+   "data_entrada": "2023-01-13",
+   "data_saida": "2025-02-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-13",
+     "trecho": "i Orgânica do Município de Anagé, RESOLVE: Artigo 1º. Nomear o Sr. PAULO OLIVEIRA MARINHO, Secretário Municipal de Saúde, para exercer a função de Fiscal Respon",
+     "url": "https://data.queridodiario.ok.org.br/2901205/2023-01-13/f6c2ad1deb6b8bbeb797141b33380fe379c16a49.pdf"
+    },
+    {
+     "data": "2025-02-04",
+     "trecho": "09 de janeiro 2025. ROGÉRIO BONFIM SOARES Prefeito Municipal PAULO OLIVEIRA MARINHO Secretário Municipal de Saúde Locatário GÉSIO BARBOSA SANTOS ",
+     "url": "https://data.queridodiario.ok.org.br/2901205/2025-02-04/1daad523a18ee845302c6b36ad30b1297d76a723.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T01:35"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "municipio": "Maribondo",
+ "uf": "AL",
+ "ibge": "2704807",
+ "diarios": 374,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-11-11",
+ "periodos": [
+  {
+   "nome": "Ledja Costa Melo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-04-10",
+   "ultima_assinatura": "2024-11-19",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2024-04-10/53af2bc189822d8569bdc6b0a91e1c3e6a623ad0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-11-19/1e3df21d598a02e8247fb2678908d79c6aaae717.pdf",
+   "data_entrada": "2024-04-10",
+   "data_saida": "2024-11-19",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-04-10",
+     "trecho": "nterveniência da secretaria municipal de saúde neste ato representada pela Srª Ledja Costa Melo, secretária municipal de saúde. FONECEDOR BENEFICIÁRIO: A empresa SA",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-04-10/53af2bc189822d8569bdc6b0a91e1c3e6a623ad0.pdf"
+    },
+    {
+     "data": "2024-11-19",
+     "trecho": "EOPOLDO CABRAL DE OLIVEIRA ALVES Organização da Sociedade Civil - OSC IBDS LEDJA COSTA MELO Secretária Municipal de Saúde Publicado por: Mateus Antonio Dos S",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-11-19/1e3df21d598a02e8247fb2678908d79c6aaae717.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T01:11"
+ }
+}
