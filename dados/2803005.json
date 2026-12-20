@@ -1,0 +1,80 @@
+{
+ "municipio": "Itabaianinha",
+ "uf": "SE",
+ "ibge": "2803005",
+ "diarios": 1000,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Williams Severo dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-17",
+   "ultima_assinatura": "2026-11-17",
+   "n_publicacoes": 189,
+   "dias_com_assinatura": 79,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2803005/2025-01-17/862565abff685d6e5d0cc2ce4aeb2c710120829e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2803005/2026-11-17/297d9c81d24630ea86a27c7c461d3556e931e538.pdf",
+   "data_entrada": "2025-01-17",
+   "data_saida": "2026-11-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-17",
+     "trecho": "SSIFICAÇÃO 4.133. de202l ORÇAMENTÁRrn: Itabaianinha/SE, -rO de '-^§- WILLIAMS SEVERO DOS SANTOS Secretário MuniciPal de Saúde - FMS - Fundo de Saúde Orçamentária C",
+     "url": "https://data.queridodiario.ok.org.br/2803005/2025-01-17/862565abff685d6e5d0cc2ce4aeb2c710120829e.pdf"
+    },
+    {
+     "data": "2026-11-17",
+     "trecho": "IPE' F,M l_/ DE t,zao/bt,Oy'o DE 2026. rAr,-I:i- \\,.t, ú C.*^^C*,(à^ WILLIAMS SEVERO IX)S SANTOS Secretário Municipal de Saúde Praçr Ftoriano Pcixoto tr\" 2?, l\" AÍla",
+     "url": "https://data.queridodiario.ok.org.br/2803005/2026-11-17/297d9c81d24630ea86a27c7c461d3556e931e538.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Ingrid Alicia Lima Fonseca",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-11",
+   "ultima_assinatura": "2024-12-23",
+   "n_publicacoes": 118,
+   "dias_com_assinatura": 61,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2803005/2023-01-11/f5f64fddc49be12191e98177308c082f5be1ed03.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2803005/2024-12-23/f23238e543a79c11981154a262d488602389963e.pdf",
+   "data_entrada": "2023-01-11",
+   "data_saida": "2024-12-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-11",
+     "trecho": "2023. DANILO ALVES DE CARVALHO Prefeito Municipal INGRID ALÍCIA LIMA FONSECA Secretária Municipal de Saúde Decreto nº 110/2022 Esta edição e",
+     "url": "https://data.queridodiario.ok.org.br/2803005/2023-01-11/f5f64fddc49be12191e98177308c082f5be1ed03.pdf"
+    },
+    {
+     "data": "2024-12-23",
+     "trecho": "ria Municipal de Administração, Planejamento e Finanças pita ia desen ngrid Aficia Lima Fonseca Secretária Municipal de Saúde / va de Carvalho sistência Social",
+     "url": "https://data.queridodiario.ok.org.br/2803005/2024-12-23/f23238e543a79c11981154a262d488602389963e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T08:27"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "municipio": "Esplanada",
+ "uf": "BA",
+ "ibge": "2910602",
+ "diarios": 1420,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "José Aldemir Bastos da Cruz",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-06-11",
+   "ultima_assinatura": "2026-09-11",
+   "n_publicacoes": 26,
+   "dias_com_assinatura": 22,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2910602/2024-06-11/6018ee7908c0638994c894f7bbaef86bd545b209.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2910602/2026-09-11/0275b800796f81d136a737ad852cb4538990d2cd.pdf",
+   "data_entrada": "2024-05-03",
+   "data_saida": "2026-09-11",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (03/05/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " no uso de suas atribuições legais, DECRETA: Art. 1º - Fica nomeado o Sr. José Aldemir Bastos da Cruz, para o cargo de Secretário Municipal de Saúde. Art. 2º - Este decreto entrará em vigor na data de sua publicação, revogando a",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2910602/2024-05-03/57cffb123e0d289f94ec0d4e98959b5ca31032f3.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-06-11",
+     "trecho": "nos dispositivos constantes na Lei Federal nº 14.133/2021. JOSÉ ALDEMIR BASTOS DA CRUZ SECRETÁRIO MUNICIPAL DE SAUDE DECRETO nº 046/2024 18. SUBCONTRATA",
+     "url": "https://data.queridodiario.ok.org.br/2910602/2024-06-11/6018ee7908c0638994c894f7bbaef86bd545b209.pdf"
+    },
+    {
+     "data": "2026-09-11",
+     "trecho": "ções em contrário. Esplanada, 11 de setembro de 2026. JOSÉ ALDEMIR BASTOS DA CRUZ Secretário Municipal de Saúde Dec. nº 006/2025 Edição 1.845 | ",
+     "url": "https://data.queridodiario.ok.org.br/2910602/2026-09-11/0275b800796f81d136a737ad852cb4538990d2cd.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-05-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Nila Catarine Santos Cardial",
+   "trecho": " no uso de suas atribuições legais, DECRETA: Art. 1º - Fica exonerada a Sra. Nila Catarine Santos Cardial, do cargo de Secretária Municipal de Saúde. Art. 2º - Este decreto entrará em vigor na data de sua publicação, revogando a",
+   "url": "https://data.queridodiario.ok.org.br/2910602/2024-05-03/57cffb123e0d289f94ec0d4e98959b5ca31032f3.pdf"
+  },
+  {
+   "data": "2024-05-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "José Aldemir Bastos da Cruz",
+   "trecho": " no uso de suas atribuições legais, DECRETA: Art. 1º - Fica nomeado o Sr. José Aldemir Bastos da Cruz, para o cargo de Secretário Municipal de Saúde. Art. 2º - Este decreto entrará em vigor na data de sua publicação, revogando a",
+   "url": "https://data.queridodiario.ok.org.br/2910602/2024-05-03/57cffb123e0d289f94ec0d4e98959b5ca31032f3.pdf"
+  },
+  {
+   "data": "2025-01-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "JOSÉ ALDEMIR BASTOS DA CRUZ",
+   "trecho": " no uso de suas atribuições legais, DECRETA: Art. 1º - Fica nomeado o Sr. JOSÉ ALDEMIR BASTOS DA CRUZ, para o cargo em comissão de Secretário Municipal de Saúde, lotado na Secretaria Municipal de Saúde. Art. 2º - Este decreto retroage seus ",
+   "url": "https://data.queridodiario.ok.org.br/2910602/2025-01-07/1bf9d0ec073549c92b8061e1cb3b35135b13420e.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T10:11"
+ }
+}

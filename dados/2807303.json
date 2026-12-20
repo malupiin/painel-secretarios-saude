@@ -1,0 +1,48 @@
+{
+ "municipio": "Telha",
+ "uf": "SE",
+ "ibge": "2807303",
+ "diarios": 544,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Juliana Ramos Souza",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-11-16",
+   "ultima_assinatura": "2026-11-13",
+   "n_publicacoes": 48,
+   "dias_com_assinatura": 38,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2807303/2023-11-16/7d1aa23579bc060ead2015a4a84640a817402baa.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2807303/2026-11-13/664f6e733f1bd3be3f50eb1f7c568a7981697901.pdf",
+   "data_entrada": "2023-11-16",
+   "data_saida": "2026-11-13",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-11-16",
+     "trecho": " LE I 8.666 DE 21 D E J U NH O DE 1993 . Telha/SE, 13 de novembro de 2023. JULIANA RAMOS SOUZA SECRETÁRIA MUNICIPAL DE SAÚDE Esta edição encontra-se no site: htt",
+     "url": "https://data.queridodiario.ok.org.br/2807303/2023-11-16/7d1aa23579bc060ead2015a4a84640a817402baa.pdf"
+    },
+    {
+     "data": "2026-11-13",
+     "trecho": "ail:setordecomprasamp1@gmail.com. Telha/SE, 13 de novembro de 2026. JULIANA RAMOS SOUZA Secretária Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2807303/2026-11-13/664f6e733f1bd3be3f50eb1f7c568a7981697901.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T08:53"
+ }
+}

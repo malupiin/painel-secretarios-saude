@@ -1,0 +1,48 @@
+{
+ "municipio": "Pedra Mole",
+ "uf": "SE",
+ "ibge": "2805000",
+ "diarios": 585,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-15",
+ "periodos": [
+  {
+   "nome": "Kaio Reis de Andrade",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-02",
+   "ultima_assinatura": "2026-11-18",
+   "n_publicacoes": 78,
+   "dias_com_assinatura": 39,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2805000/2023-03-02/690415e29340254e5b32287e917bab3f22e7e786.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2805000/2026-11-18/ab6b7cdfb4206dd959825752a817c4fb94cababd.pdf",
+   "data_entrada": "2023-03-02",
+   "data_saida": "2026-11-18",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-03-02",
+     "trecho": "Politicas de Saúde do SUS. Pedra Mole/Se,17 de fevereiro de 2023. KAIO REIS DE ANDRADE Secretário Municipal de Saúde e Saneamento Esta edição encon",
+     "url": "https://data.queridodiario.ok.org.br/2805000/2023-03-02/690415e29340254e5b32287e917bab3f22e7e786.pdf"
+    },
+    {
+     "data": "2026-11-18",
+     "trecho": "o Estadual. Pedra Mole/SE, 18 de novembro de 2026. KAIO REIS DE ANDRADE SECRETÁRIO MUNICIPAL DE SAÚDE ",
+     "url": "https://data.queridodiario.ok.org.br/2805000/2026-11-18/ab6b7cdfb4206dd959825752a817c4fb94cababd.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T08:39"
+ }
+}

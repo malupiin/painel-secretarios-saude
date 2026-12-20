@@ -1,0 +1,121 @@
+{
+ "municipio": "Campo do Brito",
+ "uf": "SE",
+ "ibge": "2801009",
+ "diarios": 720,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-16",
+ "periodos": [
+  {
+   "nome": "Iris Alves de Oliveira Souza",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2026-11-04",
+   "n_publicacoes": 414,
+   "dias_com_assinatura": 78,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2801009/2023-01-02/76e37355b2f58b72b4b4b615a1de8b652a0dcb37.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2801009/2026-11-04/52b569c5062d6163c34e3c961624f42d849d1ae1.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2026-11-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "de 2023. Campo do Brito/SE, 30 de dezembro de 2022. ÍRIS ALVES DE OLIVEIRA SOUZA SECRETÁRIA MUNICIPAL DE SAÚDE Assinado digitalmente por 13134614",
+     "url": "https://data.queridodiario.ok.org.br/2801009/2023-01-02/76e37355b2f58b72b4b4b615a1de8b652a0dcb37.pdf"
+    },
+    {
+     "data": "2026-11-04",
+     "trecho": "20,00 12,8238 % 29.895,00 Campo do Brito-SE , 04 de Novembro de 2026 ÍRIS ALVES DE OLIVEIRA SOUZA SECRETÁRIA MUNICIPAL DE SAÚDE Assine aqui Assine aqui Docusi",
+     "url": "https://data.queridodiario.ok.org.br/2801009/2026-11-04/52b569c5062d6163c34e3c961624f42d849d1ae1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-08-11",
+   "efetivo": "2023-08-09",
+   "efetivo_fim": "2023-08-23",
+   "tipo": "designacao",
+   "nome": "IANA SILVEIRA TAVARES",
+   "trecho": "ta no art. 45, inciso I da Lei Orgânica Municipal, resolve: DESIGNAR: LEIDY DAIANA SILVEIRA TAVARES, portadora do RG nº. 1.***.090 2ª VIA SSP/SE, inscrita no CPF sob nº. ***.251.945-**, Secretária Municipal de Administração, para responder pelo expediente do cargo em comissão de Secretária Municipal de Saúde, no período de 09/08/2023 a 23/08/2023. Este Decreto entra em vigor na data de ",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2023-08-11/2eec8cde5b0ceae7b3623da97c46d98ff5e40114.pdf"
+  },
+  {
+   "data": "2024-03-13",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RAICLECIA SANTOS PASSOS TEIXEIRA",
+   "trecho": "ta no art. 45, inciso I da Lei Orgânica Municipal, Resolve: NOMEAR: RAICLECIA SANTOS PASSOS TEIXEIRA, inscrita no CPF sob nº. ***.731.995 -**, no cargo de Diretor do Departamento Técnico da Secretária Municipal de Saúde, símbolo CC-3, do Quadro de Pessoal da Prefeitura de Campo do Brito. Este Decre",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2024-03-13/052be50fbfd0920a986e67e7e6518293afa64dcd.pdf"
+  },
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RAICLECIA SANTOS PASSOS TEIXEIRA",
+   "trecho": "ta no art. 45, inciso I da Lei Orgânica Municipal, Resolve: NOMEAR: RAICLECIA SANTOS PASSOS TEIXEIRA, inscrita no CPF sob n°. ***.731.995 -**, no cargo de Diretor do Departamento Técnico da Secretária Municipal de Saúde, símbolo CC-3, do Quadro de Pessoal da Prefeitura de Campo do Brito. Este Decre",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2025-01-03/0745719975d21c233d5fc14eb94627f94ea96d10.pdf"
+  },
+  {
+   "data": "2025-09-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "ALVES DE OLIVEIRA",
+   "trecho": "ta no art. 45, inciso I da Lei Orgânica Municipal, Resolve: EXONERAR: lRls ALVES DE OLIVEIRA, inscrita no cPF sob no. ***.606.385-**, do cargo de Secretária Municipal de Saúde, símbolo CC-1, do Quadro de Pessoal da Prefeitura Municipal de Campo do Brito-S",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2025-09-02/b3027ee01e1975f3507c0ff85ea4a0d671953cd3.pdf"
+  },
+  {
+   "data": "2025-09-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "ALVES DE OLIVEIRA",
+   "trecho": "DE SE LÊ. - no Decrelo n\" 445t2025 de 18 de agosto de 2025, EXONERAR: lRlS ALVES DE OLIVEIRA, inscrita no CPF sob no. ***.606.385-**, do cargo de Secretária Municipal de Saúde, símbolo CC-1, do Quadro de Pessoal da Prefeitura Municipal de Campo do Brito- ",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2025-09-02/b3027ee01e1975f3507c0ff85ea4a0d671953cd3.pdf"
+  },
+  {
+   "data": "2025-09-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "ALVES DE OLIVEIRA SOUZA",
+   "trecho": " LEIA-SE. - no Decreto n\" 44512025 de 18 de agosto de 2025, EXONERAR: lRlS ALVES DE OLIVEIRA SOUZA, inscrita no CPF sob no ***.606.385-**, do cargo de Secretária Municipal de Saúde, símbolo CC-1, do Quadro de Pessoal da Prefeitura Municipal de Campo do Brito- ",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2025-09-02/b3027ee01e1975f3507c0ff85ea4a0d671953cd3.pdf"
+  },
+  {
+   "data": "2025-09-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ALVES DE OLIVEIRA",
+   "trecho": "NDE SE LÊ - no Decreto n\" 44812025 de 19 de agosto de 2025, NOMEAR: lRlS ALVES DE OLIVEIRA, inscrita no CPF sob no. ***.606.385-**, no cargo de Secretária Municipal de Saúde, símbolo CC-1, do Quadro de Pessoal da Prefeitura Municipal de Campo do Brito- ",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2025-09-02/b3027ee01e1975f3507c0ff85ea4a0d671953cd3.pdf"
+  },
+  {
+   "data": "2025-09-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "trecho": " LEIA-SE. - no Decreto n' 44812025 de 19 de agosto de 2025, NOMEAR: IRIS ALVES DE OLIVEIRA SOUZA, inscrita no CPF sob no. ***.606.385-**, no cargo de Secretária Municipal de Saúde, símbolo CC-1, do Quadro de Pessoal da Prefeitura Municipal de Campo do Brito- ",
+   "url": "https://data.queridodiario.ok.org.br/2801009/2025-09-02/b3027ee01e1975f3507c0ff85ea4a0d671953cd3.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T08:47"
+ }
+}

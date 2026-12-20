@@ -1,0 +1,58 @@
+{
+ "municipio": "Porto Real do Colégio",
+ "uf": "AL",
+ "ibge": "2707503",
+ "diarios": 391,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2026-12-11",
+ "periodos": [
+  {
+   "nome": "Caroline Edivalda Santos Freitas",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-02-04",
+   "ultima_assinatura": "2026-09-25",
+   "n_publicacoes": 30,
+   "dias_com_assinatura": 7,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-02-04/34b7e6293ccf81527b4bbf1cd8390a2ba97668a8.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-09-25/92d35a4d28687c2579020590bd85ec59db523cf8.pdf",
+   "data_entrada": "2026-02-04",
+   "data_saida": "2026-09-25",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-02-04",
+     "trecho": "IMÓVEIS 449052000000 - 17063110 - EQUIPAMENTOS E MATERIAL. CAROLINE EDIVALDA SANTOS FREITAS Secretária Municipal de Saúde Contratante Publicado por: Jeffess",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-02-04/34b7e6293ccf81527b4bbf1cd8390a2ba97668a8.pdf"
+    },
+    {
+     "data": "2026-09-25",
+     "trecho": "2026 Porto Real do Colégio/AL, 23 de setembro de 2026 CAROLINE EDIVALDA SANTOS FREITAS Secretária Municipal de Saúde / Contratante EXTRATO DE CONTRATO",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-09-25/92d35a4d28687c2579020590bd85ec59db523cf8.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-08-29",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Fernando Barauna dos Santos",
+   "trecho": "icípio e pela Lei Municipal nº 067/2010, resolve: Art. 1º - Nomear o Sr. Fernando Barauna dos Santos, portador de RG nº 30872545 SCJDS/AL e inscrito no CPF/MF sob o nº ***.***.***-**, para exercer o Cargo Comissionado de Secretário Municipal de Saúde do município de Porto Real do Colégio-AL. Art. 2º - Ficam revogadas as disposiç",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-08-29/a505b33c12af1335ec357df6c600a7611bd2e943.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T07:46"
+ }
+}
