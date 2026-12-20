@@ -1,0 +1,153 @@
+{
+ "municipio": "Ipiaú",
+ "uf": "BA",
+ "ibge": "2913903",
+ "diarios": 2755,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Keila Maia Cardoso",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-06-10",
+   "ultima_assinatura": "2026-12-17",
+   "n_publicacoes": 162,
+   "dias_com_assinatura": 81,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2913903/2024-06-10/c4370faf0254394da31de6fe6ee69bf1d57f953a.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2913903/2026-12-17/0afcb94717147dafa004a7745f2765bc7e7d32ac.pdf",
+   "data_entrada": "2024-06-05",
+   "data_saida": "2026-12-17",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (05/06/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "0 de novembro de 2022, DECRETA: Art. 1º - Fica por este ato nomeada a Srª. KEILA MAIA CARDOSO, portadora do RG. nº 0797803XXX-SSP/BA, para exercer o cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, o qual estará em ",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2913903/2024-06-05/76085d4684740edbd6510b0a9c2c5d77f3c35d4c.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-06-10",
+     "trecho": "GOMES DE OLIVEIRA Secretário Municipal de Planejamento e Administração KEILA MAIA CARDOSO Secretária Municipal de Saúde Edição 3.232 | Ano 9 10 de junho de 2",
+     "url": "https://data.queridodiario.ok.org.br/2913903/2024-06-10/c4370faf0254394da31de6fe6ee69bf1d57f953a.pdf"
+    },
+    {
+     "data": "2026-12-17",
+     "trecho": " BISMARCK NOVAIS SILVA PEREIRA Secretário Municipal da Fazenda KEILA MAIA CARDOSO Secretária Municipal de Saúde LUIZE FERREIRA DIAS S",
+     "url": "https://data.queridodiario.ok.org.br/2913903/2026-12-17/0afcb94717147dafa004a7745f2765bc7e7d32ac.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Laryssa Andrade Santos Fernandes Dias",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2024-06-04",
+   "n_publicacoes": 165,
+   "dias_com_assinatura": 82,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2913903/2023-01-03/aacfc7ea86b5431fd64b39c0817c893738a15223.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2913903/2024-06-04/9c3e807a1e56042076d2b4ccea6e1751d0660031.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2024-06-05",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (05/06/2024)",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "ei Orgânica Municipal, DECRETA: Art. 1º - Fica por este ato exonerada, a pedido, a Sra. LARYSSA ANDRADE SANTOS FERNANDES DIAS, portadora do RG. nº 1001653XXX-SSP/BA, do cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde – SESAU, nomeada através d",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/2913903/2024-06-05/76085d4684740edbd6510b0a9c2c5d77f3c35d4c.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": "cretário Municipal de Planejamento e Administração. Laryssa Andrade Santos Fernandes Dias Secretária Municipal de Saúde. ",
+     "url": "https://data.queridodiario.ok.org.br/2913903/2023-01-03/aacfc7ea86b5431fd64b39c0817c893738a15223.pdf"
+    },
+    {
+     "data": "2024-06-04",
+     "trecho": "PAL DE SAÚDE DE IPIAÚ-BA, em 04 de junho de 2024. LARYSSA ANDRADE SANTOS FERNANDES DIAS Secretária Municipal de Saúde Edição 3.214 | Ano 9 04 de junho de 2",
+     "url": "https://data.queridodiario.ok.org.br/2913903/2024-06-04/9c3e807a1e56042076d2b4ccea6e1751d0660031.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-03-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LARYSSA ANDRADE SANTOS FERNANDES DIAS",
+   "trecho": "0 de novembro de 2022, DECRETA: Art. 1º - Fica por este ato nomeada a Srª. LARYSSA ANDRADE SANTOS FERNANDES DIAS, portadora do RG. nº 1001653XXX-SSP/BA, para exercer o cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, o qual estará em ",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2023-03-24/ee8b9155cd6ac3f7f2ff161a89912876b61d672d.pdf"
+  },
+  {
+   "data": "2023-03-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LARYSSA ANDRADE SANTOS FERNANDES DIAS",
+   "trecho": "0 de novembro de 2022, DECRETA: Art. 1º - Fica por este ato nomeada a Srª. LARYSSA ANDRADE SANTOS FERNANDES DIAS, portadora do RG. nº 1001653XXX-SSP/BA, para exercer o cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, o qual estará em ",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2023-03-24/ee8b9155cd6ac3f7f2ff161a89912876b61d672d.pdf"
+  },
+  {
+   "data": "2024-06-05",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "LARYSSA ANDRADE SANTOS FERNANDES DIAS",
+   "trecho": "ei Orgânica Municipal, DECRETA: Art. 1º - Fica por este ato exonerada, a pedido, a Sra. LARYSSA ANDRADE SANTOS FERNANDES DIAS, portadora do RG. nº 1001653XXX-SSP/BA, do cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde – SESAU, nomeada através d",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2024-06-05/76085d4684740edbd6510b0a9c2c5d77f3c35d4c.pdf"
+  },
+  {
+   "data": "2024-06-05",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "KEILA MAIA CARDOSO",
+   "trecho": "0 de novembro de 2022, DECRETA: Art. 1º - Fica por este ato nomeada a Srª. KEILA MAIA CARDOSO, portadora do RG. nº 0797803XXX-SSP/BA, para exercer o cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, o qual estará em ",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2024-06-05/76085d4684740edbd6510b0a9c2c5d77f3c35d4c.pdf"
+  },
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "KEILA MAIA CARDOSO",
+   "trecho": "ei Orgânica Municipal, DECRETA: Art. 1º - Fica por este ato exonerada, a Srª. KEILA MAIA CARDOSO, portadora do RG. nº 0797803XXX-SSP/BA, do cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, nomeada através d",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2025-01-01/9cbb7663d596577cf95984fc2d3d0a3febe2e9a5.pdf"
+  },
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "KEILA MAIA CARDOSO",
+   "trecho": "0 de novembro de 2022, DECRETA: Art. 1º - Fica por este ato nomeada, a Srª. KEILA MAIA CARDOSO, portadora do RG. nº 0797803XXX-SSP/BA, para exercer o cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, a qual estará em ",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2025-01-03/5f0e91eb0868c9d71b623abd16975feb9c9eb410.pdf"
+  },
+  {
+   "data": "2025-07-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "KEILA MAIA CARDOSO",
+   "trecho": "ei Orgânica Municipal, DECRETA: Art. 1º - Fica por este ato exonerada, a pedido, a Srª. KEILA MAIA CARDOSO, portadora do RG. nº 0797803XXX-SSP/BA, do cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, nomeada através d",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2025-07-03/8f62a61e9bd474b4d8824cf5d513100708905836.pdf"
+  },
+  {
+   "data": "2025-07-07",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "KEILA MAIA CARDOSO",
+   "trecho": "0 de novembro de 2022, DECRETA: Art. 1º - Fica por este ato nomeada, a Srª. KEILA MAIA CARDOSO, portadora do RG. nº 0797803XXX-SSP/BA, para exercer o cargo em comissão de Secretária Municipal de Saúde, símbolo NE, lotada na Secretaria Municipal de Saúde - SESAU, a qual estará em ",
+   "url": "https://data.queridodiario.ok.org.br/2913903/2025-07-07/45040ea0949add63787d7d6c5cbea6edd414ae46.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T16:37"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "municipio": "Messias",
+ "uf": "AL",
+ "ibge": "2705200",
+ "diarios": 354,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2026-11-11",
+ "periodos": [
+  {
+   "nome": "Marcella Barros de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-15",
+   "ultima_assinatura": "2026-05-19",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-03-15/8f6865e9393fdd34f5d413711c97ea448e3ef9ef.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-05-19/c57fcd345a69772e0be6b9ae3f67edfd4827391e.pdf",
+   "data_entrada": "2023-03-15",
+   "data_saida": "2026-05-19",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-15",
+     "trecho": "noventa) dias Local e data: MESSIAS, 14 de março de 2023 MARCELLA BARROS DE OLIVEIRA Secretária Municipal de Saúde Portaria nº 007/2023 Publicado por:",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-03-15/8f6865e9393fdd34f5d413711c97ea448e3ef9ef.pdf"
+    },
+    {
+     "data": "2026-05-19",
+     "trecho": " procedimento licitatório. Messias/AL, 18 de maio de 2026. MARCELLA BARROS DE OLIVEIRA Secretária Municipal de Saúde Publicado por: Ericles Deoclecio Mon",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-05-19/c57fcd345a69772e0be6b9ae3f67edfd4827391e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "MARCELLA BARROS DE OLIVEIRA",
+   "trecho": " art. 45, inciso VI, da Lei Orgânica do Município. RESOLVE: NOMEAR a Sra. MARCELLA BARROS DE OLIVEIRA, inscrita no CPF sob o nº ***.***.***-**, para exercer, em caráter comissionado, o cargo de Secretária Municipal de Saúde do quadro de pessoal do município de Messias/AL, vinculado ao Regime Geral de P",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-06/ff6bd297c3f48521485e5657781ec5b70b910e39.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T13:24"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "municipio": "Teotônio Vilela",
+ "uf": "AL",
+ "ibge": "2709152",
+ "diarios": 630,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Adelmo Fernandes de Farias",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-06-11",
+   "ultima_assinatura": "2026-10-16",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-06-11/0cb9fde97be2746a8171183d13e31aaa14ed9577.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-10-16/6e4e2a70670a3821f1e6a417b555a616c732d790.pdf",
+   "data_entrada": "2026-06-11",
+   "data_saida": "2026-10-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-06-11",
+     "trecho": " SANTOS Secretária Municipal de Educação Órgão Interveniente ADELMO FERNANDES DE FARIAS Secretário Municipal de Saúde Órgão Interviniente GERALDO JUS",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-06-11/0cb9fde97be2746a8171183d13e31aaa14ed9577.pdf"
+    },
+    {
+     "data": "2026-10-16",
+     "trecho": " munícipes. Teotônio Vilela/AL, na data da assinatura digital. ADELMO FERNANDES DE FARIAS Secretário Municipal de Saúde Portaria nº 103/2026 Publicado por: ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-10-16/6e4e2a70670a3821f1e6a417b555a616c732d790.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Izabelle Monteiro Alcântara Pereira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-20",
+   "ultima_assinatura": "2026-02-25",
+   "n_publicacoes": 21,
+   "dias_com_assinatura": 17,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-02-20/4a106e71b2f42afc538012c34dd553fe5311f328.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-02-25/f3acad539a701e140f334f99b8d2f1d7a6d8e4fc.pdf",
+   "data_entrada": "2023-02-20",
+   "data_saida": "2026-02-25",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-20",
+     "trecho": "mpra-se. PEDRO HENRIQUE DE JESUS PEREIRA Prefeito IZABELLE MONTEIRO ALCÂNTARA PEREIRA Secretária Municipal de Saúde Publicado por: Joana Bárbara da ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-02-20/4a106e71b2f42afc538012c34dd553fe5311f328.pdf"
+    },
+    {
+     "data": "2026-02-25",
+     "trecho": "nicipal de Finanças e Planejamento Órgão Interveniente IZABELLE MONTEIRO ALCÂNTARA PEREIRA Secretária Municipal de Saúde Órgão Interveniente ELIVELTON T",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-02-25/f3acad539a701e140f334f99b8d2f1d7a6d8e4fc.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T16:18"
+ }
+}

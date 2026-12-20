@@ -1,0 +1,58 @@
+{
+ "municipio": "Pariconha",
+ "uf": "AL",
+ "ibge": "2706422",
+ "diarios": 450,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-11-06",
+ "periodos": [
+  {
+   "nome": "Gizely Taylen Alves Sá",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-21",
+   "ultima_assinatura": "2026-07-09",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-06-21/275bbfbb3e606240da5ff8472f34a8a568426729.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-07-09/d883510f4797af5654cd5da13018f3f3148de9bc.pdf",
+   "data_entrada": "2023-06-21",
+   "data_saida": "2026-07-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-21",
+     "trecho": " estabelecer a Relação de Medicamentos Essenciais – REMUME. GIZELY TAYLLEN ALVES DE SA,Secretária Municipal de Saúde, no uso de suas atribuições legais e, ",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-06-21/275bbfbb3e606240da5ff8472f34a8a568426729.pdf"
+    },
+    {
+     "data": "2026-07-09",
+     "trecho": "/AL THALYA CICERA DA SILVA TIMOTEO ***.***.***-** Contratada GIZELY TAYLEN ALVES SÁ Secretária Municipal de Saúde DECLARAÇÃO DE CIÊNCIA E RECEBIME",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-07-09/d883510f4797af5654cd5da13018f3f3148de9bc.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "GIZELY TAYLLEN ALVES SÁ",
+   "trecho": "aam www.diariomunicipal.com.br/ama 80 Pariconha/AL, RESOLVE NOMEAR, a partir da presente data, a senhora GIZELY TAYLLEN ALVES SÁ, Portadora do CPF: ***.***.***-**, para exercer o cargo de Secretária Municipal de Saúde. Pariconha/AL, 03 de Janeiro de 2025. ANTONIO TELMO NOIA Prefeito Publicado por",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-06/ff6bd297c3f48521485e5657781ec5b70b910e39.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T14:59"
+ }
+}

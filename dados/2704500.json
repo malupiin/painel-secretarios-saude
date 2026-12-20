@@ -1,0 +1,85 @@
+{
+ "municipio": "Maragogi",
+ "uf": "AL",
+ "ibge": "2704500",
+ "diarios": 885,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Sônia de Moura Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-05-13",
+   "ultima_assinatura": "2026-12-17",
+   "n_publicacoes": 59,
+   "dias_com_assinatura": 30,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2704500/2025-05-13/2f6d7ec56d19c7bbb374d73d2902290fd30a3f22.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2704500/2026-12-17/606f2da5d0addaf51d0d4b1c0a6542597c873746.pdf",
+   "data_entrada": "2025-05-13",
+   "data_saida": "2026-12-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-05-13",
+     "trecho": "ação selecionada, conforme previsão legal. Maragogi/AL, 13 de maio de 2025. Sônia de Moura Silva Secretária Municipal de Saúde Município de Maragogi – AL Publicado ",
+     "url": "https://data.queridodiario.ok.org.br/2704500/2025-05-13/2f6d7ec56d19c7bbb374d73d2902290fd30a3f22.pdf"
+    },
+    {
+     "data": "2026-12-17",
+     "trecho": "ezembro de 2026. MUNICÍPIO DE MARAGOGI – AL SECRETARIA MUNICIPAL DE SAÚDE SÔNIA DE MOURA SILVA Secretária Municipal de Saúde Órgão Gerenciador Publicado por: José ",
+     "url": "https://data.queridodiario.ok.org.br/2704500/2026-12-17/606f2da5d0addaf51d0d4b1c0a6542597c873746.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-01-22",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "FRANCISCO CARLOS LINS DA SILVA",
+   "trecho": "ipal nº 779/2022, de 30 de dezembro de 2022. RESOLVE Art.1º EXONERAR o senhor FRANCISCO CARLOS LINS DA SILVA, inscrito no Cadastro de Pessoa Física – CPF nº ***.205.***- 34, do Cargo de Provimento em Comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, Cargo em Comissão – CC1, subordinado ao Chefe do Poder Executivo. Art.2º Esta ",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-01-22/4418cb10381cfd2d4614ec76330b880533cf915b.pdf"
+  },
+  {
+   "data": "2024-01-22",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ISABELLA REGUEIRA ALVES LARANJEIRAS",
+   "trecho": "ipal nº 779/2022, de 30 de dezembro de 2022. RESOLVE Art.1º NOMEAR a senhora ISABELLA REGUEIRA ALVES LARANJEIRAS, inscrita no Cadastro de Pessoa Física – CPF nº ***.084.***-64, do Cargo de Provimento em Comissão de SECRETÁRIA MUNICIPAL DE SAÚDE, CC1, subordinada ao Chefe do Poder Executivo. Art.2º Esta Portaria entra em vi",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-01-22/4418cb10381cfd2d4614ec76330b880533cf915b.pdf"
+  },
+  {
+   "data": "2024-04-04",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "ISABELLA REGUEIRA ALVES LARANJEIRAS",
+   "trecho": "ipal nº 779/2022, de 30 de dezembro de 2022. RESOLVE Art.1º EXONERAR, a pedido para fins eleitorais, a senhora ISABELLA REGUEIRA ALVES LARANJEIRAS, inscrita no Cadastro de Pessoa Física – CPF nº***.***.***-**, do Cargo de Provimento em Comissão de SECRETÁRIA MUNICIPAL DE SAÚDE, cargo em comissão - CC1, subordinada ao Chefe do Poder Executivo. Art.2º Esta ",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-04-04/98fa073659ca84e86c782cb265b008fca1ec081d.pdf"
+  },
+  {
+   "data": "2024-04-04",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "JOÃO FRANCISCO DE OLIVEIRA NETO",
+   "trecho": "ipal nº 779/2022, de 30 de dezembro de 2022. RESOLVE Art.1º NOMEAR, o senhor JOÃO FRANCISCO DE OLIVEIRA NETO, inscrito no Cadastro de Pessoa Física – CPF nº***.416.***- 32, para o Cargo de Provimento em Comissão de SECRETÁRIO MUNICIPAL DE SAÚDE, cargo em comissão – CC1, subordinado ao Chefe do Poder Executivo. Art.2º Esta ",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-04-04/98fa073659ca84e86c782cb265b008fca1ec081d.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T12:57"
+ }
+}
