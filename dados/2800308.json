@@ -1,0 +1,48 @@
+{
+ "municipio": "Aracaju",
+ "uf": "SE",
+ "ibge": "2800308",
+ "diarios": 622,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-03-11",
+ "periodos": [
+  {
+   "nome": "Waneska de Souza Barboza",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-26",
+   "ultima_assinatura": "2024-04-29",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2800308/2023-01-26/cd58634e9216ddafab23d9ac379d41b30606aa42.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2800308/2024-04-29/a13644e5ad6ed96182dfcf938bfe8d2479f419c1.pdf",
+   "data_entrada": "2023-01-26",
+   "data_saida": "2024-04-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-26",
+     "trecho": " Vigência da Ata: 17 de Janeiro de 2023 até 17 de Janeiro de 2024. Waneska de Souza Barboza Secretária Municipal de Saúde oa : W A N E S K A DE S O U Z ",
+     "url": "https://data.queridodiario.ok.org.br/2800308/2023-01-26/cd58634e9216ddafab23d9ac379d41b30606aa42.pdf"
+    },
+    {
+     "data": "2024-04-29",
+     "trecho": "articulações e estratégias durante o exercício da PAS 2023. Waneska de Souza Barboza Secretária Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2800308/2024-04-29/a13644e5ad6ed96182dfcf938bfe8d2479f419c1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T06:35"
+ }
+}

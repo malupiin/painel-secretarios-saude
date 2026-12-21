@@ -1,0 +1,76 @@
+{
+ "municipio": "Jeremoabo",
+ "uf": "BA",
+ "ibge": "2918100",
+ "diarios": 1414,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Risvaldo Varjão Oliveira Júnior",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-04-25",
+   "ultima_assinatura": "2026-09-30",
+   "n_publicacoes": 10,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2918100/2025-04-25/a1c1c54549255cbffe305e41f128d8c30b2eff22.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2918100/2026-09-30/4a4102c9d74a6a402451d52d6204d393475eecf8.pdf",
+   "data_entrada": "2025-02-01",
+   "data_saida": "2026-09-30",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (01/02/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "midade com a Lei Orgânica Municipal. R E S O L V E: Art. 1º Nomear o Sr. Risvaldo Varjão Oliveira Júnior, portador do RG nº 955077109, expedido pela SSP/BA e CPF nº 009.658.945- 09, do cargo de Secretário Municipal de Saúde. Art. 2º Esta portaria entra em vigor na data de sua publicação, revogando-se a",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2918100/2025-02-01/e366a7830b14231b3a93ef8fc4b1ffeee9f7ca98.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-04-25",
+     "trecho": "o Municipal de Saúde, no uso de sua competência legal. Risvaldo Varjão Oliveira Júnior Secretário Municipal de Saúde Sexta-feira 25 de Abril de 2025 5",
+     "url": "https://data.queridodiario.ok.org.br/2918100/2025-04-25/a1c1c54549255cbffe305e41f128d8c30b2eff22.pdf"
+    },
+    {
+     "data": "2026-09-30",
+     "trecho": "0 - 1600 Jeremoabo/BA, 21 de setembro de 2026. RISVALDO VARJÃO OLIVEIRA JÚNIOR Secretário Municipal De Saúde Portaria N° 200/2025 ",
+     "url": "https://data.queridodiario.ok.org.br/2918100/2026-09-30/4a4102c9d74a6a402451d52d6204d393475eecf8.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Dilson César Costa Nascimento",
+   "trecho": "midade com a Lei Orgânica Municipal. R E S O L V E: Art. 1º Nomear o Sr. Dilson César Costa Nascimento, portador do RG nº 1370901534, expedido pela SSP/BA e CPF nº ***.***.***-**, para o cargo de Secretário Municipal de Saúde. Art. 2º O subsídio para o servidor ora nomeado é aquele determinado pela Lei M",
+   "url": "https://data.queridodiario.ok.org.br/2918100/2025-01-03/7592d7173d990a42d070a83abb2d60c860ea0d8d.pdf"
+  },
+  {
+   "data": "2025-02-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Dilson César Costa Nascimento",
+   "trecho": "midade com a Lei Orgânica Municipal. R E S O L V E: Art. 1º Exonerar, a pedido, o Sr. Dilson César Costa Nascimento, portador do RG nº 1370901534, expedido pela SSP/BA e CPF nº ***.***.***-**, do cargo de Secretário Municipal de Saúde. Art. 2º Esta portaria entra em vigor na data de sua publicação, revogando-se a",
+   "url": "https://data.queridodiario.ok.org.br/2918100/2025-02-01/e366a7830b14231b3a93ef8fc4b1ffeee9f7ca98.pdf"
+  },
+  {
+   "data": "2025-02-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Risvaldo Varjão Oliveira Júnior",
+   "trecho": "midade com a Lei Orgânica Municipal. R E S O L V E: Art. 1º Nomear o Sr. Risvaldo Varjão Oliveira Júnior, portador do RG nº 955077109, expedido pela SSP/BA e CPF nº 009.658.945- 09, do cargo de Secretário Municipal de Saúde. Art. 2º Esta portaria entra em vigor na data de sua publicação, revogando-se a",
+   "url": "https://data.queridodiario.ok.org.br/2918100/2025-02-01/e366a7830b14231b3a93ef8fc4b1ffeee9f7ca98.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T09:08"
+ }
+}

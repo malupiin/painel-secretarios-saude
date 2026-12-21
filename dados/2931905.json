@@ -1,0 +1,90 @@
+{
+ "municipio": "Tucano",
+ "uf": "BA",
+ "ibge": "2931905",
+ "diarios": 1774,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Victor Manoel Chaves Dias",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-17",
+   "ultima_assinatura": "2026-11-10",
+   "n_publicacoes": 25,
+   "dias_com_assinatura": 21,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2931905/2025-01-17/2dcb1f5e1d3a79f683a9909510997d2e9dbacc61.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2931905/2026-11-10/24eef14ed6064c797c7d9ca0229cb588a45c9363.pdf",
+   "data_entrada": "2025-01-01",
+   "data_saida": "2026-11-10",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (01/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "ei Orgânica do Município de Tucano, DECRETA: Art. 1º - Fica nomeado o Senhor Victor Manoel Chaves Dias, para exercer o cargo de Secretário Municipal de Saúde. Art. 2º - O Secretário nomeado no artigo anterior ficará responsável na forma ",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2931905/2025-01-01/489803652170f2a0bccbc465ae1b47d3d1f29917.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-17",
+     "trecho": "025. _________________________________________ FUNDO MUNICIPAL DE SAÚDE VICTOR MANOEL CHAVES DIAS Secretário Municipal de Saúde Avenida Dr. Antônio Carlos Magalhães,",
+     "url": "https://data.queridodiario.ok.org.br/2931905/2025-01-17/2dcb1f5e1d3a79f683a9909510997d2e9dbacc61.pdf"
+    },
+    {
+     "data": "2026-11-10",
+     "trecho": "026. Ricardo Maia Chaves de Souza Filho Prefeito Municipal Victor Manoel Chaves Dias Secretário Municipal de Saúde Decreto nº 008/2025 Registre-se, Pu",
+     "url": "https://data.queridodiario.ok.org.br/2931905/2026-11-10/24eef14ed6064c797c7d9ca0229cb588a45c9363.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Denise Correia de Jesus",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-31",
+   "ultima_assinatura": "2024-11-01",
+   "n_publicacoes": 58,
+   "dias_com_assinatura": 27,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2931905/2023-01-31/d595f310d13c562986187e75f18680ea7ebdb447.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2931905/2024-11-01/415f20861b58e70eb0aacfeb95ce46cb4727cd14.pdf",
+   "data_entrada": "2023-01-31",
+   "data_saida": "2024-11-01",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-31",
+     "trecho": "entro Tucano – Bahia. neste Município. Tucano/BA, 06 de janeiro de 2023. Denise Correia de Jesus– Secretária Municipal de Saúde. Avenida Dr. Antônio Carlos Magalhã",
+     "url": "https://data.queridodiario.ok.org.br/2931905/2023-01-31/d595f310d13c562986187e75f18680ea7ebdb447.pdf"
+    },
+    {
+     "data": "2024-11-01",
+     "trecho": " 2024. _________________________________________ FUNDO MUNICIPAL DE SAÚDE DENISE CORREIA DE JESUS Secretária Municipal de Saúde Edição 2.976 | Ano 12 01 de novembro d",
+     "url": "https://data.queridodiario.ok.org.br/2931905/2024-11-01/415f20861b58e70eb0aacfeb95ce46cb4727cd14.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Victor Manoel Chaves Dias",
+   "trecho": "ei Orgânica do Município de Tucano, DECRETA: Art. 1º - Fica nomeado o Senhor Victor Manoel Chaves Dias, para exercer o cargo de Secretário Municipal de Saúde. Art. 2º - O Secretário nomeado no artigo anterior ficará responsável na forma ",
+   "url": "https://data.queridodiario.ok.org.br/2931905/2025-01-01/489803652170f2a0bccbc465ae1b47d3d1f29917.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T09:53"
+ }
+}
