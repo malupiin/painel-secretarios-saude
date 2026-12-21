@@ -1,0 +1,99 @@
+{
+ "municipio": "Muribeca",
+ "uf": "SE",
+ "ibge": "2804300",
+ "diarios": 1333,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Lyvia Inngredy Conserva Gouveia Leite",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-05-02",
+   "ultima_assinatura": "2026-12-07",
+   "n_publicacoes": 213,
+   "dias_com_assinatura": 44,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2804300/2024-05-02/cd400df8de160bf4ce7fcdc78ed3073120539e5a.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2804300/2026-12-07/55427f241ec10b3e7933452cf3f4732f359a8a6c.pdf",
+   "data_entrada": "2024-05-02",
+   "data_saida": "2026-12-07",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-05-02",
+     "trecho": " ______________________________________________ LYVIA INNGREDY CONSERVA GOUVEIA LEITE Secretária Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2804300/2024-05-02/cd400df8de160bf4ce7fcdc78ed3073120539e5a.pdf"
+    },
+    {
+     "data": "2026-12-07",
+     "trecho": "eite Secretária Municipal de Saúde Esta edição encontra-se no site: ht",
+     "url": "https://data.queridodiario.ok.org.br/2804300/2026-12-07/55427f241ec10b3e7933452cf3f4732f359a8a6c.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Fabiano dos Santos Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-25",
+   "ultima_assinatura": "2024-04-12",
+   "n_publicacoes": 216,
+   "dias_com_assinatura": 36,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2804300/2023-01-25/6eb4faeca5db08785b5e7a52aa9619d4c5ee07b4.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2804300/2024-04-12/e80550f2ade10ab5780a07a505f7d018a0748996.pdf",
+   "data_entrada": "2023-01-25",
+   "data_saida": "2024-04-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-25",
+     "trecho": "E, 24 de janeiro de 2023. ________________________________ Fabiano dos Santos Silva Secretário Municipal de Saúde Esta edição encontra-se no site: ht",
+     "url": "https://data.queridodiario.ok.org.br/2804300/2023-01-25/6eb4faeca5db08785b5e7a52aa9619d4c5ee07b4.pdf"
+    },
+    {
+     "data": "2024-04-12",
+     "trecho": "a/SE, 02 de janeiro de 2023. _________________________________ FABIANO DOS SANTOS SILVA Secretário Municipal de Saúde CONTRATANTE Esta edição encontra-",
+     "url": "https://data.queridodiario.ok.org.br/2804300/2024-04-12/e80550f2ade10ab5780a07a505f7d018a0748996.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-04-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "GIVALDO VIEIRA DOS SANTOS",
+   "trecho": " ● DECRETO Nº 78/2024 - Nomeia o servidor GIVALDO VIEIRA DOS SANTOS, para o cargo de CCS-01 Técnico Operacional I da Prefeitura Municipal de Muribeca/SE. ● DECRETO Nº 79/2024 - Exonerar o servidor FABIANO DOS SANTOS SILVA, do cargo de Secretário de Saúde, da Prefeitura Municipal de Muribeca/SE. ● DECRETO Nº 80/2024 - Exonerar o serv",
+   "url": "https://data.queridodiario.ok.org.br/2804300/2024-04-03/90c0f8b6376a62ddb11eed8cb2239c921d334fc9.pdf"
+  },
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LYVIA INNGREDY CONSERVA GOUVEIA LEITE",
+   "trecho": "Prefeitura Municipal de Muribeca/SE. ● DECRETO Nº 04/2025 - Nomeia a servidora LYVIA INNGREDY CONSERVA GOUVEIA LEITE, para o cargo de Secretária Municipal de Saúde da Prefeitura Municipal de Muribeca/SE. ● DECRETO Nº 05/2025 - Nomeia o servido",
+   "url": "https://data.queridodiario.ok.org.br/2804300/2025-01-03/bd121d1e8187bfc3e6c9a842029815c4d00c98d3.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T15:55"
+ }
+}

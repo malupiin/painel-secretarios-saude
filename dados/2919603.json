@@ -1,0 +1,48 @@
+{
+ "municipio": "Macajuba",
+ "uf": "BA",
+ "ibge": "2919603",
+ "diarios": 1594,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Renildes Santana Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2026-12-08",
+   "n_publicacoes": 106,
+   "dias_com_assinatura": 41,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2919603/2023-01-03/9f53590ef7fcbe5b6481c744a749da835cbf13f9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2919603/2026-12-08/010a8edc8858818ec7eb0cf100d2313cf1c5da6d.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2026-12-08",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": " (Um mil e setecentos reais). MACAJUBA - Bahia, 02 de dezembro de 2022. Renildes Santana Santos – Secretária de Saúde. PREFEITURA MUNICIPAL DE MACAJUBA EXTR",
+     "url": "https://data.queridodiario.ok.org.br/2919603/2023-01-03/9f53590ef7fcbe5b6481c744a749da835cbf13f9.pdf"
+    },
+    {
+     "data": "2026-12-08",
+     "trecho": "6.805-000, Prefeitura Municipal. Informações: Telefone: (74) 2040 0001. Renildes Santana Santos – Secretária de Saúde Edição 3.794 | Ano 19 08 de dezembro d",
+     "url": "https://data.queridodiario.ok.org.br/2919603/2026-12-08/010a8edc8858818ec7eb0cf100d2313cf1c5da6d.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T18:49"
+ }
+}

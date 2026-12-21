@@ -1,0 +1,48 @@
+{
+ "municipio": "Rosário do Catete",
+ "uf": "SE",
+ "ibge": "2806107",
+ "diarios": 858,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Glicia Karine Araujo Fontes",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-02",
+   "ultima_assinatura": "2026-12-07",
+   "n_publicacoes": 75,
+   "dias_com_assinatura": 38,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2806107/2023-01-02/08a2b8311018917030bfe986c0529c3b92cf57a3.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2806107/2026-12-07/add6179db6efcf917af74215c69d50a064fd40a6.pdf",
+   "data_entrada": "2023-01-02",
+   "data_saida": "2026-12-07",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-02",
+     "trecho": "2023. Rosário do Catete/SE, 02 de janeiro de 2023. Glicia Karine Araújo Fontes Secretária Municipal de Saúde Esta edição encontra-se no ",
+     "url": "https://data.queridodiario.ok.org.br/2806107/2023-01-02/08a2b8311018917030bfe986c0529c3b92cf57a3.pdf"
+    },
+    {
+     "data": "2026-12-07",
+     "trecho": " Rosário do Catete/SE, 13 de novembro de 2026. Glícia Karine Araújo Fontes Secretária Municipal de Saúde Esta edição encontra-se ",
+     "url": "https://data.queridodiario.ok.org.br/2806107/2026-12-07/add6179db6efcf917af74215c69d50a064fd40a6.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T16:42"
+ }
+}
