@@ -1,0 +1,181 @@
+{
+ "municipio": "Almadina",
+ "uf": "BA",
+ "ibge": "2900900",
+ "diarios": 1402,
+ "primeiro_diario": "2023-01-10",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Danilo Santos Pereira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-13",
+   "ultima_assinatura": "2026-11-03",
+   "n_publicacoes": 103,
+   "dias_com_assinatura": 21,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900900/2025-01-13/2925cd99824f2fc8f96aab5699016081589a3d17.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900900/2026-11-03/934efb5f503a34b7b4e834a6cc5ed00db579e61f.pdf",
+   "data_entrada": "2025-01-02",
+   "data_saida": "2026-11-03",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "t. 68, da Lei Orgânica do Município, DECRETA: Art. 1º. Fica nomeado o Sr. DANILO SANTOS PEREIRA para o cargo de Secretário Municipal de Saúde, cargo de Provimento em Comissão, Símbolo DAS 1, constante da lei nº 579, de 23",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2900900/2025-01-02/a76b30652f1dfa20f2d7b666bbf32d22db55d319.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-13",
+     "trecho": " de 2025. _____________________________________________________. Danilo Santos Pereira Secretario Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2025-01-13/2925cd99824f2fc8f96aab5699016081589a3d17.pdf"
+    },
+    {
+     "data": "2026-11-03",
+     "trecho": "ALMADINA, Estado da Bahia, em 03 de novembro de 2026. Danilo Santos Pereira Secretário de Saúde Marcos Marciel Pinheiro de Jesus",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2026-11-03/934efb5f503a34b7b4e834a6cc5ed00db579e61f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Galileu Santos Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-06-11",
+   "ultima_assinatura": "2025-06-26",
+   "n_publicacoes": 2,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900900/2025-06-11/03866cf8c5f9e92b906849cd46c6b5b04d4985f8.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900900/2025-06-26/fb28f033daadbbc3888a6118659b241b8903c3a6.pdf",
+   "data_entrada": "2025-06-11",
+   "data_saida": "2025-06-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Danilo Santos Pereira",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-06-11",
+     "trecho": "x de xxxxxx de xxxx. ___________________________________________. Galileu Santos Oliveira Secretario Municipal de Saúde Quart",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2025-06-11/03866cf8c5f9e92b906849cd46c6b5b04d4985f8.pdf"
+    },
+    {
+     "data": "2025-06-26",
+     "trecho": "x de xxxxxx de xxxx. ___________________________________________. Galileu Santos Oliveira Secretario Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2025-06-26/fb28f033daadbbc3888a6118659b241b8903c3a6.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Galileu Santos Oliveira",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-04-10",
+   "ultima_assinatura": "2025-04-30",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900900/2025-04-10/4d2afb0e35f4bf95a49ae71c357ea0a6b8c669a4.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900900/2025-04-30/34a96634b421f022ff841c36207875298a3fec26.pdf",
+   "data_entrada": "2025-04-10",
+   "data_saida": "2025-04-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Danilo Santos Pereira",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-04-10",
+     "trecho": "x de xxxxxx de xxxx. ___________________________________________. Galileu Santos Oliveira Secretario Municipal de Saúde ANEXO II Quint",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2025-04-10/4d2afb0e35f4bf95a49ae71c357ea0a6b8c669a4.pdf"
+    },
+    {
+     "data": "2025-04-30",
+     "trecho": "x de xxxxxx de xxxx. ___________________________________________. Galileu Santos Oliveira Secretario Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2025-04-30/34a96634b421f022ff841c36207875298a3fec26.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Neuza Maria da Silva Fonseca",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-02",
+   "ultima_assinatura": "2024-12-31",
+   "n_publicacoes": 74,
+   "dias_com_assinatura": 46,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900900/2023-03-02/e8e27cc2fb3ba89d73754686e367e87ea6d0e773.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900900/2024-12-31/5a805eb661263a9d9657f1148d4e7ba28b7fbbe2.pdf",
+   "data_entrada": "2023-03-02",
+   "data_saida": "2024-12-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-02",
+     "trecho": "adina, 09 de FEVEREIRO DE 2023. _________________________________ NEUZA MARIA DA SILVA FONSECA Secretária de Saúde Aprova o Regimento interno da 7º ",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2023-03-02/e8e27cc2fb3ba89d73754686e367e87ea6d0e773.pdf"
+    },
+    {
+     "data": "2024-12-31",
+     "trecho": "14/2024 Milton Silva Cerqueira Prefeito Municipal Neusa Maria da Silva Fonseca Secretária Municipal de Saúde Terça-feira 31 de Dezembro de 2024 ",
+     "url": "https://data.queridodiario.ok.org.br/2900900/2024-12-31/5a805eb661263a9d9657f1148d4e7ba28b7fbbe2.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NILO SANTOS PEREIRA",
+   "trecho": "t. 68, da Lei Orgânica do Município, DECRETA: Art. 1º. Fica nomeado o Sr. DANILO SANTOS PEREIRA para o cargo de Secretário Municipal de Saúde, cargo de Provimento em Comissão, Símbolo DAS 1, constante da lei nº 579, de 23",
+   "url": "https://data.queridodiario.ok.org.br/2900900/2025-01-02/a76b30652f1dfa20f2d7b666bbf32d22db55d319.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NILO SANTOS PEREIRA",
+   "trecho": "t. 68, da Lei Orgânica do Município, DECRETA: Art. 1º. Fica nomeado o Sr. DANILO SANTOS PEREIRA para o cargo de Secretário Municipal de Saúde, cargo de Provimento em Comissão, Símbolo DAS 1, constante da lei nº 579, de 23",
+   "url": "https://data.queridodiario.ok.org.br/2900900/2025-01-02/a76b30652f1dfa20f2d7b666bbf32d22db55d319.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NILO SANTOS PEREIRA",
+   "trecho": "t. 68, da Lei Orgânica do Município, DECRETA: Art. 1º. Fica nomeado o Sr. DANILO SANTOS PEREIRA para o cargo de Secretário Municipal de Saúde, cargo de Provimento em Comissão, Símbolo DAS 1, constante da lei nº 579, de 23",
+   "url": "https://data.queridodiario.ok.org.br/2900900/2025-01-02/a76b30652f1dfa20f2d7b666bbf32d22db55d319.pdf"
+  },
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NILO SANTOS PEREIRA",
+   "trecho": "t. 68, da Lei Orgânica do Município, DECRETA: Art. 1º. Fica nomeado o Sr. DANILO SANTOS PEREIRA para o cargo de Secretário Municipal de Saúde, cargo de Provimento em Comissão, Símbolo DAS 1, constante da lei nº 579, de 23",
+   "url": "https://data.queridodiario.ok.org.br/2900900/2025-01-06/cb5b71df3052b43cdb95bbad40cf6f12284d458b.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:35"
+ }
+}

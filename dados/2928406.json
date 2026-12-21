@@ -1,0 +1,58 @@
+{
+ "municipio": "Santa Rita de Cássia",
+ "uf": "BA",
+ "ibge": "2928406",
+ "diarios": 1742,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Nefertite Lusinete de Souza e Aragão",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-12-31",
+   "ultima_assinatura": "2025-12-11",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2928406/2024-12-31/afecb61a235c85ea947fc9060451ba145d30930f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2928406/2025-12-11/885decf7f251034b9e0e72d74da477be5aacc663.pdf",
+   "data_entrada": "2024-12-31",
+   "data_saida": "2025-12-11",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-12-31",
+     "trecho": "lva Cabral – Secretária Municipal de Educação e Cultura;  Nefertite Lusinete de Souza e Aragão – Secretária Municipal de Saúde;  Raimundo Batista de Oliveira – Sec",
+     "url": "https://data.queridodiario.ok.org.br/2928406/2024-12-31/afecb61a235c85ea947fc9060451ba145d30930f.pdf"
+    },
+    {
+     "data": "2025-12-11",
+     "trecho": "mbro de 2025. JOSÉ BENEDITO ROCHA ARAGÃO Prefeito Municipal Nefertite Lusinete de Souza e Aragão Secretária Municipal de Saúde Edição 1.910 | Ano 2025 11 de dezembro",
+     "url": "https://data.queridodiario.ok.org.br/2928406/2025-12-11/885decf7f251034b9e0e72d74da477be5aacc663.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-05-28",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NEFERTITE LUSINETE DE SOUZA E ARAGÃO",
+   "trecho": "I do Art. 63 da Lei Orgânica do Município, Resolve: Art. 1º Nomear a Sra. NEFERTITE LUSINETE DE SOUZA E ARAGÃO para o cargo de SECRETÁRIA MUNICIPAL DE SAÚDE, com direito às vantagens de lei. Art. 2º - Esta portaria entra em vigor na dat",
+   "url": "https://data.queridodiario.ok.org.br/2928406/2025-05-28/9344fdfaf1722cf78e85463992f12d9a52d0e3db.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T02:40"
+ }
+}

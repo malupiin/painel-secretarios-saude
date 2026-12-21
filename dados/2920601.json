@@ -1,0 +1,80 @@
+{
+ "municipio": "Maragogipe",
+ "uf": "BA",
+ "ibge": "2920601",
+ "diarios": 1055,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Milena Marcela Santos da Cruz",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-17",
+   "ultima_assinatura": "2026-10-19",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 9,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2920601/2025-02-17/287d16cad32a1e705311e9d21e4536495c181f6f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2920601/2026-10-19/7e1f7bfcd429154fd9a7e8f1e8bf6bea2be73b8c.pdf",
+   "data_entrada": "2025-02-17",
+   "data_saida": "2026-10-19",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-02-17",
+     "trecho": "ga só pelo e-mail: licita.pmm@hotmail.com. Maragojipe: 17/02/2025. Milena Marcela Santos da Cruz – Secretária de Saúde – Valnício Armede Ribeiro – Prefeito M",
+     "url": "https://data.queridodiario.ok.org.br/2920601/2025-02-17/287d16cad32a1e705311e9d21e4536495c181f6f.pdf"
+    },
+    {
+     "data": "2026-10-19",
+     "trecho": "tário Municipal de Serviços Públicos, Transportes e Meio Ambiente – Milena Marcela Santos da Cruz – Secretária Municipal de Saúde – Rozameire Santana de Jesus – Secretár",
+     "url": "https://data.queridodiario.ok.org.br/2920601/2026-10-19/7e1f7bfcd429154fd9a7e8f1e8bf6bea2be73b8c.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Filype Kaique Leite Rocha",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-15",
+   "ultima_assinatura": "2024-11-05",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 9,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2920601/2023-06-15/0fc109a7b3aa2e842efd344278ea69f4b2313826.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2920601/2024-11-05/a36b4052fb974b55cf8a49c0e53b2e74e7bc5f18.pdf",
+   "data_entrada": "2023-06-15",
+   "data_saida": "2024-11-05",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-15",
+     "trecho": "TÁRIA DE SAÚDE GESTOR DO FUNDO MUNICIPAL DE SAÚDE DE MARAGOJIPE FILYPE KAIQUE LEITE ROCHA SECRETÁRIO MUNICIPAL DE SAÚDE RESTART COMÉRCIO E SERVIÇOS VAL",
+     "url": "https://data.queridodiario.ok.org.br/2920601/2023-06-15/0fc109a7b3aa2e842efd344278ea69f4b2313826.pdf"
+    },
+    {
+     "data": "2024-11-05",
+     "trecho": "ntrega só pelo e-mail: licita.pmm@hotmail.com. Maragojipe: 05/11/2024. Filype Kaique Leite Rocha – Secretário de Saúde – Valnício Armede Ribeiro – Prefeito M",
+     "url": "https://data.queridodiario.ok.org.br/2920601/2024-11-05/a36b4052fb974b55cf8a49c0e53b2e74e7bc5f18.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T02:25"
+ }
+}

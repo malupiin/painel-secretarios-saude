@@ -1,0 +1,99 @@
+{
+ "municipio": "Caetité",
+ "uf": "BA",
+ "ibge": "2905206",
+ "diarios": 2145,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Srª. Nancy Ferraz da Silveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-09-23",
+   "ultima_assinatura": "2026-12-17",
+   "n_publicacoes": 91,
+   "dias_com_assinatura": 37,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2905206/2025-09-23/b324b24070cb36e2be46051621a3821308e2c1e6.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2905206/2026-12-17/023fd233a4af648c67bc34d9ba205835a3feee78.pdf",
+   "data_entrada": "2025-09-15",
+   "data_saida": "2026-12-17",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (15/09/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " e as disposições da Lei nº 774/2013, DECRETA: Art. 1º Fica nomeada a Sra. NANCY FERRAZ DA SILVEIRA, no cargo de Secretária Municipal de Saúde a partir da presente data. Art. 2º Fica autorizada a Secretaria de Administraçã",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2905206/2025-09-15/2ab5fa5b0c42c1e7ba38f85c0e489c48478a9730.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-09-23",
+     "trecho": "ada para exercer a função de GESTOR DO FUNDO MUNICIPAL DE SAÚDE, a Sra. NANCY FERRAZ DA SILVEIRA, Secretária Municipal de Saúde, conforme Decreto nº 278, de 15 de se",
+     "url": "https://data.queridodiario.ok.org.br/2905206/2025-09-23/b324b24070cb36e2be46051621a3821308e2c1e6.pdf"
+    },
+    {
+     "data": "2026-12-17",
+     "trecho": "RA-SE. GABINETE DA SECRETÁRIA, em 16 de dezembro de 2026. NANCY FERRAZ DA SILVEIRA Secretária Municipal de Saúde Decreto nº278 de 15/09/2025 AN",
+     "url": "https://data.queridodiario.ok.org.br/2905206/2026-12-17/023fd233a4af648c67bc34d9ba205835a3feee78.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "José Alfredo Amorim Filho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-24",
+   "ultima_assinatura": "2025-09-15",
+   "n_publicacoes": 86,
+   "dias_com_assinatura": 41,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2905206/2023-03-24/92343bc956193a53fe13d59644014cb9a9371052.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2905206/2025-09-15/2ab5fa5b0c42c1e7ba38f85c0e489c48478a9730.pdf",
+   "data_entrada": "2023-03-24",
+   "data_saida": "2025-09-15",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (15/09/2025)",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": " e as disposições da Lei nº 774/2013, DECRETA: Art. 1º Fica exonerado o Sr. JOSÉ ALFREDO AMORIM FILHO, do cargo de Secretário Municipal de Saúde a partir da presente data. Art. 2º Fica autorizada a Secretaria de Administraçã",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/2905206/2025-09-15/2ab5fa5b0c42c1e7ba38f85c0e489c48478a9730.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-24",
+     "trecho": "bro da Comissão RENATO BANAX JUNQUEIRA Membro da Comissão JOSÉ ALFREDO AMORIM FILHO Secretário Municipal de Saúde Edição 2.031 | Ano 15 24 de março de ",
+     "url": "https://data.queridodiario.ok.org.br/2905206/2023-03-24/92343bc956193a53fe13d59644014cb9a9371052.pdf"
+    },
+    {
+     "data": "2025-09-15",
+     "trecho": " nº ***.***.***-**, e pelo gestor do Fundo Municipal de Saúde a Sr.º JOSÉ ALFREDO AMORIM FILHO, Secretário Municipal de Saúde, nomeado através do Decreto Nº 001, de ",
+     "url": "https://data.queridodiario.ok.org.br/2905206/2025-09-15/2ab5fa5b0c42c1e7ba38f85c0e489c48478a9730.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-09-15",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "JOSÉ ALFREDO AMORIM FILHO",
+   "trecho": " e as disposições da Lei nº 774/2013, DECRETA: Art. 1º Fica exonerado o Sr. JOSÉ ALFREDO AMORIM FILHO, do cargo de Secretário Municipal de Saúde a partir da presente data. Art. 2º Fica autorizada a Secretaria de Administraçã",
+   "url": "https://data.queridodiario.ok.org.br/2905206/2025-09-15/2ab5fa5b0c42c1e7ba38f85c0e489c48478a9730.pdf"
+  },
+  {
+   "data": "2025-09-15",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "NANCY FERRAZ DA SILVEIRA",
+   "trecho": " e as disposições da Lei nº 774/2013, DECRETA: Art. 1º Fica nomeada a Sra. NANCY FERRAZ DA SILVEIRA, no cargo de Secretária Municipal de Saúde a partir da presente data. Art. 2º Fica autorizada a Secretaria de Administraçã",
+   "url": "https://data.queridodiario.ok.org.br/2905206/2025-09-15/2ab5fa5b0c42c1e7ba38f85c0e489c48478a9730.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:37"
+ }
+}

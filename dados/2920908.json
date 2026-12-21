@@ -1,0 +1,48 @@
+{
+ "municipio": "Mascote",
+ "uf": "BA",
+ "ibge": "2920908",
+ "diarios": 901,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Lavínia Santos de Jesus",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-07-07",
+   "ultima_assinatura": "2026-11-13",
+   "n_publicacoes": 18,
+   "dias_com_assinatura": 7,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2920908/2025-07-07/cdbb392ef32966c3e71407ae4b85a59483da52c5.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2920908/2026-11-13/3d4773f9d086989646e1f44d8022986943226937.pdf",
+   "data_entrada": "2025-07-07",
+   "data_saida": "2026-11-13",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-07-07",
+     "trecho": "te e sua Equipe de Apoio. Mascote/BA, 07 de julho de 2025. LAVÍNIA SANTOS DE JESUS Secretário Municipal de Saúde Dec. 002/2025 Edição 2.031 | Ano",
+     "url": "https://data.queridodiario.ok.org.br/2920908/2025-07-07/cdbb392ef32966c3e71407ae4b85a59483da52c5.pdf"
+    },
+    {
+     "data": "2026-11-13",
+     "trecho": "e seis. SEBASTIÃO MOREIRA CARVALHO Prefeito Municipal LAVÍNIA SANTOS DE JESUS Secretária Municipal de Saúde Edição 2.368 | Ano 16 13 de novembro ",
+     "url": "https://data.queridodiario.ok.org.br/2920908/2026-11-13/3d4773f9d086989646e1f44d8022986943226937.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T02:16"
+ }
+}

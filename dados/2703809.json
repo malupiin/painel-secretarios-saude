@@ -1,0 +1,58 @@
+{
+ "municipio": "Joaquim Gomes",
+ "uf": "AL",
+ "ibge": "2703809",
+ "diarios": 331,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2026-12-07",
+ "periodos": [
+  {
+   "nome": "Claudevania Cipriano dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-24",
+   "ultima_assinatura": "2024-08-16",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-02-24/5cf280b260173a5f135b0e8064de7c186fbb5784.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-08-16/493c258396e5b5b7c5f39e84bbac97421f1e5834.pdf",
+   "data_entrada": "2023-02-24",
+   "data_saida": "2024-08-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-24",
+     "trecho": "RIANO FERREIRA BARROS Prefeito Município de Joaquim Gomes CLAUDEVÂNIA CIPRIANO DOS SANTOS Secretária Municipal de Saúde Órgão Gerenciador Publicado por: D",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-02-24/5cf280b260173a5f135b0e8064de7c186fbb5784.pdf"
+    },
+    {
+     "data": "2024-08-16",
+     "trecho": "al nº 14.133/2021. Joaquim Gomes/AL, 15 de agosto de 2024 CLAUDEVANIA CIPRIANO DOS SANTOS Secretária Municipal de Saúde Portaria nº 003/2021 Publicado por:",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-08-16/493c258396e5b5b7c5f39e84bbac97421f1e5834.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "THAWANNY DRYELLY SILVA FERREIRA",
+   "trecho": "ica do Município de 05 de abril de 1990. RESOLVE: Art. 1º - Nomear THAWANNY DRYELLY SILVA FERREIRA, CPF nº ***.***.***-**, para exercer, em comissão, o cargo de Secretária Municipal de Saúde, até ulterior deliberação. Art. 2º - Esta portaria entra em vigor na data de su",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-06/ff6bd297c3f48521485e5657781ec5b70b910e39.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:10"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "municipio": "Prado",
+ "uf": "BA",
+ "ibge": "2925501",
+ "diarios": 1270,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [],
+ "atos": [
+  {
+   "data": "2026-03-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Cassio Marques Marchesini",
+   "trecho": "ano de Cargos e Salários do Município. DECRETA: At. 1° Fica nomeado o Sr. Cassio Marques Marchesini, para exercer o cargo de Secretário Municipal de Saúde, de provimento em comissão, com status de agente político, integrante da estrut",
+   "url": "https://data.queridodiario.ok.org.br/2925501/2026-03-03/0a2a3f1ee0d2fced4b063d71045fc6f3df57fe4e.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T02:27"
+ }
+}

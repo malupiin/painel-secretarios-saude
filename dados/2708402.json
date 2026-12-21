@@ -1,0 +1,58 @@
+{
+ "municipio": "São José da Tapera",
+ "uf": "AL",
+ "ibge": "2708402",
+ "diarios": 556,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Ediene Pereira Lima",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-06-01",
+   "ultima_assinatura": "2024-03-04",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2023-06-01/0c14c69c9ea2b3afe1747a9450ac98385e6397be.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-03-04/a6d251484fcc800d62d9d06d3552723b7a13dc7b.pdf",
+   "data_entrada": "2023-06-01",
+   "data_saida": "2024-03-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-06-01",
+     "trecho": " sanável na forma da lei. São José da Tapera/AL, 31 de maio de 2023. EDIENE PEREIRA LIMA Secretária Municipal de Saúde www.diariomunic ipa l.com.b",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2023-06-01/0c14c69c9ea2b3afe1747a9450ac98385e6397be.pdf"
+    },
+    {
+     "data": "2024-03-04",
+     "trecho": "esolução nº 453, do Conselho Nacional de Saúde, de 10 de maio de 2012. EDIENE PEREIRA LIMA Secretária Municipal de Saúde de São José da Tapera/AL Publicado",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-03-04/a6d251484fcc800d62d9d06d3552723b7a13dc7b.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-08",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Bairro Centro de São José da Tapera",
+   "trecho": "Municipal nº 640 de 19 de junho de 2017. RESOLVE: Art. 1º - NOMEAR a Senhora JARIA PEREIRA RICARDO, brasileira, portadora do CPF sob nº ***.***.***-** e RG sob nº 805454 SSP/AL, residente na Avenida Elisio Maia S/N, CEP:57.445- 000 Bairro Centro de São José da Tapera/AL, para ocupar o cargo em comissão de Secretária Municipal de Saúde, símbolo CC1. Art. 2º - Esta portaria entra em vigor a partir da data de sua pu",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-08/10ce2525a89bcaea5c44a69aceff3e13e6034595.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:32"
+ }
+}

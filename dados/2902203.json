@@ -1,0 +1,48 @@
+{
+ "municipio": "Aramari",
+ "uf": "BA",
+ "ibge": "2902203",
+ "diarios": 614,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Alessia Jatina Lima Rocha",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-04-19",
+   "ultima_assinatura": "2026-11-03",
+   "n_publicacoes": 16,
+   "dias_com_assinatura": 10,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2902203/2023-04-19/ea9354ff668bd51e660d44b7c48442ed18d88040.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2902203/2026-11-03/6d9ea4f7e26e5dba1a6e489f42fe36594004e08c.pdf",
+   "data_entrada": "2023-04-19",
+   "data_saida": "2026-11-03",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-04-19",
+     "trecho": " mu Salmo Pereira dos Santos Presidente do Conselho Municipal de Saúde AléssiaJatinã Lima Rocha Secretária Municipal de Saúde CONSELHO MUNICIPAL DE SAÚDE DE ARAMARI",
+     "url": "https://data.queridodiario.ok.org.br/2902203/2023-04-19/ea9354ff668bd51e660d44b7c48442ed18d88040.pdf"
+    },
+    {
+     "data": "2026-11-03",
+     "trecho": "de Setembro de 2026 ______________________________________ Alessia Jatina Lima Rocha Secretária Municipal de Saúde CPF: ***.***.***-** ",
+     "url": "https://data.queridodiario.ok.org.br/2902203/2026-11-03/6d9ea4f7e26e5dba1a6e489f42fe36594004e08c.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:33"
+ }
+}

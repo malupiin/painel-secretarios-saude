@@ -1,0 +1,80 @@
+{
+ "municipio": "Nossa Senhora do Socorro",
+ "uf": "SE",
+ "ibge": "2804805",
+ "diarios": 1814,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Adriana Menezes de Souza",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-03-20",
+   "ultima_assinatura": "2026-10-29",
+   "n_publicacoes": 96,
+   "dias_com_assinatura": 29,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2804805/2025-03-20/fd358f2e0ca55dd2fbff0961d8f24f6523855bf0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2804805/2026-10-29/39581c15d6827badb3e6c872620868797fc10b4f.pdf",
+   "data_entrada": "2025-03-20",
+   "data_saida": "2026-10-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-03-20",
+     "trecho": "vigência contratual. Nossa Senhora do Socorro/SE, 20 de MARÇO de 2025. ADRIANA MENEZES DE SOUZA SECRETÁRIA MUNICIPAL DE SAÚDE. Avenida Vereador João Dias da Cruz, S",
+     "url": "https://data.queridodiario.ok.org.br/2804805/2025-03-20/fd358f2e0ca55dd2fbff0961d8f24f6523855bf0.pdf"
+    },
+    {
+     "data": "2026-10-29",
+     "trecho": " do Conselho Municipal de Saúde Nossa Senhora do Socorro – SE ADRIANA MENEZES DE SOUZA Secretária Municipal de Saúde de Nossa Senhora do Socorro Ediçã",
+     "url": "https://data.queridodiario.ok.org.br/2804805/2026-10-29/39581c15d6827badb3e6c872620868797fc10b4f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Enock Luiz Ribeiro da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-04",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 996,
+   "dias_com_assinatura": 123,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2804805/2023-01-04/d174a3e8e985c5f51374444ea38f73e2594d509c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2804805/2024-12-30/e6e87f185a30a74ac3b437732da1a4221f7e120c.pdf",
+   "data_entrada": "2023-01-04",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-04",
+     "trecho": "HO: ________ N. Sra. do Socorro/SE, 02 de Janeiro de 2023. ENOCK LUIZ RIBEIRO DA SILVA Secretário Municipal de Saúde e Saneamento Edição 48 | Ano 2023 ",
+     "url": "https://data.queridodiario.ok.org.br/2804805/2023-01-04/d174a3e8e985c5f51374444ea38f73e2594d509c.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "a Senhora do Socorro/SE, em 26 de dezembro de 2024. ENOCK LUIZ RIBEIRO DA SILVA SECRETÁRIO MUNICIPAL DE SAÚDE Praça Ex. Vice Presidente José de Alen",
+     "url": "https://data.queridodiario.ok.org.br/2804805/2024-12-30/e6e87f185a30a74ac3b437732da1a4221f7e120c.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:20"
+ }
+}

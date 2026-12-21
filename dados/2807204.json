@@ -1,0 +1,48 @@
+{
+ "municipio": "Siriri",
+ "uf": "SE",
+ "ibge": "2807204",
+ "diarios": 691,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Enock Luiz Ribeiro da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-03-10",
+   "ultima_assinatura": "2026-07-13",
+   "n_publicacoes": 61,
+   "dias_com_assinatura": 31,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2807204/2025-03-10/35ea104c924fbab7c4017b543b27dba10d596c14.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2807204/2026-07-13/611613ab52abbf09233834eda2cefc1f0a440d72.pdf",
+   "data_entrada": "2025-03-10",
+   "data_saida": "2026-07-13",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-03-10",
+     "trecho": " Siriri, 24 de fevereiro de 2025. ENOCK LUIZ RIBEIRO DA SILVA Secretário Municipal de Saúde Esta edição encontra-se no site:",
+     "url": "https://data.queridodiario.ok.org.br/2807204/2025-03-10/35ea104c924fbab7c4017b543b27dba10d596c14.pdf"
+    },
+    {
+     "data": "2026-07-13",
+     "trecho": "SE, 13 de julho de 2026. FUNDO MUNICIPAL DE SAÚDE DE SIRIRI ENOCK LUIZ RIBEIRO DA SILVA Secretario Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2807204/2026-07-13/611613ab52abbf09233834eda2cefc1f0a440d72.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-21",
+  "gerado_em": "2026-12-21T00:33"
+ }
+}

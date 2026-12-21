@@ -1,0 +1,48 @@
+{
+ "municipio": "Roteiro",
+ "uf": "AL",
+ "ibge": "2707800",
+ "diarios": 150,
+ "primeiro_diario": "2023-01-12",
+ "ultimo_diario": "2026-08-26",
+ "periodos": [
+  {
+   "nome": "Zayne Cristina Rodrigues Soriano",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-07-22",
+   "ultima_assinatura": "2024-10-30",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2024-07-22/5e41910218591bf09566f69873157294ea2eaa08.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2024-10-30/aeb2d41210aa5e91fd69fe2a4a7f091d2cc69b91.pdf",
+   "data_entrada": "2024-07-22",
+   "data_saida": "2024-10-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-07-22",
+     "trecho": "as.roteiro@gmail.com. Roteiro/AL, 19 de julho de 2024 ZAYNE CRISTINA RODRIGUES SORIANO Secretária de Saúde Publicado por: Thalisson Gabriel Ca",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-07-22/5e41910218591bf09566f69873157294ea2eaa08.pdf"
+    },
+    {
+     "data": "2024-10-30",
+     "trecho": " 24 ZAYNE CRISTINA RODRIGUES SORIANO Secretária de Saúde Publicado por: Thalisson Gabriel Can",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2024-10-30/aeb2d41210aa5e91fd69fe2a4a7f091d2cc69b91.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-20",
+  "gerado_em": "2026-12-20T22:32"
+ }
+}
