@@ -3,174 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rotatividade de secretários de saúde</title>
-<meta name="description" content="Painel público de monitoramento da rotatividade de secretários municipais de saúde no Brasil, desde 2023, com dados do SIOPS (Ministério da Saúde) e dos diários oficiais municipais.">
+<title>Painel de Secretários Municipais de Saúde</title>
+<meta name="description" content="Painel público de rotatividade dos secretários municipais de saúde em todos os municípios do Brasil, desde 2023, com dados do Ministério da Saúde (DigiSUS e SIOPS) e dos diários oficiais municipais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f4f8fa;--card:#ffffff;--ink:#1b2a35;--mute:#4f6473;--line:#d6e2e9;--soft:#eaf3f6;--acc:#0a6c8c;--acc-2:#e3f1f6;--green:#1f8a5b;--int:#b86a00;--ok:#1f8a5b;--top:#0a6c8c}
+:root{color-scheme:light;--bg:#f4f8fa;--card:#fff;--ink:#1b2a35;--mute:#4f6473;--line:#d6e2e9;--soft:#eaf3f6;--acc:#0a6c8c;--acc-d:#085a75;--acc-2:#e3f1f6;--green:#1f8a5b;--int:#b86a00}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "Open Sans",Arial,Helvetica,sans-serif;overflow-x:clip}
-.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
-.topo{background:var(--top);color:#fff;border-bottom:5px solid var(--green)}
-.topo .in{max-width:1240px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px}
-.topo svg{flex:none}
-.topo b{display:block;font-size:19px;font-weight:800;line-height:1.2}
-.topo span{display:block;font-size:14px;font-weight:600;opacity:.9}
-main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
-h1,h2{font-family:inherit;font-weight:800;line-height:1.15;margin:0;color:var(--ink)}
-h1{font-size:clamp(26px,3.6vw,38px);max-width:30ch}
-h2{font-size:22px;margin:44px 0 14px;padding-left:12px;border-left:5px solid var(--green)}
-.lede{color:var(--mute);max-width:75ch;margin:12px 0 0;font-size:17px}
 a{color:var(--acc);font-weight:600}
-.panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin:26px 0 8px;padding:20px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:8px;box-shadow:0 2px 6px rgba(10,60,80,.06)}
-label{display:block;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:5px}
+h1,h2,h3{font-weight:800;line-height:1.2;margin:0}
+h1{font-size:clamp(26px,3.4vw,36px)}
+h2{font-size:21px;margin:0 0 6px}
+.scroll{overflow-x:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.lede{color:var(--mute);max-width:80ch;margin:8px 0 0;font-size:17px}
+.src{font-size:13px;color:var(--mute);font-weight:500}
+
+/* topo */
+.topo{background:var(--acc);color:#fff;border-bottom:5px solid var(--green)}
+.topo .wrap{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;margin-right:auto}
+.marca b{display:block;font-size:19px;font-weight:800;line-height:1.2}
+.marca span{display:block;font-size:13px;font-weight:600;opacity:.9}
+.topo nav{display:flex;gap:8px;flex-wrap:wrap}
+.topo nav a,.topo nav button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:8px 12px;text-decoration:none;cursor:pointer}
+.topo nav a:hover,.topo nav button:hover{background:rgba(255,255,255,.25)}
+
+/* busca */
+.busca{background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgba(10,60,80,.06);position:sticky;top:0;z-index:5}
+.busca form{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) auto;gap:12px;align-items:start;padding-block:14px 10px}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:4px}
 input,select,button{font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:6px;min-height:46px;padding:8px 10px;width:100%}
 input:hover,select:hover{border-color:#a9c4d1}
-input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #f2b400;outline-offset:1px}
-.presets{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
-.presets button,.act button,.act a.btn{width:auto;cursor:pointer;padding:8px 16px;font-weight:700}
-.presets button{border-radius:99px;background:var(--acc-2);border-color:var(--acc-2);color:var(--acc)}
-.act button,.act a.btn{background:var(--acc);border-color:var(--acc);color:#fff}
-.act button:hover,.act a.btn:hover{background:#085a75}
-.act a.btn{display:inline-flex;align-items:center;min-height:46px;border:2px solid var(--acc);border-radius:6px;text-decoration:none}
-.act #copiar{background:#fff;color:var(--acc)}
-.presets button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
-.msg{margin:18px 0;padding:14px 16px;border-left:5px solid var(--int);background:#fff6e5;border-radius:0 8px 8px 0;font-weight:600}
-#res,#ranking,#longos{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 22px;margin-top:22px}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 6px}
-.kpis div{padding:14px 16px;background:var(--soft);border-radius:8px;border-top:4px solid var(--acc)}
+:focus-visible{outline:3px solid #f2b400;outline-offset:1px}
+button{cursor:pointer;width:auto}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:8px 16px;font-weight:700;border-radius:6px;border:2px solid var(--acc);background:var(--acc);color:#fff;text-decoration:none;font-size:15px}
+.btn:hover{background:var(--acc-d)}
+.btn.sec{background:#fff;color:var(--acc)}
+.btn.sec:hover{background:var(--acc-2)}
+.btn.peq{min-height:36px;padding:4px 12px;font-size:14px}
+.trilha{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:600;color:var(--mute);padding-bottom:10px}
+.trilha a{text-decoration:none}.trilha a:hover{text-decoration:underline}
+.trilha b{color:var(--ink)}
+.dica{font-size:13px;color:var(--mute);margin-top:4px;font-weight:500}
+.erro{color:#a33a00;font-weight:700}
+
+main{padding-block:24px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 22px;margin-top:20px}
+.titulo{margin:4px 0 4px}
+
+/* números */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.kpis div{padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:8px;border-top:4px solid var(--acc)}
 .kpis div:nth-child(2){border-top-color:var(--green)}.kpis div:nth-child(3){border-top-color:#5aa6c2}.kpis div:nth-child(4){border-top-color:var(--int)}
-.kpis b{display:block;font-size:36px;line-height:1.1;font-weight:800;color:var(--acc)}
-.kpis b.nm{font-size:20px;line-height:1.25;padding-top:6px;color:var(--ink)}
+.kpis b{display:block;font-size:32px;line-height:1.1;font-weight:800;color:var(--acc)}
 .kpis span{font-size:14px;font-weight:600;color:var(--mute)}
-.axis,.row{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr)}
+
+/* trocas recentes */
+.trocas{border-left:6px solid var(--green)}
+.trocas ul{margin:10px 0 0;padding:0;list-style:none}
+.trocas li{padding:10px 0;border-top:1px solid var(--line)}
+.lnk{all:unset;cursor:pointer;color:var(--acc);font-weight:700;text-decoration:underline}
+.lnk:focus-visible{outline:3px solid #f2b400}
+
+/* abas */
+.abas{display:flex;gap:4px;border-bottom:2px solid var(--line);margin:-4px 0 16px;flex-wrap:wrap}
+.abas button{border:0;border-bottom:4px solid transparent;border-radius:0;background:none;min-height:48px;padding:8px 14px;font-weight:800;color:var(--mute);margin-bottom:-2px}
+.abas button[aria-selected=true]{color:var(--acc);border-bottom-color:var(--acc)}
+.filtros{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:12px}
+.filtros>div{width:15em}
+.cont{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 10px}
+
+/* município */
+.atual{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;border-left:6px solid var(--green)}
+.atual .rot{font-size:13px;font-weight:800;color:var(--green);text-transform:uppercase;letter-spacing:.04em}
+.atual .nome{font-size:24px;font-weight:800;line-height:1.2}
+.atual .mail{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:4px}
+.periodo{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border-radius:99px;background:var(--acc-2);border-color:var(--acc-2);color:var(--acc);font-weight:700;min-height:40px;padding:6px 14px;font-size:15px}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.datas{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.datas>div{width:12em}
+.axis,.row{display:grid;grid-template-columns:minmax(0,18em) minmax(0,1fr)}
 .axis{font-size:13px;font-weight:700;color:var(--mute)}
 .ticks{position:relative;height:22px}
 .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.row{align-items:center;border-top:1px solid var(--line);min-height:50px}
-.who{padding:6px 10px 6px 0;font-weight:700;line-height:1.25}
+.row{align-items:center;border-top:1px solid var(--line);min-height:64px}
+.who{padding:8px 12px 8px 0;font-weight:700;line-height:1.3}
 .who small{display:block;font-weight:500;color:var(--mute);font-size:13px}
-.track{position:relative;height:50px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%)}
-.bar{position:absolute;top:14px;height:22px;border-radius:4px;background:var(--acc);min-width:4px}
+.who a{font-size:13px;overflow-wrap:anywhere}
+.track{position:relative;height:64px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%)}
+.bar{position:absolute;top:21px;height:22px;border-radius:4px;background:var(--acc);min-width:4px}
 .bar.int{background:var(--int)}
 .bar.apx{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--acc) 40%,transparent) 0 4px,transparent 4px 8px);border-radius:0}
 .legend{display:flex;gap:18px;font-size:13px;font-weight:600;color:var(--mute);margin-top:10px;flex-wrap:wrap}
 .legend i{display:inline-block;width:14px;height:10px;border-radius:2px;background:var(--acc);margin-right:6px;vertical-align:middle}
 .legend i.int{background:var(--int)}.legend i.apx{background:repeating-linear-gradient(135deg,var(--acc) 0 3px,color-mix(in srgb,var(--acc) 50%,transparent) 3px 6px)}
-.act{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
-.act span{font-size:14px;color:var(--mute)}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:4px 0 14px}
+.msg{margin:18px 0 0;padding:14px 16px;border-left:5px solid var(--int);background:#fff6e5;border-radius:0 8px 8px 0;font-weight:600}
+
+/* tabelas */
 table{border-collapse:collapse;width:100%;font-size:15px}
 th{text-align:left;font-size:13px;font-weight:800;color:var(--acc);background:var(--acc-2);border-bottom:2px solid var(--acc);padding:10px 10px 10px 8px;vertical-align:bottom;text-transform:uppercase;letter-spacing:.02em}
 td{border-bottom:1px solid var(--line);padding:10px 10px 10px 8px;vertical-align:top}
 tbody tr:nth-child(even){background:#f8fbfc}
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
-.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:#e2f4ea;color:var(--ok);white-space:nowrap}
+td.mail,td .mail{overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:#e2f4ea;color:var(--green);white-space:nowrap}
 .tag.int{background:#fdf0dc;color:var(--int)}
 .tag.apx{background:var(--soft);color:var(--mute);font-weight:600}
-.src{font-size:13px;color:var(--mute);font-weight:500}
-.rank button{all:unset;cursor:pointer;color:var(--acc);font-weight:700;text-decoration:underline}
-.kpis .mail{display:block;font-size:14px;font-weight:600;margin-top:2px;overflow-wrap:anywhere}
-.filtros{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:0 0 14px}.filtros>div{width:16em}
-td.mail{overflow-wrap:anywhere}
-#lt-mais{margin-top:12px;width:auto;cursor:pointer;padding:8px 16px;font-weight:700;color:var(--acc)}
-.rank .barra{height:8px;background:var(--green);border-radius:4px;margin-top:4px}
-details{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 14px}
-summary{cursor:pointer;font-weight:800;color:var(--acc);min-height:46px;display:flex;align-items:center}
-details li{margin:6px 0;max-width:85ch}
+.barra{height:8px;background:var(--green);border-radius:4px;margin-top:4px}
+.mais{margin-top:12px}
+
+details{margin-top:20px}
+summary{cursor:pointer;font-weight:800;color:var(--acc);min-height:40px;display:flex;align-items:center;font-size:18px}
+details li{margin:6px 0;max-width:90ch}
 footer{margin-top:30px;font-size:13px;font-weight:600;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
-#carregando{color:var(--mute);font-weight:600;margin:28px 0}
-.trocas{margin:20px 0;padding:16px 20px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);border-radius:8px}
-.trocas h2{margin:0 0 4px;border:0;padding:0}
-.trocas ul{margin:8px 0 0;padding-inline-start:18px}
-.trocas li{margin:6px 0}
-.trocas button{font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:auto;width:auto}
-@media(max-width:820px){.panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel .grow{grid-column:1/-1}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.axis,.row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}#res,#ranking,details{padding-inline:14px}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:700}.stack td:empty{display:none}}
+#carregando{color:var(--mute);font-weight:700;margin:28px 0}
+
+@media(max-width:820px){
+  .busca{position:static}
+  .busca form{grid-template-columns:minmax(0,1fr) auto}.busca form .f-mun{grid-column:1/-1;order:3}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .axis,.row{grid-template-columns:minmax(0,10em) minmax(0,1fr)}
+  .atual{grid-template-columns:minmax(0,1fr)}
+  .card{padding:16px 14px}
+}
+@media(max-width:600px){
+  table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}
+  .stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:700;font-size:13px}
+  .stack td:empty{display:none}
+  .topo nav{width:100%;flex-wrap:nowrap}.topo nav a,.topo nav button{flex:1;padding:6px 8px;font-size:13px;text-align:center}.marca b{font-size:17px}.marca span span{display:none}
+}
 </style>
 </head>
 <body>
-<header class="topo"><div class="in">
-  <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#fff"/><path d="M16 8h8v8h8v8h-8v8h-8v-8H8v-8h8z" fill="#1f8a5b"/></svg>
-  <div><b>Painel de Secretários Municipais de Saúde</b><span>Rotatividade no cargo desde 2023 · dados públicos oficiais</span></div>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="#" title="Voltar ao início">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#fff"/><path d="M16 8h8v8h8v8h-8v8h-8v-8H8v-8h8z" fill="#1f8a5b"/></svg>
+    <span><b>Painel de Secretários Municipais de Saúde</b><span>Quem ocupa o cargo em cada município do Brasil desde 2023</span></span>
+  </a>
+  <nav aria-label="Atalhos">
+    <a href="secretarios_saude.xlsx" download>⬇ Base completa (.xlsx)</a>
+    <button type="button" id="ir-metodo">Como os dados são obtidos</button>
+  </nav>
 </div></header>
-<main>
-<h1 id="titulo">Rotatividade de secretários municipais de saúde no Brasil</h1>
-<p class="lede" id="lede">Quem ocupou o cargo de secretário(a) municipal de saúde desde 2023 em todos os municípios do Brasil, segundo os registros oficiais do Ministério da Saúde (DigiSUS e SIOPS) e os diários oficiais municipais.</p>
 
-<form class="panel" id="f" autocomplete="off">
-  <div class="grow"><label for="uf">Estado (UF)</label><select id="uf"><option value="">Todos os estados</option></select></div>
-  <div class="grow"><label for="mun" id="mun-l">Município</label><input id="mun" list="lista" placeholder="Digite o nome do município"><datalist id="lista"></datalist><select id="munsel" aria-labelledby="mun-l" hidden></select></div>
-  <div><label for="de">De</label><input id="de" type="date" min="2023-01-01"></div>
-  <div><label for="ate">Até</label><input id="ate" type="date" min="2023-01-01"></div>
-  <div class="presets" role="group" aria-label="Períodos prontos">
-    <button type="button" data-p="tudo">Desde 2023</button>
-    <button type="button" data-p="g2124">Gestão 2021–2024 (2023–2024)</button>
-    <button type="button" data-p="g2528">Gestão 2025–2028</button>
-    <button type="button" data-p="12m">Últimos 12 meses</button>
-  </div>
-</form>
+<div class="busca"><div class="wrap">
+  <form id="f" autocomplete="off" role="search">
+    <div><label for="uf">Estado</label><select id="uf"><option value="">Todo o Brasil</option></select></div>
+    <div class="f-mun">
+      <label for="mun" id="mun-l">Município</label>
+      <input id="mun" list="lista" placeholder="Digite o município (ex.: Campinas)"><datalist id="lista"></datalist>
+      <select id="munsel" aria-labelledby="mun-l" hidden></select>
+      <div class="dica" id="dica" aria-live="polite"></div>
+    </div>
+    <div style="padding-top:28px"><button type="button" class="btn sec" id="limpar" hidden>✕ Limpar</button></div>
+  </form>
+  <nav class="trilha" id="trilha" aria-label="Você está em"></nav>
+</div></div>
 
-<section id="trocas" class="trocas" hidden aria-live="polite">
-  <h2>Trocas recentes no cargo</h2>
-  <p class="src">Mudanças de secretário(a) de saúde detectadas nos últimos 5 dias. Clique no município para ver a linha do tempo.</p>
-  <ul id="trocas-l"></ul>
-</section>
-
+<main class="wrap">
 <p id="carregando">Carregando a base de dados…</p>
-<div id="aviso" class="msg" hidden></div>
 
-<section id="res" hidden>
-  <div class="kpis" id="kpis"></div>
-  <h2>Linha do tempo do cargo, do mais atual ao mais antigo</h2>
-  <div id="tl"></div>
-  <div class="legend"><span><i></i>Titular (período confirmado)</span><span><i class="apx"></i>Intervalo em que a troca ocorreu</span><span><i class="int"></i>Interino(a)</span></div>
+<!-- Início e Estado -->
+<section id="v-geral" hidden>
+  <h1 class="titulo" id="g-titulo"></h1>
+  <p class="lede" id="g-lede"></p>
+  <div class="kpis" id="g-kpis"></div>
 
-  <h2>Planilha</h2>
-  <div class="act">
-    <button type="button" id="baixar">Baixar planilha deste município (.xlsx)</button>
-    <a class="btn" href="secretarios_saude.xlsx" download>Baixar base completa do Brasil (.xlsx)</a>
-    <button type="button" id="copiar">Copiar tabela</button>
-    <span id="st" role="status"></span>
-  </div>
-  <div class="scroll">
-  <table class="stack" id="tab">
-    <thead><tr><th>#</th><th>Nome</th><th>Tipo</th><th>Entrada</th><th>Saída</th><th>Tempo no cargo</th><th>Prefeito(a)</th><th>Observação</th><th>Como a data foi obtida</th><th>Evidências</th></tr></thead>
-    <tbody></tbody>
-  </table>
-  </div>
+  <section class="card trocas" id="trocas" hidden aria-labelledby="trocas-h">
+    <h2 id="trocas-h">Trocas recentes no cargo</h2>
+    <p class="src">Mudanças de secretário(a) detectadas nos últimos 5 dias. Clique no município para ver o histórico.</p>
+    <ul id="trocas-l"></ul>
+  </section>
+
+  <section class="card" aria-label="Listas">
+    <div class="abas" role="tablist">
+      <button type="button" role="tab" id="tab-lt" aria-controls="p-lt" aria-selected="true">Há mais tempo no cargo</button>
+      <button type="button" role="tab" id="tab-rk" aria-controls="p-rk" aria-selected="false">Onde mais se trocou</button>
+    </div>
+    <div id="p-lt" role="tabpanel" aria-labelledby="tab-lt">
+      <div class="filtros">
+        <div><label for="lt-min">Tempo mínimo no cargo</label><select id="lt-min"><option value="0">Qualquer tempo</option><option value="12">1 ano ou mais</option><option value="24" selected>2 anos ou mais</option><option value="36">3 anos ou mais</option><option value="48">4 anos ou mais</option></select></div>
+        <button type="button" class="btn" id="lt-baixar">⬇ Baixar esta lista (.xlsx)</button>
+      </div>
+      <p class="cont" id="lt-sub"></p>
+      <div class="scroll"><table class="stack" id="lt"><thead><tr><th>#</th><th>Secretário(a)</th><th>Município</th><th>E-mail</th><th>No cargo desde</th><th>Tempo no cargo</th></tr></thead><tbody></tbody></table></div>
+      <button type="button" class="btn sec mais" id="lt-mais" hidden>Mostrar mais 25</button>
+    </div>
+    <div id="p-rk" role="tabpanel" aria-labelledby="tab-rk" hidden>
+      <div class="filtros">
+        <div><label for="rk-per">Período</label><select id="rk-per"><option value="tudo">Desde 2023</option><option value="g2124">Gestão 2021–2024</option><option value="g2528">Gestão atual (2025–2028)</option><option value="12m">Últimos 12 meses</option></select></div>
+      </div>
+      <p class="cont" id="rk-sub"></p>
+      <div class="scroll"><table class="stack" id="rk"><thead><tr><th>Município</th><th>Titulares no período</th><th>Trocas</th><th>Secretário(a) atual</th><th>E-mail</th></tr></thead><tbody></tbody></table></div>
+      <button type="button" class="btn sec mais" id="rk-mais" hidden>Mostrar mais 25</button>
+    </div>
+  </section>
 </section>
 
-<section id="longos" class="bloco">
-  <h2 id="lt-h">Secretários há mais tempo no cargo</h2>
-  <p class="src" id="lt-sub"></p>
-  <div class="filtros">
-    <div><label for="lt-min">Tempo mínimo no cargo</label><select id="lt-min"><option value="0">Qualquer tempo</option><option value="12">1 ano ou mais</option><option value="24" selected>2 anos ou mais</option><option value="36">3 anos ou mais</option><option value="48">4 anos ou mais</option></select></div>
-    <div class="act" style="margin:0"><button type="button" id="lt-baixar">Baixar esta lista (.xlsx)</button></div>
-  </div>
-  <div class="scroll"><table class="rank stack" id="lt"><thead><tr><th>#</th><th>Secretário(a)</th><th>Município</th><th>E-mail</th><th>No cargo desde</th><th>Tempo no cargo</th></tr></thead><tbody></tbody></table></div>
-  <button type="button" id="lt-mais" hidden>Mostrar mais 25</button>
+<!-- Município -->
+<section id="v-mun" hidden>
+  <h1 class="titulo" id="m-titulo"></h1>
+  <p class="lede" id="m-lede"></p>
+  <div id="aviso" class="msg" hidden></div>
+
+  <section class="card atual" id="m-atual" aria-label="Secretário(a) em cargo"></section>
+
+  <section class="card" aria-labelledby="per-h">
+    <h2 id="per-h">Período analisado</h2>
+    <div class="periodo" role="group" aria-label="Período">
+      <button type="button" class="chip" data-p="tudo">Desde 2023</button>
+      <button type="button" class="chip" data-p="g2124">Gestão 2021–2024</button>
+      <button type="button" class="chip" data-p="g2528">Gestão atual (2025–2028)</button>
+      <button type="button" class="chip" data-p="12m">Últimos 12 meses</button>
+      <button type="button" class="chip" data-p="outro">Outro período…</button>
+    </div>
+    <div class="datas" id="datas" hidden>
+      <div><label for="de">De</label><input id="de" type="date" min="2023-01-01"></div>
+      <div><label for="ate">Até</label><input id="ate" type="date" min="2023-01-01"></div>
+    </div>
+    <div class="kpis" id="m-kpis"></div>
+  </section>
+
+  <section class="card" aria-labelledby="tl-h">
+    <h2 id="tl-h">Linha do tempo do cargo</h2>
+    <p class="src">Do mais atual ao mais antigo, com o e-mail declarado por cada secretário(a) no cadastro do Ministério da Saúde.</p>
+    <div id="tl"></div>
+    <div class="legend"><span><i></i>Titular (período confirmado)</span><span><i class="apx"></i>Intervalo em que a troca ocorreu</span><span><i class="int"></i>Interino(a)</span></div>
+  </section>
+
+  <section class="card" aria-labelledby="tab-h">
+    <h2 id="tab-h">Detalhes e fontes</h2>
+    <div class="acoes">
+      <button type="button" class="btn" id="baixar">⬇ Baixar planilha deste município</button>
+      <button type="button" class="btn sec" id="copiar">Copiar tabela</button>
+      <span id="st" class="src" role="status"></span>
+    </div>
+    <div class="scroll">
+    <table class="stack" id="tab">
+      <thead><tr><th>#</th><th>Secretário(a)</th><th>Tipo</th><th>Entrada</th><th>Saída</th><th>Tempo no cargo</th><th>Prefeito(a)</th><th>Como a data foi obtida</th><th>Documentos</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+  </section>
 </section>
 
-<section id="ranking">
-  <h2 id="rk-h">Onde mais se trocou de secretário</h2>
-  <p class="src" id="rk-sub"></p>
-  <div class="scroll"><table class="rank stack" id="rk"><thead><tr><th>Município</th><th>Titulares no período</th><th>Trocas</th><th>Secretário(a) atual</th></tr></thead><tbody></tbody></table></div>
-</section>
-
-<details>
-  <summary>Fontes e metodologia</summary>
+<details id="metodo" class="card">
+  <summary>Como os dados são obtidos</summary>
   <ul id="fontes"></ul>
   <ul>
-    <li><b>Ordem</b>: em cada município, a lista vai do(a) secretário(a) mais atual ao mais antigo.</li>
-    <li><b>DigiSUS</b>: cada relatório quadrimestral (RDQA) e anual (RAG) que o município publica registra o(a) “Secretário(a) de Saúde em Exercício” e a data da consulta ao cadastro. Registros seguidos com o mesmo nome formam um período; a troca ocorreu entre o último registro de uma pessoa e o primeiro da seguinte (faixa hachurada na linha do tempo).</li>
+    <li><b>DigiSUS</b>: cada relatório quadrimestral (RDQA) e anual (RAG) que o município publica registra o(a) “Secretário(a) de Saúde em Exercício”, o e-mail declarado e a data da consulta ao cadastro. Registros seguidos com o mesmo nome formam um período; a troca ocorreu entre o último registro de uma pessoa e o primeiro da seguinte (faixa hachurada na linha do tempo).</li>
     <li><b>SIOPS</b>: o cadastro atual é coletado a cada 6 horas; define quem está em cargo e registra novas trocas com a data em que apareceram.</li>
     <li><b>Diários oficiais</b>: onde o município tem diário digitalizado, a data vem do ato de nomeação/exoneração ou da primeira/última assinatura como Secretário(a) Municipal de Saúde (data exata). Os diários também mostram interinos e substituições em férias.</li>
-    <li><b>Em cargo</b>: nome que consta hoje no cadastro do SIOPS ou titular que ainda assina no diário oficial.</li>
-    <li><b>Limitações</b>: os cadastros do Ministério da Saúde são autodeclarados e podem demorar a ser atualizados pelo município; quem já estava no cargo antes de 2023 aparece com a data do primeiro registro disponível.</li>
-    <li><b>Mais tempo no cargo</b>: titulares em cargo ordenados pela data de entrada. Quando a troca ocorreu entre dois registros, conta a data do registro mais recente, ou seja, o tempo mínimo garantido. Quem já estava no cargo antes de 2023 aparece com a data do primeiro registro encontrado (a posse pode ser anterior).</li>
-    <li><b>E-mail</b>: contato que o próprio município declara no cadastro público do SIOPS, mostrado só para o(a) secretário(a) em cargo quando o nome do SIOPS confere com o titular atual. Pode ser um e-mail pessoal ou estar desatualizado.</li>
-    <li><b>Privacidade</b>: endereços e telefones do SIOPS não são armazenados; CPFs dos diários são mascarados.</li>
+    <li><b>Há mais tempo no cargo</b>: titulares em cargo ordenados pela data de entrada. Quando a troca ocorreu entre dois registros, conta a data do registro mais recente (tempo mínimo garantido). O histórico do DigiSUS começa em 2022: quem já estava no cargo aparece como “antes de 2023”, e a posse pode ser bem anterior.</li>
+    <li><b>E-mail</b>: contato que o próprio município declarou no cadastro do SIOPS (reproduzido em cada relatório do DigiSUS e no cadastro atual). Para cada secretário(a) vale o mais recente declarado enquanto ele(a) estava no cargo. Pode ser pessoal, da secretaria ou estar desatualizado.</li>
+    <li><b>Limitações</b>: os cadastros do Ministério da Saúde são autodeclarados e podem demorar a ser atualizados pelo município.</li>
+    <li><b>Privacidade</b>: endereços e telefones não são armazenados; CPFs dos diários são mascarados.</li>
   </ul>
 </details>
 <footer id="rodape"></footer>
@@ -188,64 +280,167 @@ const HOJE = `${hd.getFullYear()}-${pad(hd.getMonth()+1)}-${pad(hd.getDate())}`;
 const dt = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
 const br = s => s ? s.split('-').reverse().join('/') : '';
 const dias = (a, b) => Math.round((dt(b) - dt(a)) / 864e5);
-const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
-const tempo = n => n < 60 ? `${n} dias` : n < 730 ? `${Math.round(n/30.44)} meses` : `${(n/365.25).toFixed(1).replace('.', ',')} anos`;
-const presets = {tudo: ['2023-01-01', HOJE], g2124: ['2023-01-01', '2024-12-31'], g2528: ['2025-01-01', HOJE],
+const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+const tempo = n => n < 1 ? 'menos de 1 dia' : n === 1 ? '1 dia' : n < 60 ? `${n} dias` : n < 730 ? `${Math.round(n/30.44)} meses` : `${(n/365.25).toFixed(1).replace('.', ',')} anos`;
+const num = n => n.toLocaleString('pt-BR');
+const PRESETS = {tudo: ['2023-01-01', HOJE], g2124: ['2023-01-01', '2024-12-31'], g2528: ['2025-01-01', HOJE],
   '12m': [`${hd.getFullYear()-1}-${pad(hd.getMonth()+1)}-${pad(hd.getDate())}`, HOJE]};
-let D = [], FONTES = [], atual = null, linhas = [], ufLista = null, LT = [], ltN = 25;
 const UFS = {AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins'};
+const NOMES_FONTE = {siops: 'SIOPS', digisus: 'DigiSUS', diarios: 'diários oficiais'};
+const mailto = e => e ? `<a class="mail" href="mailto:${esc(e)}">${esc(e)}</a>` : '<span class="src">não informado</span>';
 
-// Com UF escolhida, o campo Município vira uma lista com todas as cidades do estado;
-// sem UF, continua sendo um campo de busca com sugestões do Brasil inteiro.
-function syncMun(m) {
-  const uf = $('uf').value, sel = $('munsel');
-  $('mun').hidden = !!uf; sel.hidden = !uf;
-  $('mun-l').htmlFor = uf ? 'munsel' : 'mun';
-  if (uf !== ufLista) {
-    ufLista = uf;
-    const cid = D.filter(x => !uf || x.uf === uf).sort((a, b) => a.municipio.localeCompare(b.municipio, 'pt-BR'));
-    if (uf) { sel.innerHTML = `<option value="">Selecione entre os ${cid.length.toLocaleString('pt-BR')} municípios de ${esc(UFS[uf] || uf)}</option>` + cid.map(x => `<option value="${x.ibge}">${esc(x.municipio)}</option>`).join(''); $('lista').innerHTML = ''; }
-    else $('lista').innerHTML = cid.map(x => `<option value="${esc(x.municipio)} / ${x.uf}">`).join('');
+let D = [], POR_IBGE = {}, FONTES = [], TROCAS = [];
+// estado da navegação: vem sempre do endereço (#UF ou #código IBGE), para o Voltar do navegador funcionar
+const S = {uf: '', mun: null, per: 'tudo', de: PRESETS.tudo[0], ate: HOJE, aba: 'lt', ltN: 25, rkN: 25};
+let LT = [], RK = [], linhas = [], ufLista = null, vistaAnterior = '';
+
+const emCargo = m => m.periodos.find(p => p.em_cargo && p.tipo === 'Titular') || m.periodos.find(p => p.em_cargo);
+const doEstado = () => D.filter(m => !S.uf || m.uf === S.uf);
+const lugar = () => S.uf ? UFS[S.uf] : 'Brasil';
+
+// ---------------------------------------------------------------- navegação
+function ir(uf, ibge) { const h = ibge || uf || ''; if (location.hash.slice(1) !== h) location.hash = h; else rota(); }
+function rota() {
+  const h = decodeURIComponent(location.hash.slice(1)).toUpperCase();
+  S.mun = POR_IBGE[h] || null;
+  S.uf = S.mun ? S.mun.uf : (UFS[h] ? h : '');
+  if (!S.mun) { S.ltN = 25; S.rkN = 25; }
+  const vista = S.mun ? 'mun:' + S.mun.ibge : 'uf:' + S.uf;
+  if (vista !== vistaAnterior && vistaAnterior) scrollTo({top: 0});
+  vistaAnterior = vista;
+  render();
+}
+
+function sincronizarBusca() {
+  $('uf').value = S.uf;
+  const sel = $('munsel');
+  $('mun').hidden = !!S.uf; sel.hidden = !S.uf;
+  $('mun-l').htmlFor = S.uf ? 'munsel' : 'mun';
+  if (S.uf !== ufLista) {
+    ufLista = S.uf;
+    const cid = doEstado().sort((a, b) => a.municipio.localeCompare(b.municipio, 'pt-BR'));
+    if (S.uf) sel.innerHTML = `<option value="">Escolha entre os ${num(cid.length)} municípios de ${esc(UFS[S.uf])}</option>` + cid.map(x => `<option value="${x.ibge}">${esc(x.municipio)}</option>`).join('');
   }
-  if (uf) sel.value = m && m.uf === uf ? m.ibge : '';
+  if (S.uf) sel.value = S.mun ? S.mun.ibge : '';
+  else $('mun').value = S.mun ? `${S.mun.municipio} / ${S.mun.uf}` : '';
+  $('dica').textContent = S.uf ? '' : 'Ou escolha um estado para ver a lista de municípios.';
+  $('dica').classList.remove('erro');
+  $('limpar').hidden = !S.uf && !S.mun;
+  const t = [`<a href="#">Brasil</a>`];
+  if (S.uf) t.push(S.mun ? `<a href="#${S.uf}">${esc(UFS[S.uf])}</a>` : `<b>${esc(UFS[S.uf])}</b>`);
+  if (S.mun) t.push(`<b>${esc(S.mun.municipio)}</b>`);
+  $('trilha').hidden = !S.uf;
+  $('trilha').innerHTML = t.join(' <span aria-hidden="true">›</span> ');
 }
 
-function lerHash() { const h = decodeURIComponent(location.hash.slice(1)); return D.find(m => m.ibge === h) || null; }
-function achar() {
-  const q = norm($('mun').value.replace(/\s*\/\s*[A-Z]{2}$/, '')), uf = $('uf').value || ($('mun').value.match(/\/\s*([A-Z]{2})$/) || [])[1] || '';
-  if (!q) return null;
-  return D.find(m => norm(m.municipio) === q && (!uf || m.uf === uf)) || D.find(m => norm(m.municipio).startsWith(q) && (!uf || m.uf === uf)) || null;
+// busca por nome (sem estado escolhido): aceita "Campinas", "campinas / sp" e nomes sem acento
+function procurar(txt) {
+  const uf = (txt.match(/\/\s*([A-Za-z]{2})\s*$/) || [])[1]?.toUpperCase() || '';
+  const q = norm(txt.replace(/\s*\/\s*[A-Za-z]{2}\s*$/, ''));
+  if (!q) return [];
+  const ok = m => !uf || m.uf === uf;
+  const exatos = D.filter(m => norm(m.municipio) === q && ok(m));
+  return exatos.length ? exatos : D.filter(m => norm(m.municipio).startsWith(q) && ok(m));
 }
-function periodo() { let de = $('de').value || '2023-01-01', ate = $('ate').value || HOJE; return de > ate ? [ate, de] : [de, ate]; }
+function buscar(final) {
+  const v = $('mun').value, r = procurar(v);
+  // enquanto digita, só abre quando o texto é uma opção completa da lista ("Campinas / SP")
+  const completo = /\/\s*[A-Za-z]{2}\s*$/.test(v) && r.length === 1 && norm(r[0].municipio) === norm(v.replace(/\s*\/.*$/, ''));
+  if (r.length === 1 && (final || completo)) return ir(r[0].uf, r[0].ibge);
+  if (!final) return;
+  const d = $('dica');
+  if (!$('mun').value.trim()) return;
+  d.classList.add('erro');
+  d.textContent = r.length > 1 ? `Há ${r.length} municípios com esse nome: escolha um na lista (ex.: “${r[0].municipio} / ${r[0].uf}”).` : `Não encontrei “${$('mun').value.trim()}”. Confira a grafia ou escolha um estado para ver a lista.`;
+}
+
+// ---------------------------------------------------------------- telas
+function render() {
+  sincronizarBusca();
+  $('v-geral').hidden = !!S.mun; $('v-mun').hidden = !S.mun;
+  if (S.mun) { document.title = `${S.mun.municipio}/${S.mun.uf} · Secretários de Saúde`; return renderMun(); }
+  document.title = S.uf ? `${UFS[S.uf]} · Secretários de Saúde` : 'Painel de Secretários Municipais de Saúde';
+  renderGeral();
+}
+
+function renderGeral() {
+  const ms = doEstado(), com = ms.filter(m => m.periodos.length);
+  const em = com.map(emCargo).filter(Boolean);
+  const dois = em.filter(p => p.tipo === 'Titular' && dias(p.data_entrada, HOJE) >= 730).length;
+  const comMail = com.filter(m => m.email_secretario).length;
+  const ult12 = com.reduce((s, m) => s + Math.max(0, m.periodos.filter(p => p.tipo === 'Titular' && (p.em_cargo || p.data_saida >= PRESETS['12m'][0])).length - 1), 0);
+  $('g-titulo').textContent = S.uf ? `Secretários municipais de saúde — ${UFS[S.uf]}` : 'Secretários municipais de saúde no Brasil';
+  $('g-lede').textContent = S.uf
+    ? `${num(ms.length)} municípios de ${UFS[S.uf]}. Escolha um município na busca acima para ver quem ocupou o cargo desde 2023, ou use as listas abaixo.`
+    : 'Quem ocupa e quem ocupou o cargo de secretário(a) municipal de saúde desde 2023, em todos os municípios, com e-mail e fontes oficiais do Ministério da Saúde e dos diários oficiais. Busque um município acima ou explore as listas abaixo.';
+  $('g-kpis').innerHTML = [[num(com.length), `municípios com dados${S.uf ? '' : ' no Brasil'}`], [num(dois), 'secretários há 2 anos ou mais no cargo'],
+    [num(ult12), 'trocas de titular nos últimos 12 meses'], [num(comMail), 'secretários atuais com e-mail']]
+    .map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('');
+  // trocas recentes: só na tela inicial
+  const lim = new Date(hd); lim.setDate(lim.getDate() - 5);
+  const t = S.uf ? [] : TROCAS.filter(x => new Date(x.detectado_em) >= lim).sort((a, b) => b.detectado_em.localeCompare(a.detectado_em));
+  $('trocas').hidden = !t.length;
+  $('trocas-l').innerHTML = t.map(x => `<li><button type="button" class="lnk" data-ibge="${esc(x.ibge)}">${esc(x.municipio)} / ${esc(x.uf)}</button>: ${esc(x.anterior)} → <b>${esc(x.novo)}</b><br><span class="src">Troca ${x.troca_desde && x.precisao !== 'dia' ? 'entre ' + br(x.troca_desde) + ' e ' + br(x.data_troca) : 'em ' + br(x.data_troca)} · detectada em ${br(x.detectado_em.slice(0, 10))}</span></li>`).join('');
+  aba(S.aba);
+}
+
+function aba(qual) {
+  S.aba = qual;
+  for (const [k, id] of [['lt', 'tab-lt'], ['rk', 'tab-rk']]) { $(id).setAttribute('aria-selected', k === qual); $('p-' + k).hidden = k !== qual; }
+  qual === 'lt' ? longos() : ranking();
+}
+
+function longos() {
+  const min = +$('lt-min').value, corte = new Date(hd); corte.setMonth(corte.getMonth() - min);
+  const lim = `${corte.getFullYear()}-${pad(corte.getMonth()+1)}-${pad(corte.getDate())}`;
+  LT = doEstado().map(m => ({m, p: m.periodos.find(p => p.em_cargo && p.tipo === 'Titular')}))
+    .filter(r => r.p && r.p.data_entrada <= lim)
+    .sort((a, b) => a.p.data_entrada.localeCompare(b.p.data_entrada) || a.m.uf.localeCompare(b.m.uf) || a.m.municipio.localeCompare(b.m.municipio, 'pt-BR'));
+  $('lt-sub').textContent = `${num(LT.length)} secretários(as) titulares em ${lugar()} ${min ? 'há ' + (min / 12) + (min === 12 ? ' ano' : ' anos') + ' ou mais no cargo' : 'em cargo hoje'}, do mais antigo para o mais recente.`;
+  $('lt').tBodies[0].innerHTML = LT.slice(0, S.ltN).map((r, i) => {
+    const antes = r.p.data_entrada < '2023-01-01';
+    return `<tr><td class="n" data-l="#">${i + 1}</td><td data-l="Secretário(a)"><b>${esc(r.p.nome)}</b></td><td data-l="Município"><button type="button" class="lnk" data-ibge="${r.m.ibge}">${esc(r.m.municipio)} / ${r.m.uf}</button></td><td class="mail" data-l="E-mail">${mailto(r.m.email_secretario)}</td><td class="n" data-l="Desde">${antes ? 'antes de 2023' : br(r.p.data_entrada)}</td><td class="n" data-l="Tempo">${antes ? 'mais de ' : ''}${tempo(dias(r.p.data_entrada, HOJE))}</td></tr>`;
+  }).join('') || '<tr><td colspan="6">Nenhum secretário(a) com esse tempo no cargo.</td></tr>';
+  $('lt-mais').hidden = LT.length <= S.ltN;
+}
+
+function ranking() {
+  const [de, ate] = PRESETS[$('rk-per').value];
+  RK = doEstado().filter(m => m.periodos.length).map(m => ({m, n: noPeriodo(m, de, ate).filter(p => p.tipo === 'Titular').length}))
+    .filter(r => r.n > 1).sort((a, b) => b.n - a.n || a.m.municipio.localeCompare(b.m.municipio, 'pt-BR'));
+  const max = RK[0]?.n || 1;
+  $('rk-sub').textContent = `${num(RK.length)} municípios de ${lugar()} trocaram de secretário(a) entre ${br(de)} e ${br(ate)}, dos que mais trocaram para os que menos trocaram.`;
+  $('rk').tBodies[0].innerHTML = RK.slice(0, S.rkN).map(r => { const a = emCargo(r.m); return `<tr><td data-l="Município"><button type="button" class="lnk" data-ibge="${r.m.ibge}">${esc(r.m.municipio)} / ${r.m.uf}</button></td><td class="n" data-l="Titulares">${r.n}<div class="barra" style="width:${r.n / max * 100}%"></div></td><td class="n" data-l="Trocas">${r.n - 1}</td><td data-l="Atual">${esc(a?.nome || '—')}</td><td class="mail" data-l="E-mail">${mailto(r.m.email_secretario)}</td></tr>`; }).join('')
+    || '<tr><td colspan="5">Nenhuma troca de titular no período.</td></tr>';
+  $('rk-mais').hidden = RK.length <= S.rkN;
+}
+
 function noPeriodo(m, de, ate) { return m.periodos.map(p => ({...p, fim: p.em_cargo ? HOJE : p.data_saida})).filter(p => p.data_entrada <= ate && p.fim >= de); }
 
-function render() {
-  const [de, ate] = periodo();
-  for (const b of document.querySelectorAll('.presets button')) b.setAttribute('aria-pressed', presets[b.dataset.p][0] === de && presets[b.dataset.p][1] === ate);
-  try { localStorage.setItem('rot-sec-saude', JSON.stringify({mun: $('mun').value, uf: $('uf').value, de, ate})); } catch (e) {}
-  ranking(de, ate);
-  longos();
-  const m = achar(); atual = m;
-  syncMun(m);
-  if (!m) {
-    $('res').hidden = true;
-    const q = $('mun').value.trim();
-    $('aviso').hidden = !q;
-    if (q) $('aviso').textContent = `Não encontrei “${q}”${$('uf').value ? ' em ' + $('uf').value : ''} entre os ${D.length.toLocaleString('pt-BR')} municípios do Brasil. Confira a grafia ou escolha na lista.`;
-    $('titulo').textContent = 'Rotatividade de secretários municipais de saúde no Brasil';
-    return;
-  }
-  if (location.hash.slice(1) !== m.ibge) history.replaceState(null, '', '#' + m.ibge);
-  $('aviso').hidden = !m.aviso && m.periodos.length > 0;
-  $('aviso').textContent = !m.periodos.length ? `${m.municipio}/${m.uf} não tem secretário(a) declarado(a) no SIOPS nem diário oficial digitalizado no período.` : m.aviso;
-  $('res').hidden = !m.periodos.length;
+function renderMun() {
+  const m = S.mun;
+  let [de, ate] = S.per === 'outro' ? [$('de').value || '2023-01-01', $('ate').value || HOJE] : PRESETS[S.per];
+  if (de > ate) [de, ate] = [ate, de];
+  for (const b of document.querySelectorAll('.chip')) b.setAttribute('aria-pressed', b.dataset.p === S.per);
+  $('datas').hidden = S.per !== 'outro';
   linhas = noPeriodo(m, de, ate);
-  const tit = linhas.filter(p => p.tipo === 'Titular'), now = linhas.find(p => p.em_cargo), trocas = Math.max(0, tit.length - 1);
+  const tit = linhas.filter(p => p.tipo === 'Titular'), now = emCargo(m), trocas = Math.max(0, tit.length - 1);
   const media = tit.length ? Math.round(tit.reduce((s, p) => s + dias(p.data_entrada, p.fim), 0) / tit.length) : 0;
-  $('titulo').textContent = `${m.municipio}/${m.uf}: ${tit.length} ${tit.length === 1 ? 'titular' : 'titulares'} na Saúde de ${br(de)} a ${br(ate)}`;
-  $('lede').textContent = `${trocas ? trocas + (trocas === 1 ? ' troca' : ' trocas') + ' de titular' : 'Sem troca de titular'}${linhas.length > tit.length ? ` e ${linhas.length - tit.length} ${linhas.length - tit.length === 1 ? 'período' : 'períodos'} de interinidade` : ''} no período. ${now ? `Em cargo: ${now.nome}, ${now.precisao === 'dia' ? 'desde ' + br(now.data_entrada) : now.entrada_desde ? 'assumiu entre ' + br(now.entrada_desde) + ' e ' + br(now.data_entrada) : 'registrado(a) no cargo desde ' + br(now.data_entrada) + ' (primeiro registro encontrado; a posse pode ser anterior)'}.` : ''} Fontes: ${m.fontes.map(f => ({siops: 'SIOPS', digisus: 'DigiSUS', diarios: 'diários oficiais'})[f]).join(', ')}.`;
-  $('kpis').innerHTML = [[tit.length, 'titulares no período'], [trocas, 'trocas de titular'], [media ? tempo(media) : '—', 'permanência média'], [now ? esc(now.nome) + (m.email_secretario ? `<a class="mail" href="mailto:${esc(m.email_secretario)}">${esc(m.email_secretario)}</a>` : '') : 'Não identificado', 'em cargo hoje', 1]]
-    .map(([v, l, nm]) => `<div><b class="${nm ? 'nm' : ''}">${nm ? v : esc(v)}</b><span>${l}</span></div>`).join('');
+  $('m-titulo').textContent = `${m.municipio} / ${m.uf}`;
+  $('m-lede').textContent = m.periodos.length ? `${tit.length} ${tit.length === 1 ? 'titular' : 'titulares'} na Secretaria de Saúde entre ${br(de)} e ${br(ate)}${trocas ? ` (${trocas} ${trocas === 1 ? 'troca' : 'trocas'})` : ', sem troca de titular'}. Fontes: ${m.fontes.map(f => NOMES_FONTE[f]).join(', ')}.` : '';
+  $('aviso').hidden = !m.aviso && m.periodos.length > 0;
+  $('aviso').textContent = m.aviso || `${m.municipio}/${m.uf} não tem secretário(a) declarado(a) nas fontes consultadas.`;
+  for (const id of ['m-atual']) $(id).hidden = !m.periodos.length;
+  for (const el of document.querySelectorAll('#v-mun > section.card:not(#m-atual)')) el.hidden = !m.periodos.length;
+  if (!m.periodos.length) return;
+
+  $('m-atual').innerHTML = now ? `<div><div class="rot">Em cargo hoje</div><div class="nome">${esc(now.nome)}</div>
+    <div>${now.precisao === 'dia' ? 'Desde ' + br(now.data_entrada) : now.data_entrada < '2023-01-01' ? 'No cargo antes de 2023 (registrado desde ' + br(now.data_entrada) + ')' : now.entrada_desde ? 'Assumiu entre ' + br(now.entrada_desde) + ' e ' + br(now.data_entrada) : 'Desde ' + br(now.data_entrada)} · ${tempo(dias(now.data_entrada, HOJE))} no cargo${now.tipo !== 'Titular' ? ' · interino(a)' : ''}</div>
+    <div class="mail">${m.email_secretario ? `${mailto(m.email_secretario)} <button type="button" class="btn sec peq" data-copiar="${esc(m.email_secretario)}">Copiar e-mail</button>` : '<span class="src">E-mail não informado no cadastro</span>'}</div></div>`
+    : '<div><div class="rot">Em cargo hoje</div><div class="nome">Não identificado</div></div>';
+
+  $('m-kpis').innerHTML = [[tit.length, 'titulares no período'], [trocas, 'trocas de titular'], [media ? tempo(media) : '—', 'permanência média']]
+    .map(([v, l]) => `<div><b>${esc(v)}</b><span>${l}</span></div>`).join('');
 
   const t0 = dt(de), span = Math.max(1, dt(ate) - t0), pos = s => Math.min(100, Math.max(0, (dt(s) - t0) / span * 100));
   const marcas = [];
@@ -254,109 +449,82 @@ function render() {
   $('tl').innerHTML = `<div class="axis"><span></span><div class="ticks">${ticks.map(s => `<span style="left:${pos(s)}%">${s.endsWith('-01-01') ? s.slice(0, 4) : 'jul ' + s.slice(2, 4)}</span>`).join('')}</div></div>` +
     linhas.map(p => {
       const a = pos(p.data_entrada < de ? de : p.data_entrada), b = pos(p.fim > ate ? ate : p.fim);
-      const cls = p.tipo !== 'Titular' ? 'int' : '';
       const u0 = p.entrada_desde ? pos(p.entrada_desde < de ? de : p.entrada_desde) : a;
       const u1 = p.saida_ate ? pos(p.saida_ate > ate ? ate : p.saida_ate) : b;
-      return `<div class="row"><div class="who">${esc(p.nome)}<small>${br(p.data_entrada)} – ${p.em_cargo ? 'em cargo' : br(p.data_saida)}</small></div><div class="track">${u0 < a ? `<div class="bar apx" style="left:${u0}%;width:${a - u0}%"></div>` : ''}<div class="bar ${cls}" style="left:${a}%;width:${Math.max(.6, b - a)}%"></div>${u1 > b ? `<div class="bar apx" style="left:${b}%;width:${u1 - b}%"></div>` : ''}</div></div>`;
+      return `<div class="row"><div class="who">${esc(p.nome)}${p.tipo !== 'Titular' ? ' <span class="tag int">interino(a)</span>' : ''}<small>${br(p.data_entrada)} – ${p.em_cargo ? 'em cargo' : br(p.data_saida)}</small>${p.email ? mailto(p.email) : '<small>e-mail não informado</small>'}</div><div class="track">${u0 < a ? `<div class="bar apx" style="left:${u0}%;width:${a - u0}%"></div>` : ''}<div class="bar ${p.tipo !== 'Titular' ? 'int' : ''}" style="left:${a}%;width:${Math.max(.6, b - a)}%"></div>${u1 > b ? `<div class="bar apx" style="left:${b}%;width:${u1 - b}%"></div>` : ''}</div></div>`;
     }).join('');
 
   $('tab').tBodies[0].innerHTML = linhas.map((p, i) => {
-    const ev = [['nomeação', p.ato_nomeacao_url], ['exoneração', p.ato_exoneracao_url], ['1ª assinatura', p.url_primeira], ['última assinatura', p.url_ultima]]
-      .filter(x => p.precisao === 'dia' && safe(x[1])).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`);
-    if (!p.precisao || p.precisao !== 'dia') { if (safe(p.url_primeira)) ev.push(`<a href="${esc(p.url_primeira)}" target="_blank" rel="noopener">1º registro</a>`); if (safe(p.url_ultima) && p.url_ultima !== p.url_primeira) ev.push(`<a href="${esc(p.url_ultima)}" target="_blank" rel="noopener">último registro</a>`); }
+    const ev = [['nomeação', p.ato_nomeacao_url], ['exoneração', p.ato_exoneracao_url]].filter(x => safe(x[1])).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`);
+    if (safe(p.url_primeira)) ev.push(`<a href="${esc(p.url_primeira)}" target="_blank" rel="noopener">${p.precisao === 'dia' ? '1ª assinatura' : '1º registro'}</a>`);
+    if (safe(p.url_ultima) && p.url_ultima !== p.url_primeira) ev.push(`<a href="${esc(p.url_ultima)}" target="_blank" rel="noopener">${p.precisao === 'dia' ? 'última assinatura' : 'último registro'}</a>`);
     const ent = p.entrada_desde ? `entre ${br(p.entrada_desde)} e ${br(p.data_entrada)}` : (p.precisao === 'dia' ? br(p.data_entrada) : `${br(p.data_entrada)} <span class="tag apx">já no cargo</span>`);
     const sai = p.em_cargo ? '<span class="tag">Em cargo</span>' : p.saida_ate ? `entre ${br(p.data_saida)} e ${br(p.saida_ate)}` : br(p.data_saida);
-    return `<tr><td class="n">${i + 1}</td><td><b>${esc(p.nome)}</b></td><td>${p.tipo === 'Titular' ? 'Titular' : '<span class="tag int">Interino(a)</span>'}</td><td>${ent}</td><td>${sai}</td><td class="n">${tempo(dias(p.data_entrada, p.fim))}</td><td class="src">${esc(p.prefeito)}</td><td class="src">${esc(p.observacao)}</td><td class="src">${esc(p.fonte_entrada)}${p.em_cargo ? '' : '<br>' + esc(p.fonte_saida)}</td><td class="src">${ev.join(' · ')}</td></tr>`;
+    return `<tr><td class="n" data-l="#">${i + 1}</td><td data-l="Secretário(a)"><b>${esc(p.nome)}</b><br>${mailto(p.email)}</td><td data-l="Tipo">${p.tipo === 'Titular' ? 'Titular' : '<span class="tag int">Interino(a)</span>'}</td><td data-l="Entrada">${ent}</td><td data-l="Saída">${sai}</td><td class="n" data-l="Tempo">${tempo(dias(p.data_entrada, p.fim))}</td><td class="src" data-l="Prefeito(a)">${esc(p.prefeito)}</td><td class="src" data-l="Como">${esc(p.fonte_entrada)}${p.em_cargo ? '' : '<br>' + esc(p.fonte_saida)}${p.observacao ? '<br><i>' + esc(p.observacao) + '</i>' : ''}</td><td class="src" data-l="Documentos">${ev.join(' · ')}</td></tr>`;
   }).join('');
 }
 
-const mailto = e => e ? `<a href="mailto:${esc(e)}">${esc(e)}</a>` : '<span class="src">não informado</span>';
-function longos() {
-  const uf = $('uf').value, min = +$('lt-min').value;
-  const corte = new Date(hd); corte.setMonth(corte.getMonth() - min);
-  const lim = `${corte.getFullYear()}-${pad(corte.getMonth()+1)}-${pad(corte.getDate())}`;
-  LT = D.filter(m => !uf || m.uf === uf).map(m => ({m, p: m.periodos.find(p => p.em_cargo && p.tipo === 'Titular')}))
-    .filter(r => r.p && r.p.data_entrada <= lim)
-    .sort((a, b) => a.p.data_entrada.localeCompare(b.p.data_entrada) || a.m.uf.localeCompare(b.m.uf) || a.m.municipio.localeCompare(b.m.municipio, 'pt-BR'));
-  $('lt-h').textContent = `Secretários há mais tempo no cargo${uf ? ' em ' + (UFS[uf] || uf) : ' no Brasil'}`;
-  $('lt-sub').textContent = `${LT.length.toLocaleString('pt-BR')} secretários(as) titulares em cargo ${min ? 'há ' + (min / 12) + (min === 12 ? ' ano' : ' anos') + ' ou mais' : 'hoje'}, do mais antigo no cargo ao mais recente. Clique no município para ver o histórico.`;
-  $('lt').tBodies[0].innerHTML = LT.slice(0, ltN).map((r, i) => `<tr><td class="n" data-l="#">${i + 1}</td><td data-l="Secretário(a)"><b>${esc(r.p.nome)}</b></td><td data-l="Município"><button type="button" data-ibge="${r.m.ibge}">${esc(r.m.municipio)} / ${r.m.uf}</button></td><td class="mail" data-l="E-mail">${mailto(r.m.email_secretario)}</td><td class="n" data-l="Desde">${r.p.data_entrada < '2023-01-01' ? 'antes de 2023' : br(r.p.data_entrada)}</td><td class="n" data-l="Tempo">${r.p.data_entrada < '2023-01-01' ? 'mais de ' : ''}${tempo(dias(r.p.data_entrada, HOJE))}</td></tr>`).join('');
-  $('lt-mais').hidden = LT.length <= ltN;
-}
-
-function ranking(de, ate) {
-  const uf = $('uf').value;
-  const rows = D.filter(m => (!uf || m.uf === uf) && m.periodos.length).map(m => {
-    const tit = noPeriodo(m, de, ate).filter(p => p.tipo === 'Titular');
-    return {m, n: tit.length, now: m.periodos.find(p => p.em_cargo)};
-  }).filter(r => r.n > 1).sort((a, b) => b.n - a.n || a.m.municipio.localeCompare(b.m.municipio)).slice(0, 20);
-  const max = rows[0]?.n || 1;
-  $('rk-h').textContent = `Onde mais se trocou de secretário${uf ? ' em ' + uf : ' no Brasil'}`;
-  const comDados = D.filter(m => (!uf || m.uf === uf) && m.periodos.length).length;
-  $('rk-sub').textContent = `20 municípios com mais titulares entre ${br(de)} e ${br(ate)}, entre ${comDados.toLocaleString('pt-BR')} com dados. Clique para abrir.`;
-  $('rk').tBodies[0].innerHTML = rows.map(r => `<tr><td><button type="button" data-ibge="${r.m.ibge}">${esc(r.m.municipio)} / ${r.m.uf}</button></td><td class="n">${r.n}<div class="barra" style="width:${r.n / max * 100}%"></div></td><td class="n">${r.n - 1}</td><td>${esc(r.now?.nome || '—')}</td></tr>`).join('');
-}
-
-function tabelaPlana() {
-  const cab = ['Ordem (1 = mais atual)', 'Município', 'UF', 'Código IBGE', 'Nome', 'Tipo', 'Data de entrada', 'Data de saída', 'Situação', 'Tempo no cargo (dias)', 'Precisão', 'Entrada a partir de', 'Saída até', 'Prefeito(a)', 'Observação', 'Fonte da entrada', 'Fonte da saída', 'Fontes', 'Ato de nomeação', 'Ato de exoneração'];
-  return [cab, ...linhas.map((p, i) => [i + 1, atual.municipio, atual.uf, atual.ibge, p.nome, p.tipo, br(p.data_entrada), p.em_cargo ? 'Em cargo' : br(p.data_saida), p.em_cargo ? 'Em cargo' : 'Saiu', dias(p.data_entrada, p.fim), p.precisao === 'dia' ? 'Dia exato' : 'Entre dois registros', p.entrada_desde ? br(p.entrada_desde) : '', p.saida_ate ? br(p.saida_ate) : '', p.prefeito, p.observacao, p.fonte_entrada, p.em_cargo ? '—' : p.fonte_saida, p.fontes.map(f => ({siops: 'SIOPS', digisus: 'DigiSUS', diarios: 'Diário Oficial'})[f]).join(' + '), p.ato_nomeacao_url, p.ato_exoneracao_url])];
-}
-
-$('baixar').addEventListener('click', () => {
-  if (!window.XLSX || !atual) { $('st').textContent = 'Biblioteca de planilha ainda carregando; tente de novo.'; return; }
+// ---------------------------------------------------------------- planilhas
+function planilha(nome, aba, linhasXlsx) {
+  if (!window.XLSX) { alert('A biblioteca de planilhas ainda está carregando. Tente de novo em alguns segundos.'); return; }
   const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(tabelaPlana()), 'Secretários');
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(linhasXlsx), aba);
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([['Fonte', 'Endereço', 'O que fornece', 'Precisão'], ...FONTES.map(f => [f.nome, f.url, f.o_que_fornece, f.precisao])]), 'Fontes');
-  XLSX.writeFile(wb, `secretarios_saude_${atual.municipio}_${atual.uf}.xlsx`);
-});
+  XLSX.writeFile(wb, nome);
+}
+function tabelaPlana() {
+  const m = S.mun;
+  return [['Ordem (1 = mais atual)', 'Município', 'UF', 'Código IBGE', 'Nome', 'E-mail', 'Tipo', 'Data de entrada', 'Data de saída', 'Situação', 'Tempo no cargo (dias)', 'Precisão', 'Entrada a partir de', 'Saída até', 'Prefeito(a)', 'Observação', 'Fonte da entrada', 'Fonte da saída', 'Fontes', 'Ato de nomeação', 'Ato de exoneração'],
+    ...linhas.map((p, i) => [i + 1, m.municipio, m.uf, m.ibge, p.nome, p.email || '', p.tipo, br(p.data_entrada), p.em_cargo ? 'Em cargo' : br(p.data_saida), p.em_cargo ? 'Em cargo' : 'Saiu', dias(p.data_entrada, p.fim), p.precisao === 'dia' ? 'Dia exato' : 'Entre dois registros', p.entrada_desde ? br(p.entrada_desde) : '', p.saida_ate ? br(p.saida_ate) : '', p.prefeito, p.observacao, p.fonte_entrada, p.em_cargo ? '—' : p.fonte_saida, p.fontes.map(f => NOMES_FONTE[f]).join(' + '), p.ato_nomeacao_url, p.ato_exoneracao_url])];
+}
+
+// ---------------------------------------------------------------- eventos
+$('uf').addEventListener('change', () => ir($('uf').value, ''));
+$('munsel').addEventListener('change', e => ir(S.uf, e.target.value));
+$('mun').addEventListener('input', () => buscar(false));
+$('mun').addEventListener('change', () => buscar(true));
+$('f').addEventListener('submit', e => { e.preventDefault(); buscar(true); });
+$('limpar').addEventListener('click', () => { $('mun').value = ''; ir('', ''); $('mun').focus(); });
+$('ir-metodo').addEventListener('click', () => { $('metodo').open = true; $('metodo').scrollIntoView({behavior: 'smooth'}); });
+$('tab-lt').addEventListener('click', () => aba('lt'));
+$('tab-rk').addEventListener('click', () => aba('rk'));
+$('lt-min').addEventListener('change', () => { S.ltN = 25; longos(); });
+$('rk-per').addEventListener('change', () => { S.rkN = 25; ranking(); });
+$('lt-mais').addEventListener('click', () => { S.ltN += 25; longos(); });
+$('rk-mais').addEventListener('click', () => { S.rkN += 25; ranking(); });
+$('lt-baixar').addEventListener('click', () => planilha(`secretarios_mais_tempo_no_cargo_${S.uf || 'Brasil'}.xlsx`, 'Mais tempo no cargo',
+  [['Posição', 'Secretário(a)', 'Município', 'UF', 'E-mail', 'No cargo desde (pelo menos)', 'Tempo no cargo (meses)', 'Código IBGE'],
+   ...LT.map((r, i) => [i + 1, r.p.nome, r.m.municipio, r.m.uf, r.m.email_secretario || '', br(r.p.data_entrada), Math.round(dias(r.p.data_entrada, HOJE) / 30.44), r.m.ibge])]));
+$('baixar').addEventListener('click', () => planilha(`secretarios_saude_${S.mun.municipio}_${S.mun.uf}.xlsx`, 'Secretários', tabelaPlana()));
 $('copiar').addEventListener('click', async () => {
   const tsv = tabelaPlana().map(l => l.map(v => String(v ?? '').replace(/[\t\n]/g, ' ')).join('\t')).join('\n');
-  try { await navigator.clipboard.writeText(tsv); $('st').textContent = `Copiado: ${linhas.length} linhas.`; } catch (e) { $('st').textContent = 'Não foi possível copiar neste navegador.'; }
+  try { await navigator.clipboard.writeText(tsv); $('st').textContent = `Copiado: ${linhas.length} linhas. Cole numa planilha.`; } catch (e) { $('st').textContent = 'Não foi possível copiar neste navegador.'; }
 });
-$('lt-min').addEventListener('change', () => { ltN = 25; longos(); });
-$('lt-mais').addEventListener('click', () => { ltN += 25; longos(); });
-$('lt-baixar').addEventListener('click', () => {
-  if (!window.XLSX) { $('lt-sub').textContent = 'Biblioteca de planilha ainda carregando; tente de novo.'; return; }
-  const linhas = [['Posição', 'Secretário(a)', 'Município', 'UF', 'E-mail (cadastro SIOPS)', 'No cargo desde (pelo menos)', 'Tempo no cargo (meses)', 'Código IBGE'],
-    ...LT.map((r, i) => [i + 1, r.p.nome, r.m.municipio, r.m.uf, r.m.email_secretario || '', br(r.p.data_entrada), Math.round(dias(r.p.data_entrada, HOJE) / 30.44), r.m.ibge])];
-  const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(linhas), 'Mais tempo no cargo');
-  XLSX.writeFile(wb, `secretarios_mais_tempo_no_cargo_${$('uf').value || 'Brasil'}.xlsx`);
+for (const b of document.querySelectorAll('.chip')) b.addEventListener('click', () => {
+  S.per = b.dataset.p;
+  if (S.per === 'outro' && !$('de').value) { $('de').value = '2023-01-01'; $('ate').value = HOJE; }
+  renderMun();
 });
-$('lt').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); scrollTo({top: 0, behavior: 'smooth'}); });
-$('rk').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); scrollTo({top: 0, behavior: 'smooth'}); });
-for (const b of document.querySelectorAll('.presets button')) b.addEventListener('click', () => { [$('de').value, $('ate').value] = presets[b.dataset.p]; render(); });
-for (const id of ['mun', 'de', 'ate']) $(id).addEventListener('change', render);
-$('uf').addEventListener('change', () => { const m = achar(); if (!m || m.uf !== $('uf').value) $('mun').value = ''; render(); });
-$('munsel').addEventListener('change', e => { const m = D.find(x => x.ibge === e.target.value); $('mun').value = m ? `${m.municipio} / ${m.uf}` : ''; render(); });
-$('mun').addEventListener('input', () => { if (achar()) render(); });
-$('f').addEventListener('submit', e => { e.preventDefault(); render(); });
-addEventListener('hashchange', () => { const m = lerHash(); if (m) { $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); } });
-
-function trocasRecentes(lista) {
-  const lim = new Date(hd); lim.setDate(lim.getDate() - 5);
-  const t = (lista || []).filter(x => new Date(x.detectado_em) >= lim).sort((a, b) => b.detectado_em.localeCompare(a.detectado_em));
-  $('trocas').hidden = !t.length;
-  $('trocas-l').innerHTML = t.map(x => `<li><button type="button" data-ibge="${esc(x.ibge)}">${esc(x.municipio)} / ${esc(x.uf)}</button> — troca em <b>${x.troca_desde && x.precisao !== 'dia' ? 'entre ' + br(x.troca_desde) + ' e ' + br(x.data_troca) : br(x.data_troca)}</b>: ${esc(x.anterior)} → <b>${esc(x.novo)}</b> <span class="src">(detectada em ${br(x.detectado_em.slice(0, 10))})</span></li>`).join('');
-}
-$('trocas-l').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); if (!m) return; $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); $('res').scrollIntoView({behavior: 'smooth'}); });
+for (const id of ['de', 'ate']) $(id).addEventListener('change', renderMun);
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button[data-ibge]');
+  if (b) { const m = POR_IBGE[b.dataset.ibge]; if (m) ir(m.uf, m.ibge); return; }
+  const c = e.target.closest('button[data-copiar]');
+  if (c) { try { await navigator.clipboard.writeText(c.dataset.copiar); c.textContent = 'Copiado ✓'; setTimeout(() => c.textContent = 'Copiar e-mail', 1500); } catch (x) {} }
+});
+addEventListener('hashchange', rota);
 
 fetch('dados.json').then(r => r.json()).then(j => {
-  D = j.municipios; FONTES = j.fontes;
-  $('uf').insertAdjacentHTML('beforeend', [...new Set(D.map(m => m.uf))].sort().map(u => `<option value="${u}">${u} — ${esc(UFS[u] || u)}</option>`).join(''));
-  trocasRecentes(j.trocas);
-  $('carregando').hidden = true;
+  D = j.municipios; FONTES = j.fontes; TROCAS = j.trocas || [];
+  for (const m of D) POR_IBGE[m.ibge] = m;
+  $('uf').insertAdjacentHTML('beforeend', Object.keys(UFS).sort((a, b) => UFS[a].localeCompare(UFS[b], 'pt-BR')).map(u => `<option value="${u}">${UFS[u]} (${u})</option>`).join(''));
+  $('lista').innerHTML = D.map(x => `<option value="${esc(x.municipio)} / ${x.uf}">`).join('');
   $('de').max = $('ate').max = HOJE;
-  let e = {}; try { e = JSON.parse(localStorage.getItem('rot-sec-saude') || '{}'); } catch (x) {}
-  const h = lerHash();
-  $('mun').value = h ? `${h.municipio} / ${h.uf}` : (e.mun ?? '');
-  $('uf').value = h ? h.uf : (e.uf ?? '');
-  $('de').value = e.de ?? '2023-01-01'; $('ate').value = e.ate ?? HOJE;
   $('fontes').innerHTML = FONTES.map(f => `<li><b>${esc(f.nome)}</b> — ${esc(f.o_que_fornece)} Precisão: ${esc(f.precisao)} <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.url)}</a></li>`).join('');
-  const com = D.filter(m => m.periodos.length).length;
-  $('rodape').textContent = `Base gerada em ${br(j.gerado_em.slice(0, 10))}: ${com.toLocaleString('pt-BR')} de ${D.length.toLocaleString('pt-BR')} municípios com dados. Código aberto no GitHub.`;
-  render();
-}).catch(() => { $('carregando').textContent = 'Não foi possível carregar a base de dados (dados.json).'; });
+  $('rodape').innerHTML = `Base atualizada em ${br(j.gerado_em.slice(0, 10))} às ${j.gerado_em.slice(11, 16)} · ${num(D.filter(m => m.periodos.length).length)} de ${num(D.length)} municípios com dados · <a href="https://github.com/malupiin/painel-secretarios-saude" target="_blank" rel="noopener">código aberto no GitHub</a>`;
+  $('carregando').hidden = true;
+  rota();
+}).catch(() => { $('carregando').textContent = 'Não foi possível carregar a base de dados. Recarregue a página.'; });
 }
 </script>
 </body>

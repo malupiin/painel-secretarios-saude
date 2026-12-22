@@ -7,7 +7,9 @@ entrada, data de saída (ou **Em cargo**) e a fonte oficial de cada informação
 
 - **Painel:** <https://malupiin.github.io/painel-secretarios-saude/>
 - **Planilha completa:** `dados/secretarios_saude.xlsx` (também baixável no painel)
-- **Busca:** município + UF, período com calendário; planilha do município filtrado em 1 clique.
+- **Navegação:** três telas com endereço próprio, que funcionam com o botão Voltar e podem ser compartilhadas:
+  **Início** (`#`), **Estado** (`#SP`) e **Município** (`#3509502`, código IBGE). A busca fica fixa no topo:
+  digite o nome do município ou escolha o estado para ver a lista de cidades dele. Planilha do município em 1 clique.
 
 ## Situação da base (17/12/2026)
 
@@ -50,10 +52,15 @@ duas vezes fica com a primeira linha da página.
 **Limitações:** SIOPS/DigiSUS são preenchidos pelos próprios municípios (pode haver atraso
 na atualização do cadastro); substitutos interinos curtos só aparecem quando há diário oficial.
 
-**Privacidade:** o projeto guarda nome, cargo e datas (informação pública de agentes
-políticos) e o e-mail do(a) secretário(a) **em cargo** declarado pelo município no cadastro público
-do SIOPS. O e-mail só aparece quando o nome do SIOPS confere com o titular atual e não vai para o
-histórico; pode ser pessoal ou estar desatualizado. Telefones e endereços do SIOPS não são
+**E-mails:** cada relatório do DigiSUS reproduz o quadro do SIOPS com "E-mail secretário(a)", e o
+cadastro atual do SIOPS traz o do(a) secretário(a) em cargo. Assim, todo(a) secretário(a) da linha do
+tempo tem o e-mail que declarou enquanto estava no cargo (vale o mais recente). `digisus.py` guarda
+o e-mail de cada relatório lido; para relatórios lidos antes disso, `python digisus.py --emails` relê
+só o relatório mais recente de cada pessoa. O e-mail é declarado pelo município e pode ser pessoal,
+da secretaria ou estar desatualizado.
+
+**Privacidade:** o projeto guarda nome, cargo, datas e o e-mail declarado no cadastro público
+(informação de agentes políticos no exercício do cargo). Telefones e endereços do SIOPS não são
 armazenados; CPFs que aparecem em trechos de diários são mascarados.
 
 ## Secretários há mais tempo no cargo
@@ -64,14 +71,14 @@ nome, município, UF, e-mail e tempo no cargo. Pode ser filtrada por estado e po
 *Mais tempo no cargo*. Quando a troca caiu entre dois registros, conta a data do registro mais
 recente (tempo mínimo garantido). O histórico do DigiSUS começa em 2022, então quem já estava no
 cargo antes disso aparece como "antes de 2023", com a data do primeiro registro, e esses casos
-empatam entre si. O ranking de municípios com mais trocas continua logo abaixo.
+empatam entre si. O ranking de municípios com mais trocas fica na aba ao lado.
 
 ## Aviso de trocas na tela inicial
 
 A cada consolidação, `consolidar.py` compara quem está em cargo em cada município com o estado
 da execução anterior (`dados/estado_em_cargo.json`). Toda troca nova (com data de entrada do novo nome nos últimos 120 dias, para não confundir releituras do histórico com trocas) vai para `dados/trocas.json`
 (município, UF, secretário anterior e novo, data da troca e data em que foi detectada). O painel
-mostra no topo da tela inicial as trocas **detectadas nos últimos 5 dias**, com o município e a
+mostra na tela inicial (só nela, não nas telas de estado e município) as trocas **detectadas nos últimos 5 dias**, com o município e a
 data da troca; depois disso o aviso some sozinho (o filtro é feito no navegador). Brasília e
 Fernando de Noronha não têm secretaria municipal de saúde e aparecem com um aviso explicando isso.
 

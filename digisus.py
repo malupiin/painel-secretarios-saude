@@ -9,7 +9,8 @@ traz a seção "1.3. Informações da Gestão" com o(a) "Secretário(a) de Saúd
 naquela data. Juntando os relatórios de 2023 em diante, reconstrói-se a linha do tempo.
 
 Guardamos apenas: data da consulta, nome do(a) secretário(a), nome do(a) prefeito(a),
-documento e link. E-mails e telefones NÃO são armazenados.
+documento, link e o e-mail do(a) secretário(a) declarado no quadro ("E-mail secretário(a)").
+Telefones NÃO são armazenados.
 
 Uso:
     python digisus.py --ufs MG ES RJ SP                     # tudo (retoma de onde parou)
@@ -24,6 +25,7 @@ import io
 import json
 import logging
 import re
+import unicodedata
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -95,6 +97,7 @@ SEC_RE = re.compile(r"Secret[áa]rio\(a\)\s+de\s+Sa[úu]de\s+(em\s+Exerc[íi]cio
 REF_RE = re.compile(r"Per[íi]odo de refer[êe]ncia:\s*(\d{2})/(\d{2})/(\d{4})\s*-\s*(\d{2})/(\d{2})/(\d{4})")
 VERSAO_LEITOR = 2
 PREF_RE = re.compile(r"Prefeito\(a\)\s+(.+)")
+EMAIL_RE = re.compile(r"E-mail\s+secret[áa]rio\(a\)\s+([\w.+-]+@[\w-]+(?:\.[\w-]+)+)", re.I)
 DATA_RE = re.compile(r"Data da consulta:\s*(\d{2})/(\d{2})/(\d{4})")
 
 
@@ -154,7 +157,9 @@ def _interpretar(pdf: bytes, doc: dict) -> dict | None:
             if not nome or nome.lower().startswith(("informação indisponível", "e-mail")):
                 nome = ""
             consulta = f"{dat.group(3)}-{dat.group(2)}-{dat.group(1)}" if dat else doc["emissao"]
+            em = EMAIL_RE.search(t[sec.end(): sec.end() + 400])
             r = {**doc, "secretario": nome, "prefeito": pref.group(1).strip() if pref else "",
+                 "email": em.group(1).lower().rstrip(".") if em else "",
                  "data_consulta": consulta, "formato": "exercicio" if "xerc" in sec.group(1) else "periodo",
                  "data_registro": consulta}
             if ref:
@@ -165,6 +170,35 @@ def _interpretar(pdf: bytes, doc: dict) -> dict | None:
     except Exception:  # noqa: BLE001 — PDF corrompido não interrompe a coleta
         return None
     return None
+
+
+def _chave(nome: str) -> str:
+    return re.sub(r"[^A-Z]", "", unicodedata.normalize("NFD", nome.upper()).encode("ascii", "ignore").decode())
+
+
+def completar_emails(ibge6: str, por_nome: int = 2) -> int:
+    """Relatórios lidos antes de o leitor guardar e-mails: para cada secretário(a) sem e-mail,
+    relê o relatório mais recente dele(a) (até `por_nome` tentativas). Basta um por pessoa."""
+    arq = SAIDA / f"{ibge6}.json"
+    if not arq.exists():
+        return 0
+    d = json.loads(arq.read_text(encoding="utf-8"))
+    grupos = {}
+    for r in d["retratos"]:
+        grupos.setdefault(_chave(r["secretario"]), []).append(r)
+    lidos = 0
+    for rs in grupos.values():
+        if any(r.get("email") for r in rs):
+            continue
+        for r in sorted((r for r in rs if "email" not in r), key=lambda r: r.get("data_registro", r["data_consulta"]), reverse=True)[:por_nome]:
+            novo = ler_pdf(r)
+            lidos += 1
+            r["email"] = (novo or {}).get("email", "")
+            if r["email"]:
+                break
+    if lidos:
+        arq.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    return lidos
 
 
 def coletar_municipio(uf: str, ibge6: str) -> int:
@@ -189,6 +223,7 @@ def coletar_municipio(uf: str, ibge6: str) -> int:
     atual["lidos"] = sorted(lidos)
     atual["atualizado_em"] = datetime.now().isoformat(timespec="minutes")
     arq.write_text(json.dumps(atual, ensure_ascii=False, indent=1), encoding="utf-8")
+    completar_emails(ibge6)
     return len(novos)
 
 
@@ -201,6 +236,7 @@ def main():
     ap.add_argument("--max-minutos", type=float, default=10_000)
     ap.add_argument("--dias-atualizacao", type=int, default=7)
     ap.add_argument("--reverso", action="store_true", help="começa pelo fim da fila (coleta local em paralelo ao Actions)")
+    ap.add_argument("--emails", action="store_true", help="só completa os e-mails dos secretários já coletados")
     a = ap.parse_args()
     with (Path(__file__).with_name("dados") / "municipios.csv").open(encoding="utf-8") as f:
         ms = [m for m in csv.DictReader(f) if m["uf"] in [u.upper() for u in a.ufs]]
@@ -216,6 +252,16 @@ def main():
         if d.get("versao_leitor", 1) < VERSAO_LEITOR or d.get("ciclos_com_erro"):  # refazer
             return (0, "")
         return (1, d.get("atualizado_em", ""))
+
+    if a.emails:
+        t0, total = time.time(), 0
+        with ThreadPoolExecutor(6) as ex:
+            for m, n in zip(ms, ex.map(lambda m: completar_emails(m["ibge6"]), ms)):
+                total += n
+                if n:
+                    log(f"  {m['municipio']}/{m['uf']}: {n} relatórios relidos para e-mail")
+        log(f"E-mails: {total} relatórios relidos em {(time.time() - t0) / 60:.0f} min")
+        return
 
     fila = sorted(ms, key=prioridade)
     if a.reverso:

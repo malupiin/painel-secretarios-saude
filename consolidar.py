@@ -141,7 +141,13 @@ def carregar_retratos() -> dict[str, list[dict]]:
     + histórico de coletas do cadastro do SIOPS (monitoramento a partir da 1ª coleta)."""
     por_mun = defaultdict(list)
     for arq in (DADOS / "digisus").glob("*.json"):
-        for r in datar_retratos(depurar_retratos(json.loads(arq.read_text(encoding="utf-8"))["retratos"])):
+        brutos = json.loads(arq.read_text(encoding="utf-8"))["retratos"]
+        # e-mail de cada pessoa: o mais recente declarado nos relatórios em que ela aparece
+        emails = {}
+        for r in sorted(brutos, key=lambda r: r.get("data_registro", r["data_consulta"])):
+            if r.get("email"):
+                emails[chave_nome(r["secretario"])] = r["email"]
+        for r in datar_retratos(depurar_retratos(brutos)):
             ref = r.get("periodo_ref")
             doc = (f"{r['documento']} (cadastro do período {br(ref[0])} a {br(ref[1])}, consultado em {br(r['data_consulta'])})"
                    if ref and r.get("formato") == "periodo" else
@@ -149,7 +155,8 @@ def carregar_retratos() -> dict[str, list[dict]]:
                    if r["data_registro"] != r.get("data_consulta") else
                    f"{r['documento']} (consulta ao cadastro em {br(r['data_consulta'])})")
             por_mun[arq.stem].append({"data": r.get("data_registro", r["data_consulta"]), "nome": corrigir(r["secretario"]),
-                                      "prefeito": corrigir(r["prefeito"]), "fonte": "digisus", "doc": doc, "url": r["url"]})
+                                      "prefeito": corrigir(r["prefeito"]), "fonte": "digisus", "doc": doc, "url": r["url"],
+                                      "email": emails.get(chave_nome(r["secretario"]), "")})
     hist = DADOS / "siops" / "historico.csv"
     if hist.exists():
         with hist.open(encoding="utf-8") as f:
@@ -184,7 +191,7 @@ def periodos_retratos(retratos: list[dict], atual: dict | None) -> list[dict]:
         rs.append({"data": atual["data_coleta"], "nome": corrigir(atual["secretario_saude"]),
                    "prefeito": corrigir(atual["prefeito"]), "fonte": "siops",
                    "doc": f"Cadastro SIOPS atual (coletado em {br(atual['data_coleta'])})",
-                   "url": "http://siops.datasus.gov.br/consconselho.php"})
+                   "url": "http://siops.datasus.gov.br/consconselho.php", "email": atual.get("email_secretario", "")})
     rs.sort(key=lambda r: r["data"])
     blocos = []
     for r in rs:
@@ -194,8 +201,9 @@ def periodos_retratos(retratos: list[dict], atual: dict | None) -> list[dict]:
             b["ult"] = r
             b["n"] += 1
             b["fontes"].add(r["fonte"])
+            b["email"] = r.get("email") or b["email"]
         else:
-            blocos.append({"nomes": Counter({r["nome"]: 1}), "pri": r, "ult": r, "n": 1, "fontes": {r["fonte"]}})
+            blocos.append({"nomes": Counter({r["nome"]: 1}), "pri": r, "ult": r, "n": 1, "fontes": {r["fonte"]}, "email": r.get("email", "")})
     out = []
     for i, b in enumerate(blocos):
         ant = blocos[i - 1]["ult"] if i else None
@@ -226,7 +234,7 @@ def periodos_retratos(retratos: list[dict], atual: dict | None) -> list[dict]:
             "observacao": "Já ocupava o cargo no início de 2023" if not ant and entrada <= "2023-06-30" else "",
             "fontes": sorted(b["fontes"]), "n_publicacoes": None,
             "ato_nomeacao_url": "", "ato_exoneracao_url": "",
-            "url_primeira": b["pri"]["url"], "url_ultima": b["ult"]["url"],
+            "url_primeira": b["pri"]["url"], "url_ultima": b["ult"]["url"], "email": b["email"],
         })
     return out
 
@@ -251,7 +259,7 @@ def periodos_diario(r: dict) -> list[dict]:
             "registros": None, "entrada_desde": None, "saida_ate": None, "prefeito": "", "observacao": p.get("observacao", ""),
             "fontes": ["diarios"], "n_publicacoes": p["n_publicacoes"],
             "ato_nomeacao_url": p.get("ato_nomeacao_url", ""), "ato_exoneracao_url": p.get("ato_exoneracao_url", ""),
-            "url_primeira": p.get("url_primeira", ""), "url_ultima": p.get("url_ultima", ""),
+            "url_primeira": p.get("url_primeira", ""), "url_ultima": p.get("url_ultima", ""), "email": "",
         })
     return out
 
@@ -266,6 +274,7 @@ def fundir(diario: list[dict], siops: list[dict]) -> list[dict]:
                 p["fontes"] = sorted({"diarios", *s["fontes"]})
                 p["registros"] = s["registros"]
                 p["prefeito"] = s["prefeito"]
+                p["email"] = s.get("email", "")
                 break
     tit_d = [p for p in diario if p["tipo"] == "Titular"]
     for i, s in enumerate(siops):
@@ -316,9 +325,7 @@ def consolidar() -> list[dict]:
             aviso = SEM_SECRETARIA_MUNICIPAL[m["ibge7"]]
         # e-mail do cadastro do SIOPS, só quando o nome do SIOPS é o(a) titular em cargo
         em_cargo = next((p for p in periodos if p["em_cargo"] and p["tipo"] == "Titular"), None)
-        email = (atual or {}).get("email_secretario", "")
-        if not (email and em_cargo and _parecidos(corrigir(atual["secretario_saude"]), em_cargo["nome"])):
-            email = ""
+        email = em_cargo.get("email", "") if em_cargo else ""
         base.append({
             "ibge": m["ibge7"], "municipio": m["municipio"], "uf": m["uf"],
             "status": "ok" if periodos else "sem_dados", "fontes": fontes, "aviso": aviso,
@@ -363,7 +370,7 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
     wb = Workbook()
     ws = wb.active
     ws.title = "Secretários"
-    ws.append(["Município", "UF", "Código IBGE", "Ordem (1 = mais atual)", "Nome", "Tipo", "Data de entrada",
+    ws.append(["Município", "UF", "Código IBGE", "Ordem (1 = mais atual)", "Nome", "E-mail (cadastro do Ministério da Saúde)", "Tipo", "Data de entrada",
                "Data de saída", "Situação", "Tempo no cargo (dias)", "Precisão das datas", "Entrada ocorreu a partir de", "Saída ocorreu até", "Prefeito(a) no período",
                "Observação", "Fonte da data de entrada", "Fonte da data de saída", "Fontes que confirmam",
                "Registros no Ministério da Saúde", "Publicações assinadas no diário",
@@ -374,7 +381,7 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
             ws.append([m["municipio"], m["uf"], m["ibge"], None, "Sem dados nas fontes oficiais consultadas"])
             continue
         for i, p in enumerate(m["periodos"], 1):
-            ws.append([m["municipio"], m["uf"], m["ibge"], i, p["nome"], p["tipo"], para_data(p["data_entrada"]),
+            ws.append([m["municipio"], m["uf"], m["ibge"], i, p["nome"], p.get("email") or None, p["tipo"], para_data(p["data_entrada"]),
                        "Em cargo" if p["em_cargo"] else para_data(p["data_saida"]),
                        "Em cargo" if p["em_cargo"] else "Saiu", tempo_dias(p),
                        "Dia exato" if p["precisao"] == "dia" else "Entre dois registros",
@@ -387,10 +394,10 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
         for c in row:
             if isinstance(c.value, date):
                 c.number_format = "DD/MM/YYYY"
-        if row[8].value == "Em cargo":  # coluna Situação
-            for c in row[:10]:
+        if row[9].value == "Em cargo":  # coluna Situação
+            for c in row[:11]:
                 c.fill = verde
-    cabecalho(ws, [22, 5, 10, 9, 34, 11, 12, 12, 10, 10, 16, 13, 13, 28, 40, 50, 50, 22, 11, 11, 30, 30, 30, 30])
+    cabecalho(ws, [22, 5, 10, 9, 34, 34, 11, 12, 12, 10, 10, 16, 13, 13, 28, 40, 50, 50, 22, 11, 11, 30, 30, 30, 30])
 
     rs = wb.create_sheet("Resumo por município")
     rs.append(["Município", "UF", "Código IBGE", "Secretário(a) atual", "E-mail (cadastro SIOPS)", "No cargo desde", "Titulares desde 2023",
@@ -443,8 +450,9 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
         "Mais tempo no cargo: titulares em cargo ordenados pela data de entrada; quando a troca caiu entre dois registros, "
         "conta a data do registro mais recente (tempo mínimo garantido). Quem já estava no cargo antes de 2023 aparece com "
         "a data do primeiro registro encontrado.",
-        "E-mail: contato que o próprio município declara no cadastro público do SIOPS, mostrado só para o(a) secretário(a) "
-        "em cargo quando o nome do SIOPS confere com o titular atual. Pode ser pessoal ou estar desatualizado.",
+        "E-mail: contato que o próprio município declarou no cadastro do SIOPS, reproduzido em cada relatório do DigiSUS "
+        "(quadro 'E-mail secretário(a)') e no cadastro atual. Para cada secretário(a) vale o mais recente declarado enquanto "
+        "ele(a) estava no cargo. Pode ser pessoal, da secretaria ou estar desatualizado.",
         "Privacidade: endereços e telefones dos cadastros não são armazenados; CPFs dos diários são mascarados.",
     ]:
         mt.append([linha])
