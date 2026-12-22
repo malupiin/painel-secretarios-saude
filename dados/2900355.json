@@ -1,0 +1,99 @@
+{
+ "municipio": "Adustina",
+ "uf": "BA",
+ "ibge": "2900355",
+ "diarios": 973,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Liliane Santos Santana",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-05-08",
+   "ultima_assinatura": "2026-09-21",
+   "n_publicacoes": 16,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900355/2025-05-08/4d766147e4bf07c494d2ed58ba0c530a5d862084.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900355/2026-09-21/99b996f380414e732c649b39196c4dcf97d4dbc5.pdf",
+   "data_entrada": "2025-05-08",
+   "data_saida": "2026-09-21",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-05-08",
+     "trecho": " eletronicamente. Jota Junior Gonçalves Prefeito do Município Liliane Santos Santana Secretária Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2900355/2025-05-08/4d766147e4bf07c494d2ed58ba0c530a5d862084.pdf"
+    },
+    {
+     "data": "2026-09-21",
+     "trecho": "tabelecer a Relação Municipal de Medicamentos Essenciais – REMUME. LILIANE SANTOS SANTANA, Secretária Municipal de Saúde, no uso de suas atribuições legais, t",
+     "url": "https://data.queridodiario.ok.org.br/2900355/2026-09-21/99b996f380414e732c649b39196c4dcf97d4dbc5.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Eugenio Santana Carvalho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-01",
+   "ultima_assinatura": "2025-02-05",
+   "n_publicacoes": 98,
+   "dias_com_assinatura": 30,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900355/2023-03-01/9e6a1a73c2bcb7083c1c6b22a71f7963a3ef32fa.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900355/2025-02-05/fadc7529429d76ac62e6e13aeb5c0a190c266ec1.pdf",
+   "data_entrada": "2023-03-01",
+   "data_saida": "2025-02-05",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-01",
+     "trecho": "undo Municipal de Saúde Adustina, Bahia, 04 de janeiro de 2023. Eugenio Santana Carvalho Secretário Municipal de Saúde Presidente do FMS - Fundo Municipal d",
+     "url": "https://data.queridodiario.ok.org.br/2900355/2023-03-01/9e6a1a73c2bcb7083c1c6b22a71f7963a3ef32fa.pdf"
+    },
+    {
+     "data": "2025-02-05",
+     "trecho": "eral nº 14.133/2021. Adustina/BA, 30 de dezembro de 2024. Eugênio Santana Carvalho Secretário Municipal de Saúde Quarta-feira 5 de Fevere",
+     "url": "https://data.queridodiario.ok.org.br/2900355/2025-02-05/fadc7529429d76ac62e6e13aeb5c0a190c266ec1.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LILIANE SANTOS SANTANA",
+   "trecho": "itivos legais que tratam a matéria, DECRETA: Art. 1º - Fica nomeada a Sra. LILIANE SANTOS SANTANA – CPF Nº ***.***.***-**, para ocupar o cargo de Secretária Municipal de Saúde – SMS, do Município de Adustina, Estado da Bahia. Art. 2º - Este Decreto entrar",
+   "url": "https://data.queridodiario.ok.org.br/2900355/2025-01-02/880479e6d75588d769674eec786e9a135ee67e04.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LILIANE SANTOS SANTANA",
+   "trecho": "itivos legais que tratam a matéria, DECRETA: Art. 1º - Fica nomeada a Sra. LILIANE SANTOS SANTANA – CPF Nº ***.***.***-**, para ocupar o cargo de Secretária Municipal de Saúde – SMS, do Município de Adustina, Estado da Bahia. Art. 2º - Este Decreto entrar",
+   "url": "https://data.queridodiario.ok.org.br/2900355/2025-01-02/880479e6d75588d769674eec786e9a135ee67e04.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T01:18"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "municipio": "Nossa Senhora de Lourdes",
+ "uf": "SE",
+ "ibge": "2804706",
+ "diarios": 722,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Carla Galdino Carvalho Matos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-10",
+   "ultima_assinatura": "2026-04-08",
+   "n_publicacoes": 58,
+   "dias_com_assinatura": 38,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2804706/2025-01-10/63c8ab4df444c7fbbfef7261d264d16f41e53402.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2804706/2026-04-08/027ea42bec10fcb0582fcd4907850380c769e041.pdf",
+   "data_entrada": "2025-01-10",
+   "data_saida": "2026-04-08",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-10",
+     "trecho": "te mil e sessenta e dois reais). DATA: 02 de janeiro de 2025. Carla Galdino Carvalho Secretária Municipal de saúde Esta edição encontra-se no site: h",
+     "url": "https://data.queridodiario.ok.org.br/2804706/2025-01-10/63c8ab4df444c7fbbfef7261d264d16f41e53402.pdf"
+    },
+    {
+     "data": "2026-04-08",
+     "trecho": "E, xx de xxxxxxx de 2026. ________________________________ CARLA GALDINO CARVALHO MATOS Secretária de Saúde CONTRATANTE _________________",
+     "url": "https://data.queridodiario.ok.org.br/2804706/2026-04-08/027ea42bec10fcb0582fcd4907850380c769e041.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Elizabete Morais Lima Neta",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-07-27",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 19,
+   "dias_com_assinatura": 16,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2804706/2023-07-27/4b0cc9785554f41ebd93a243e2effdf77e409636.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2804706/2024-12-30/963e12b23aa28b22f232cdd0dc27235b20f2b65c.pdf",
+   "data_entrada": "2023-07-27",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-07-27",
+     "trecho": "s alterações. Nossa Senhora de Lourdes/SE, 25 de julho de 2023 ELIZABETE MORAIS LIMA NETA Secretária Municipal de Saúde Esta edição encontra-se no site: ht",
+     "url": "https://data.queridodiario.ok.org.br/2804706/2023-07-27/4b0cc9785554f41ebd93a243e2effdf77e409636.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "e dezembro de 2024. ________________________________________ ELIZABETE MORAIS LIMA NETA Secretária Municipal de Saúde Esta edição encontra-se no site:",
+     "url": "https://data.queridodiario.ok.org.br/2804706/2024-12-30/963e12b23aa28b22f232cdd0dc27235b20f2b65c.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T02:46"
+ }
+}

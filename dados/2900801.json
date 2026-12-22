@@ -1,0 +1,58 @@
+{
+ "municipio": "Alcobaça",
+ "uf": "BA",
+ "ibge": "2900801",
+ "diarios": 1251,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Alexandre Talher Lima",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-31",
+   "ultima_assinatura": "2026-11-06",
+   "n_publicacoes": 56,
+   "dias_com_assinatura": 45,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900801/2023-01-31/584d8d5166cda09587acc9511a1f12ea55f34524.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900801/2026-11-06/a0f1c1ae699ae2c6c40bf7cbeac851b23dfcc9ae.pdf",
+   "data_entrada": "2023-01-31",
+   "data_saida": "2026-11-06",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-31",
+     "trecho": " CNPJ n°. 32.249.277/0001-49 OK OK Alcobaça –BA., 31 de janeiro de 2023 – Alexandre Talher Lima – Secretário Municipal de Saúde. Edição 1.806 | Ano 11 31 de janeiro d",
+     "url": "https://data.queridodiario.ok.org.br/2900801/2023-01-31/584d8d5166cda09587acc9511a1f12ea55f34524.pdf"
+    },
+    {
+     "data": "2026-11-06",
+     "trecho": "utubro de 2026. GIVALDO MUNIZ Prefeito Municipal ALEXANDRE TALHER LIMA Secretário Municipal de Saúde GIVALDO MUNIZ:604099 40534 Assina",
+     "url": "https://data.queridodiario.ok.org.br/2900801/2026-11-06/a0f1c1ae699ae2c6c40bf7cbeac851b23dfcc9ae.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-11-18",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ALEXANDRE TALHER LIMA",
+   "trecho": " com base na Lei Orgânica Municipal. RESOLVE: Art. 1º. Fica nomeado o senhor ALEXANDRE TALHER LIMA, inscrito no CPF sob nº005.868.015-29, para o cargo de Provimento em Comissão de SECRETÁRIO MUNICIPAL DE SAUDE, conforme o inciso IV.2.1, da Lei nº 936/2025. Art. 2º. Esta Portaria entra em ",
+   "url": "https://data.queridodiario.ok.org.br/2900801/2025-11-18/57f0eeac69ab0ccbb33671311bb25b7e3664b477.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T03:00"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "municipio": "Barra dos Coqueiros",
+ "uf": "SE",
+ "ibge": "2800605",
+ "diarios": 946,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Solange dos Anjos Santos Alves",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-04-03",
+   "ultima_assinatura": "2026-11-24",
+   "n_publicacoes": 66,
+   "dias_com_assinatura": 43,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2800605/2025-04-03/96a4be9253f4f7c6aba3e0ffcacf1d536c7c7153.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2800605/2026-11-24/4387c29859a7f4668e00c1247901662251da1be2.pdf",
+   "data_entrada": "2025-04-03",
+   "data_saida": "2026-11-24",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-04-03",
+     "trecho": "Silva Martins Secretária Municipal de Assistência Social Solange dos Anjos Santos Alves Secretária Municipal de Saúde Esta edição encontra-",
+     "url": "https://data.queridodiario.ok.org.br/2800605/2025-04-03/96a4be9253f4f7c6aba3e0ffcacf1d536c7c7153.pdf"
+    },
+    {
+     "data": "2026-11-24",
+     "trecho": "TURA: l9 de novembro de 2026. Barra dos Coqueiros/SE, l9 de novembÍo de 2026 SOLANGE SANTOS ALVES Secretária Municipal de Saúde Rua \"M\", n.\" 02. Conjunto Prisco Viana",
+     "url": "https://data.queridodiario.ok.org.br/2800605/2026-11-24/4387c29859a7f4668e00c1247901662251da1be2.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Fábio Machado de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-14",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 161,
+   "dias_com_assinatura": 64,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2800605/2023-03-14/75db5a63962074ac7e475e823e2f1e7b5b20c396.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2800605/2024-12-30/898358d262bfffdc57355999119807db61aec05f.pdf",
+   "data_entrada": "2023-03-14",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-14",
+     "trecho": " FUNDO MUNICIPAL DE SAÚDE DE BARRA DOS COQUEIROS ÓRGÃO GERENCIADOR FÁBIO MACHADO DE OLIVEIRA Secretário de Saúde PREFEITURA MUNICIPAL DE BARRA DO",
+     "url": "https://data.queridodiario.ok.org.br/2800605/2023-03-14/75db5a63962074ac7e475e823e2f1e7b5b20c396.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "de 2024. Barra dos Coqueiros/SE, 30 de dezembro de 2024. FÁBIO MACHADO DE OLIVEIRA Secretário Municipal de Saúde Esta edição encontra-se no site:",
+     "url": "https://data.queridodiario.ok.org.br/2800605/2024-12-30/898358d262bfffdc57355999119807db61aec05f.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "MACHADO DE OLMIRA",
+   "trecho": "Municipal e com base na Lei Complementar 01512020\" resolve: NOMEAR, Art. lo - rÁnto MACHADO DE OLMIRA, portador do RG n\" 1.071.885 SSP/SE e CPF no ***.***.***-**.para exercer o Cargo de Secretário de Saúde. símbolo CC-I. na Secretaria Municipal de Saúde. Art.z\" - Este Decreto entrará ",
+   "url": "https://data.queridodiario.ok.org.br/2800605/2023-01-06/a2b2f0f5d7a49e05a356ecadfd93202a463feca5.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "SOLANGE DOS ANJOS SANTOS ALVES",
+   "trecho": "legais e em conformidade a Lei Orgânica Municipal, RESOLVE: DESIGNAR: Art. 'lo - SOLANGE DOS ANJOS SANTOS ALVES, portadora do CPF sob no 408.XXX.XXX-04, ocupante do Cargo de Secretária Municipal de Saúde, simbolo CC-|, para responder pela gestão e movimentações bancárias dos recurso",
+   "url": "https://data.queridodiario.ok.org.br/2800605/2025-01-02/d24f9b114ca69450729f219bb40482672c0c4c84.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T02:32"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "municipio": "Santa Luzia",
+ "uf": "BA",
+ "ibge": "2928059",
+ "diarios": 875,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Evilane Viana de Moraes",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-11",
+   "ultima_assinatura": "2026-12-17",
+   "n_publicacoes": 211,
+   "dias_com_assinatura": 99,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2928059/2023-01-11/055b27c860c03b8109e35843dd9cc032f4d41a3a.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2928059/2026-12-17/54633e0777372bb96006d573e25914c89b797c85.pdf",
+   "data_entrada": "2023-01-11",
+   "data_saida": "2026-12-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-11",
+     "trecho": "tos reais). Santa Luzia – BA, 10 de janeiro de 2023. Evilane Viana De Moraes Secretária Municipal de Saúde Edição 455 | Ano 2023 11 de janeir",
+     "url": "https://data.queridodiario.ok.org.br/2928059/2023-01-11/055b27c860c03b8109e35843dd9cc032f4d41a3a.pdf"
+    },
+    {
+     "data": "2026-12-17",
+     "trecho": " seis. FERNANDO SCHUELER BRITO Prefeito Municipal EVILANE VIANA DE MORAES Secretária Municipal de Saúde 2026-12-17T13:40:19-0300 Salvador",
+     "url": "https://data.queridodiario.ok.org.br/2928059/2026-12-17/54633e0777372bb96006d573e25914c89b797c85.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "EVILANE VIANA DE MORAES",
+   "trecho": ".269.634/0001-96 DECRETO Nº 010, DE 02 DE JANEIRO DE 2025. “Nomeia EVILANE VIANA DE MORAES, para exercer as funções do cargo de Secretária Municipal de Saúde e dá outras providências” O PREFEITO MUNICIPAL DE SANTA LUZIA, Estado da Bahia,",
+   "url": "https://data.queridodiario.ok.org.br/2928059/2025-01-02/b3880596a73fb1aa97a27a2b7155b20b465cae18.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T03:39"
+ }
+}

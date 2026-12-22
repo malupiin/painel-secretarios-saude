@@ -1,0 +1,67 @@
+{
+ "municipio": "Santana do Ipanema",
+ "uf": "AL",
+ "ibge": "2708006",
+ "diarios": 470,
+ "primeiro_diario": "2023-01-11",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Fabiana Soares Xavier Cintra",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-02-23",
+   "ultima_assinatura": "2026-06-18",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-02-23/47cf1b1104125584861c495cc4aafa013ed421f5.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-06-18/6a44c52123a43bf36fd3682c496d1a2855545842.pdf",
+   "data_entrada": "2026-02-23",
+   "data_saida": "2026-06-18",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2026-02-23",
+     "trecho": "onduta irregular descrita na representação apresentada pela Senhora Fabiana Soares Cintra Xavier, Secretária Municipal de Saúde, (incluindo os documentos que a instruí",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-02-23/47cf1b1104125584861c495cc4aafa013ed421f5.pdf"
+    },
+    {
+     "data": "2026-06-18",
+     "trecho": "IS - AAPPE. Santana do Ipanema/AL, 17 de junho de 2026. FABIANA SOARES XAVIER CINTRA Secretária Municipal de Saúde AUTORIZAÇÃO Autorizo a parce",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-06-18/6a44c52123a43bf36fd3682c496d1a2855545842.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-12-31",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "Sibele Oliveira Arroxelas",
+   "trecho": "fere a Lei Orgânica do Município, e R E S O L V E: Art. 1º. Exonerar Sibele Oliveira Arroxelas, portador do CPF/MF n.º ***.***.***-**, do cargo de Secretária Municipal de Saúde. Art. 2º. Este Decreto entra em vigor na data de sua publicação, revogadas as d",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2024-12-31/3bb6ac315e27ffc81e73f3d17c4978e24f790d49.pdf"
+  },
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Fabiana Soares Xavier Cintra",
+   "trecho": "fere a Lei Orgânica do Município, e R E S O L V E: Art. 1º. Nomear Fabiana Soares Xavier Cintra, portador do CPF/MF n.º ***.***.***-**, para exercer o cargo de Secretária Municipal de Saúde. Art. 2º. Este Decreto entra em vigor na data de sua publicação, revogadas as d",
+   "url": "https://data.queridodiario.ok.org.br/2700000/2025-01-03/42a156c4900e4af79091ef71be40839d766ee90e.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T02:51"
+ }
+}

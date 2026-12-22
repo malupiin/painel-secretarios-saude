@@ -1,0 +1,48 @@
+{
+ "municipio": "Porto Calvo",
+ "uf": "AL",
+ "ibge": "2707305",
+ "diarios": 428,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-11-13",
+ "periodos": [
+  {
+   "nome": "Wictor Renato de Carvalho Souza",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-02-09",
+   "ultima_assinatura": "2026-11-03",
+   "n_publicacoes": 6,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2700000/2026-02-09/4307e1913c215d021e0aeccc53f07c1d48b2f26e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2700000/2026-11-03/7a1ffee27007c8494c533718910382a205fe9848.pdf",
+   "data_entrada": "2026-02-09",
+   "data_saida": "2026-11-03",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-02-09",
+     "trecho": " Porto Calvo/AL, 06 de fevereiro de 2026. Atenciosamente, WICTOR RENATO DE CARVALHO SOUZA Secretário Municipal de Saúde de Porto Calvo/AL Publicado por: Ya",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-02-09/4307e1913c215d021e0aeccc53f07c1d48b2f26e.pdf"
+    },
+    {
+     "data": "2026-11-03",
+     "trecho": " 34 Porto Calvo/AL, 29 de outubro de 2026. WICTOR RENATO DE CARVALHO SOUZA Secretária Municipal de Saúde Portaria nº 04/2025 TERMO DE RE",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-11-03/7a1ffee27007c8494c533718910382a205fe9848.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-22",
+  "gerado_em": "2026-12-22T02:13"
+ }
+}
