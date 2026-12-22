@@ -37,7 +37,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 .act #copiar{background:#fff;color:var(--acc)}
 .presets button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
 .msg{margin:18px 0;padding:14px 16px;border-left:5px solid var(--int);background:#fff6e5;border-radius:0 8px 8px 0;font-weight:600}
-#res,#ranking{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 22px;margin-top:22px}
+#res,#ranking,#longos{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 22px;margin-top:22px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 6px}
 .kpis div{padding:14px 16px;background:var(--soft);border-radius:8px;border-top:4px solid var(--acc)}
 .kpis div:nth-child(2){border-top-color:var(--green)}.kpis div:nth-child(3){border-top-color:#5aa6c2}.kpis div:nth-child(4){border-top-color:var(--int)}
@@ -70,6 +70,10 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
 .tag.apx{background:var(--soft);color:var(--mute);font-weight:600}
 .src{font-size:13px;color:var(--mute);font-weight:500}
 .rank button{all:unset;cursor:pointer;color:var(--acc);font-weight:700;text-decoration:underline}
+.kpis .mail{display:block;font-size:14px;font-weight:600;margin-top:2px;overflow-wrap:anywhere}
+.filtros{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:0 0 14px}.filtros>div{width:16em}
+td.mail{overflow-wrap:anywhere}
+#lt-mais{margin-top:12px;width:auto;cursor:pointer;padding:8px 16px;font-weight:700;color:var(--acc)}
 .rank .barra{height:8px;background:var(--green);border-radius:4px;margin-top:4px}
 details{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 22px 14px}
 summary{cursor:pointer;font-weight:800;color:var(--acc);min-height:46px;display:flex;align-items:center}
@@ -137,6 +141,17 @@ footer{margin-top:30px;font-size:13px;font-weight:600;color:var(--mute);border-t
   </div>
 </section>
 
+<section id="longos" class="bloco">
+  <h2 id="lt-h">Secretários há mais tempo no cargo</h2>
+  <p class="src" id="lt-sub"></p>
+  <div class="filtros">
+    <div><label for="lt-min">Tempo mínimo no cargo</label><select id="lt-min"><option value="0">Qualquer tempo</option><option value="12">1 ano ou mais</option><option value="24" selected>2 anos ou mais</option><option value="36">3 anos ou mais</option><option value="48">4 anos ou mais</option></select></div>
+    <div class="act" style="margin:0"><button type="button" id="lt-baixar">Baixar esta lista (.xlsx)</button></div>
+  </div>
+  <div class="scroll"><table class="rank stack" id="lt"><thead><tr><th>#</th><th>Secretário(a)</th><th>Município</th><th>E-mail</th><th>No cargo desde</th><th>Tempo no cargo</th></tr></thead><tbody></tbody></table></div>
+  <button type="button" id="lt-mais" hidden>Mostrar mais 25</button>
+</section>
+
 <section id="ranking">
   <h2 id="rk-h">Onde mais se trocou de secretário</h2>
   <p class="src" id="rk-sub"></p>
@@ -153,7 +168,9 @@ footer{margin-top:30px;font-size:13px;font-weight:600;color:var(--mute);border-t
     <li><b>Diários oficiais</b>: onde o município tem diário digitalizado, a data vem do ato de nomeação/exoneração ou da primeira/última assinatura como Secretário(a) Municipal de Saúde (data exata). Os diários também mostram interinos e substituições em férias.</li>
     <li><b>Em cargo</b>: nome que consta hoje no cadastro do SIOPS ou titular que ainda assina no diário oficial.</li>
     <li><b>Limitações</b>: os cadastros do Ministério da Saúde são autodeclarados e podem demorar a ser atualizados pelo município; quem já estava no cargo antes de 2023 aparece com a data do primeiro registro disponível.</li>
-    <li><b>Privacidade</b>: endereços, telefones e e-mails do SIOPS não são armazenados; CPFs dos diários são mascarados.</li>
+    <li><b>Mais tempo no cargo</b>: titulares em cargo ordenados pela data de entrada. Quando a troca ocorreu entre dois registros, conta a data do registro mais recente, ou seja, o tempo mínimo garantido. Quem já estava no cargo antes de 2023 aparece com a data do primeiro registro encontrado (a posse pode ser anterior).</li>
+    <li><b>E-mail</b>: contato que o próprio município declara no cadastro público do SIOPS, mostrado só para o(a) secretário(a) em cargo quando o nome do SIOPS confere com o titular atual. Pode ser um e-mail pessoal ou estar desatualizado.</li>
+    <li><b>Privacidade</b>: endereços e telefones do SIOPS não são armazenados; CPFs dos diários são mascarados.</li>
   </ul>
 </details>
 <footer id="rodape"></footer>
@@ -175,7 +192,7 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(
 const tempo = n => n < 60 ? `${n} dias` : n < 730 ? `${Math.round(n/30.44)} meses` : `${(n/365.25).toFixed(1).replace('.', ',')} anos`;
 const presets = {tudo: ['2023-01-01', HOJE], g2124: ['2023-01-01', '2024-12-31'], g2528: ['2025-01-01', HOJE],
   '12m': [`${hd.getFullYear()-1}-${pad(hd.getMonth()+1)}-${pad(hd.getDate())}`, HOJE]};
-let D = [], FONTES = [], atual = null, linhas = [], ufLista = null;
+let D = [], FONTES = [], atual = null, linhas = [], ufLista = null, LT = [], ltN = 25;
 const UFS = {AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins'};
 
 // Com UF escolhida, o campo Município vira uma lista com todas as cidades do estado;
@@ -207,6 +224,7 @@ function render() {
   for (const b of document.querySelectorAll('.presets button')) b.setAttribute('aria-pressed', presets[b.dataset.p][0] === de && presets[b.dataset.p][1] === ate);
   try { localStorage.setItem('rot-sec-saude', JSON.stringify({mun: $('mun').value, uf: $('uf').value, de, ate})); } catch (e) {}
   ranking(de, ate);
+  longos();
   const m = achar(); atual = m;
   syncMun(m);
   if (!m) {
@@ -226,7 +244,7 @@ function render() {
   const media = tit.length ? Math.round(tit.reduce((s, p) => s + dias(p.data_entrada, p.fim), 0) / tit.length) : 0;
   $('titulo').textContent = `${m.municipio}/${m.uf}: ${tit.length} ${tit.length === 1 ? 'titular' : 'titulares'} na Saúde de ${br(de)} a ${br(ate)}`;
   $('lede').textContent = `${trocas ? trocas + (trocas === 1 ? ' troca' : ' trocas') + ' de titular' : 'Sem troca de titular'}${linhas.length > tit.length ? ` e ${linhas.length - tit.length} ${linhas.length - tit.length === 1 ? 'período' : 'períodos'} de interinidade` : ''} no período. ${now ? `Em cargo: ${now.nome}, ${now.precisao === 'dia' ? 'desde ' + br(now.data_entrada) : now.entrada_desde ? 'assumiu entre ' + br(now.entrada_desde) + ' e ' + br(now.data_entrada) : 'registrado(a) no cargo desde ' + br(now.data_entrada) + ' (primeiro registro encontrado; a posse pode ser anterior)'}.` : ''} Fontes: ${m.fontes.map(f => ({siops: 'SIOPS', digisus: 'DigiSUS', diarios: 'diários oficiais'})[f]).join(', ')}.`;
-  $('kpis').innerHTML = [[tit.length, 'titulares no período'], [trocas, 'trocas de titular'], [media ? tempo(media) : '—', 'permanência média'], [now ? esc(now.nome) : 'Não identificado', 'em cargo hoje', 1]]
+  $('kpis').innerHTML = [[tit.length, 'titulares no período'], [trocas, 'trocas de titular'], [media ? tempo(media) : '—', 'permanência média'], [now ? esc(now.nome) + (m.email_secretario ? `<a class="mail" href="mailto:${esc(m.email_secretario)}">${esc(m.email_secretario)}</a>` : '') : 'Não identificado', 'em cargo hoje', 1]]
     .map(([v, l, nm]) => `<div><b class="${nm ? 'nm' : ''}">${nm ? v : esc(v)}</b><span>${l}</span></div>`).join('');
 
   const t0 = dt(de), span = Math.max(1, dt(ate) - t0), pos = s => Math.min(100, Math.max(0, (dt(s) - t0) / span * 100));
@@ -250,6 +268,20 @@ function render() {
     const sai = p.em_cargo ? '<span class="tag">Em cargo</span>' : p.saida_ate ? `entre ${br(p.data_saida)} e ${br(p.saida_ate)}` : br(p.data_saida);
     return `<tr><td class="n">${i + 1}</td><td><b>${esc(p.nome)}</b></td><td>${p.tipo === 'Titular' ? 'Titular' : '<span class="tag int">Interino(a)</span>'}</td><td>${ent}</td><td>${sai}</td><td class="n">${tempo(dias(p.data_entrada, p.fim))}</td><td class="src">${esc(p.prefeito)}</td><td class="src">${esc(p.observacao)}</td><td class="src">${esc(p.fonte_entrada)}${p.em_cargo ? '' : '<br>' + esc(p.fonte_saida)}</td><td class="src">${ev.join(' · ')}</td></tr>`;
   }).join('');
+}
+
+const mailto = e => e ? `<a href="mailto:${esc(e)}">${esc(e)}</a>` : '<span class="src">não informado</span>';
+function longos() {
+  const uf = $('uf').value, min = +$('lt-min').value;
+  const corte = new Date(hd); corte.setMonth(corte.getMonth() - min);
+  const lim = `${corte.getFullYear()}-${pad(corte.getMonth()+1)}-${pad(corte.getDate())}`;
+  LT = D.filter(m => !uf || m.uf === uf).map(m => ({m, p: m.periodos.find(p => p.em_cargo && p.tipo === 'Titular')}))
+    .filter(r => r.p && r.p.data_entrada <= lim)
+    .sort((a, b) => a.p.data_entrada.localeCompare(b.p.data_entrada) || a.m.uf.localeCompare(b.m.uf) || a.m.municipio.localeCompare(b.m.municipio, 'pt-BR'));
+  $('lt-h').textContent = `Secretários há mais tempo no cargo${uf ? ' em ' + (UFS[uf] || uf) : ' no Brasil'}`;
+  $('lt-sub').textContent = `${LT.length.toLocaleString('pt-BR')} secretários(as) titulares em cargo ${min ? 'há ' + (min / 12) + (min === 12 ? ' ano' : ' anos') + ' ou mais' : 'hoje'}, do mais antigo no cargo ao mais recente. Clique no município para ver o histórico.`;
+  $('lt').tBodies[0].innerHTML = LT.slice(0, ltN).map((r, i) => `<tr><td class="n" data-l="#">${i + 1}</td><td data-l="Secretário(a)"><b>${esc(r.p.nome)}</b></td><td data-l="Município"><button type="button" data-ibge="${r.m.ibge}">${esc(r.m.municipio)} / ${r.m.uf}</button></td><td class="mail" data-l="E-mail">${mailto(r.m.email_secretario)}</td><td class="n" data-l="Desde">${r.p.data_entrada < '2023-01-01' ? 'antes de 2023' : br(r.p.data_entrada)}</td><td class="n" data-l="Tempo">${r.p.data_entrada < '2023-01-01' ? 'mais de ' : ''}${tempo(dias(r.p.data_entrada, HOJE))}</td></tr>`).join('');
+  $('lt-mais').hidden = LT.length <= ltN;
 }
 
 function ranking(de, ate) {
@@ -281,6 +313,17 @@ $('copiar').addEventListener('click', async () => {
   const tsv = tabelaPlana().map(l => l.map(v => String(v ?? '').replace(/[\t\n]/g, ' ')).join('\t')).join('\n');
   try { await navigator.clipboard.writeText(tsv); $('st').textContent = `Copiado: ${linhas.length} linhas.`; } catch (e) { $('st').textContent = 'Não foi possível copiar neste navegador.'; }
 });
+$('lt-min').addEventListener('change', () => { ltN = 25; longos(); });
+$('lt-mais').addEventListener('click', () => { ltN += 25; longos(); });
+$('lt-baixar').addEventListener('click', () => {
+  if (!window.XLSX) { $('lt-sub').textContent = 'Biblioteca de planilha ainda carregando; tente de novo.'; return; }
+  const linhas = [['Posição', 'Secretário(a)', 'Município', 'UF', 'E-mail (cadastro SIOPS)', 'No cargo desde (pelo menos)', 'Tempo no cargo (meses)', 'Código IBGE'],
+    ...LT.map((r, i) => [i + 1, r.p.nome, r.m.municipio, r.m.uf, r.m.email_secretario || '', br(r.p.data_entrada), Math.round(dias(r.p.data_entrada, HOJE) / 30.44), r.m.ibge])];
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(linhas), 'Mais tempo no cargo');
+  XLSX.writeFile(wb, `secretarios_mais_tempo_no_cargo_${$('uf').value || 'Brasil'}.xlsx`);
+});
+$('lt').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); scrollTo({top: 0, behavior: 'smooth'}); });
 $('rk').addEventListener('click', e => { const b = e.target.closest('button[data-ibge]'); if (!b) return; const m = D.find(x => x.ibge === b.dataset.ibge); $('mun').value = `${m.municipio} / ${m.uf}`; $('uf').value = m.uf; render(); scrollTo({top: 0, behavior: 'smooth'}); });
 for (const b of document.querySelectorAll('.presets button')) b.addEventListener('click', () => { [$('de').value, $('ate').value] = presets[b.dataset.p]; render(); });
 for (const id of ['mun', 'de', 'ate']) $(id).addEventListener('change', render);

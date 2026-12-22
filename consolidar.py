@@ -314,10 +314,16 @@ def consolidar() -> list[dict]:
             aviso = "Histórico do DigiSUS ainda não coletado para este município (coleta em andamento)."
         if m["ibge7"] in SEM_SECRETARIA_MUNICIPAL:
             aviso = SEM_SECRETARIA_MUNICIPAL[m["ibge7"]]
+        # e-mail do cadastro do SIOPS, só quando o nome do SIOPS é o(a) titular em cargo
+        em_cargo = next((p for p in periodos if p["em_cargo"] and p["tipo"] == "Titular"), None)
+        email = (atual or {}).get("email_secretario", "")
+        if not (email and em_cargo and _parecidos(corrigir(atual["secretario_saude"]), em_cargo["nome"])):
+            email = ""
         base.append({
             "ibge": m["ibge7"], "municipio": m["municipio"], "uf": m["uf"],
             "status": "ok" if periodos else "sem_dados", "fontes": fontes, "aviso": aviso,
             "siops_coletado_em": (atual or {}).get("data_coleta", ""),
+            "email_secretario": email,
             "diarios": (r or {}).get("diarios", 0), "ultimo_diario": (r or {}).get("ultimo_diario"),
             "periodos": ordenar(periodos),
         })
@@ -329,12 +335,19 @@ def tempo_dias(p: dict) -> int:
     return (fim - para_data(p["data_entrada"])).days
 
 
+def mais_tempo_no_cargo(base: list[dict]) -> list[tuple[dict, dict]]:
+    """Titulares em cargo ordenados pela data de entrada (a mais antiga primeiro). Quando a troca
+    caiu entre dois registros, vale a data do registro mais recente: o tempo é o mínimo garantido."""
+    lista = [(m, p) for m in base for p in m["periodos"] if p["em_cargo"] and p["tipo"] == "Titular"]
+    return sorted(lista, key=lambda x: (x[1]["data_entrada"], x[0]["uf"], x[0]["municipio"]))
+
+
 def gerar_excel(base: list[dict], caminho: Path) -> None:
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
 
-    cab_fill = PatternFill("solid", fgColor="1D2BD8")
+    cab_fill = PatternFill("solid", fgColor="0A6C8C")
     verde = PatternFill("solid", fgColor="D8F0DF")
 
     def cabecalho(ws, larguras):
@@ -380,14 +393,14 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
     cabecalho(ws, [22, 5, 10, 9, 34, 11, 12, 12, 10, 10, 16, 13, 13, 28, 40, 50, 50, 22, 11, 11, 30, 30, 30, 30])
 
     rs = wb.create_sheet("Resumo por município")
-    rs.append(["Município", "UF", "Código IBGE", "Secretário(a) atual", "No cargo desde", "Titulares desde 2023",
+    rs.append(["Município", "UF", "Código IBGE", "Secretário(a) atual", "E-mail (cadastro SIOPS)", "No cargo desde", "Titulares desde 2023",
                "Trocas de titular", "Interinos", "Permanência média dos titulares (dias)", "Fontes",
                "Cadastro SIOPS coletado em", "Diários analisados", "Aviso"])
     for m in sorted(base, key=lambda m: (m["uf"], m["municipio"])):
         tit = [p for p in m["periodos"] if p["tipo"] == "Titular"]
         atual = next((p for p in m["periodos"] if p["em_cargo"]), None)
         rs.append([m["municipio"], m["uf"], m["ibge"], atual["nome"] if atual else "Não identificado",
-                   para_data(atual["data_entrada"]) if atual else None, len(tit), max(0, len(tit) - 1),
+                   m["email_secretario"] or None, para_data(atual["data_entrada"]) if atual else None, len(tit), max(0, len(tit) - 1),
                    len(m["periodos"]) - len(tit),
                    round(sum(map(tempo_dias, tit)) / len(tit)) if tit else None,
                    " + ".join(nomes_fonte[f] for f in m["fontes"]) or "—", para_data(m["siops_coletado_em"]) if m["siops_coletado_em"] else None,
@@ -396,7 +409,19 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
         for c in row:
             if isinstance(c.value, date):
                 c.number_format = "DD/MM/YYYY"
-    cabecalho(rs, [26, 5, 10, 34, 13, 11, 10, 10, 14, 22, 14, 11, 40])
+    cabecalho(rs, [26, 5, 10, 34, 34, 13, 11, 10, 10, 14, 22, 14, 11, 40])
+
+    # secretários(as) titulares em cargo, de quem está há mais tempo para quem chegou agora
+    lt = wb.create_sheet("Mais tempo no cargo", 1)
+    lt.append(["Posição", "Secretário(a)", "Município", "UF", "E-mail (cadastro SIOPS)", "No cargo desde (pelo menos)",
+               "Tempo no cargo (meses)", "Já estava no cargo antes de 2023?", "Precisão da data", "Código IBGE"])
+    for i, (m, p) in enumerate(mais_tempo_no_cargo(base), 1):
+        lt.append([i, p["nome"], m["municipio"], m["uf"], m["email_secretario"] or None, para_data(p["data_entrada"]),
+                   round(tempo_dias(p) / 30.44), "Sim" if p["data_entrada"] < INICIO.isoformat() else "Não",
+                   "Dia exato" if p["precisao"] == "dia" else "Entre dois registros", m["ibge"]])
+    for row in lt.iter_rows(min_row=2):
+        row[5].number_format = "DD/MM/YYYY"
+    cabecalho(lt, [9, 34, 26, 5, 36, 14, 12, 14, 18, 11])
 
     fs = wb.create_sheet("Fontes")
     fs.append(["Fonte", "Endereço", "O que fornece", "Precisão"])
@@ -415,7 +440,12 @@ def gerar_excel(base: list[dict], caminho: Path) -> None:
         "Diários Oficiais: onde há diário digitalizado, a data vem do ato de nomeação/exoneração ou da primeira/última assinatura "
         "(precisão diária) e aparecem interinos e substituições em férias.",
         "Limitações: os cadastros do Ministério da Saúde são autodeclarados pelos municípios e podem atrasar a atualização do nome.",
-        "Privacidade: endereços, telefones e e-mails dos cadastros não são armazenados; CPFs dos diários são mascarados.",
+        "Mais tempo no cargo: titulares em cargo ordenados pela data de entrada; quando a troca caiu entre dois registros, "
+        "conta a data do registro mais recente (tempo mínimo garantido). Quem já estava no cargo antes de 2023 aparece com "
+        "a data do primeiro registro encontrado.",
+        "E-mail: contato que o próprio município declara no cadastro público do SIOPS, mostrado só para o(a) secretário(a) "
+        "em cargo quando o nome do SIOPS confere com o titular atual. Pode ser pessoal ou estar desatualizado.",
+        "Privacidade: endereços e telefones dos cadastros não são armazenados; CPFs dos diários são mascarados.",
     ]:
         mt.append([linha])
     mt.column_dimensions["A"].width = 170

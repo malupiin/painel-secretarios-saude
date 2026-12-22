@@ -48,18 +48,6 @@
   "detectado_em": "2026-12-19T03:11"
  },
  {
-  "ibge": "4302907",
-  "municipio": "Cacequi",
-  "uf": "RS",
-  "anterior": "Sonia Maria Maretoli dos Anjos",
-  "novo": "Crc: 0",
-  "data_troca": "2026-12-18",
-  "troca_desde": "2026-12-16",
-  "precisao": "intervalo",
-  "fonte": "Troca entre 16/12/2026 e 18/12/2026: 1º registro em Cadastro SIOPS coletado em 18/12/2026",
-  "detectado_em": "2026-12-19T03:11"
- },
- {
   "ibge": "5215207",
   "municipio": "Novo Brasil",
   "uf": "GO",
@@ -87,12 +75,24 @@
   "ibge": "4302907",
   "municipio": "Cacequi",
   "uf": "RS",
-  "anterior": "Crc: 0",
+  "anterior": "Sonia Maria Maretoli dos Anjos",
   "novo": "Juliano Pedron da Silva",
   "data_troca": "2026-12-22",
   "troca_desde": "2026-12-18",
   "precisao": "intervalo",
   "fonte": "Troca entre 18/12/2026 e 22/12/2026: 1º registro em Cadastro SIOPS coletado em 22/12/2026",
   "detectado_em": "2026-12-22T05:50"
+ },
+ {
+  "ibge": "4313953",
+  "municipio": "Pantano Grande",
+  "uf": "RS",
+  "anterior": "Francele Frantz Dias de Oliveira",
+  "novo": "Marione Portalupi Duarte",
+  "data_troca": "2026-12-22",
+  "troca_desde": "2026-12-16",
+  "precisao": "intervalo",
+  "fonte": "Troca entre 16/12/2026 e 22/12/2026: 1º registro em Cadastro SIOPS coletado em 22/12/2026",
+  "detectado_em": "2026-12-22T14:59"
  }
 ]

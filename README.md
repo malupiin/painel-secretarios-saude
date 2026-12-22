@@ -50,9 +50,21 @@ duas vezes fica com a primeira linha da página.
 **Limitações:** SIOPS/DigiSUS são preenchidos pelos próprios municípios (pode haver atraso
 na atualização do cadastro); substitutos interinos curtos só aparecem quando há diário oficial.
 
-**Privacidade:** o projeto guarda apenas nome, cargo e datas (informação pública de agentes
-políticos). Telefones, e-mails e endereços do SIOPS não são armazenados; CPFs que aparecem
-em trechos de diários são mascarados.
+**Privacidade:** o projeto guarda nome, cargo e datas (informação pública de agentes
+políticos) e o e-mail do(a) secretário(a) **em cargo** declarado pelo município no cadastro público
+do SIOPS. O e-mail só aparece quando o nome do SIOPS confere com o titular atual e não vai para o
+histórico; pode ser pessoal ou estar desatualizado. Telefones e endereços do SIOPS não são
+armazenados; CPFs que aparecem em trechos de diários são mascarados.
+
+## Secretários há mais tempo no cargo
+
+Destaque da tela inicial: lista dos(as) titulares em cargo do mais antigo para o mais recente, com
+nome, município, UF, e-mail e tempo no cargo. Pode ser filtrada por estado e por tempo mínimo
+(1 a 4 anos) e baixada em .xlsx; a planilha completa traz a mesma lista na aba
+*Mais tempo no cargo*. Quando a troca caiu entre dois registros, conta a data do registro mais
+recente (tempo mínimo garantido). O histórico do DigiSUS começa em 2022, então quem já estava no
+cargo antes disso aparece como "antes de 2023", com a data do primeiro registro, e esses casos
+empatam entre si. O ranking de municípios com mais trocas continua logo abaixo.
 
 ## Aviso de trocas na tela inicial
 

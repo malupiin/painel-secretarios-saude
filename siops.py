@@ -13,8 +13,10 @@ nome detectada entre uma coleta e outra (monitoramento contínuo pelo GitHub Act
 O histórico de 2023 em diante vem dos relatórios do DigiSUS (digisus.py).
 
 Para cada UF, a página traz TODOS os municípios em uma tabela.
-Guardamos apenas: município, código IBGE, nome do(a) secretário(a) de saúde e nome do(a)
-prefeito(a). Endereços, telefones e e-mails NÃO são armazenados.
+Guardamos apenas: município, código IBGE, nome e e-mail do(a) secretário(a) de saúde e nome do(a)
+prefeito(a). O e-mail é o contato que o próprio município declara no cadastro público e fica só no
+cadastro atual (não vai para o histórico). Endereços, telefones e dados do(a) prefeito(a) além do
+nome NÃO são armazenados.
 
 Uso:
     python siops.py                       # cadastro atual de todas as UFs
@@ -75,6 +77,18 @@ def _primeira_linha(td) -> str:
     return ""
 
 
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+
+
+def _email(td) -> str:
+    """E-mail declarado na célula ("e-mail: fulano@x.gov.br"); vazio se não houver um válido."""
+    for s in td.stripped_strings:
+        if s.lower().startswith("e-mail"):
+            m = EMAIL.search(s)
+            return m.group(0).lower().rstrip(".") if m else ""
+    return ""
+
+
 def interpretar(pagina: str, uf: str, ano: int, bim: int) -> list[dict]:
     sopa = BeautifulSoup(pagina, "lxml")
     linhas = []
@@ -93,8 +107,8 @@ def interpretar(pagina: str, uf: str, ano: int, bim: int) -> list[dict]:
         linhas.append({
             "uf": uf, "ano": ano, "bimestre": bim, "data_referencia": ref, "ibge6": cod,
             "municipio": tds[0].get_text(" ", strip=True),
-            "secretario_saude": "" if re.match(r"(?i)rua|av|bairro|cep|telefone|e-mail", sec) else sec,
-            "prefeito": _primeira_linha(tds[2]), "fonte": FONTE,
+            "secretario_saude": "" if re.match(r"(?i)rua|av|bairro|cep|telefone|e-mail|crc\b", sec) else sec,
+            "prefeito": _primeira_linha(tds[2]), "fonte": FONTE, "email_secretario": _email(tds[3]) if sec else "",
         })
     return linhas
 
@@ -131,7 +145,7 @@ def coletar_atual(ufs: list[str], saida: Path) -> list[dict]:
         l["data_coleta"] = hoje.isoformat()
     campos = CAMPOS + ["data_coleta"]
     with (saida / "cadastro_atual.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=campos)
+        w = csv.DictWriter(f, fieldnames=CAMPOS + ["email_secretario", "data_coleta"])
         w.writeheader()
         w.writerows(sorted(linhas, key=lambda l: l["ibge6"]))
     # histórico: acrescenta só quando o nome muda em relação ao último registro do município
@@ -143,7 +157,7 @@ def coletar_atual(ufs: list[str], saida: Path) -> list[dict]:
                 ultimo[l["ibge6"]] = l["secretario_saude"]
     novos = [l for l in linhas if l["secretario_saude"] and ultimo.get(l["ibge6"]) != l["secretario_saude"]]
     with hist.open("a", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=campos)
+        w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore")
         if not ultimo:
             w.writeheader()
         w.writerows(novos)
