@@ -1,0 +1,48 @@
+{
+ "municipio": "Campo Formoso",
+ "uf": "BA",
+ "ibge": "2906006",
+ "diarios": 2288,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Paulo Henrique Albuquerque Nascimento",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-09",
+   "ultima_assinatura": "2026-10-27",
+   "n_publicacoes": 69,
+   "dias_com_assinatura": 58,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2906006/2023-02-09/967be16f736ac051b31f22d55b58fb18750130a6.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2906006/2026-10-27/941c8a51b6c0ea15506a80c5b6c99a7779414eb2.pdf",
+   "data_entrada": "2023-02-09",
+   "data_saida": "2026-10-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-02-09",
+     "trecho": " ________________________________________________ Paulo Henrique Albuquerque Nascimento Secretário Municipal de Saúde Edição 2.519 | Ano 11 09 de fevereiro",
+     "url": "https://data.queridodiario.ok.org.br/2906006/2023-02-09/967be16f736ac051b31f22d55b58fb18750130a6.pdf"
+    },
+    {
+     "data": "2026-10-27",
+     "trecho": " _______________________________________________________ Paulo Henrique Albuquerque Nascimento Secretário Municipal de Saúde Dec. 010/2021 Joyce Layze Carv",
+     "url": "https://data.queridodiario.ok.org.br/2906006/2026-10-27/941c8a51b6c0ea15506a80c5b6c99a7779414eb2.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T14:25"
+ }
+}

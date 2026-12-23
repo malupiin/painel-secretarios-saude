@@ -1,0 +1,48 @@
+{
+ "municipio": "São Domingos",
+ "uf": "SE",
+ "ibge": "2806800",
+ "diarios": 826,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-17",
+ "periodos": [
+  {
+   "nome": "Andressa Alves de Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-03",
+   "ultima_assinatura": "2026-11-17",
+   "n_publicacoes": 32,
+   "dias_com_assinatura": 25,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2806800/2023-01-03/442b0af024f67bd15127f2fdba7751cd3d42ac7e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2806800/2026-11-17/2ce03f9215df7df1119eb50d2dcba4e39173296f.pdf",
+   "data_entrada": "2023-01-03",
+   "data_saida": "2026-11-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-03",
+     "trecho": "ASSINATURA: 02 de janeiro de2023. PRAZO DE VIGÊNCIA: ATÉ 31/12/2023 A ANDRESSA ALVE§ DE OLIVEIRA SECRETÁRIA DE SAUDE CONTRATANTE CERTIDÃO CERTIFICAMOS PAR",
+     "url": "https://data.queridodiario.ok.org.br/2806800/2023-01-03/442b0af024f67bd15127f2fdba7751cd3d42ac7e.pdf"
+    },
+    {
+     "data": "2026-11-17",
+     "trecho": "ABRICIO MENEZES DE OLIVEIRA – Secretário Municipal da Fazenda; VI – ANDRESSA ALVES DE OLIVEIRA – Secretária Municipal de Saúde; Esta edição encontra-se no site: h",
+     "url": "https://data.queridodiario.ok.org.br/2806800/2026-11-17/2ce03f9215df7df1119eb50d2dcba4e39173296f.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T15:38"
+ }
+}

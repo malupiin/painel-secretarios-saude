@@ -1,0 +1,80 @@
+{
+ "municipio": "Marília",
+ "uf": "SP",
+ "ibge": "3529005",
+ "diarios": 967,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-11-28",
+ "periodos": [
+  {
+   "nome": "Paloma Aparecida Libânio Nunes",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-03-14",
+   "ultima_assinatura": "2026-11-24",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3529005/2026-03-14/1d407bc10b097780489b950789c5cf2f0150baf0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3529005/2026-11-24/ebba872b0ce4687704702f443979d8894e2718cc.pdf",
+   "data_entrada": "2026-03-14",
+   "data_saida": "2026-11-24",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-03-14",
+     "trecho": "realizada de acordo com o art. 7º da Lei Municipal 9.184/2024. PALOMA APARECIDA LIBÂNIO NUNES Secretária Municipal de Saúde TERMO DE ABERTURA EDITAL DE LICITA",
+     "url": "https://data.queridodiario.ok.org.br/3529005/2026-03-14/1d407bc10b097780489b950789c5cf2f0150baf0.pdf"
+    },
+    {
+     "data": "2026-11-24",
+     "trecho": "realizada de acordo com o art. 7º da Lei Municipal 9.184/2024. PALOMA APARECIDA LIBANIO NUNES Secretária Municipal de Saúde JULGAMENTO DA HABILITAÇÃO EDITAL D",
+     "url": "https://data.queridodiario.ok.org.br/3529005/2026-11-24/ebba872b0ce4687704702f443979d8894e2718cc.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Marcelo Gallo Jorge Esteves",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-08-22",
+   "ultima_assinatura": "2024-12-31",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3529005/2024-08-22/7b2770bf495c3a611c548a95dec3e6599bf91995.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3529005/2024-12-31/483a455bc985093dd4db5d970f981211027f3771.pdf",
+   "data_entrada": "2024-08-22",
+   "data_saida": "2024-12-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-08-22",
+     "trecho": "ispensa embasada no artigo 75, inciso II, da Lei 14.133/2021. MARCELO GALLO JORGE ESTEVES Secretário Municipal de Saúde TERMO DE AUTORIZAÇÃO Dispensa nº",
+     "url": "https://data.queridodiario.ok.org.br/3529005/2024-08-22/7b2770bf495c3a611c548a95dec3e6599bf91995.pdf"
+    },
+    {
+     "data": "2024-12-31",
+     "trecho": "xigibilidade embasada no artigo 74, inciso V, da Lei 14.133/2021. MARCELO GALLO JORGE ESTEVES Secretário Municipal de Saúde TERMO DE ADJUDICAÇÃO E HOMOLOGAÇÃO ",
+     "url": "https://data.queridodiario.ok.org.br/3529005/2024-12-31/483a455bc985093dd4db5d970f981211027f3771.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T18:49"
+ }
+}

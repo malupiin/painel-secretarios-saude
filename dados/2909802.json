@@ -1,0 +1,48 @@
+{
+ "municipio": "Cruz das Almas",
+ "uf": "BA",
+ "ibge": "2909802",
+ "diarios": 2854,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Kaliane da Silva Ferreira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-23",
+   "ultima_assinatura": "2026-11-04",
+   "n_publicacoes": 53,
+   "dias_com_assinatura": 39,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2909802/2023-01-23/d200fd943743bb27b85ff3e53db5784ba6193595.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2909802/2026-11-04/98c3ee8955e13e1bc95d66cf67e152909fb844d0.pdf",
+   "data_entrada": "2023-01-23",
+   "data_saida": "2026-11-04",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-23",
+     "trecho": " Janeiro de 2023. KALIANE DA SILVA FERREIRA Secretária Municipal de Saúde Edição 1.118 | Ano 2023 23 de janeiro",
+     "url": "https://data.queridodiario.ok.org.br/2909802/2023-01-23/d200fd943743bb27b85ff3e53db5784ba6193595.pdf"
+    },
+    {
+     "data": "2026-11-04",
+     "trecho": "/BA, 03 de novembro de 2026. KALIANE DA SILVA FERREIRA SECRETÁRIA MUNICIPAL DE SAÚDE Edição 3.898 | Ano 2026 04 de novembr",
+     "url": "https://data.queridodiario.ok.org.br/2909802/2026-11-04/98c3ee8955e13e1bc95d66cf67e152909fb844d0.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T15:42"
+ }
+}
