@@ -162,7 +162,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330400/4dde22ba2292eebdc235cc717e770761.pdf",
    "secretario": "GIANE APARECIDA GIOIA",
    "prefeito": "RICARDO CAMPOS PASSOS",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "gabinete.smspirai@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saude@pirai.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/ee88526b0f39bb87a378e715178c691f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330400/fa551d2f0863210f65e9910c2c6d6913.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

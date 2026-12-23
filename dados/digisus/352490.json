@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352490/70a59d1f0be906a54779f2329c48b2f2.pdf",
    "secretario": "PRISCILA RIOS MORENO FARIA",
    "prefeito": "CARLOS ALBERTO DE SOUZA",
-   "data_consulta": "2023-10-27"
+   "data_consulta": "2023-10-27",
+   "email": "anamaria@servam.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -180,7 +181,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352490/90bd7123e5f59296f0b930aa813d8072.pdf",
    "secretario": "LUIZ HENRIQUE SADECK PINHEIRO",
    "prefeito": "CARLOS ALBERTO DE SOUZA",
-   "data_consulta": "2024-10-08"
+   "data_consulta": "2024-10-08",
+   "email": "saude@jambeiro.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -206,7 +208,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352490/53bc05ceef8bdda16d47ce6546cdb761.pdf",
    "secretario": "DARLENE SILVA FERREIRA",
    "prefeito": "CARLOS ALBERTO DE SOUZA",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "saude@jambeiro.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabil@jambeiro.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -367,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352490/e8d7f78629ac94092054f6819f3185ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352490/f8da15075213e284273f0b85000e37df.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

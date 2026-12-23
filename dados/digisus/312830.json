@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/589c6078b0a82b8a9ec326acddaa48d4.pdf",
    "secretario": "ALESSANDRA CRISTINA OLIVEIRA",
    "prefeito": "LAÉRCIO CINTRA NOGUEIRA",
-   "data_consulta": "2025-01-27"
+   "data_consulta": "2025-01-27",
+   "email": "saude@prefguaranesia.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -158,7 +159,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312830/5e5e26fb1bee6c5f4590020b62790b83.pdf",
    "secretario": "ANTONIO CESAR LOPES",
    "prefeito": "LAÉRCIO CINTRA NOGUEIRA",
-   "data_consulta": "2025-02-17"
+   "data_consulta": "2025-02-17",
+   "email": "financas@prefguaranesia.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -174,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312830/75f5a93bc1f0c4b1c7372ea220be163a.pdf",
    "secretario": "PAULO MARCOS TEIXEIRA",
    "prefeito": "LAÉRCIO CINTRA NOGUEIRA",
-   "data_consulta": "2025-03-12"
+   "data_consulta": "2025-03-12",
+   "email": "contabilidade@prefguaranesia.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -264,7 +267,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "financas@prefguaranesia.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -320,7 +324,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@prefguaranesia.mg.gov"
   }
  ],
  "lidos": [
@@ -358,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/cd08e3711d9d76b174ef6a18d43df6ac.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312830/f0bfbd66271374974b07b769e39a79a8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

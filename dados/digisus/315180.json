@@ -360,7 +360,8 @@
    "prefeito": "SERGIO ANTONIO CARVALHO DE AZEVEDO",
    "data_consulta": "2024-09-20",
    "formato": "periodo",
-   "data_registro": "2024-09-20"
+   "data_registro": "2024-09-20",
+   "email": "contabsuspmpc@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -504,7 +505,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "thiago.mariano@pocosdecaldas.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -588,7 +590,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabsuspmpc@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -602,7 +605,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "baeta.jgp@gmail.com"
   }
  ],
  "lidos": [
@@ -661,6 +665,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315180/f57d624cfa9d809700acf978d66658d5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315180/fbd939fb576ba9767354b3b9aa3f4b53.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

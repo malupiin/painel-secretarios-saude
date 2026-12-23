@@ -40,7 +40,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/2e6f3399dfbf6c9e53f8a3ddab97155a.pdf",
    "secretario": "WANDERSON ALVES DA SILVA",
    "prefeito": "JUAREZ DA SILVA LIMA",
-   "data_consulta": "2023-02-05"
+   "data_consulta": "2023-02-05",
+   "email": "saude@galileia.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -120,7 +121,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/3c38a8cc3c1ec99c1386767a1f5ce57c.pdf",
    "secretario": "WILKISON PIERRY VERSIANI DE ANDRADE",
    "prefeito": "JUAREZ DA SILVA LIMA",
-   "data_consulta": "2024-07-26"
+   "data_consulta": "2024-07-26",
+   "email": "secretariodesaudegalileia@gmmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "manu-boareto@hotmail.com"
   }
  ],
  "lidos": [
@@ -350,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d5ca480d6cbd3d2964503ef285c7082a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312730/d7c24ee8f278cfa131ec602419edbd86.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

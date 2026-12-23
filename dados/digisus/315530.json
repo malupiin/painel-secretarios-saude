@@ -226,7 +226,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315530/7f87c9f0c9a605e532b18987d0597723.pdf",
    "secretario": "VANILDA DORNAS DOS SANTOS",
    "prefeito": "LUIZ LEONARDO LUCENA",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "vanilda.dornas@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -368,7 +369,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fazenda@riomanso.mg.gov.br"
   }
  ],
  "lidos": [
@@ -410,6 +412,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315530/f20796fc23fe924722b37e3d1b30f013.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315530/f29d91fbba5f5c22ebdc6182d7b595a8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

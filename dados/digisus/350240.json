@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/cdbb2f6e63726d2295606fae4563631c.pdf",
    "secretario": "GABRIELA SEREGHETTI MINGRONI FERREIRA",
    "prefeito": "ADAILTON CESAR MENOSSI",
-   "data_consulta": "2022-09-11"
+   "data_consulta": "2022-09-11",
+   "email": "saudeanhumas2021@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudeanhumas2021@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -266,7 +268,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "aracelicolnago_enf@hotmail.com"
   }
  ],
  "lidos": [
@@ -300,6 +303,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/e3a6c2b7f6af53c166f2bfe3247d814e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350240/eeb1e9bcce3316c031e428f41630448d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

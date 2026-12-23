@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350310/a7e92777eca3acad55ad5cfb2b19b1f1.pdf",
    "secretario": "EWANDRO DE CASTRO RUCK",
    "prefeito": "FLAVIO CARLOMAGNO GALHEGO",
-   "data_consulta": "2024-02-26"
+   "data_consulta": "2024-02-26",
+   "email": "ewandroruck2101@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -116,7 +117,8 @@
    "prefeito": "FLAVIO CARLOMAGNO GALHEGO",
    "data_consulta": "2025-03-07",
    "formato": "periodo",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "secretariadasaude@arandu.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretaria.arandu@uol.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -300,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadasaude@arandu.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -348,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350310/fdb19e6cb13971a2abe1b75743a98ad7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350310/fe5e5a4a5f8b2d0d834984e3f2654f14.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

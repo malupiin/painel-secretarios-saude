@@ -304,7 +304,8 @@
    "prefeito": "RAIMUNDO NONATO CARDOSO",
    "data_consulta": "2025-03-31",
    "formato": "periodo",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "fmspmv@vicosa.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "prestacaodecontasaude@vicosa.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -427,6 +429,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317130/edc8d30bbdd3cf4909d8af6559a04e37.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317130/f1cc4c10824858d48aae505357b2d6e9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

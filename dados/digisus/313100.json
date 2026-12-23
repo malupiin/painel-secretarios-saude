@@ -136,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313100/743800c4e80549db817f72798aaeeecc.pdf",
    "secretario": "GILMAR MAGELA XAVIER TEIXEIRA",
    "prefeito": "GERALDO CUSTODIO SILVA JUNIOR",
-   "data_consulta": "2024-08-07"
+   "data_consulta": "2024-08-07",
+   "email": "contabilidade.inhauma@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -214,7 +215,8 @@
    "prefeito": "RODRIGO DE CARVALHO GOMES",
    "data_consulta": "2025-05-26",
    "formato": "periodo",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "reis_luciana@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -298,7 +300,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariamunicipaldesaudeinha@gmail.com"
   }
  ],
  "lidos": [
@@ -335,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313100/fbc20ef5d844295a2c682be7a72d1e89.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313100/fd0725a6cbe5a5749ba350d1460d317d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

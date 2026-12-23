@@ -210,7 +210,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311890/0bd9b0684abe34c16aaea4b15f255938.pdf",
    "secretario": "GILMAR ANGELO DE CARVALHO",
    "prefeito": "JOSÉ MAURICIO GOMES",
-   "data_consulta": "2025-02-10"
+   "data_consulta": "2025-02-10",
+   "email": "gilmar_angelo@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaude@cordisburgo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -386,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311890/f8e305840ab07b85b6398fe963b3bf4a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311890/fac96d3d57909be3f8e0d7dd3902a072.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -254,7 +254,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmsmm.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -299,6 +300,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330460/f81d15ef6efd91488803069da173bf99.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330460/ffeecd764e2b03350bc4c9dab4824089.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

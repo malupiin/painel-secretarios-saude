@@ -110,7 +110,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "nader-srv@uol.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -142,6 +143,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354760/83d5e9079f4a79e3e642b6075c07240f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354760/e1613d80a680d20db78c43ea2938f729.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

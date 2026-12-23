@@ -206,7 +206,8 @@
    "prefeito": "RONALD DE C¿SSIO DAIBES MOREIRA",
    "data_consulta": "2025-06-25",
    "formato": "periodo",
-   "data_registro": "2025-06-25"
+   "data_registro": "2025-06-25",
+   "email": "fmsaperibe2021@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "aperibe.saude@gmail.com"
   }
  ],
  "lidos": [
@@ -430,6 +432,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330015/f968a14514a0cb224b039b7c861685cc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330015/f97ed5d03b97d7a8e17147a80a64ff05.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

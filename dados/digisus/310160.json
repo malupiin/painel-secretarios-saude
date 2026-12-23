@@ -266,7 +266,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310160/3a0baf9fe792155b87082654dfca8fd1.pdf",
    "secretario": "TULIO LIMA DA SILVA",
    "prefeito": "FABIO MARQUES FLORENCIO",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "cezar.mendes@alfenas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -330,7 +331,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310160/6e4114c864c50b503a34e47971899c75.pdf",
    "secretario": "DEYV CABRAL DE ASSIS",
    "prefeito": "LUIZ ANTONIO DA SILVA",
-   "data_consulta": "2025-04-21"
+   "data_consulta": "2025-04-21",
+   "email": "cezar.mendes@alfenas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -424,7 +426,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "andrea.souza@alfenas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -466,6 +469,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310160/face13c0c97b5eeb0b48c362b08c4ce3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310160/fdead60dd38940d0e90863a0d2d06b80.pdf"
  ],
- "atualizado_em": "2026-12-15T18:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

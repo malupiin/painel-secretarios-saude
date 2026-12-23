@@ -258,7 +258,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@coronelmacedo.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@coronelmacedo.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,6 +368,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351260/e9ed23e3b63a70d4fa495d663373cbd7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351260/fa8e7ba805c46ce5765e4e9fcab6f1df.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

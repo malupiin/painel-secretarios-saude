@@ -112,7 +112,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/00f3690df05a243d69e67a444832acf3.pdf",
    "secretario": "ANA PAULA SAMPAIO MOURA PERES",
    "prefeito": "EDSON JOS¿ MARCUSSO",
-   "data_consulta": "2024-04-19"
+   "data_consulta": "2024-04-19",
+   "email": "saude@boituva.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "renata.saude@boituva.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -315,6 +317,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/f627b3fa4106aa23dc46205fba3b391f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350700/fd8d549e75390858e465e64228ea7e6c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -200,7 +200,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312800/eaad9d36756372bcabe8858087242ed5.pdf",
    "secretario": "REJANE FERREIRA GUIMARAES MARTINS",
    "prefeito": "DORIS CAMPOS COELHO",
-   "data_consulta": "2024-06-26"
+   "data_consulta": "2024-06-26",
+   "email": "saude@ghnet.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -230,7 +231,8 @@
    "prefeito": "EVANDRO LOTT MOREIRA",
    "data_consulta": "2025-06-26",
    "formato": "periodo",
-   "data_registro": "2025-06-26"
+   "data_registro": "2025-06-26",
+   "email": "saude@guanhaes.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@guanhaes.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -376,7 +379,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financeirosaude@guanhaes.mg.gov"
   },
   {
    "documento": "2º RDQA 2026",
@@ -435,6 +439,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312800/f91ed27f5fb21ba2323ffc048deaf57e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312800/f9258b5a766a1d5939d358c2b4628bb7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -212,7 +212,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312410/1679fe8d556a8d601c8e15142a31a1b6.pdf",
    "secretario": "SUZANE CARLOS AVELAR FIGUEIREDO BIBIANO",
    "prefeito": "MARCELO NONATO FIGUEIREDO",
-   "data_consulta": "2025-06-11"
+   "data_consulta": "2025-06-11",
+   "email": "contabilidade_pme@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sthefannie.goncalves@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "vitoriaribeiroalves93@gmail.com"
   }
  ],
  "lidos": [
@@ -397,6 +400,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312410/f20a25be52f4739acc99e932bc642384.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312410/f6322f8ded1c7e870e32fd3907429520.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

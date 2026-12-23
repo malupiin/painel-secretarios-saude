@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320100/e90e177a38ae402d619f5de1043a8fd5.pdf",
    "secretario": "ROGERIO VIEIRA DA SILVA",
    "prefeito": "RENATO BARROS",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "fazenda@boaesperanca.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade.boaesperanca@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -300,7 +302,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fazenda@boaesperanca.es.gov.br"
   }
  ],
  "lidos": [
@@ -338,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/e85450f8ddfbb91b5e292e28dd3db2fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320100/f170bf8a0300ce2775099067cd308ed5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320210/999d3231b92fc9497f6eb95969dc83a0.pdf",
    "secretario": "RENATA ANDRADE DA SILVA ALMEIDA",
    "prefeito": "ELIAS DAL COL",
-   "data_consulta": "2024-03-20"
+   "data_consulta": "2024-03-20",
+   "email": "crodrigues382@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -170,7 +171,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/5ebd65fe1485a446ce353202e9a5c363.pdf",
    "secretario": "FERNANDO ALVES PERES",
    "prefeito": "ELIAS DAL COL",
-   "data_consulta": "2024-10-29"
+   "data_consulta": "2024-10-29",
+   "email": "crodrigues382@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -240,7 +242,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@ecoporanga.es.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -316,6 +319,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/f0a8459c7cfcb4bdeefd8d22cdca1db4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320210/f73536bc8e2862c8b4494d099e51d5b6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

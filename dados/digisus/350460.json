@@ -166,7 +166,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350460/95c6152c570cfb737e0bd82fa8135357.pdf",
    "secretario": "ROBERTA AMORIM PEREIRA",
    "prefeito": "LUIZ ANTONIO TOBARDINI",
-   "data_consulta": "2025-01-06"
+   "data_consulta": "2025-01-06",
+   "email": "prefeitura@badybassitt.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +189,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidade@badybassitt.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -202,7 +204,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@badybassitt.sp.gov.br"
   }
  ],
  "lidos": [
@@ -231,6 +234,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350460/edcfb2f0e9a543b7c9ca83d46dc20152.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350460/f053c9f5b7f72191fce3c43d37d0cb3c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

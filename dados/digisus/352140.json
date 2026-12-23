@@ -304,7 +304,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352140/40ec93cf45dd8260293980a503c8b054.pdf",
    "secretario": "JUVENAL BAPTISTELLA CHIOCHETI",
    "prefeito": "NELITA CRISTINA MICHEL FRANCESCHINI",
-   "data_consulta": "2024-12-03"
+   "data_consulta": "2024-12-03",
+   "email": "secretario@saude.iracemapolis.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -528,7 +529,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@iracemapolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -609,6 +611,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352140/e7f08bd689d2eec89e98ad32a74c90bf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352140/ebb44a2cacacaa6745a7ec3e1327f3c3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

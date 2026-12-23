@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/f959e1f86e7371d3289a84d24cbbda31.pdf",
    "secretario": "SONIA REGINA HEBLING CAMARGO",
    "prefeito": "MARCO CESAR DE PAIVA AGA",
-   "data_consulta": "2022-09-05"
+   "data_consulta": "2022-09-05",
+   "email": "diretoria.saude@casabranca.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -56,7 +57,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/2b51590620a67e5b1330fe9101f3e10c.pdf",
    "secretario": "CAROLINA VITTI DOMINGUES",
    "prefeito": "MARCO CESAR DE PAIVA AGA",
-   "data_consulta": "2023-06-21"
+   "data_consulta": "2023-06-21",
+   "email": "diretoria.saude@casabranca.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -72,7 +74,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/8680c96e3ec7c0b2fbc163386d4f3c0c.pdf",
    "secretario": "DIONE LAURINDO",
    "prefeito": "MARCO CESAR DE PAIVA AGA",
-   "data_consulta": "2023-09-05"
+   "data_consulta": "2023-09-05",
+   "email": "diretoria.saude@casabranca.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -88,7 +91,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/9e3c858681112a6d1d42a64f916487a7.pdf",
    "secretario": "JOSE EDUARDO MARTINS DE SOUZA",
    "prefeito": "ANTONIO EDUARDO MARCON NOGUEIRA",
-   "data_consulta": "2024-01-19"
+   "data_consulta": "2024-01-19",
+   "email": "diretoria.saude@casabranca.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -122,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/c9032db8e5438dd57754d048ad24cf12.pdf",
    "secretario": "ROSELI TERESA FAVORETTO CASTOLDI",
    "prefeito": "ANTONIO EDUARDO MARCON NOGUEIRA",
-   "data_consulta": "2024-12-13"
+   "data_consulta": "2024-12-13",
+   "email": "diretoria.saude@casabranca.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -288,7 +293,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "atencaobasica@casabranca.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -337,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/ec25c4229a8ad584af8b49dacebe6dc9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351080/f959e1f86e7371d3289a84d24cbbda31.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

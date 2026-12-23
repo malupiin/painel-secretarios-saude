@@ -114,7 +114,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313600/c6002cd9092aa29bc915dfa83ca2d0de.pdf",
    "secretario": "ROBERTO ALCANTARA BOTELHO",
    "prefeito": "DAURO BARRETO MELO FILHO",
-   "data_consulta": "2023-03-30"
+   "data_consulta": "2023-03-30",
+   "email": "robertobotelho.alcantara@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -230,7 +231,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313600/cd4e66ace25ebcc1302ad19d1dd9fc92.pdf",
    "secretario": "AMANDA BATISTA PEDROSA",
    "prefeito": "DAURO BARRETO MELO FILHO",
-   "data_consulta": "2025-05-06"
+   "data_consulta": "2025-05-06",
+   "email": "amandaenferpedrosa@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -349,6 +351,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/2bbf3e148575835557aaff80809ea28a.pdf",
+   "secretario": "HEMILLIO MATOS PEREIRA SANTOS",
+   "prefeito": "ABINALDO OLIVEIRA BOTELHO",
+   "email": "neresassessoriacontabil@gmail.com",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/c5243f8f5af3fbe576d3bbd02c6816c1.pdf",
@@ -375,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/094bc97be4492ede77fdd8780ced3b35.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/0b0fc5b4ed6c6ff93ac292f002f4e881.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/0bdc44252f53b713df3e042affedd347.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/2bbf3e148575835557aaff80809ea28a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/2df0362cdfad32b52ed411fdd42b5b71.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/2f5d6174d5aea57a7d115e3b64ecb328.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/320e036b5b7aabeeb6dcb6ce67c633d0.pdf",
@@ -403,6 +421,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/e0d588e81aec1733823923d9c1d02ed1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313600/e56d5fa1445d643a60ac0e0a34243001.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

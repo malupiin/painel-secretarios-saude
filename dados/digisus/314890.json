@@ -364,7 +364,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "secretariosaude@pedradoindaia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -451,11 +452,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/089cb462431fc02e4a0bb48d6b5a6504.pdf",
+   "secretario": "GEOVANA SAMARA SANTOS",
+   "prefeito": "MATEUS MARCIANO DOS SANTOS",
+   "email": "saude@pedradoindaia.mg.gov.br",
+   "data_consulta": "2026-05-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/0a7890761a9aaff19769d95179299c6b.pdf",
    "secretario": "GEOVANA SAMARA SANTOS",
    "prefeito": "MATEUS MARCIANO DOS SANTOS",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-19",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/a44529e637a91c1ee8c96b93ecc17753.pdf",
+   "secretario": "GEOVANA SAMARA SANTOS",
+   "prefeito": "MATEUS MARCIANO DOS SANTOS",
+   "email": "saude@pedradoindaia.mg.gov.br",
    "data_consulta": "2026-08-19",
    "formato": "periodo",
    "data_registro": "2026-08-19",
@@ -478,6 +509,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314890/f7f31786da63a946fd6c79df5ca7c849.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314890/f81626d49f1f64ba88d3f81cdf9beff7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/0623065363ef59cc8bba6489287ba0c8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/089cb462431fc02e4a0bb48d6b5a6504.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/0a7890761a9aaff19769d95179299c6b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/278003be67c4b61c11a16c153712b4a8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/299dc16b735457985c04fdc6ec8e4291.pdf",
@@ -495,6 +527,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/8d4518244bb51e19fada42499441e7f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/91c74ba574e3e5b5666837d0f47e2357.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/986328758445feb5a18a05281f47ff0a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/a44529e637a91c1ee8c96b93ecc17753.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/aa1ccffa21fd8ad7ae11c034932afd79.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/ae6df9991c42b794b036410f77257a38.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/c3071e463ea2df8f77b6ec5342b12662.pdf",
@@ -510,6 +543,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/fd568b0ce7b811a11b66c575825e2a09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314890/ff2cb616378b233103a373bdc7934986.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

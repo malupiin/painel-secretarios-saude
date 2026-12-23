@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311750/e012b4a3b28eb39186520a3e17dd12a5.pdf",
    "secretario": "MARIZELIA FERREIRA RADICCHI",
    "prefeito": "JOSÉ FERNANDO APARECIDO DE OLIVEIRA",
-   "data_consulta": "2023-03-17"
+   "data_consulta": "2023-03-17",
+   "email": "secretariadesaude91@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -194,7 +195,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "gestao.saude@cmd.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "thamires.rodrigues@cmd.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,6 +405,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/ec9fc2449c9943edb1eecacf9083ab87.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311750/fb9e82f0e3ab7fb5b67c7438fd4806aa.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

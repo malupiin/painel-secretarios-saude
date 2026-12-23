@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316370/25b684f9c45bb53953ba03992ae60549.pdf",
    "secretario": "PATRICIA PEREIRA LESSA",
    "prefeito": "WALTER JOSE LESSA",
-   "data_consulta": "2024-02-20"
+   "data_consulta": "2024-02-20",
+   "email": "saude@saolourenco.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saolourenco.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -353,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316370/f6d7b099ee87d1e4475b612b7eb76d42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316370/f963a4f3073dd035d4892fae7fa5dd65.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

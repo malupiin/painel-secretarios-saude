@@ -184,7 +184,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355410/fa7f8ab86aa1c9c828d012f49832280e.pdf",
    "secretario": "MARIO CELSO PELOGGIA",
    "prefeito": "JOSE ANTONIO SAUD JUNIOR",
-   "data_consulta": "2024-04-12"
+   "data_consulta": "2024-04-12",
+   "email": "ssaudetaubate@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -264,7 +265,8 @@
    "prefeito": "JOSE ANTONIO SAUD JUNIOR",
    "data_consulta": "2025-03-25",
    "formato": "periodo",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "ssaudetaubate@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -284,7 +286,8 @@
    "prefeito": "SERGIO LUIZ VICTOR JUNIOR",
    "data_consulta": "2025-04-10",
    "formato": "periodo",
-   "data_registro": "2025-04-10"
+   "data_registro": "2025-04-10",
+   "email": "contabilidade.saudesp@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -326,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ssaudetaubate@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,6 +386,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355410/ef707879c6a838f93ad5a3e6c63ff163.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355410/facd3a47402f212756a4abc2ba09f0ec.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

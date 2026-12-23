@@ -170,7 +170,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/6894cef33e40a13ed1d307b4a21af6be.pdf",
    "secretario": "NICOLE CUQUI ALVES",
    "prefeito": "WILLIAM PARREIRA DUARTE",
-   "data_consulta": "2024-05-07"
+   "data_consulta": "2024-05-07",
+   "email": "nicolecuqui07@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -188,7 +189,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312980/c698a75f602061ad6a7e26609fd955ce.pdf",
    "secretario": "CARINA BITARAES",
    "prefeito": "WILLIAM PARREIRA DUARTE",
-   "data_consulta": "2025-01-03"
+   "data_consulta": "2025-01-03",
+   "email": "carina.bitaraes@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -240,7 +242,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilsusibirite@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -353,6 +356,36 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/e0e71352a7d4ab9e946c27df6f9b34e5.pdf",
+   "secretario": "CRISTIANE ANDRADE VIANA",
+   "prefeito": "DINIS ANTONIO PINHEIRO",
+   "email": "contabilsusibirite@gmail.com",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-07-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/aaf52750c4e8b73faa0621fdf9a3a7dc.pdf",
+   "secretario": "CRISTIANE ANDRADE VIANA",
+   "prefeito": "DINIS ANTONIO PINHEIRO",
+   "email": "contabilsusibirite@gmail.com",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-07-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -385,13 +418,16 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/a33650b86498010d270b6e2059893c4f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/a88b4ba9ad55c09ffcdb1dcfc987365a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/aa4c989cf7664fe8a60b13a14126ce05.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/aaf52750c4e8b73faa0621fdf9a3a7dc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/b2851c9da520c0cd84f73f0f0cfb3833.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/b713f5ca25b5ce9c75353272927af272.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/b8b76944073cf3662163cd93e1b00a86.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/bd47b855012da5ddca944b560ca377b2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/c7c5d0cf35edf8ec663257642432d759.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/e0e71352a7d4ab9e946c27df6f9b34e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312980/ed20526e25bb3d7c798ec115631f5f32.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

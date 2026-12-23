@@ -144,7 +144,8 @@
    "prefeito": "JOS¿ MARIA FIGUEIREDO SOBRINHO",
    "data_consulta": "2024-09-27",
    "formato": "periodo",
-   "data_registro": "2024-09-27"
+   "data_registro": "2024-09-27",
+   "email": "maximaassessoriaeconsultoria@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "claudiasaude2024@gmail.com"
   }
  ],
  "lidos": [
@@ -335,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312825/e289b20fef723ca05d2a85addacacfe8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312825/efec2bcb84932208ab44bb2334498ee7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

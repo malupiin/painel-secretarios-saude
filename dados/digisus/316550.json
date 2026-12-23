@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316550/e09588408e42cbfca4ef44d2abf34bef.pdf",
    "secretario": "RAFAEL BRUNO MORAES",
    "prefeito": "IVANIA MARIA MAIA",
-   "data_consulta": "2023-10-03"
+   "data_consulta": "2023-10-03",
+   "email": "wcwalter200@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "wcwalter200@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -370,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316550/f9cdb3a298c79c9dba9ac1156d3bbed0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316550/fc3619939c6d554b456e2643e8ba2e47.pdf"
  ],
- "atualizado_em": "2026-12-15T19:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

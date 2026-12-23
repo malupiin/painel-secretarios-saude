@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/6636e314d944dc565db2f25e14c2017f.pdf",
    "secretario": "CLOVES PEREIRA DA SILVA",
    "prefeito": "JOSE ANTONIO FERREIRA",
-   "data_consulta": "2023-03-15"
+   "data_consulta": "2023-03-15",
+   "email": "felipetesourariaconceicao@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -86,7 +87,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/a8c93b8294a4b6d499e414c4d3f52eb4.pdf",
    "secretario": "ITALMO MESQUITA",
    "prefeito": "JOSE ANTONIO FERREIRA",
-   "data_consulta": "2023-10-10"
+   "data_consulta": "2023-10-10",
+   "email": "contabilidade@conceicaodaaparecida.mg.go"
   },
   {
    "documento": "2º RDQA 2023",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudecomprasconcap@outlook.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -331,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/fcd04c62b00d75faa8b3456403a37f4a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311710/fd437a700977a444d47ed0b1b84dc273.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

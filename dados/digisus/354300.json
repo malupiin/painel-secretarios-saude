@@ -200,7 +200,8 @@
    "prefeito": "MAURO JOSÉ TEIXEIRA",
    "data_consulta": "2024-12-30",
    "formato": "exercicio",
-   "data_registro": "2024-12-30"
+   "data_registro": "2024-12-30",
+   "email": "contabilidade@ribeiraobranco.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -424,7 +425,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@ribeiraobranco.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -486,6 +488,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354300/ee4374f311e483a03291383c533d1e81.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354300/ffb51eb2130f3bad8e34efdc78b5fe52.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

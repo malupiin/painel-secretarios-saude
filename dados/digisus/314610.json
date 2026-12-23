@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314610/d103206e4ad8202054d9cfb2f97f14eb.pdf",
    "secretario": "TUIAN SANTIAGO CERQUEIRA",
    "prefeito": "ANGELO OSWALDO DE ARAUJO SANTOS",
-   "data_consulta": "2022-08-12"
+   "data_consulta": "2022-08-12",
+   "email": "tuiansc@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -248,7 +249,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alexandra.silva@ouropreto.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -295,6 +297,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314610/ee6c143041edec808496b253d93e7e7f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314610/ffdd0885a6bb5acd50fb222aff343376.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

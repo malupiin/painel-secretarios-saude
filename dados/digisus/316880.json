@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316880/7c8f31929a2bf318d14ddc44711d1501.pdf",
    "secretario": "JANIA COSTA PEREIRA DA SILVEIRA",
    "prefeito": "NILZIO BARBOSA",
-   "data_consulta": "2023-06-01"
+   "data_consulta": "2023-06-01",
+   "email": "saude@tiradentes.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -180,7 +181,8 @@
    "prefeito": "NILZIO BARBOSA",
    "data_consulta": "2025-05-14",
    "formato": "periodo",
-   "data_registro": "2025-05-14"
+   "data_registro": "2025-05-14",
+   "email": "saude@tiradentes.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@tiradentes.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -308,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tiradentes.mg.gov.br"
   }
  ],
  "lidos": [
@@ -344,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316880/f3244730433b2377e896fbeb6c948a30.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316880/f918a727c9f36c3ae29536b35fc37015.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

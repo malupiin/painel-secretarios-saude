@@ -114,7 +114,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320013/2af485cd65dcced92b097db5c991c6ff.pdf",
    "secretario": "MARLOS ANISZESKY BERGAMI",
    "prefeito": "JAILSON JOSE QUIUQUI",
-   "data_consulta": "2024-04-24"
+   "data_consulta": "2024-04-24",
+   "email": "saude@prefeituradeaguiabranca.es.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -198,7 +199,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320013/d1bfcc4f725eab08908c01f392873b24.pdf",
    "secretario": "EDIRLEI DO COUTO QUIUQUI",
    "prefeito": "JAILSON JOSE QUIUQUI",
-   "data_consulta": "2025-05-29"
+   "data_consulta": "2025-05-29",
+   "email": "saude@prefeituradeaguiabranca.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@aguiabranca.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -406,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320013/dc67600126c3943fcd08ea2c2e11f30b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320013/efb845edf5e0e0aa4b73892fe4da10c1.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

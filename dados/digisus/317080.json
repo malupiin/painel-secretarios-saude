@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317080/c895d5e67cc7577364aec2d096a3e691.pdf",
    "secretario": "RONALDO SOARES CAMPELO",
    "prefeito": "EDUARDO MONTEIRO DE ABREU",
-   "data_consulta": "2023-02-09"
+   "data_consulta": "2023-02-09",
+   "email": "gabnetesaude.vzp@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317080/5b5e5dd77046ad43047b67282d88c658.pdf",
    "secretario": "ELIANE FRANCISCA LIMA DE ALMEIDA",
    "prefeito": "EDUARDO MONTEIRO DE ABREU",
-   "data_consulta": "2024-06-21"
+   "data_consulta": "2024-06-21",
+   "email": "secretariasaudevzp@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -144,7 +146,8 @@
    "prefeito": "EDUARDO MONTEIRO DE ABREU",
    "data_consulta": "2025-02-17",
    "formato": "periodo",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "contabilidadesaudevzp@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -284,7 +287,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil.saude@varzeadapalma.mg.gov.br"
   }
  ],
  "lidos": [
@@ -317,6 +321,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317080/dda784b2d321e1a8f16bc15a1c1c356c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317080/fe7d9bc7f52d61c0ec0a22ef3ec9f07d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

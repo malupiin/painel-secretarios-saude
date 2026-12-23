@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313160/26fa4dd4578fabd5d8601aa157ac402f.pdf",
    "secretario": "SEBASTIANA MARIA MARTINS SANTOS",
    "prefeito": "ANTONINHO DALL AGNOL",
-   "data_consulta": "2022-08-04"
+   "data_consulta": "2022-08-04",
+   "email": "saude@iraideminas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "CLEITON GOMES DA CRUZ",
    "data_consulta": "2025-02-10",
    "formato": "periodo",
-   "data_registro": "2025-02-10"
+   "data_registro": "2025-02-10",
+   "email": "dayana.smsirai@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "beatrizpires.sms@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@iraideminas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -369,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313160/df482e1412377836d4e03b0692c7e1e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313160/e23e76dde93749162bb4f181ee0e9582.pdf"
  ],
- "atualizado_em": "2026-12-15T19:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

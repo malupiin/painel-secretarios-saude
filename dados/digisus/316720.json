@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316720/d25a8f1b85559a0b5b187d170aba8d43.pdf",
    "secretario": "FLAVIO PIMENTA SILVEIRA",
    "prefeito": "DUILIO DE CASTRO FARIA",
-   "data_consulta": "2022-10-13"
+   "data_consulta": "2022-10-13",
+   "email": "gabinete.saude@setelagoas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -202,7 +203,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316720/ab802ee4057f3424076fbc5cb6c6da31.pdf",
    "secretario": "MARCELO RODRIGUES DA COSTA FERNANDES",
    "prefeito": "DUILIO DE CASTRO FARIA",
-   "data_consulta": "2024-11-19"
+   "data_consulta": "2024-11-19",
+   "email": "gabinete.saude@setelagoas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -274,7 +276,8 @@
    "prefeito": "DUILIO DE CASTRO FARIA",
    "data_consulta": "2025-03-14",
    "formato": "periodo",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "gabinete.saude@setelagoas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -326,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saude@setelagoas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -368,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316720/ec89759fabc57c669e64dd021d4fbfab.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316720/f3263f04a44e00b59e19eb14d7091109.pdf"
  ],
- "atualizado_em": "2026-12-15T18:43",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

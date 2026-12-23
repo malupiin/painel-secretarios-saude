@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353205/883975359c4f56ed2f2cb1b24c679e8b.pdf",
    "secretario": "MARCIO APARECIDO CONTARIM",
    "prefeito": "JOÃO RICARDO FASCINELI",
-   "data_consulta": "2024-01-09"
+   "data_consulta": "2024-01-09",
+   "email": "gabinete@motuca.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353205/b56517c7686d6d5c40362bbc005a6faf.pdf",
    "secretario": "EMIDIO BERNARDO DO NASCIMENTO JUNIOR",
    "prefeito": "JOÃO RICARDO FASCINELI",
-   "data_consulta": "2025-05-21"
+   "data_consulta": "2025-05-21",
+   "email": "saude@motuca.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -204,7 +206,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@motuca.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -292,6 +295,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353205/dad774ab7e38ca034ef967883b500997.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353205/ec5831e77e467b9c66aa77cc91260be7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

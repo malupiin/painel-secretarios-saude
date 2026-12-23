@@ -158,7 +158,8 @@
    "prefeito": "DANIEL GOMES CALIXTO",
    "data_consulta": "2025-01-31",
    "formato": "exercicio",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "saude@paulacandido.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@paulacandido.mg.gov.br"
   }
  ],
  "lidos": [
@@ -332,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314830/dc75cc7fd3f28803f683546dbea2aa08.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314830/ec5dc9a20b5c3282d1aaa2cbd6f33d1c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

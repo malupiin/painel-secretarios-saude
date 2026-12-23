@@ -154,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311520/08948a428b3703a542c494997f96f822.pdf",
    "secretario": "VERA APARECIDA RODRIGUES PEREIRA",
    "prefeito": "HEITOR SEBASTIAO GUEDES",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "saude@cbm.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rabelo@mgconecta.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -351,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311520/e68517f184b92bf249925802481ca4b3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311520/f6fb74bd6fdca2b58af017b03025fef9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

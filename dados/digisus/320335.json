@@ -136,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/7d54b715000e48ee0e6895ba60a34266.pdf",
    "secretario": "GISELI ROSALINO DIAS TOZZI",
    "prefeito": "AUGUSTO ASTORI FERREIRA",
-   "data_consulta": "2024-11-05"
+   "data_consulta": "2024-11-05",
+   "email": "semsa@marilandia.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "semusa@marilandia.es.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -289,6 +291,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/ee74c0aa6b8fc485de89cce1d775ec78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320335/f9130fd0b775c2f0429fa9905c7d1e49.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

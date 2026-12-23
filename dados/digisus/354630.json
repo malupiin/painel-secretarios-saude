@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354630/0e0ed53284d5835c267c48dc5a8d5f42.pdf",
    "secretario": "CINTIA CRISTINA DA SILVA SANTOS",
    "prefeito": "JOSE CRECENTINO BUSSAGLIA",
-   "data_consulta": "2022-09-06"
+   "data_consulta": "2022-09-06",
+   "email": "financas@scpalmeiras.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354630/52cb00f42b65182fb078f84d6ab49eca.pdf",
    "secretario": "LUIS RAFAEL BUENO DE CAMARGO",
    "prefeito": "JOSE CRECENTINO BUSSAGLIA",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "lrafa162@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -150,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354630/aba8538b598f8d23024e4fd25341eb25.pdf",
    "secretario": "MARISTELA SAVELLA ROSA",
    "prefeito": "JOSE CRECENTINO BUSSAGLIA",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "dptosaude.scp@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -164,7 +167,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinete.prefeito@scpalmeiras.sp.gov.br"
   }
  ],
  "lidos": [
@@ -187,6 +191,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354630/e7bcab4a558396b82d77b5dacd98a3df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354630/ff9dd3e36ed04f6282ff508c8f239d7b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -350,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@miradouro.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -405,6 +406,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314210/f83a36fccb09dab5cf3c873c6fb49699.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314210/fae9cd260371ece88653950a5cc3efb0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

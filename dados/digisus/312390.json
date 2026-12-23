@@ -56,7 +56,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312390/0431c2fbf73d1f21db1a5c89bd546026.pdf",
    "secretario": "FRANKLIN WILLIAM RIBEIRO BATISTA SOARES",
    "prefeito": "JOSE WALTER RESENDE AGUIAR",
-   "data_consulta": "2023-02-24"
+   "data_consulta": "2023-02-24",
+   "email": "pmsaude@entreriosdeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -190,7 +191,8 @@
    "prefeito": "JOSE WALTER RESENDE AGUIAR",
    "data_consulta": "2025-02-13",
    "formato": "exercicio",
-   "data_registro": "2025-02-13"
+   "data_registro": "2025-02-13",
+   "email": "pmsaude@entreriosdeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmsaude@entreriosdeminas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312390/eff9e3902f468e1c4a56e57c3853e36a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312390/f9503880e16f009a9c144c8deab5ab0a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

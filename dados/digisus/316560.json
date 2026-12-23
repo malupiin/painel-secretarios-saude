@@ -351,11 +351,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/c7d843a820da866abcf9523a2594ac4c.pdf",
+   "secretario": "ALINE FERREIRA DA CRUZ",
+   "prefeito": "JO¿O LUCIO DUTRA FERREIRA",
+   "email": "alinefdacruz@gmail.com",
+   "data_consulta": "2026-12-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-04",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/03f366e43c19ad4c116f88413c4e3a1d.pdf",
    "secretario": "ALINE FERREIRA DA CRUZ",
    "prefeito": "JO¿O LUCIO DUTRA FERREIRA",
+   "data_consulta": "2026-12-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/12d7ddf2ea2bfbda438af3e9cb3a4e50.pdf",
+   "secretario": "ALINE FERREIRA DA CRUZ",
+   "prefeito": "JO¿O LUCIO DUTRA FERREIRA",
+   "email": "alinefdacruz@gmail.com",
    "data_consulta": "2026-12-04",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -378,6 +408,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/03f366e43c19ad4c116f88413c4e3a1d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/067b23f2d9cad296c2cda9daf84d4842.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/09ecbf86bb0872938c7d6c756ed462dc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/12d7ddf2ea2bfbda438af3e9cb3a4e50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/15c5dd54a12d5be26854b1aa4ed2658e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/19db536a0fcc1420ad656d49ac185146.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/2f7cd27d6c99d807b413139a33b6546b.pdf",
@@ -395,11 +426,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/bb6712fc1e3824ae80ec700ad30e3e59.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/c20b3d0704019d2bb9a40877f3bfe685.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/c5180b7eae9915e8b426106256c5d0e7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/c7d843a820da866abcf9523a2594ac4c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/cba8dc12c5a96308e46e86a565c03065.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/d9ae3b3ba9303a6e70343c9b7f5ace05.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/dab733cface5a1f165ef103295aa0e2a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316560/f16ad76a19411899aa4148da7faeacb7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

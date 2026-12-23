@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351190/92488d0ca2894325589e989c312cbcf7.pdf",
    "secretario": "INGRID VASQUES RIBEIRO",
    "prefeito": "NELSON CASULA",
-   "data_consulta": "2023-02-17"
+   "data_consulta": "2023-02-17",
+   "email": "joaocsouza_57@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@clementina.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@clementina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -301,6 +304,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351190/f13e247dcbfbc774b7b96a7cf458cc18.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351190/f6d882c4fdf40363eefd41f7aeac7155.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

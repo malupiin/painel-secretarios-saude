@@ -28,7 +28,8 @@
    "prefeito": "REGINALDO FURTADO DE CARVALHO",
    "data_consulta": "2024-05-28",
    "formato": "periodo",
-   "data_registro": "2024-05-28"
+   "data_registro": "2024-05-28",
+   "email": "alyssongravina@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -62,7 +63,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315580/86c4f84a40a220dfe74814a5ceb77957.pdf",
    "secretario": "MICHELLE PAMELA GONCALVES DA COSTA LISBOA",
    "prefeito": "REGINALDO FURTADO DE CARVALHO",
-   "data_consulta": "2025-02-20"
+   "data_consulta": "2025-02-20",
+   "email": "sauderiopomba@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -104,7 +106,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "andre.conde@riopomba.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -230,7 +233,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rafael.vilela@riopomba.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -270,6 +274,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315580/d72dad9ad44b106246627baa9fb13491.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315580/f1e14d98d511089eb93ec602cec1429b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

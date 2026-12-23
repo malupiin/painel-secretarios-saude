@@ -178,7 +178,8 @@
    "prefeito": "MARCO ANTONIO JACOMELI DE FREITA",
    "data_consulta": "2025-02-19",
    "formato": "periodo",
-   "data_registro": "2025-02-19"
+   "data_registro": "2025-02-19",
+   "email": "diretorsaude@martinopolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -196,7 +197,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352920/b97a97f8e48ca6ed31a1a781b04ea026.pdf",
    "secretario": "ALINE ANDRADE SOUZA POCIELAN",
    "prefeito": "VALDECI SOARES DOS SANTOS FILHO",
-   "data_consulta": "2025-03-30"
+   "data_consulta": "2025-03-30",
+   "email": "diretorsaude@martinopolis.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +220,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "diretorsaude@martinopolis.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -274,7 +277,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@martinopolis.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -288,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "deniseperessaude@gmail.com"
   }
  ],
  "lidos": [
@@ -324,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352920/f125e446d9fd4288ea95973e75da57c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352920/f9dae9b6a3cf868c76d8baecc3752b62.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/1528a5925d43398209fa11ecda0cd812.pdf",
    "secretario": "NESTOR GOMES PEREIRA NETO",
    "prefeito": "OSVALDO FERNANDES DE OLIVEIRA JUNIOR",
-   "data_consulta": "2022-05-26"
+   "data_consulta": "2022-05-26",
+   "email": "sms.mucurici@saude.es.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -136,7 +137,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/4ed001f633bb678c3f5d45babc0dbaa0.pdf",
    "secretario": "EMANUELE RODRIGUES DA SILVA",
    "prefeito": "ATANAEL PASSOS WAGMACKER",
-   "data_consulta": "2024-12-11"
+   "data_consulta": "2024-12-11",
+   "email": "emauele.rodrigues@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -327,6 +329,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/03c5df15d70505f9b9173914b87a5eaa.pdf",
+   "secretario": "GABRIEL DOS SANTOS FERREIRA",
+   "prefeito": "ADILSON GONCALVES FERREIRA",
+   "email": "financas.pmm1@gmail.com",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-06-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -339,6 +356,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320360/e71b3bbfeea506ddb80b4b8eb7429fc7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320360/ef2b5b63c4c16ba77ed4f9dd8f9008fc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/0347b596fcd974bffac2da90a5a0df0e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/03c5df15d70505f9b9173914b87a5eaa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/1528a5925d43398209fa11ecda0cd812.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/1f7d2db8b6fb42ebe40270e7ec06fda0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/32cd6a2fb858fc13a3e86c0b0d0724bb.pdf",
@@ -363,6 +381,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/e1562a4f20056ef6e0f2c857d77f148b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320360/f13dd1e2bf642a34987d9e2b35171146.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

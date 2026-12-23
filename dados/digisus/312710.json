@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312710/62a0f6b48fd715e4a77bc78fa6add547.pdf",
    "secretario": "PATRICIA XAVIER SILVA BARBOSA",
    "prefeito": "BRUNO AUGUSTO DE JESUS FERREIRA",
-   "data_consulta": "2025-04-24"
+   "data_consulta": "2025-04-24",
+   "email": "contabilidade@frutal.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gilcipansani@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -358,6 +360,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312710/ee3949bbf5512d9eab5a8fd884fbbcb2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312710/fab906b846593b2528a3d76e8f8b1f29.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "GUSTAVO HENRIC COSTA",
    "data_consulta": "2024-02-22",
    "formato": "periodo",
-   "data_registro": "2024-02-22"
+   "data_registro": "2024-02-22",
+   "email": "ricardorosa@guarulhos.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -28,7 +29,8 @@
    "prefeito": "GUSTAVO HENRIC COSTA",
    "data_consulta": "2025-01-06",
    "formato": "periodo",
-   "data_registro": "2025-01-06"
+   "data_registro": "2025-01-06",
+   "email": "gabinete.pmg.ss@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -84,7 +86,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.pmg.ss@gmail.com"
   }
  ],
  "lidos": [
@@ -96,6 +99,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351880/3e6ca91245996bd563651acf2e8e0936.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351880/b1eec9f2df238d76d3d8de2c8768a937.pdf"
  ],
- "atualizado_em": "2026-12-15T14:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

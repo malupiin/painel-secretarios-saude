@@ -176,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314550/c9eb86c97bc73084b3b75bcaf3f4a58f.pdf",
    "secretario": "WELINGTON ROCHA DE OLIVEIRA",
    "prefeito": "MARIO DOUGLAS OLIVEIRA DIAS",
-   "data_consulta": "2025-02-19"
+   "data_consulta": "2025-02-19",
+   "email": "welingtonroliveira@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@olimpionoronha.mg.gov.br"
   }
  ],
  "lidos": [
@@ -361,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314550/f4b47248b05f03ce86d426857483ce77.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314550/f737973edf35530e5d00c4ed7eae42e5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

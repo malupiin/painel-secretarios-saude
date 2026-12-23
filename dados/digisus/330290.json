@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330290/2b64a2d2b4684876e4e3ac26dc875ce4.pdf",
    "secretario": "CAMILA RAMOS DE MIRANDA",
    "prefeito": "ANDRE PINTO DE AFONSECA",
-   "data_consulta": "2025-04-28"
+   "data_consulta": "2025-04-28",
+   "email": "camila.miranda69@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fmsmiguelpereira@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -337,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330290/d120b189cbb1234c93bccf67b5ce5632.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330290/dbcce956cdadfbb3d7fe40f3babf5122.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

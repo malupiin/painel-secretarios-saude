@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/b7477e83717f0d168373d358cc5df103.pdf",
    "secretario": "SANDRA DUTRA DOS SANTOS",
    "prefeito": "HIGINO ZACARIAS DE SOUSA",
-   "data_consulta": "2024-07-01"
+   "data_consulta": "2024-07-01",
+   "email": "saude@ritapolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mariane090806@gmail.com"
   }
  ],
  "lidos": [
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/ece7255c085977cc31855708c24e13be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315610/f9877a4a8d1750373691477cdae203a0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

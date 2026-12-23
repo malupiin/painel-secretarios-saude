@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/5ac1c9bf526f1ff3aff92e35ecca4024.pdf",
    "secretario": "JACKSON ALMIR DOS SANTOS",
    "prefeito": "JOSE BENEDITO CAMACHO",
-   "data_consulta": "2022-12-13"
+   "data_consulta": "2022-12-13",
+   "email": "saude@ibirarema.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daniele.dionisio3@gmail.com"
   }
  ],
  "lidos": [
@@ -359,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/e7bd8d6d3a02b21bfad050e4a807002d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351950/f23cc46bb5cfb0533bdc5d05402bba20.pdf"
  ],
- "atualizado_em": "2026-12-15T19:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

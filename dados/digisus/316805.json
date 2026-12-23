@@ -154,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316805/d76a18777da60323400ca9b3ad3f5cc8.pdf",
    "secretario": "LUCIANA IRACI FERREIRA DE OLIVEIRA",
    "prefeito": "JOAQUIM DE ABREU FILHO",
-   "data_consulta": "2025-02-27"
+   "data_consulta": "2025-02-27",
+   "email": "contabilidade@taparuba.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smstaparuba@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -353,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316805/f66e1abe854df902abbdd81b1b4ce537.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316805/fd125616ccfed254adf88c81ef54dc3d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

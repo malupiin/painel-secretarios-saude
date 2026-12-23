@@ -218,7 +218,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/dfee47acf718cfe45b74cc3531176260.pdf",
    "secretario": "LUCIANA FERNANDES MARTINS DE ASSIS",
    "prefeito": "DALTON SOARES SILVA",
-   "data_consulta": "2024-10-14"
+   "data_consulta": "2024-10-14",
+   "email": "contato@exataauditores.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "coordenacaoapspirapama@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "tesouraria@santanadepirapama.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -448,7 +451,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@santanadepirapama.mg.gov.br"
   }
  ],
  "lidos": [
@@ -497,6 +501,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/f3adf51dc32a6a6af60145b5f7fbca32.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315850/f79457bd6c10f343365a7dfe5f0f1595.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

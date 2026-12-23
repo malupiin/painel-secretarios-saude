@@ -21,6 +21,17 @@
    "data_registro": "2024-02-05"
   },
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/69e4c637a4d8cb1c05da23fbeb99b5f7.pdf",
+   "secretario": "RENATO ANTONIO IBRAHIM",
+   "prefeito": "ALEXANDRE AUGUSTUS SERFIOTIS",
+   "email": "monicarromanieli@hotmail.com",
+   "data_consulta": "2024-06-06",
+   "formato": "periodo",
+   "data_registro": "2024-06-06"
+  },
+  {
    "documento": "RAG 2023",
    "emissao": "2026-02-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330411/943af605f8a44d46f8fa081b911af4c7.pdf",
@@ -36,6 +47,28 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/cc546406c790aefbf3a0dc9bbfb34881.pdf",
    "secretario": "RENATO ANTONIO IBRAHIM",
    "prefeito": "ALEXANDRE AUGUSTUS SERFIOTIS",
+   "data_consulta": "2024-06-21",
+   "formato": "periodo",
+   "data_registro": "2024-06-21"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/952f31a338f83a8cdac8e8acbcbd8095.pdf",
+   "secretario": "RENATO ANTONIO IBRAHIM",
+   "prefeito": "ALEXANDRE AUGUSTUS SERFIOTIS",
+   "email": "monicarromanieli@hotmail.com",
+   "data_consulta": "2024-06-21",
+   "formato": "periodo",
+   "data_registro": "2024-06-21"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/1b156e2aca5277e5a41131f1a9a5c574.pdf",
+   "secretario": "RENATO ANTONIO IBRAHIM",
+   "prefeito": "ALEXANDRE AUGUSTUS SERFIOTIS",
+   "email": "monicarromanieli@hotmail.com",
    "data_consulta": "2024-06-21",
    "formato": "periodo",
    "data_registro": "2024-06-21"
@@ -199,6 +232,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330411/0f2b6ed26b49dba58f14b69a43f186b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330411/943af605f8a44d46f8fa081b911af4c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/04bf28f660c77964f82c7fd17d1c8c9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/1b156e2aca5277e5a41131f1a9a5c574.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/1d45debe36b6e8ef7a8e14ee691a4a20.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/2fe4c683478a2e32b633af5bfa79edb2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/3995922708778ca90d5523134cb665df.pdf",
@@ -206,14 +240,17 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/4a41ed61393dc0c6bc8d0e5be37a009a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/4f7463fa7b38755e47b579f62d855b6b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/507fd9a58915d9d3ae955090ffe79814.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/69e4c637a4d8cb1c05da23fbeb99b5f7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/91562cdfe3a05e5df0cc74b26d342aa8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/9455e27c22924707f572233adabcc551.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/952f31a338f83a8cdac8e8acbcbd8095.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/9686e8bb499b4f88fd5b039481090149.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/a8633595b901fdd95e69e8ffed4be975.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/b27fcab6d0541e3db43f32556589f4ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/cc546406c790aefbf3a0dc9bbfb34881.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330411/f92751d946ed12329e8266008e90a976.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

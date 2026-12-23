@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353480/c72ab055076455db5a9aa33de941ab5a.pdf",
    "secretario": "ELEN CRISTIANE BIFI MIRANDA",
    "prefeito": "CLAUDINEI DOS SANTOS",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "csaude@ouroverde.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "isragum2008@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353480/f18a02b1cb2cc253ff3e9061aa5ad8fc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353480/f204673421437e03030554331ecf93ac.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

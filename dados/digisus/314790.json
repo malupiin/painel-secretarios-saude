@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/8e4115b06db9b7b992daf6be76c66bf4.pdf",
    "secretario": "EVANDRO BOGO",
    "prefeito": "CARLOS RENATO LIMA REIS",
-   "data_consulta": "2022-05-20"
+   "data_consulta": "2022-05-20",
+   "email": "contabilidade@passos.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -14,7 +15,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/e62538f57abdc67455d2f82c463e2ed4.pdf",
    "secretario": "PRISCILA SOARES CORREA FARIA",
    "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
-   "data_consulta": "2022-09-12"
+   "data_consulta": "2022-09-12",
+   "email": "contabilidade@passos.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -38,7 +40,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314790/0f655014ee0c235ddc543d2e04014d60.pdf",
    "secretario": "VANESSA CRISTINA SILVA FREIRE",
    "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
-   "data_consulta": "2023-02-27"
+   "data_consulta": "2023-02-27",
+   "email": "contabilidade@passos.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -130,7 +133,8 @@
    "prefeito": "DIEGO RODRIGO DE OLIVEIRA",
    "data_consulta": "2024-09-15",
    "formato": "periodo",
-   "data_registro": "2024-09-15"
+   "data_registro": "2024-09-15",
+   "email": "contabilidade@passos.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -274,7 +278,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@passos.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/e62538f57abdc67455d2f82c463e2ed4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314790/ed8c14741661c87ba2afa79cdfd671fb.pdf"
  ],
- "atualizado_em": "2026-12-15T19:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

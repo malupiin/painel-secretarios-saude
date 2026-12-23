@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354870/8e8ecc5124b112b9bd5868737922feef.pdf",
    "secretario": "GERALDO REPLE SOBRINHO",
    "prefeito": "ORLANDO MORANDO JUNIOR",
-   "data_consulta": "2025-01-30"
+   "data_consulta": "2025-01-30",
+   "email": "maria.foliveira@saobernardo.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fernanda.penatti@saobernardo.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -357,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354870/e8594c352bc39ea8581e961c178ead8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354870/f22d113103cd6d310eaf8642de7ee871.pdf"
  ],
- "atualizado_em": "2026-12-15T19:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

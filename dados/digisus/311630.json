@@ -176,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311630/f5d0a72733d62057d9e7a3b005e8d15f.pdf",
    "secretario": "JAIR SOARES MOREIRA",
    "prefeito": "ROBERTO HENRIQUES DE OLIVEIRA",
-   "data_consulta": "2024-09-24"
+   "data_consulta": "2024-09-24",
+   "email": "contabilidade@cipotanea.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smscipotanea@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -360,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311630/f7b57fa38cdd4715e39477e275df1a7b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311630/f91d07ded5a3d0b26f0d8021cad4b5c0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

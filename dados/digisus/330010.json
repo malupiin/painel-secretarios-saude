@@ -132,7 +132,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330010/0f7b755e9211e54a55380567d45c059e.pdf",
    "secretario": "GLAUCO FONSECA DE OLIVEIRA",
    "prefeito": "FERNANDO ANTÔNIO CECILIANO JORDÃO",
-   "data_consulta": "2024-01-03"
+   "data_consulta": "2024-01-03",
+   "email": "saude@angra.rj.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -368,7 +369,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rodrigocardosojp@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,7 +384,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@angra.rj.gov.br"
   }
  ],
  "lidos": [
@@ -422,6 +425,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330010/ea0b8f85b948309ec6e17e80e1a5cffe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330010/eed54b8f856c4d0bf3657c3be801df3d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:43",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

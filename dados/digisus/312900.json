@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312900/3eb5b857f70bc9febfab366612280a21.pdf",
    "secretario": "ANDREA BARBIERI DE MELO",
    "prefeito": "JOSE OSCAR FERRAZ",
-   "data_consulta": "2024-01-08"
+   "data_consulta": "2024-01-08",
+   "email": "financa@guiricema.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financa@guiricema.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -330,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312900/eac57e41b09c77039b28c1aa4a008ffa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312900/ec10c54856400aa99548d4e7e57b6534.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

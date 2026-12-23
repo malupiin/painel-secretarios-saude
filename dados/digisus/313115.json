@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313115/8d6eb555d6a469a52cee83f015ab650c.pdf",
    "secretario": "JOSILAINE DA SILVA FERREIRA",
    "prefeito": "GILBERTO PEREIRA SOARES JUNIOR",
-   "data_consulta": "2023-08-25"
+   "data_consulta": "2023-08-25",
+   "email": "saudeipaba@outlook.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jrcontass@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313115/d35cb56ae512ccc5d778beb22be16c2f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313115/feb3e719ad9b446ef458f776429ee823.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

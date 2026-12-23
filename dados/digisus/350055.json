@@ -236,7 +236,8 @@
    "periodo_ref": [
     "2023-05-01",
     "2023-08-31"
-   ]
+   ],
+   "email": "saude@aguasdesantabarbara.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2024-05-01",
     "2024-08-31"
-   ]
+   ],
+   "email": "saude@aguasdesantabarbara.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@aguasdesantabarbara.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeitura@aguasdesantabarbara.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -423,6 +427,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350055/f90442e949af405e453d4d27f230a129.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350055/fb174ef690a3be3c6b95acb46cd7264d.pdf"
  ],
- "atualizado_em": "2026-12-15T14:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

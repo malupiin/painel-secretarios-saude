@@ -40,7 +40,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313190/d42f2720cd3d270f6ccdd475347516c3.pdf",
    "secretario": "MARCO ANTONIO MARQUES FELIX",
    "prefeito": "ORLANDO AMORIM CALDEIRA",
-   "data_consulta": "2023-01-20"
+   "data_consulta": "2023-01-20",
+   "email": "contabilidade@pmi.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "cleusa.claudino@pmi.mg.gov.br"
   }
  ],
  "lidos": [
@@ -329,6 +331,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313190/eaee8f17ce563cb816c21597892de3cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313190/fa0c6d7ef50bbca34353dec3a9f5f12c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

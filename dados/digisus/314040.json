@@ -314,7 +314,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariasaude@marmelopolis.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -370,7 +371,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "prefmar@uol.com.br"
   }
  ],
  "lidos": [
@@ -412,6 +414,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314040/df0c5bf3852c385117176305fc907c3a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314040/e51ddc7227a2cd6e0610e5dc4c156ba3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

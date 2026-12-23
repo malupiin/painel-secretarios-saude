@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/88100e72ff91501fd28b7d561a3cba43.pdf",
    "secretario": "RAFAEL TARTAGLIAS PARTELLI",
    "prefeito": "ALENCAR MARIM",
-   "data_consulta": "2022-05-17"
+   "data_consulta": "2022-05-17",
+   "email": "saude@pmbsf.es.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -258,7 +259,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "elcimarpsd@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -287,6 +289,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/a80974b8f4674a9571d806e795baa47c.pdf",
+   "secretario": "WANDERSON MELGACO MACEDO",
+   "prefeito": "ENIVALDO EUZEBIO DOS ANJOS",
+   "email": "quikcoelho@hotmail.com",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -313,6 +330,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/9cbce78e88ca2e23047d1e966dea9e0d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/a304a3f482fdb763490e0ec3250cc001.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/a5b6ad687ce22d23022b4d3e44a8cee2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/a80974b8f4674a9571d806e795baa47c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/aaec781190bcc004abf154809d64dda0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/b556724531c45a31cadf3880a952fc50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/b6957f61166f20c17d9366a941bf946c.pdf",
@@ -323,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/f026d09f1ba514bb5a58cc9dc89408c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320090/f288b4f4bb51dc4462667482ae04f7fe.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

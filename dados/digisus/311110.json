@@ -306,7 +306,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@campinaverde.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -356,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311110/e9d2fe9fca128fa66b9c6e411bef8bff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311110/efaa0cbd967565889143251942a5c3de.pdf"
  ],
- "atualizado_em": "2026-12-15T18:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -24,7 +24,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350075/ee8aa7af1bdadc20a09e1a06fc06fac7.pdf",
    "secretario": "ELISANGELA CANDERA RODRIGUES GRANDO",
    "prefeito": "JO¿O PAULO DANTAS PINTO",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "diretoria.saude@alambari.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -428,7 +429,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@alambari.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -489,6 +491,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350075/f286a945e1d082356e67e357c523f13e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350075/f373178be67afdbf43da3a4634034af0.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

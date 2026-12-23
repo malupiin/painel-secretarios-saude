@@ -90,7 +90,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355210/81266c67a8b79877845e5b3e90558587.pdf",
    "secretario": "INDIRA DOMINGUES FERREIRA DE ANDRADE FEDEL",
    "prefeito": "JOSU¿ RICARDO LOPES",
-   "data_consulta": "2023-09-25"
+   "data_consulta": "2023-09-25",
+   "email": "saude@socorro.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -164,7 +165,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355210/d13055b420c1d7a409103f95dc635542.pdf",
    "secretario": "ELISANGELA MARCIELA LOPES",
    "prefeito": "JOSU¿ RICARDO LOPES",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "saude@socorro.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -304,7 +306,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@socorro.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -332,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@socorro.sp.gov.br"
   }
  ],
  "lidos": [
@@ -370,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355210/f8ca57b6fb6ba203950888633c09a6cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355210/fbf0a9c52a8fbd10537bd718255246dd.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

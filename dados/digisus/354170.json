@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354170/193e5af874221124c4a669043df5a773.pdf",
    "secretario": "IVANA CRISTINA RONCADA GIACON",
    "prefeito": "MARCELO DE SOUZA PECCHIO",
-   "data_consulta": "2023-03-21"
+   "data_consulta": "2023-03-21",
+   "email": "prefeituraquata@quata.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -132,7 +133,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354170/c56ee8764ef95f70656dfa0db20d463d.pdf",
    "secretario": "DANTE AUGUSTO DALLA PRIA",
    "prefeito": "MARCELO DE SOUZA PECCHIO",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "prefeituraquata@quata.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaude@quata.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -334,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354170/ea9f29858a45c98890ec78585994f5f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354170/ee95f75be9f067a2998e008d708dc4d0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

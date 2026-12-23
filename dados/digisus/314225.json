@@ -218,7 +218,8 @@
    "prefeito": "ELZIO MOTA DOURADO",
    "data_consulta": "2025-06-15",
    "formato": "periodo",
-   "data_registro": "2025-06-15"
+   "data_registro": "2025-06-15",
+   "email": "maximaassessoriaeconsultoria@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ananery.mendes@gmail.com"
   }
  ],
  "lidos": [
@@ -366,6 +368,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314225/ebd742ee37f8d9f52162bdb4f5d968bd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314225/ff7b1b31105bc644341b24748633a2a8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -246,7 +246,8 @@
    "prefeito": "GILMAR RODRIGUES DE OLIVEIRA",
    "data_consulta": "2025-03-11",
    "formato": "periodo",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "escritorio@sigaassessoria.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -440,7 +441,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alsileiamartins@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -505,6 +507,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312733/f1ce96f84992dc39462e3cc04eff8942.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312733/fd031732b2d5565a00b95a01b32854ee.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

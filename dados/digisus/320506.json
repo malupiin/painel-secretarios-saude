@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320506/a0de45f7ccd4be58a2ae5d824eca775a.pdf",
    "secretario": "CAMILA MAURO ZANDONADI",
    "prefeito": "JOAO PAULO SCHETTINO MINETI",
-   "data_consulta": "2024-02-02"
+   "data_consulta": "2024-02-02",
+   "email": "saude@vendanova.es.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -138,7 +139,8 @@
    "prefeito": "JOAO PAULO SCHETTINO MINETI",
    "data_consulta": "2025-02-18",
    "formato": "exercicio",
-   "data_registro": "2025-02-18"
+   "data_registro": "2025-02-18",
+   "email": "saude@vendanova.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade.saude@vendanova.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +375,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320506/e59e2b177a08c7d470c7fe2c5808d774.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320506/e6ce7fdcac479f66cdb0486bed920c66.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

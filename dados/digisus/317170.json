@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317170/c1fed13e53efc1e81d0969a3f3454ac9.pdf",
    "secretario": "CERIS MARIA RICARDO",
    "prefeito": "CARLOS EDUARDO COSTA NEGREIROS",
-   "data_consulta": "2024-07-17"
+   "data_consulta": "2024-07-17",
+   "email": "saudevirginia@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@virginia.mg.gov.br"
   }
  ],
  "lidos": [
@@ -324,6 +326,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317170/f54991a576acda8ed22294136bbf0bfd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317170/f7d0b185a7e3f3ebd9ddfa5467dd0e5d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

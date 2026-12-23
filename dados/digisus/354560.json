@@ -206,7 +206,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354560/a07ea7b430194e92436b2a82311e0398.pdf",
    "secretario": "TANIA MARA CANOSSA",
    "prefeito": "GUILHERME COLOMBO DA SILVA",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "saude@santaadelia.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "michelle.bueno@santaadelia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@santaadelia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -438,6 +441,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354560/f72a001ec877460f25da32c61315f00c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354560/fdc38db9f1e9915160ba83b7a6b128d3.pdf"
  ],
- "atualizado_em": "2026-12-15T19:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

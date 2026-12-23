@@ -218,7 +218,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@dionisio.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -414,7 +415,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeito@dionisio.mg.gov"
   }
  ],
  "lidos": [
@@ -454,6 +456,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312180/ee273e7a84b185bd363942fd292f0a7a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312180/f9a395e3018b11f5b868b9afc86478c5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

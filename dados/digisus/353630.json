@@ -96,7 +96,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/762e162686b45699d0abe2381b1b364a.pdf",
    "secretario": "ADRIANE MITIKO SAITA",
    "prefeito": "JOSÉ MAURO BARCELLOS",
-   "data_consulta": "2023-12-12"
+   "data_consulta": "2023-12-12",
+   "email": "mikasaits@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -370,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@patrociniopaulista.sp.gov.br"
   }
  ],
  "lidos": [
@@ -413,6 +415,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/eab7ec7e291603fb8e9932da1030cbda.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353630/edd7ec375f623d2fa0217409025bbcd0.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

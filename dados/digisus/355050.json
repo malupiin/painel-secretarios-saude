@@ -132,7 +132,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/9d8700bcf354521d032888ed2e2f7229.pdf",
    "secretario": "ELIDIANE VOLPE CAMPOS",
    "prefeito": "MARCO AURELIO OLIVEIRA PINHEIRO",
-   "data_consulta": "2025-02-21"
+   "data_consulta": "2025-02-21",
+   "email": "saude@saopedrodoturvo.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saopedrodoturvo.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -319,6 +321,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/fb8bc305568384e06ffd028d7a35ee21.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355050/fd1e7b1a8de26ede3f1cbdf6270f25f0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

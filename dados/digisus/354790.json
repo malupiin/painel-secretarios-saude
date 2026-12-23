@@ -54,7 +54,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@santoantoniodaalegria.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -144,7 +145,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@santoantoniodaalegria.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -177,6 +179,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354790/ef56c5060085243506d562291d35af96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354790/fe4234dac558bf9fff4bb57af38abbf8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

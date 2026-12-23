@@ -288,7 +288,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353980/96a86f4edb4a5fe186ea407b7074f238.pdf",
    "secretario": "ANTONIO ALEXANDRE NUNES PROVISOR",
    "prefeito": "MARCIA TEIXEIRA BIN DE SOUZA",
-   "data_consulta": "2025-03-17"
+   "data_consulta": "2025-03-17",
+   "email": "financas.saude@poa.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -426,7 +427,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "planejamento.saude@poa.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -491,6 +493,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353980/f345d91090d5fa562c6cb24e3f50c430.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353980/ffe9d51b6bbebf6c0e65ef276fa46e7e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

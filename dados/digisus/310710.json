@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310710/8ce072f37ee7fffe0c02c8cbbc1ad321.pdf",
    "secretario": "ANDRE MAIA BORGES",
    "prefeito": "HIDERALDO HENRIQUE SILVA",
-   "data_consulta": "2025-03-12"
+   "data_consulta": "2025-03-12",
+   "email": "sms.producao@boaesperanca.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms.secretario@boaesperanca.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -339,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310710/f6fedd989df8a84219286e69c156f681.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310710/f86dcd63e09cfe7e6f082eef9ca2371c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

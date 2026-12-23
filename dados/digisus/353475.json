@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353475/a0a9af7d26afb7b6d0ecb73f5eb9eb05.pdf",
    "secretario": "DANIELA COSTA DOS SANTOS",
    "prefeito": "LIVIA LUANA COSTA OLIVEIRA",
-   "data_consulta": "2022-05-04"
+   "data_consulta": "2022-05-04",
+   "email": "smsouroeste@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -204,7 +205,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353475/f9e81edc737be7904ef60a50e4f61fbb.pdf",
    "secretario": "JANE CECILIA PINHEL SCAPIM",
    "prefeito": "ALEX GARCIA SAKATA",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "jane.saude@ouroeste.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@ouroeste.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353475/eabc3183670203e3f59ad677749ff9da.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353475/f95781ba6541f5fe87ad1e61ada741ab.pdf"
  ],
- "atualizado_em": "2026-12-15T19:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

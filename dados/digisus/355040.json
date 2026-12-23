@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355040/6e353dee18d5d9496bb615e89aa20e00.pdf",
    "secretario": "GIULIANO GIOCONDO GHIROTTI ANTONELLI",
    "prefeito": "THIAGO SILVERIO DA SILVA",
-   "data_consulta": "2023-05-27"
+   "data_consulta": "2023-05-27",
+   "email": "giuliano@saopedro.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -202,7 +203,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/8c54a06facb40ec2e8a9db2b2de3db12.pdf",
    "secretario": "LEANDRO CARNEIRO SANCHES",
    "prefeito": "THIAGO SILVERIO DA SILVA",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "convenios@saopedro.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "marcelo.carvalho@saopedro.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -267,6 +270,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/2d2d0608b73a84af5307f82210d2083c.pdf",
+   "secretario": "SILVIO CESAR CORRENTE",
+   "prefeito": "MARCELO PINTO DE CARVALHO",
+   "email": "silvio.corrente@saopedro.sp.gov.br",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/371619ef8f6601741790df0215ba8637.pdf",
+   "secretario": "SILVIO CESAR CORRENTE",
+   "prefeito": "THIAGO SILVERIO DA SILVA",
+   "email": "silvio.corrente@saopedro.sp.gov.br",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -278,6 +311,8 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355040/9ab1b740d90e2e36d764727db0d9dbf6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355040/b048f93bf71fbbb98cb79456fabdca7c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355040/f4880cd05d45f918038ee7658fdcfa89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/2d2d0608b73a84af5307f82210d2083c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/371619ef8f6601741790df0215ba8637.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/413364292055c84d99db4fddc7ae4c37.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/451b24fbb6d076b91e059fa84c24d98d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/4f95a2b4ca7515304ece6775e890a93e.pdf",
@@ -300,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/e0db734834b28ce1059f606a496e3d96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355040/fce337342e0fd022ab0ffb594213e65d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

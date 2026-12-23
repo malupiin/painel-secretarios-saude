@@ -82,7 +82,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354750/438a120651832b519d3b9d526f574c58.pdf",
    "secretario": "CAMILA TOBIAS ROMAO",
    "prefeito": "MARCELO SIM¿O",
-   "data_consulta": "2023-11-28"
+   "data_consulta": "2023-11-28",
+   "email": "kterassi@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -380,7 +381,8 @@
    "prefeito": "MARCELO SIM¿O",
    "data_consulta": "2025-03-18",
    "formato": "periodo",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "kterassi@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -474,7 +476,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "leo_jrosselli@outlook.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -628,7 +631,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "leo_jrosselli@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -708,6 +712,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354750/fa12450b72988527f0be8c7603159bca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354750/fc14b91a7262d8e68aa31700c50b56e9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

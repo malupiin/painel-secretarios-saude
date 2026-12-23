@@ -96,7 +96,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311770/546249241022319706be44d55956e471.pdf",
    "secretario": "JOSE DE ALENCAR FONSECA REIS JUNIOR",
    "prefeito": "PEDRO PAULO",
-   "data_consulta": "2023-03-07"
+   "data_consulta": "2023-03-07",
+   "email": "jesuju@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -218,7 +219,8 @@
    "prefeito": "PEDRO PAULO",
    "data_consulta": "2025-02-26",
    "formato": "periodo",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "bethsmscrv@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -345,6 +347,36 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/5d9e0eb6ee3ad402d071f0cf65b69c72.pdf",
+   "secretario": "AMANDA JUNQUEIRA FERREIRA",
+   "prefeito": "CRISTIANO HENRIQUE CUSTODIO",
+   "email": "gabinete@conceicaodorioverde.mg.gov.br",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/b66d41e8967255f2ba63a727eb434896.pdf",
+   "secretario": "AMANDA JUNQUEIRA FERREIRA",
+   "prefeito": "CRISTIANO HENRIQUE CUSTODIO",
+   "email": "gabinete@conceicaodorioverde.mg.gov.br",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -366,11 +398,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/312c1deb7282a39eb993a213da69ae03.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/504465c72202b30b032cc284776b7300.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/579356ce5249118d7e3084069e6d379f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/5d9e0eb6ee3ad402d071f0cf65b69c72.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/70fb4b5e227b22cbc3301fa2a9a92d70.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/95c65e18987b1373e1892ef02787e6d6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/99bf26bf771cc9a3fd2ac20f9e58babc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/a06c5997dbc5dd23b0ed29b5bc4238b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/a790bb51cfdf7e5621c756abefc822fd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/b66d41e8967255f2ba63a727eb434896.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/bf20325d5e8b42faa79adf152746661d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/c11da3c921337290b3f3ff02d0d1fa90.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/c5697b2eac4d9f8dae141e4f6658a8f2.pdf",
@@ -383,6 +417,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/fc19c698872a5a40c51690ecd3045884.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311770/fd93b7a7b7c6ad9751dd7aa701316119.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/0d3de5e02d9df43820b30fb9d062d077.pdf",
    "secretario": "GUSTAVO ANTONIO CASSIOLATO FAGGION",
    "prefeito": "CLAUDEMIR APARECIDO BORGES",
-   "data_consulta": "2023-03-30"
+   "data_consulta": "2023-03-30",
+   "email": "secretario.saude@leme.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -116,7 +117,8 @@
    "prefeito": "CLAUDEMIR APARECIDO BORGES",
    "data_consulta": "2025-03-18",
    "formato": "periodo",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "planejamento.saude@leme.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -174,7 +176,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretario.saude@leme.sp.gov.br"
   }
  ],
  "lidos": [
@@ -198,6 +201,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/d3b91929852abffea6349baa4984b636.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352670/df607461d02cbcb28843175957d8a4f0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

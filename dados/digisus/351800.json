@@ -8,7 +8,8 @@
    "prefeito": "NILSON TIMPORIM CAFFER",
    "data_consulta": "2022-09-06",
    "formato": "periodo",
-   "data_registro": "2022-09-06"
+   "data_registro": "2022-09-06",
+   "email": "saude@guaranidoeste.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -212,7 +213,8 @@
    "prefeito": "NILSON TIMPORIM CAFFER",
    "data_consulta": "2025-04-14",
    "formato": "periodo",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "saude@guaranidoeste.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@guaranidoeste.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -332,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/f110bf7b8e7ef4f862f5eba1e34070ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351800/fdcc47dc8b4faefbbd8a23d555bfaa25.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

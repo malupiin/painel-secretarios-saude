@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315690/e5db999b6f1f62bd32fb9dbc1429f759.pdf",
    "secretario": "REGINALDO AFONSO DOS SANTOS",
    "prefeito": "WESLEY DE SANTI DE MELO",
-   "data_consulta": "2024-11-12"
+   "data_consulta": "2024-11-12",
+   "email": "saude10@sacramento.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -250,7 +251,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315690/d91eb43bcf9c577c39cb2106e66d80e5.pdf",
    "secretario": "EDUARDO COSTA VAZ",
    "prefeito": "WESLEY DE SANTI DE MELO",
-   "data_consulta": "2025-05-29"
+   "data_consulta": "2025-05-29",
+   "email": "saude14@sacramento.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "pbalbino08@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@sacramento.mg.gov.br"
   }
  ],
  "lidos": [
@@ -405,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315690/e5db999b6f1f62bd32fb9dbc1429f759.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315690/e91bedab85c3848ef62a8222340ccd12.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

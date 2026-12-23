@@ -158,7 +158,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315910/55abbbb10b805c1b8c3e115647dfe34d.pdf",
    "secretario": "DAYSE JUNIA DO NASCIMENTO AMARO",
    "prefeito": "AVANILSON ALVES DE OLIVEIRA",
-   "data_consulta": "2024-09-10"
+   "data_consulta": "2024-09-10",
+   "email": "saude.santanadosmontes@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -194,7 +195,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "elianeoliveiramanu@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -250,7 +252,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@santanadosmontes.mg.gov.br"
   }
  ],
  "lidos": [
@@ -282,6 +285,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315910/f4f97888ef61ff9228fcb5191300c87e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315910/f5626b42ad31aa2b45873ca254088a0a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

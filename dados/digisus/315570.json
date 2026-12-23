@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315570/5f80b38601ffb928e3249fd899d2c380.pdf",
    "secretario": "ELIETE MARIA DE ARAUJO",
    "prefeito": "AUGUSTO HENRIQUE DA SILVA",
-   "data_consulta": "2024-09-24"
+   "data_consulta": "2024-09-24",
+   "email": "secretariasaude@valenet.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -160,7 +161,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315570/b7c2558f19f253c6f4d7fcefe9b8eac5.pdf",
    "secretario": "MARCELA MARTINS GONCALVES NUNES",
    "prefeito": "AUGUSTO HENRIQUE DA SILVA",
-   "data_consulta": "2024-12-05"
+   "data_consulta": "2024-12-05",
+   "email": "gerenciasdoenfermeiro@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -192,7 +194,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315570/dfe38ed78f51da3aedb411988c0f325d.pdf",
    "secretario": "VINICIUS OLIVEIRA FERNANDES",
    "prefeito": "AUGUSTO HENRIQUE DA SILVA",
-   "data_consulta": "2025-05-09"
+   "data_consulta": "2025-05-09",
+   "email": "vofernandes@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "winiciuscfavalessa@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,6 +386,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315570/e9976d02e484f5e10c32838df05d3ab0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315570/ee4c8df3a38fba3369f28c736a8896bb.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

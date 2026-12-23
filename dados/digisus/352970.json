@@ -64,7 +64,8 @@
    "prefeito": "NAIM MIGUEL NETO",
    "data_consulta": "2023-03-30",
    "formato": "periodo",
-   "data_registro": "2023-03-30"
+   "data_registro": "2023-03-30",
+   "email": "contabilidade@miguelopolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -172,7 +173,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "centrosaude@miguelopolis.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -256,7 +258,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "mamoyses@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -354,7 +357,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marcellavale@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -420,6 +424,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352970/e94683d03ba74729dc6b2e042e10ccb5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352970/edaff5bf90ccec5bfd314d2de2e67d83.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

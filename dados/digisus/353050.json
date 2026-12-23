@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353050/3798306a2ddd47c2536dc3b4628c87e0.pdf",
    "secretario": "LUIZ NICANOR BETTIOL JUNIOR",
    "prefeito": "EDUARDO RIBEIRO BARISON",
-   "data_consulta": "2023-06-26"
+   "data_consulta": "2023-06-26",
+   "email": "fdelduca@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fdelduca@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,6 +450,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353050/ed40b75c2351d8dbb52d3e4048b62d50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353050/f08be7061c3567be63f5b3cebb5e0760.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

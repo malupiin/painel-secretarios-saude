@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312450/3d1450d386648bbce7a8bbb81e276111.pdf",
    "secretario": "VAGNER ABILIO BELIZARIO",
    "prefeito": "VAGNER ABILIO BELIZARIO",
-   "data_consulta": "2023-09-25"
+   "data_consulta": "2023-09-25",
+   "email": "vagnerbelizario@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@estiva.mg.gov.br"
   }
  ],
  "lidos": [
@@ -352,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312450/e73983ecad15dab1bdb9fc9d8f83aa31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312450/f030d97ddaedfd5246b8238f657b5292.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

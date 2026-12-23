@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/6c5d28093a6e59ee042e50e6401a2e36.pdf",
    "secretario": "ROBSON ANDRE SELEGUIM",
    "prefeito": "ANTONIO CARLOS RIBEIRO DE SOUZA",
-   "data_consulta": "2023-12-05"
+   "data_consulta": "2023-12-05",
+   "email": "contabil@viradouro.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -210,7 +211,8 @@
    "prefeito": "ANTONIO CARLOS RIBEIRO DE SOUZA",
    "data_consulta": "2025-04-03",
    "formato": "periodo",
-   "data_registro": "2025-04-03"
+   "data_registro": "2025-04-03",
+   "email": "claudia.a.c.neves@bol.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@viradouro.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/f0b9f017c8b161f7a06e02e13686814d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355680/fb8d28aa9c0c7571c28e61579662a251.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

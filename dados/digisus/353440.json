@@ -296,7 +296,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "ss@osasco.sp.gov.br"
   }
  ],
  "lidos": [
@@ -336,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/f3e4c2f07c9720dcdf04e942cd12af9a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353440/f51cf422e22c14feeaef5c487688203c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

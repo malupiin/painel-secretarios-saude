@@ -80,7 +80,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/bb901964887db27a5d07553a91ba7a7c.pdf",
    "secretario": "LUIZ GABRIEL SIGNORELLI",
    "prefeito": "LUCIMARA GODOY VILAS BOAS",
-   "data_consulta": "2023-09-18"
+   "data_consulta": "2023-09-18",
+   "email": "lgsignorelli@valinhos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -96,7 +97,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/edc4c412c524aa37613d48120378dc7c.pdf",
    "secretario": "MARCELO COSENTINI",
    "prefeito": "LUCIMARA GODOY VILAS BOAS",
-   "data_consulta": "2023-09-18"
+   "data_consulta": "2023-09-18",
+   "email": "mcosentini@valinhos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -204,7 +206,8 @@
    "prefeito": "LUCIMARA GODOY VILAS BOAS",
    "data_consulta": "2025-03-21",
    "formato": "periodo",
-   "data_registro": "2025-03-21"
+   "data_registro": "2025-03-21",
+   "email": "jgvieira@valinhos.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -366,7 +369,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lesantos@valinhos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,6 +428,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/f79c87d49c3bc1018c4ccb8bb1ca88fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355620/fe6d46c01b0e6cf4bf09dfeab6e17cdf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

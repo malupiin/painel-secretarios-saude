@@ -184,7 +184,8 @@
    "prefeito": "JEFFERSON AUGUSTO RODRIGUES BUAVA",
    "data_consulta": "2025-06-06",
    "formato": "periodo",
-   "data_registro": "2025-06-06"
+   "data_registro": "2025-06-06",
+   "email": "cs@reginopolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "diretoriadesaude@reginopolis.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -386,7 +388,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "llvvff@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -443,6 +446,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/ec647d7022a7dba0e4803ad11110d07d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354250/f90794447791894531172950f0ef51c8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

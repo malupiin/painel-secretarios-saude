@@ -8,7 +8,8 @@
    "prefeito": "ALEXIS JOSÉ FERREIRA DE FREITAS",
    "data_consulta": "2022-05-25",
    "formato": "periodo",
-   "data_registro": "2022-05-25"
+   "data_registro": "2022-05-25",
+   "email": "saude@contagem.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -361,11 +362,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/f5e9cf657f8851dd418d76b96cdb6e57.pdf",
+   "secretario": "FABRICIO HENRIQUE DOS SANTOS SIMOES",
+   "prefeito": "MAR¿LIA APARECIDA CAMPOS",
+   "email": "saude@contagem.mg.gov.br",
+   "data_consulta": "2026-03-11",
+   "formato": "periodo",
+   "data_registro": "2026-03-11",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-09-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/7dbb49dfc38fd3a82e38b74c83f9c244.pdf",
    "secretario": "TACIANA MALHEIROS LIMA CARVALHO",
    "prefeito": "RICARDO ROCHA DE FARIA",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/eb866372a7a48f943de584e00b6a9b03.pdf",
+   "secretario": "TACIANA MALHEIROS LIMA CARVALHO",
+   "prefeito": "RICARDO ROCHA DE FARIA",
+   "email": "taciana.malheiros@contagem.mg.gov.br",
    "data_consulta": "2026-09-14",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -410,8 +441,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/c0a98a9370f0df98502bdcb45a5d2f37.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/c0b3cc68fc10279b6698f013803370e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/e988ad6b1ddd6f87be4d5db99683b25d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/eb866372a7a48f943de584e00b6a9b03.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/f5e9cf657f8851dd418d76b96cdb6e57.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311860/fa738943cd4b7607c7ca1cfbe0d70cd2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

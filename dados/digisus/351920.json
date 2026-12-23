@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351920/3de73224de7b9dec8ca13e094e48fae7.pdf",
    "secretario": "ALESANDRA LEAL FERREIRA",
    "prefeito": "CARLOS ALBERTO FREIRE",
-   "data_consulta": "2024-12-26"
+   "data_consulta": "2024-12-26",
+   "email": "finan@iacri.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -236,7 +237,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@iacri.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -283,6 +285,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351920/fcbfe523a2f5c6d1519abf3459cfed71.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351920/fce235cb9cfdfdaffe5c6f528ae1ad8e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

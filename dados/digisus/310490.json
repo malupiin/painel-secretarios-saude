@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310490/8c25585eac706bd0d27fd6ebc6af9101.pdf",
    "secretario": "WESLEY ALESSANDRO MACIEL DOS SANTOS",
    "prefeito": "HILTON LUIZ DE CARVALHO ROLLO",
-   "data_consulta": "2022-07-21"
+   "data_consulta": "2022-07-21",
+   "email": "smsbaependi@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -146,7 +147,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310490/29b63ec7e3d73dd56893a936910c57da.pdf",
    "secretario": "TOME PEREIRA PEIXOTO",
    "prefeito": "DOUGLAS STADUTO SOUZA",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "smsbaependi@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -164,7 +166,8 @@
    "prefeito": "MARCELO FARIA PEREIRA",
    "data_consulta": "2025-04-22",
    "formato": "periodo",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "jorgelemos4@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -258,7 +261,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "luisfilipepereirasaude@gmail.com"
   }
  ],
  "lidos": [
@@ -290,6 +294,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310490/d348402476780b401960721151d81d59.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310490/f67d04bc57743ca846dbdb9399c67351.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

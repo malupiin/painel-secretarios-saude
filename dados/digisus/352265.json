@@ -8,7 +8,8 @@
    "prefeito": "JOAO BATISTA DE ALMEIDA CESAR",
    "data_consulta": "2022-05-23",
    "formato": "exercicio",
-   "data_registro": "2022-05-23"
+   "data_registro": "2022-05-23",
+   "email": "prefitasaude@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -66,7 +67,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352265/cdce1d8fb55c9e25cbb53672e1e0be47.pdf",
    "secretario": "RIVAIL CAVALHEIRO VELOSO",
    "prefeito": "JULIO CESAR DO AMARAL",
-   "data_consulta": "2024-10-22"
+   "data_consulta": "2024-10-22",
+   "email": "prefitasaude@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "giselespinel_@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -298,6 +301,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352265/f2cb14de9e20c27fe0ac5c7775d77ce9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352265/feba96e968388736139262874e235578.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

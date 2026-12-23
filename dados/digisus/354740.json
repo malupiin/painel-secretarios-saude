@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354740/fa7cb2043b4d439e41400304c1cf2a76.pdf",
    "secretario": "ALESSANDRO AUGUSTO DE OLIVEIRA DOS SANTOS",
    "prefeito": "OSMAR SAMPAIO",
-   "data_consulta": "2024-04-09"
+   "data_consulta": "2024-04-09",
+   "email": "conalessandro@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -234,7 +235,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354740/74cec2964b061ae156983e3c8735e0e5.pdf",
    "secretario": "LEANDRO RODRIGO SANGALETI",
    "prefeito": "OSMAR SAMPAIO",
-   "data_consulta": "2025-03-13"
+   "data_consulta": "2025-03-13",
+   "email": "leandrorodrigo013@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -396,7 +398,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@santaritadoeste.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -458,6 +461,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354740/e915ae2fa4bf9ca0154abba1bce7b372.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354740/eeff390f30d56dc86e5c20d870ab5332.pdf"
  ],
- "atualizado_em": "2026-12-15T18:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

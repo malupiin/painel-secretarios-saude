@@ -256,7 +256,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316430/4318cbc8a07b65555d5cae95f7363a99.pdf",
    "secretario": "DANILO SOARES DE MORAES",
    "prefeito": "ONESIO DE OLIVEIRA ANDRADE",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "contabilidadesrminas@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidadesrminas@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -446,7 +448,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadesrminas@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -503,6 +506,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316430/f77d1ac2ff75f9ce81fd2d1c08a714bc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316430/ff7a46016de0eb62c2814a0e35f9e988.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

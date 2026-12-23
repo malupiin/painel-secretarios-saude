@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351170/7ba65f88ff5fb719addab53e69d03d93.pdf",
    "secretario": "JONAS LANJONI DEL PINO JUNIOR",
    "prefeito": "RODRIGO DE ARRUDA",
-   "data_consulta": "2023-01-11"
+   "data_consulta": "2023-01-11",
+   "email": "jonasjunior@charqueada.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -524,7 +525,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@charqueada.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -600,6 +602,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351170/f28f06f7a7881e06c5578872eb03de88.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351170/f5ed4c0264ac01ecc18b0df7f8cde5ad.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

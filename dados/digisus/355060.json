@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355060/15a787bc7a39eaeda0917700e547b06a.pdf",
    "secretario": "LUIS CARLOS PREVIDENTE REDDA",
    "prefeito": "MARCOS AUGUSTO ISSA HENRIQUES DE ARAUJO",
-   "data_consulta": "2023-10-23"
+   "data_consulta": "2023-10-23",
+   "email": "lc.redda@uol.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "scamargo@saoroque.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355060/e5a4d3754f65af4396c579e59adca7c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355060/fa46d23c6a290cef262409c7bf1af656.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/54f1605a6ba9c04bee9be3675a69f9dd.pdf",
    "secretario": "MARIA SILVIA ZUIN SCAVAZZA",
    "prefeito": "PAULO RICARDO BEOLCHI DE LUCAS",
-   "data_consulta": "2024-01-10"
+   "data_consulta": "2024-01-10",
+   "email": "cmsaude@cedral.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -124,7 +125,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cedral.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -157,6 +159,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/b7c21611804e6fcae8bf4128394715e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351130/eba7347e8df1ff32c863d646d8441320.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

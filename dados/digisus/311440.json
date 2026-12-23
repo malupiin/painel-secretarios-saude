@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311440/c4f009a8ef2779d219aae0980a878b4f.pdf",
    "secretario": "ELIAS CESAR LEANDRO",
    "prefeito": "FILIPE CARDOSO CARIELO",
-   "data_consulta": "2023-06-26"
+   "data_consulta": "2023-06-26",
+   "email": "sms@carmodorioclaro.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@carmodorioclaro.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,6 +415,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311440/e58fb35b2b836ead5ae0f02242e5d6a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311440/eee9d35cb9c140366094f8d3ebcb316a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

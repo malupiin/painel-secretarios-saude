@@ -138,7 +138,8 @@
    "prefeito": "JEFFERSON LUIZ MARTINS",
    "data_consulta": "2025-06-24",
    "formato": "periodo",
-   "data_registro": "2025-06-24"
+   "data_registro": "2025-06-24",
+   "email": "secsaude@barradoturvo.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secsaude@barradoturvo.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -231,6 +233,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350540/fe0721ce4d91f4c873fb1735090f953c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350540/ff205ffdf208eab39520b44d9c72e664.pdf"
  ],
- "atualizado_em": "2026-12-15T14:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

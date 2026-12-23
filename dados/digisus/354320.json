@@ -56,7 +56,8 @@
    "prefeito": "SALMA APARECIDA MEROTO BEFFA",
    "data_consulta": "2025-03-19",
    "formato": "periodo",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "prefeitura@ribeiraodosul.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -96,7 +97,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sauderbs@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -112,6 +114,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/a5a2cbbe87c2ab7154b4de387653b114.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354320/eb2e05eb734de5fc5d4521b1b82a880f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

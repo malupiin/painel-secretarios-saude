@@ -32,7 +32,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352520/eff1c4baeda43238cfbd3c37032da858.pdf",
    "secretario": "ANDRE LUIS VIEIRA DARIO",
    "prefeito": "DEBORA CRISTINA DO PRADO BELINELLO",
-   "data_consulta": "2023-03-09"
+   "data_consulta": "2023-03-09",
+   "email": "andrelv75@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "miro.mmg8@gmail.com"
   }
  ],
  "lidos": [
@@ -326,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352520/fb2568f29d6c4de4baa304f6be535b35.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352520/fca251d10d71854ef44f426c70c43726.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

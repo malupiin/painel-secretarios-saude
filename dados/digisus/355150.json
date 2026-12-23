@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355150/a9884993695b44191ab448e8065fbbe6.pdf",
    "secretario": "LEILA APARECIDA DO VALLE GUSMAO",
    "prefeito": "LEONARDO CARESSATO CAPITELI",
-   "data_consulta": "2023-09-19"
+   "data_consulta": "2023-09-19",
+   "email": "secretaria_saude@serrana.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -136,7 +137,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355150/886a7a8459fb998eec86dd3046619b2e.pdf",
    "secretario": "GUILHERME DA SILVA MONTANARI",
    "prefeito": "LEONARDO CARESSATO CAPITELI",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "guimontanari@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "josemoura@serrana.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -331,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355150/d918ceff8fce0770f05cf0b5d7ff8689.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355150/e259524c775b524834f34314aa107ce5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

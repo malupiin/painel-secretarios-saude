@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310740/167a3affee0a03230f93a8f5d47a1e5c.pdf",
    "secretario": "NEIDE APARECIDA BRAGA LOPES",
    "prefeito": "BERTOLINO DA COSTA NETO",
-   "data_consulta": "2022-09-05"
+   "data_consulta": "2022-09-05",
+   "email": "saude@bomdespacho.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@pmbd.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -401,6 +403,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310740/f5de7bce96004585c9b62205d2f1050a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310740/fd777ed6e4c31c440b26edb16a16bef4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

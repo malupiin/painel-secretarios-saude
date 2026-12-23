@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330100/e3657fb672ad33804742f225b17977b8.pdf",
    "secretario": "CINTIA FERRINI FARIAS",
    "prefeito": "RAFAEL PAES BARBOSA DINIZ NOGUEIRA",
-   "data_consulta": "2022-06-23"
+   "data_consulta": "2022-06-23",
+   "email": "gabinete.sms@campos.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.sms.campos@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -336,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330100/ec26884441b2ac0cfea24806b6d70abf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330100/edb5035c7411ac69950e7f3c9ecf87e0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

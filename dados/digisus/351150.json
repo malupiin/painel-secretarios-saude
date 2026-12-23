@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351150/97896762c8c04419cb651503c6d9b7b8.pdf",
    "secretario": "MARIANE GRAZIELE PROVASI BALDINI",
    "prefeito": "JOSE ROBERTO PILON",
-   "data_consulta": "2024-02-29"
+   "data_consulta": "2024-02-29",
+   "email": "saude.lu@cerquilho.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -208,7 +209,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariasaude@cerquilho.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -250,6 +252,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351150/e39f9eb8ab5bb99a0ee4b8df12329e53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351150/f39f99a4bcf07e08dc22689f93953187.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

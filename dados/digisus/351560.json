@@ -158,7 +158,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351560/b1b5c5e073cf0b334a8d8c2bdb53c84c.pdf",
    "secretario": "MARIA ESTER TASSO AMADO",
    "prefeito": "RODRIGO RAVAZZI",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "saude@fernandoprestes.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -294,7 +295,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@fernandoprestes.sp.gov.br"
   }
  ],
  "lidos": [
@@ -330,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351560/ee1a79dbf97470f01781f4dee5d543f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351560/fd81a2772b83dba054590a95811b619a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

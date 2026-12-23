@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314537/4f95d768c9ef83ad868ead44570cd7d0.pdf",
    "secretario": "DEIVIONE GIL SOUZA PINHO",
    "prefeito": "CLEBER NASCIMENTO DE PINHO",
-   "data_consulta": "2022-12-03"
+   "data_consulta": "2022-12-03",
+   "email": "saude@novorizonte.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -86,7 +87,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314537/5d206b0b5c10d436e5d887f5d77e7e54.pdf",
    "secretario": "NUBIA SOUTO DOS SANTOS",
    "prefeito": "CLEBER NASCIMENTO DE PINHO",
-   "data_consulta": "2024-10-22"
+   "data_consulta": "2024-10-22",
+   "email": "saude@novorizonte.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -260,7 +262,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novorizonte.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -306,6 +309,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314537/ea16cd7d509651041ab86e527ceab17f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314537/f3466b509857422b84f7870c345299bc.pdf"
  ],
- "atualizado_em": "2026-12-15T19:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

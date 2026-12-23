@@ -301,6 +301,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/7802fec8b28ce4fbfeb2efa9e74cafc2.pdf",
+   "secretario": "MARCIA APARECIDA GIRIBONI DE SOUZA",
+   "prefeito": "LHEONIDES DE OLIVEIRA ANDRADE",
+   "email": "marciagiriboni@gmail.com",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-28",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -323,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/6d71f3b52cdc8d4a5a59f5c3cbe0eb4a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/6f737ae25df6b9f8e595f8724158c0e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/75513dfb28148bc9755c4cc463efc3ff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/7802fec8b28ce4fbfeb2efa9e74cafc2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/7b4a57de03446f46fc6101d85e91eb6a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/7c8c845621aeab2380c74de5f48a1c8b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/8575426b618f68b6783bd09ec49d0af2.pdf",
@@ -336,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/edb981efd6e822a819ac08781c12a682.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354165/eeb19696014f46ca023096953e372937.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

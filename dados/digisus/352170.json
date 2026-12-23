@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352170/c185953fcfd8a223781020236d858d84.pdf",
    "secretario": "MARINA GOMES MOREIRA",
    "prefeito": "ALEX ROGERIO CAMARGO DE LACERDA",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "saude@itabera.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itabera.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352170/e7f059e04f29dbb15cac9ad3c89412b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352170/e8231f484b0f2571a397b854c6bd7c13.pdf"
  ],
- "atualizado_em": "2026-12-15T19:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

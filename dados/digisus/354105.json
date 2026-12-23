@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354105/a18effaf3c4c12f970774b69d44e7542.pdf",
    "secretario": "LUCAS DE OLIVEIRA",
    "prefeito": "OSMIR JOSE FELIX",
-   "data_consulta": "2024-03-18"
+   "data_consulta": "2024-03-18",
+   "email": "dms@pratania.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dms@pratania.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -333,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354105/f42a02d3538592631b53a320c8b61266.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354105/fbb307019815faf112453cef7210f543.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

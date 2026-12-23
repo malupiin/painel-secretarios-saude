@@ -196,7 +196,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310110/f95a19c5718ebd562f652a97e9c57db2.pdf",
    "secretario": "CARLOS VINICIUS ERNANDES PATRICIO",
    "prefeito": "MARCELO MARQUES",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "carlosvinicius12@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "avelarlopesdanielle@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,6 +397,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310110/fb10be1388a955cfa2e60175cc239cb7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310110/fed9135f0852fb43419ff49627c1c72b.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/066fff82a15054733c41084d700ba27a.pdf",
    "secretario": "ALESSANDRA DIAS MARIN",
    "prefeito": "MARCIO ARJOL DOMINGUES",
-   "data_consulta": "2024-10-15"
+   "data_consulta": "2024-10-15",
+   "email": "contabilidade@urania.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -206,7 +207,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretaria.saude@urania.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -234,7 +236,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@urania.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -279,6 +282,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/d85259acbacc2543b9198868d0b7dbf9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355580/e0656313e12e687b1c14db64a49f1b72.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

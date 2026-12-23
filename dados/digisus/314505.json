@@ -40,7 +40,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314505/45830cd5980ee4918a829128db68e353.pdf",
    "secretario": "CLAUDINEIA ALVES DE JESUS",
    "prefeito": "REGINA ANTONIA DE SOUZA FREITAS",
-   "data_consulta": "2023-09-25"
+   "data_consulta": "2023-09-25",
+   "email": "contabilidade@novaporteirinha.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -128,7 +129,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314505/bbd73a5d25b25cca5d67d0ec145bb1b0.pdf",
    "secretario": "MARIA ANTONIA LIMA RODRIGUES",
    "prefeito": "REGINA ANTONIA DE SOUZA FREITAS",
-   "data_consulta": "2024-01-29"
+   "data_consulta": "2024-01-29",
+   "email": "tonhassd@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -144,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314505/961a9831b12b2195391b1ea7493b4dbb.pdf",
    "secretario": "VALDOMIRO FERREIRA BRITO FILHO",
    "prefeito": "REGINA ANTONIA DE SOUZA FREITAS",
-   "data_consulta": "2025-01-30"
+   "data_consulta": "2025-01-30",
+   "email": "saude@novaporteirinha.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +273,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@novaporteirinha.mg.gov.br"
   }
  ],
  "lidos": [
@@ -304,6 +308,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314505/f15f633b1098ce5d0011fce2f612765f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314505/f7142b2ea3b9721ff109c90c73940cc7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

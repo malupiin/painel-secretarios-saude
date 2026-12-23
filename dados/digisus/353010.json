@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/9bccdee7539412f7269770f921eb07dd.pdf",
    "secretario": "GABRIEL TANIKAWA TORRESAN",
    "prefeito": "EDERSON PANTALEAO DE SOUZA",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "gestaosaude@mirandopolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -118,7 +119,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353010/6bd7933c4698c600c978751e415710b1.pdf",
    "secretario": "VINICIUS MORENO DA CUNHA",
    "prefeito": "ADEMIRO OLEGARIO DOS SANTOS",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "viniciusmorenodacunha@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -230,7 +232,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "abornelli@gmail.com"
   }
  ],
  "lidos": [
@@ -258,6 +261,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/d27e0a20f197b3bb6b4adbf334c2652c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353010/e65c88c077e94d152ee4cfb83086c952.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310020/4d74ca8106e3af2e3bdc3c3a796ddc14.pdf",
    "secretario": "MARINA RAMOS STANCIOLI",
    "prefeito": "IVANIR DELADIER DA COSTA",
-   "data_consulta": "2024-01-17"
+   "data_consulta": "2024-01-17",
+   "email": "sec.saude@abaete.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -70,7 +71,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310020/74c9928d93e022168dabdddd69e4af4d.pdf",
    "secretario": "ANGELA DOS SANTOS OLIVEIRA",
    "prefeito": "IVANIR DELADIER DA COSTA",
-   "data_consulta": "2024-01-17"
+   "data_consulta": "2024-01-17",
+   "email": "sec.saude@abaete.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -180,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310020/8dcd2e7a7c501ce2c29f43007f675902.pdf",
    "secretario": "DANIELA FERREIRA MENDES",
    "prefeito": "IVANIR DELADIER DA COSTA",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "saudeabaetemg@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -312,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "divalaila@abaete.mg.gov.br"
   }
  ],
  "lidos": [
@@ -350,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310020/f739a29ad37745dc8f07931044dede0f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310020/fed19295f42920796f90557d128bada5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

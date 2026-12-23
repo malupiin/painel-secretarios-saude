@@ -200,7 +200,8 @@
    "prefeito": "AILTON SERGIO MOREIRA FERRAZ",
    "data_consulta": "2025-02-14",
    "formato": "periodo",
-   "data_registro": "2025-02-14"
+   "data_registro": "2025-02-14",
+   "email": "contabil@tabuleiro.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@tabuleiro.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -383,6 +385,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/df596d5efdf140cac5533eb5215ce68f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316790/f3243aa0de75adf5b6f38fb7c53708db.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -58,7 +58,8 @@
    "prefeito": "WILSON FROIO JUNIOR",
    "data_consulta": "2025-05-13",
    "formato": "periodo",
-   "data_registro": "2025-05-13"
+   "data_registro": "2025-05-13",
+   "email": "contab.fp@terra.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -66,7 +67,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351600/635e618c50787c94dfc82f6c6adfc331.pdf",
    "secretario": "IRENE RACHEL DA SILVA DUARTE",
    "prefeito": "WILSON FROIO JUNIOR",
-   "data_consulta": "2025-05-15"
+   "data_consulta": "2025-05-15",
+   "email": "irenerachelduarte@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -128,7 +130,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "frananselmo82@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -156,7 +159,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "alaideyokoyama@hotmail.com"
   }
  ],
  "lidos": [
@@ -175,6 +179,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/dc9dc7caa325942175f0b6d083705995.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351600/ea999e399ebafaf6a1553a32900ce4a2.pdf"
  ],
- "atualizado_em": "2026-12-15T19:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

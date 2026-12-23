@@ -252,7 +252,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@mirai.mg.gov.br"
   }
  ],
  "lidos": [
@@ -282,6 +283,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314220/fc02b513aab2c9e157e84c294239220b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314220/fc225733e5bdde8383d4ff32eb234c16.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

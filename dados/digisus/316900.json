@@ -144,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316900/b1a4b9612746a9c74882a26e5cdedacc.pdf",
    "secretario": "LETICIA BONATO FERREIRA",
    "prefeito": "SILAS FORTUNATO DE CARVALHO",
-   "data_consulta": "2025-04-01"
+   "data_consulta": "2025-04-01",
+   "email": "bonato_campestre@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sms@tocantins.mg.gov.br"
   }
  ],
  "lidos": [
@@ -330,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316900/f6e3a835334d2c7ce280b138f47bbb2f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316900/f7a214d7f2da202dd4f3fb58bbceac1c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

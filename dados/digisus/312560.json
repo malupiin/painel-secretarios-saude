@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312560/e00dfb4953b6f1d0d1da20ec2137884c.pdf",
    "secretario": "ALESSANDRO BRAGA SOUTO",
    "prefeito": "IDEUVAN DE SOUZA AVELAR",
-   "data_consulta": "2024-01-26"
+   "data_consulta": "2024-01-26",
+   "email": "saudefelisburgo@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -60,7 +61,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@felisburgo.mg.gov.br"
   }
  ],
  "lidos": [
@@ -72,6 +74,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312560/6a0313a3077ac27e1fcee3e05248a9ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312560/6ac93e90afc16a3605a1620af84c4a09.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

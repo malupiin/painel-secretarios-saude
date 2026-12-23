@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317210/fb45c441419437aafba6bb94820af991.pdf",
    "secretario": "CLEIDE SILVA",
    "prefeito": "JORGE LUIZ GOMES DA COSTA",
-   "data_consulta": "2024-12-25"
+   "data_consulta": "2024-12-25",
+   "email": "smsvoltagrande@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -100,7 +101,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "controladoria@voltagrande.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsvoltagrande@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -297,6 +300,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317210/ee5a0f2f99ee8ea53178ba675a0568b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317210/fb45c441419437aafba6bb94820af991.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

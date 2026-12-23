@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353820/338e6279181e8fdf1eab92e0313af772.pdf",
    "secretario": "ELAINE NOGUEIRA LUCENA",
    "prefeito": "JOSE LUIZ DE OLIVEIRA",
-   "data_consulta": "2024-04-12"
+   "data_consulta": "2024-04-12",
+   "email": "saude@pinhalzinho.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -92,7 +93,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "secsaude.pinhal@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -274,7 +276,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@pinhalzinho.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -318,6 +321,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353820/d08030cf07a7921471e4a3ceb0789e97.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353820/f0c30ddfee8d5874dbd11f224eb60086.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

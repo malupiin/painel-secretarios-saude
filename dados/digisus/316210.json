@@ -138,7 +138,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316210/13310921fa01badf689e1cadfeb682bf.pdf",
    "secretario": "CRISTINE ALVES RODRIGUES",
    "prefeito": "DENISE ABADIA PEREIRA OLIVEIRA",
-   "data_consulta": "2023-08-09"
+   "data_consulta": "2023-08-09",
+   "email": "saude@saogotardo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -430,7 +431,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@saogotardo.mg.gov.br"
   }
  ],
  "lidos": [
@@ -482,6 +484,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316210/deee23503a5850ddf4c8de47c6bf2d49.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316210/fa5c4310015fd224ce51d1e58ffdafb0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -196,7 +196,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310460/9f3a644995704245c8d4b78b22629c79.pdf",
    "secretario": "ROSANGELA RUZA",
    "prefeito": "BRUNO RIBEIRO",
-   "data_consulta": "2025-04-04"
+   "data_consulta": "2025-04-04",
+   "email": "rosangelaruza@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "prefeituraastolfodutra@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsadutra@gmail.com"
   }
  ],
  "lidos": [
@@ -350,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310460/d3e93260b1790beb2b52ccbdf5f8543f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310460/def67464043024486ede0df134dda25d.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

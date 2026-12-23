@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354130/49e717dcef172c46aa8aa5d86b68e551.pdf",
    "secretario": "JOSE CARLOS BOTELHO TEDESCO",
    "prefeito": "CASSIA REGINA ZAFFANI FURLAN",
-   "data_consulta": "2025-03-25"
+   "data_consulta": "2025-03-25",
+   "email": "saude@presidenteepitacio.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@presidenteepitacio.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -298,7 +300,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@presidenteepitacio.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -348,6 +351,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354130/e2dc71eca089e854ea0155b5d6573cfa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354130/f9cc5b3d124088858fe85017bbb6a002.pdf"
  ],
- "atualizado_em": "2026-12-15T19:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

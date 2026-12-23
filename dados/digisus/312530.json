@@ -282,7 +282,8 @@
    "prefeito": "GILBERTO DAMAS DE SOUSA",
    "data_consulta": "2025-05-06",
    "formato": "periodo",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "saude@farialemos.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -380,7 +381,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudefarialemos@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -433,6 +435,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312530/ed6693907163a7ba7315c6410bedee0e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312530/eecf52e34c7e5e356bca1b225f1fff14.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

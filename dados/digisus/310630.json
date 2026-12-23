@@ -24,7 +24,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/cd0085a2ee0492e6bc665dcc3f4ac372.pdf",
    "secretario": "NARDELY RAMOS DE CARVALHO MOREIRA",
    "prefeito": "HAMILTON ROMULO DE MENEZES CARVALHO",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "nardelycarvalho@bol.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -319,6 +320,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/8fe40124b2a6f02a267c747147046a9f.pdf",
+   "secretario": "RANIERI MARTINELLI RESENDE DO PRADO",
+   "prefeito": "HAMILTON ROMULO DE MENEZES CARVALHO",
+   "email": "secsaude@belooriente.mg.gov.br",
+   "data_consulta": "2026-06-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/5bcf8ec042c992fa37931964577196c8.pdf",
@@ -360,6 +376,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/822c2757f9db170a755c6eddb04e3689.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/8d124d1b6da246f725347729cb4b3a84.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/8e1f5e5e8f9558d114f73e6518271832.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/8fe40124b2a6f02a267c747147046a9f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/9e26dcf2d5be7fda00077a3984bcbd33.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/a1108be10353da2bd85a1b2fa8137acb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/b56be1f2aab22122509c473a04038b97.pdf",
@@ -372,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/ec208c8ca363117486315d6103efc07a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310630/fcbb837fd4a59cb41fe71c72578487bf.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

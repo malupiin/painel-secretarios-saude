@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355370/a7f81c9a96d173375f2238610c2169cd.pdf",
    "secretario": "JOSE FONSECA NETO",
    "prefeito": "VANDERLEI JOSÉ MARSICO",
-   "data_consulta": "2023-09-19"
+   "data_consulta": "2023-09-19",
+   "email": "si.parlangeli@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -170,7 +171,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355370/86f39e608302173575d3275d81274d62.pdf",
    "secretario": "ELEONORA MARIA PAGLIUSO GERBASI",
    "prefeito": "LUCIANO JOSE DE AZEVEDO",
-   "data_consulta": "2025-01-07"
+   "data_consulta": "2025-01-07",
+   "email": "epgerbasi@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@taquaritinga.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -329,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355370/d8098aa89ae96f99881748883fbf0e44.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355370/ea22516c25d8e509ab901fb35895a945.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/08087667ac16505c2e516bb00e45c8cb.pdf",
    "secretario": "CLEBER DE FARIA SILVA",
    "prefeito": "GUSTAVO MORAIS NUNES",
-   "data_consulta": "2023-09-27"
+   "data_consulta": "2023-09-27",
+   "email": "saude@ipatinga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -230,7 +231,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaude.ipatinga@gmail.com"
   }
  ],
  "lidos": [
@@ -260,6 +262,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/ea4ac6cb9185eff7f5002e79c05c5534.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313130/ef8bf36550a8141eb0d391400ac3b2c1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

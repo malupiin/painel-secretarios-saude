@@ -418,7 +418,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "pmsc.prestcontas@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -502,7 +503,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@vitoriabrasil.sp.gov.br"
   }
  ],
  "lidos": [
@@ -549,6 +551,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355695/e53e21d9da145b6603d175ac2ef2bd91.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355695/fa15386cea8d21065499b5a076a8055e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

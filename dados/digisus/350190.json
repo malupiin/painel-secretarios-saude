@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350190/01f3babeebfc0f8dcb1dd8474148110a.pdf",
    "secretario": "MARINA LEITAO DAVID",
    "prefeito": "CARLOS ALBERTO MARTINS",
-   "data_consulta": "2023-12-11"
+   "data_consulta": "2023-12-11",
+   "email": "mldavid@amparo.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -216,7 +217,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "gfmjunior@amparo.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -244,7 +246,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cbpalmeida@amparo.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -291,6 +294,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350190/cd3a0428b2beef7f4833603923653896.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350190/efa34c7a910f7814d75cc5f52cb6635e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

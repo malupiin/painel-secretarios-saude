@@ -144,7 +144,8 @@
    "prefeito": "ANTONIO CASSIO HABICE PRADO",
    "data_consulta": "2025-05-27",
    "formato": "exercicio",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "saudeuac@portofeliz.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@portofeliz.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -304,6 +306,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354060/e478abacfa9149386904eb9b812f5bfb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354060/ea194f38686183c0a83fc705bb61a87e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

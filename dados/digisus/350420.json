@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350420/7cd0dd9ca2f0d1e41a7362a0c0b5d522.pdf",
    "secretario": "RONALDO PAVAN PINHABEL",
    "prefeito": "KATIA CONCEI¿¿O MORITA DE CARVALHO",
-   "data_consulta": "2023-10-09"
+   "data_consulta": "2023-10-09",
+   "email": "pinhabel@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -72,7 +73,8 @@
    "prefeito": "KATIA CONCEI¿¿O MORITA DE CARVALHO",
    "data_consulta": "2025-01-28",
    "formato": "exercicio",
-   "data_registro": "2025-01-28"
+   "data_registro": "2025-01-28",
+   "email": "dir.saude@auriflama.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -156,7 +158,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dir.saude@auriflama.sp.gov.br"
   }
  ],
  "lidos": [
@@ -176,6 +179,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350420/f7d47aab0bab82e2561fd42d62606100.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350420/f7e242d4e8803afdcd64ef4e95c43b9e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

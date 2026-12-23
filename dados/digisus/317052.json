@@ -200,7 +200,8 @@
    "prefeito": "RUTILIO EUGENIO CAVALCANTI FILHO",
    "data_consulta": "2025-02-14",
    "formato": "periodo",
-   "data_registro": "2025-02-14"
+   "data_registro": "2025-02-14",
+   "email": "contabilidade@urucuia.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -224,7 +225,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "gestaourucuiasaude@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gestaourucuiasaude@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "representanteoswaldogomes637@gmail.com"
   }
  ],
  "lidos": [
@@ -405,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317052/e6ee60b6f3a993c0a7d50b95c2426aa3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317052/f44b148375c2297ab995cf1ba12293c8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

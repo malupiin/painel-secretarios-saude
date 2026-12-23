@@ -116,7 +116,8 @@
    "prefeito": "GILBERTO MARTINS ESTEVES",
    "data_consulta": "2024-06-13",
    "formato": "periodo",
-   "data_registro": "2024-06-13"
+   "data_registro": "2024-06-13",
+   "email": "fb_garcia1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -166,7 +167,8 @@
    "prefeito": "GILBERTO MARTINS ESTEVES",
    "data_consulta": "2024-07-23",
    "formato": "periodo",
-   "data_registro": "2024-07-23"
+   "data_registro": "2024-07-23",
+   "email": "contabilidadeprefeiturasjvrp@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -208,7 +210,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidadeprefeiturasjvrp@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -292,7 +295,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidadeprefeiturasjvrp@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -339,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330515/ea1546fc6fffd99ac9c84acd988d1be6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330515/faf1f5aa42c3a273fe2a7a1baef0084a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

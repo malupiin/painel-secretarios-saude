@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314310/c0a7a9f2bcf04a7633efa73e605d430d.pdf",
    "secretario": "ANA FLAVIA NOVAIS E SILVA",
    "prefeito": "PAULO RODRIGUES ROCHA",
-   "data_consulta": "2024-11-25"
+   "data_consulta": "2024-11-25",
+   "email": "contabilidade@montecarmelo.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@montecarmelo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314310/f71f7b4ba6917cc5ed2e0101ae4e5a74.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314310/f7b888cbabddc4535702916a71f6e171.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

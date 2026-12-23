@@ -149,6 +149,28 @@
    "data_consulta": "2025-03-23"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/8f4bacaf89ff6f0e311016503dc11711.pdf",
+   "secretario": "IVANA DE CASTRO JODAS DOMINGUES",
+   "prefeito": "JOSEMAR FRANCISCO DE ABREU",
+   "email": "saude@sales.sp.gov.br",
+   "data_consulta": "2025-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-03-23"
+  },
+  {
+   "documento": "RAG 2024",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/51ae0fec4c06b8ed336f0a3f38a9a0b7.pdf",
+   "secretario": "IVANA DE CASTRO JODAS DOMINGUES",
+   "prefeito": "JOSEMAR FRANCISCO DE ABREU",
+   "email": "saude@sales.sp.gov.br",
+   "data_consulta": "2025-03-23",
+   "formato": "periodo",
+   "data_registro": "2025-03-23"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354480/7aca19d1b93d487011ab129138ceec32.pdf",
@@ -298,7 +320,9 @@
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/0c00cc4d7dd145f7398415f1ba0d7f65.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/1cce59f5d3874f935926c706265fdb92.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/51ae0fec4c06b8ed336f0a3f38a9a0b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/55023aeef7209a3c484626a971af2d49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/8f4bacaf89ff6f0e311016503dc11711.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/a35a1d45165b55e7cad22005c6fea303.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/afcafa0071f3e347aab481816f32b9a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354480/ce1a27a7fd89746cb457e2115d80fea8.pdf",
@@ -326,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354480/f03ec2cd6e6a78b0f2ca9d06132140c6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354480/fcfb19684612efcdb60196ee7b406e17.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

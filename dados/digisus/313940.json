@@ -8,7 +8,8 @@
    "prefeito": "MARIA APARECIDA MAGALHAES BIFANO",
    "data_consulta": "2022-05-18",
    "formato": "periodo",
-   "data_registro": "2022-05-18"
+   "data_registro": "2022-05-18",
+   "email": "karina.gamadossantos@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -96,7 +97,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313940/75e250b14d9e33dc394a977a0c25b1bc.pdf",
    "secretario": "ANA LIGIA DE ASSIS GARCIA",
    "prefeito": "MARIA IMACULADA DUTRA DORNELAS",
-   "data_consulta": "2025-01-07"
+   "data_consulta": "2025-01-07",
+   "email": "jocimarfbarreto@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -184,7 +186,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@manhuacu.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -223,6 +226,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313940/d1c8c61e89ef17569a39f573bd6f6abf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313940/e869c3449bf58af2b52e6d26efbb9e93.pdf"
  ],
- "atualizado_em": "2026-12-15T19:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

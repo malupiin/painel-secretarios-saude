@@ -196,7 +196,8 @@
    "prefeito": "ALEXANDRE DE SIQUEIRA BRAGA",
    "data_consulta": "2025-06-03",
    "formato": "periodo",
-   "data_registro": "2025-06-03"
+   "data_registro": "2025-06-03",
+   "email": "silmasaudesaojosedobarreiro@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -328,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.sec@saojosedobarreiro.sp.gov.br"
   }
  ],
  "lidos": [
@@ -362,6 +364,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354960/f086d69a820101d93bc7b09c3ea6768b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354960/fbd9db21c6eb094660d267cfd504bae8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

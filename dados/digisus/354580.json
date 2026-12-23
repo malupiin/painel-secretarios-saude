@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354580/5e22bbb6ca4e39d924e70ffd2fcaf2ce.pdf",
    "secretario": "LUCIMEIRE CRISTINA COELHO ROCHA",
    "prefeito": "RAFAEL PIOVEZAN",
-   "data_consulta": "2024-11-25"
+   "data_consulta": "2024-11-25",
+   "email": "lucimeire.rocha@santabarbara.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -124,7 +125,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinete.saude@santabarbara.sp.gov.br"
   }
  ],
  "lidos": [
@@ -144,6 +146,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354580/d40ac4bf8cf2d24b84a383bac3f0cff1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354580/fb1e89b586d15d6336d04c6e5357d63a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

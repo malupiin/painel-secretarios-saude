@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351370/3e56baa9cb56c3330409cc4235723b65.pdf",
    "secretario": "WANDER ROBERTO BONELI",
    "prefeito": "ANTONIO CARLOS RESCHINI",
-   "data_consulta": "2025-02-21"
+   "data_consulta": "2025-02-21",
+   "email": "wander.saude@descalvado.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudefinanceiro@descalvado.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -317,6 +319,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351370/e1b9f538eb7d9c00a735615a4cf690ae.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351370/f655e1d77ffe21def49919e5ae08bad8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

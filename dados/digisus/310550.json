@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310550/cfa563f1234ce19811032d2dd87e2684.pdf",
    "secretario": "ROGERIO HENRIQUE PEREIRA",
    "prefeito": "F¿BIO SOARES GUIMAR¿ES",
-   "data_consulta": "2023-10-20"
+   "data_consulta": "2023-10-20",
+   "email": "rogerio.henrrique@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -292,7 +293,8 @@
    "prefeito": "F¿BIO SOARES GUIMAR¿ES",
    "data_consulta": "2025-03-27",
    "formato": "periodo",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "gestaoeplanejamento@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "secretariasaudebarao@gmail.com"
   }
  ],
  "lidos": [
@@ -352,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310550/f74aad1b3ec028602fdb2414d4b4643a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310550/ffd3efa08245a38e64f18c2feefa25ce.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

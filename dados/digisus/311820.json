@@ -170,7 +170,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311820/9a94f7f5f557c31c833df50877419849.pdf",
    "secretario": "SILVIO ARTUR DAIOLA",
    "prefeito": "V¿RA L¿CIA GUARDIEIRO",
-   "data_consulta": "2024-10-23"
+   "data_consulta": "2024-10-23",
+   "email": "financeiro.saude@conquista.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -188,7 +189,8 @@
    "prefeito": "V¿RA L¿CIA GUARDIEIRO",
    "data_consulta": "2025-04-15",
    "formato": "periodo",
-   "data_registro": "2025-04-15"
+   "data_registro": "2025-04-15",
+   "email": "saude@conquista.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -366,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@conquista.mg.gov.br"
   }
  ],
  "lidos": [
@@ -407,6 +410,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311820/ebc1b762ba46ae9d1cdd5726d9550841.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311820/f5d8ed1cbfaf3e60a6ad234c498e3fab.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

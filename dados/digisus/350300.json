@@ -282,7 +282,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@aramina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -333,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350300/f23b23650f71131a9c41867cf6f3ec8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350300/f37633f5d1d15c19ffe252943dd96142.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:12",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

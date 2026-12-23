@@ -144,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311700/077576ad96bbbe7a285efde3d6625a76.pdf",
    "secretario": "CLECIO MACHADO LIMA",
    "prefeito": "EDNALVES ALVES COSTA",
-   "data_consulta": "2024-03-26"
+   "data_consulta": "2024-03-26",
+   "email": "saudecomercinho@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -194,7 +195,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/718fbe2d0c5491979d7818d2ccf06699.pdf",
    "secretario": "RAFAELA GOMES",
    "prefeito": "EDNALVES ALVES COSTA",
-   "data_consulta": "2024-09-12"
+   "data_consulta": "2024-09-12",
+   "email": "pmcomercinho@uol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -212,7 +214,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311700/27434a46480a6e1cae7e965fb89fbde2.pdf",
    "secretario": "HIAGO LOPES MOURA",
    "prefeito": "EDNALVES ALVES COSTA",
-   "data_consulta": "2024-10-24"
+   "data_consulta": "2024-10-24",
+   "email": "pmcomercinho@uol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -222,7 +225,8 @@
    "prefeito": "EDNALVES ALVES COSTA",
    "data_consulta": "2025-05-23",
    "formato": "periodo",
-   "data_registro": "2025-05-23"
+   "data_registro": "2025-05-23",
+   "email": "pmcomercinho@uol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -289,6 +293,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/d1ad7ef12a2c9853275a3d9ace4244c4.pdf",
+   "secretario": "IANCA ALVES VILAS NOVAS",
+   "prefeito": "EDNALVES ALVES COSTA",
+   "email": "alvesianca@outlook.com",
+   "data_consulta": "2026-09-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -318,12 +337,14 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/b3fd2521c8fdffc6c5ddd1aaaf0c127f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/bd4ad5e7507c95b4ecea07045a8f7064.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/c5a7d1eefefc3d37b373825f5d45c61f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/d1ad7ef12a2c9853275a3d9ace4244c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/d43cbb795e857ad3c966ec160d3f7b9a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/e8e0eb7c93f2caa1130f203c9006eb22.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/f9aae93011859f494bdf50ce342e37ea.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/f9e0f9b84e1cce122dca54ae8923702f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311700/fa5d5c9e8cf68f5176e31cc8db72ddf5.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

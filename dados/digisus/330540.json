@@ -295,11 +295,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/e6c8c79101574b766fd09b916ae1fb04.pdf",
+   "secretario": "MARCELLA RAPOSO VIEIRA RIBEIRO",
+   "prefeito": "BRENO JOS¿ DE SOUZA JUNQUEIRA",
+   "email": "secsapucaia@yahoo.com.br",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/7aa6d532830204cda3f26202cbb58911.pdf",
    "secretario": "MARCELLA RAPOSO VIEIRA RIBEIRO",
    "prefeito": "BRENO JOS¿ DE SOUZA JUNQUEIRA",
+   "data_consulta": "2026-07-21",
+   "formato": "periodo",
+   "data_registro": "2026-07-21",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/465d736c8d245f34943255c3d9fedabf.pdf",
+   "secretario": "MARCELLA RAPOSO VIEIRA RIBEIRO",
+   "prefeito": "BRENO JOS¿ DE SOUZA JUNQUEIRA",
+   "email": "secsapucaia@yahoo.com.br",
    "data_consulta": "2026-07-21",
    "formato": "periodo",
    "data_registro": "2026-07-21",
@@ -325,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/33d59f82c3e99bd092d90030bdccaafe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/3d9e66253ce0c6d5fc65934a93d833fd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/4097f2b180c82f9e925905e075441873.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/465d736c8d245f34943255c3d9fedabf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/55297affab0d87c49842ce589e9414e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/568d7e7686b87eec8cf85eaae0d9ae0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/5fdaad1929de7ea199c8f2637d862627.pdf",
@@ -338,10 +369,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/cd074facc4b8821d619b93cc4264c7f5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/d5fd0f8371e8c1f77d8b7703fab06002.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/e62f7ee87fd044407886df9b67b0927c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/e6c8c79101574b766fd09b916ae1fb04.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/e77c0ba2991ffca6d9017aae2b3feab7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/eca3e5bb57f47a2485166a8b4c371ab9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330540/faa2cf74b0ca861ebf6071e77a6bbe7e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

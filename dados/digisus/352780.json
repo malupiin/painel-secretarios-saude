@@ -130,7 +130,8 @@
    "prefeito": "CLEBER MENEGUCCI",
    "data_consulta": "2024-02-06",
    "formato": "exercicio",
-   "data_registro": "2024-02-06"
+   "data_registro": "2024-02-06",
+   "email": "michele.benevides@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -282,7 +283,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "nayaracgr@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lupercio.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352780/f40e455d3bcd7524c7496a6d5610f9fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352780/ff75d78db1fbd9413e17cb966e2d23e8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320260/28b933aab56661368a6ccb7ec5febcd1.pdf",
    "secretario": "FERNANDO CAPRINI VOLPONI",
    "prefeito": "GEDSON BRANDAO PAULINO",
-   "data_consulta": "2024-04-16"
+   "data_consulta": "2024-04-16",
+   "email": "fernandocaprinivolponi@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadedofundodesaude@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,6 +397,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320260/ec65b7707468c50e5c9659f38f5bed30.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320260/f412132a308e994f076628d8ad4861da.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

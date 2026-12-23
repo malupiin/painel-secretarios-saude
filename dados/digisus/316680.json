@@ -345,6 +345,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/24caf4e084425abab9167f6eb4d5b8aa.pdf",
+   "secretario": "ANDREIA FERNANDES DA SILVA BORGES",
+   "prefeito": "IZAEL ALVES SILVA",
+   "email": "andreiafsborges@gmail.com",
+   "data_consulta": "2026-11-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -361,6 +376,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316680/f6b14ed8c5f13f94f9d6e0685c3089a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/1ee2b4f5382389cea9b62c615c990508.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/206f9633b639a0f04936a20b142e2ac0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/24caf4e084425abab9167f6eb4d5b8aa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/3f61ca70ad10adc818d91aeeca9a0dc2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/55bd1ef8fb9c243ffa2abb5a89702eb6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/665f448442501ffcf9dff0655bcaaa05.pdf",
@@ -383,6 +399,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/e969db8650e18c7a450f866469b57b31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316680/fb0d7004f04752ed249eee118b4f948d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

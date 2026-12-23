@@ -334,7 +334,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@vermelhonovo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -388,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317115/f29ba03553c368c8d410031b93eaab1c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317115/f44e986e0dd64d5d271ad605e5a4e60d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

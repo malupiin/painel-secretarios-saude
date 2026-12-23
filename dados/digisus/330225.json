@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330225/4c41c67c547139c027273d54f2e351b0.pdf",
    "secretario": "PAULO ROBERTO FICHTER MOREIRA",
    "prefeito": "THIAGO RODRIGUES MOREIRA",
-   "data_consulta": "2023-06-12"
+   "data_consulta": "2023-06-12",
+   "email": "smsitatiaia@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -218,7 +219,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330225/a05e725928171c61adeb4ff4f6d7227c.pdf",
    "secretario": "LUIZ EDUARDO RODRIGUES SALDANHA",
    "prefeito": "IRINEU NOGUEIRA COELHO",
-   "data_consulta": "2024-05-22"
+   "data_consulta": "2024-05-22",
+   "email": "fundosaude@itatiaia.rj.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -266,7 +268,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330225/91ff0ebd4b9988c3df78895cf68d44b4.pdf",
    "secretario": "GUILHERME VASCONCELLOS AMARAL",
    "prefeito": "IRINEU NOGUEIRA COELHO",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "fundosaude@itatiaia.rj.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -286,7 +289,8 @@
    "prefeito": "KAIO MARCIO RESENDE DE PAIVA",
    "data_consulta": "2025-05-30",
    "formato": "periodo",
-   "data_registro": "2025-05-30"
+   "data_registro": "2025-05-30",
+   "email": "smsitatiaia@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -498,7 +502,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsitatiaia@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -569,6 +574,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330225/ca5d6a671b68830f04af78d1e56f74c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330225/d76b114e2c69e91607ff2a5384b3ad8d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

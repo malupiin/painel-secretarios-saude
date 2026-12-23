@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353280/28fbb7cfbd3f1e7e663ff38162083d59.pdf",
    "secretario": "SILVIA RENATA PATINI ALVES",
    "prefeito": "JURANDIR BARBOSA DE MORAIS",
-   "data_consulta": "2024-09-11"
+   "data_consulta": "2024-09-11",
+   "email": "csalianca@terra.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "csalianca@terra.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,6 +368,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353280/faf7abb177cf539a13daf5e995252624.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353280/fe21b62ba56858ecc658aa699b8e467e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

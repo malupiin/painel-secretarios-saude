@@ -188,7 +188,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320180/e64d8356e9a70c60550974d3864c7d17.pdf",
    "secretario": "HELIOMAR MARCIO DE AGUIAR",
    "prefeito": "ELEARDO APARICIO COSTA BRASIL",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "financas@dslourenco.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete@dslourenco.es.gov.br"
   }
  ],
  "lidos": [
@@ -330,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320180/fc1f3fe0f5909e53a286511c0463e66b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320180/ff9f56de7ca90d80faafeb0179dad302.pdf"
  ],
- "atualizado_em": "2026-12-15T18:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

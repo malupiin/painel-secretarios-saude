@@ -72,7 +72,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/0becc208333dd011cd36046a04841bfd.pdf",
    "secretario": "GEISA GONCALVES DIAS",
    "prefeito": "OSVALDO DE SOUZA MAIA",
-   "data_consulta": "2023-05-15"
+   "data_consulta": "2023-05-15",
+   "email": "saude@saogoncalodopara.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -140,7 +141,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316180/b31eaf507578b5cdbfaf3dc7f2279051.pdf",
    "secretario": "SUELLEN VIRGINIA DA SILVA",
    "prefeito": "OSVALDO DE SOUZA MAIA",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "saude@saogoncalodopara.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -261,6 +263,21 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/e15162106b7ca5cc2978a0cf0c06894b.pdf",
+   "secretario": "ANTONIO CARLOS LIMA",
+   "prefeito": "OSVALDO DE SOUZA MAIA",
+   "email": "smssaude@saogoncalodopara.mg.gov.br",
+   "data_consulta": "2026-10-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -289,10 +306,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/93e7b9aa265f9c25621a42d1440b9e6a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/d4f6d23339e65109e8c98b93a534dcf0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/d5fa77f71e3039846efcb14e30fcacc8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/e15162106b7ca5cc2978a0cf0c06894b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/ecf41abde715d9a7961f1d66253c72e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/f146ce62afbafc6e8cd5b8d928491fdd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316180/fbf57b92f129e8e9d69f0168bf6f38ab.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315170/37c8936f416ac4f87cfeddaf33d52299.pdf",
    "secretario": "MARIA HELENA PAIVA",
    "prefeito": "ROSIEL DE LIMA",
-   "data_consulta": "2025-02-21"
+   "data_consulta": "2025-02-21",
+   "email": "saudepf@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudepf@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -361,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315170/ef083a1f584b6982929823896e6d94a0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315170/faf33d0659964a8f091953c41debefc1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -26,7 +26,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/8cd80220377fb148b4c76512618015ca.pdf",
    "secretario": "PAULA RUSALEN GONCALVES",
    "prefeito": "WALDOMIRO ANTONIO SGOBI",
-   "data_consulta": "2024-02-22"
+   "data_consulta": "2024-02-22",
+   "email": "assessorasaude@paraiso.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -42,7 +43,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353570/9bcb6bd1b5545dcc95a98575458c770f.pdf",
    "secretario": "SOLANGE CRUZ FRESCHI SOBRINHO",
    "prefeito": "WALDOMIRO ANTONIO SGOBI",
-   "data_consulta": "2025-02-24"
+   "data_consulta": "2025-02-24",
+   "email": "acessorasaude@paraiso.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -120,7 +122,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@paraiso.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -181,6 +184,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/d1a9bc73acfe63c28d78fa20aac86e8f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353570/e1a2d82ff8dfaffee1395b49ee6b2df9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

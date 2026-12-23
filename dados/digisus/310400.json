@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310400/1d0b8f91f8c7b6e831256a0fd06e037d.pdf",
    "secretario": "LORENA DE PINHO MAGALHAES",
    "prefeito": "RUBENS MAGELA DA SILVA",
-   "data_consulta": "2023-03-30"
+   "data_consulta": "2023-03-30",
+   "email": "saude@araxa.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -196,7 +197,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@araxa.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -224,7 +226,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@araxa.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -252,7 +255,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "nuplas@araxa.mg.gov.br"
   }
  ],
  "lidos": [
@@ -284,6 +288,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310400/d44757a5f02da8c3787551ce5ed2732f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310400/da7334dd917e288096601da47363d688.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

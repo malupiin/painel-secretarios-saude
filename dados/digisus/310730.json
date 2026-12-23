@@ -122,7 +122,8 @@
    "prefeito": "ROBERTO JAIRO TORRES",
    "data_consulta": "2024-11-08",
    "formato": "periodo",
-   "data_registro": "2024-11-08"
+   "data_registro": "2024-11-08",
+   "email": "maximaassessoriaeconsultoria@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "shirleysiqueiraboc@gmail.com"
   }
  ],
  "lidos": [
@@ -338,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310730/f2f8176f7b3cbdac878c3427c54aa06f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310730/ffd572bfbc7f5c27b99f56b5cee5d324.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

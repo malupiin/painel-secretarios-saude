@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315070/344f32a848189fade9596184aa81fb9f.pdf",
    "secretario": "ELISA VIEIRA CAMPOS RODRIGUES",
    "prefeito": "AIRTON ALVES",
-   "data_consulta": "2022-09-08"
+   "data_consulta": "2022-09-08",
+   "email": "saude@pirajuba.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pirajuba.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -423,6 +425,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315070/f35d7a2e34a6f3ebef784a958577968a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315070/fd3adf77608de3ca744cf0de4f8b733f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

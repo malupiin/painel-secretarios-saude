@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351960/fb9dec85dfb5b1cf430ca7ca7cc638be.pdf",
    "secretario": "ROBERTO GONELLA JUNIOR",
    "prefeito": "CRISTINA MARIA KALIL ARANTES",
-   "data_consulta": "2025-05-23"
+   "data_consulta": "2025-05-23",
+   "email": "administrador@samsibitinga.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "diretoria@samsibitinga.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351960/fb9dec85dfb5b1cf430ca7ca7cc638be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351960/fdb1f9a398907cd14ec36497b11907fd.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

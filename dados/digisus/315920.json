@@ -172,7 +172,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315920/8834de4ffd594e2d61ed027429b2f45d.pdf",
    "secretario": "REGIANE VILAS BOAS DA SILVA",
    "prefeito": "EMILIO TORRIANI DE CARVALHO OLIVEIRA",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "regianevilasboas@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@prefeiturasrc.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/db63b3dff55adf3a12c3df9f58ea79e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315920/ed4e04f653f1cdbfced6ca07a72a0376.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

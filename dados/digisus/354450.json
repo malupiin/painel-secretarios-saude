@@ -96,7 +96,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354450/9c134ffde88cc9705bb21cba698928d2.pdf",
    "secretario": "ALESSANDRO AUGUSTO DE OLIVEIRA DOS SANTOS",
    "prefeito": "OSVALDO LUGATO FILHO",
-   "data_consulta": "2024-01-12"
+   "data_consulta": "2024-01-12",
+   "email": "conalessandro@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -186,7 +187,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354450/170dba0df5fa56ecd51f2e686385fa36.pdf",
    "secretario": "BRUNO VINICIUS FAVARETTO",
    "prefeito": "OSVALDO LUGATO FILHO",
-   "data_consulta": "2025-01-28"
+   "data_consulta": "2025-01-28",
+   "email": "smsrubineia@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +334,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete@rubineia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -360,7 +363,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sauderubineia@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -400,6 +404,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354450/fb33eaa54d374917b1ae35aa7ddf1998.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354450/fe3b0b38f0e5152f62c1b2e369e70b5a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

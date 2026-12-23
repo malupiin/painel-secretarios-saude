@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353910/e2a85c95f70f922db8a5e1b57053cbaf.pdf",
    "secretario": "LEANDRO DE QUEIROZ LIMA",
    "prefeito": "DANY WILIAN FLORESTI",
-   "data_consulta": "2025-04-10"
+   "data_consulta": "2025-04-10",
+   "email": "saude@piraporadobomjesus.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaudepirapora@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -318,6 +320,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353910/ed39f1f63434c3b7df6c6ecf8514798d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353910/f9d4e1d0fc2fee22d968e2371a87f024.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

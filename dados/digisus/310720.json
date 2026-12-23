@@ -46,7 +46,8 @@
    "prefeito": "LUZIMAR DE MOURA BENFICA",
    "data_consulta": "2024-12-04",
    "formato": "periodo",
-   "data_registro": "2024-12-04"
+   "data_registro": "2024-12-04",
+   "email": "saude_bocaina@yahoo.com"
   },
   {
    "documento": "RAG 2025",
@@ -116,7 +117,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "glaucia@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -146,6 +148,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/eaeea315516b7ab323f13b23445cc7c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310720/f38ad27d013340baede9b7568db9f37d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

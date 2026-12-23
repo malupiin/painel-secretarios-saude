@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311930/2c2a5d333c4a10c4c4c06b577a2c9477.pdf",
    "secretario": "GUILHERME RICARDO DE ASSIS FERREIRA",
    "prefeito": "FERNANDO BRENO VALADARES VIEIRA",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "guilhermeferreiraadv@yahoo.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "joaobatista@coromandel.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -341,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311930/fcef3bfb6d51ddae80048b298f530361.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311930/fcf6bbb5b3b59effbc48f0282cfe8220.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

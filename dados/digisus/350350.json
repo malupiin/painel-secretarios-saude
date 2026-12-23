@@ -206,7 +206,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350350/b22ff395ccbc88e1f67480ad893f441c.pdf",
    "secretario": "ADRIANA APARECIDA MOREIRA DE PAULA",
    "prefeito": "PAULO HENRIQUE DE SOUZA COUTINHO",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "dricamoreiracampos@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@areias.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -416,7 +418,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@areias.sp.gov.br"
   }
  ],
  "lidos": [
@@ -456,6 +459,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350350/f4ea66b1306123884a11aa367ae7d19c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350350/ff0d2dc28f5c6199b6c782222ea1a099.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

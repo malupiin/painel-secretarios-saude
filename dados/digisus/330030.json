@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330030/2c8374a4000f6b1e4791199ec1cf9182.pdf",
    "secretario": "MARGARETH ROSE FERREIRA MILWARD DE ANDRADE",
    "prefeito": "MARIO REIS ESTEVES",
-   "data_consulta": "2022-08-29"
+   "data_consulta": "2022-08-29",
+   "email": "gabinete.saude@barradopirai.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -30,7 +31,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330030/d2192cbdc8133b4c30bbbf52b508ac7f.pdf",
    "secretario": "FLAVIO DE ANDRADE CAMERANO",
    "prefeito": "MARIO REIS ESTEVES",
-   "data_consulta": "2023-06-26"
+   "data_consulta": "2023-06-26",
+   "email": "gabinete.saude@barradopirai.rj.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -104,7 +106,8 @@
    "prefeito": "MARIO REIS ESTEVES",
    "data_consulta": "2024-10-08",
    "formato": "exercicio",
-   "data_registro": "2024-10-08"
+   "data_registro": "2024-10-08",
+   "email": "gabinete.saude@barradopirai.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -154,7 +157,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330030/d6be0bf8fc2db2d74dad0da5b0e4deb5.pdf",
    "secretario": "THADEU VALADAO PEDROSO",
    "prefeito": "MARIO REIS ESTEVES",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "gabinete.saude@barradopirai.rj.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -312,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saude@barradopirai.rj.gov.br"
   }
  ],
  "lidos": [
@@ -349,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330030/f0ea0371c96a1f10ff0992e31369b6ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330030/f44638d6ababb7b799623aaa851c6a37.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

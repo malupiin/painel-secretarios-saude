@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353286/8a0f998e72cc7f7cdeb8480de0568ce5.pdf",
    "secretario": "LUCIANA SEQUINI DA SILVA",
    "prefeito": "LUCIO MAURO GARCIA",
-   "data_consulta": "2024-03-13"
+   "data_consulta": "2024-03-13",
+   "email": "saude@novacastilho.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novacastilho.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -456,6 +458,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353286/fa82bc0419d1cdd3faee2b2bcad2c4c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353286/fb30dc1c1050ea594546e60ed0227e60.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

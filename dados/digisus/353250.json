@@ -72,7 +72,8 @@
    "prefeito": "MARCIO ROGERIO RODRIGUES DOS SANTOS",
    "data_consulta": "2025-02-04",
    "formato": "exercicio",
-   "data_registro": "2025-02-04"
+   "data_registro": "2025-02-04",
+   "email": "saude@nevespaulista.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -86,7 +87,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@nevespaulista.sp.gov.br"
   }
  ],
  "lidos": [
@@ -101,6 +103,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353250/b817a782c099a34df0a67776d36134ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353250/fe66bd6279fe868423665c45335c20f1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

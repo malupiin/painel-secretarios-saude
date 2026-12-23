@@ -92,7 +92,8 @@
    "prefeito": "LUIZ PAULO COELHO",
    "data_consulta": "2024-05-23",
    "formato": "periodo",
-   "data_registro": "2024-05-23"
+   "data_registro": "2024-05-23",
+   "email": "analeticia_rocha15@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -146,7 +147,8 @@
    "prefeito": "LUIZ PAULO COELHO",
    "data_consulta": "2025-04-10",
    "formato": "periodo",
-   "data_registro": "2025-04-10"
+   "data_registro": "2025-04-10",
+   "email": "cheilagf@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -188,7 +190,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudepdagua@gmail.com"
   }
  ],
  "lidos": [
@@ -210,6 +213,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315053/9ab56e2d39943e169633d33c4f8317f6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315053/aea5d93a858221aa248d3cbaa1b942cb.pdf"
  ],
- "atualizado_em": "2026-12-15T14:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

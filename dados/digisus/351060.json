@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/af51cb60172f59a3872c1ee374f68ef6.pdf",
    "secretario": "ANA MARIA PESSOA MASSARENTI",
    "prefeito": "MARCO AURELIO DOS SANTOS NEVES",
-   "data_consulta": "2022-09-06"
+   "data_consulta": "2022-09-06",
+   "email": "contabil@carapicuiba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@carapicuiba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -378,6 +380,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/ee6cbf8be296e83478c5600d7c2a50dc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351060/ee86947f1ea217f43040eba45e298941.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

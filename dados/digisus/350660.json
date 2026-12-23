@@ -293,6 +293,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/16b5e0bf2526787b38e524c010679777.pdf",
+   "secretario": "VIRGINIA GARCIA LEME",
+   "prefeito": "CARLOS ALBERTO TAINO JUNIOR",
+   "email": "saudebiritiba@gmail.com",
+   "data_consulta": "2026-07-15",
+   "formato": "periodo",
+   "data_registro": "2026-07-15",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -307,6 +322,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/0328b5282d352741c8e5ab222c7fc50b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/0bbbc8d6c0e340b290c13d1410ecf39d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/0dd26d173462ca8bda0c1e0f71383b78.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/16b5e0bf2526787b38e524c010679777.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/1eb5fbd2715db72d4c6fc37bd99ca743.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/252cefc09b9daca2be868e9fec2f7df6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/359ad0e87f6fc1937aa3db12bebad094.pdf",
@@ -327,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/e7879f84d56ff558c4748d488ad9440a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350660/f29f0d0a2199cb79dbe89ddfde6c87e7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

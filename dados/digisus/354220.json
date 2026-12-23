@@ -212,7 +212,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354220/61548e45f3e7dea42b0f3afe681bb81d.pdf",
    "secretario": "DENISE GODOY PERES",
    "prefeito": "MARCOS SLOBODTICOV",
-   "data_consulta": "2025-05-27"
+   "data_consulta": "2025-05-27",
+   "email": "saude@rancharia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "valeriabonanatosec@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -359,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354220/edfe78391d40da9c694500a682a665b9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354220/fc04057f139b451fc93cf28d80b5756a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

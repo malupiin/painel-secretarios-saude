@@ -54,7 +54,8 @@
    "prefeito": "CLAUDENIR JOS¿ DE MELO",
    "data_consulta": "2024-07-03",
    "formato": "periodo",
-   "data_registro": "2024-07-03"
+   "data_registro": "2024-07-03",
+   "email": "contabilidade@arcos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -172,7 +173,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310420/14ee5743faca61480b78af055bdf323c.pdf",
    "secretario": "TIAGO CARVALHO DE OLIVEIRA",
    "prefeito": "CLAUDENIR JOS¿ DE MELO",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "regulacao.saude@arcos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "convenios@arcos.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -325,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310420/e7a5620e2b3881dc2035feeff6dc5814.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310420/f199f370192f68113699bb45be115262.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

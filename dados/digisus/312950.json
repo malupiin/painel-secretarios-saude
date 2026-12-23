@@ -8,7 +8,8 @@
    "prefeito": "PAULO JOSE DA SILVA",
    "data_consulta": "2022-06-03",
    "formato": "exercicio",
-   "data_registro": "2022-06-03"
+   "data_registro": "2022-06-03",
+   "email": ""
   },
   {
    "documento": "1º RDQA 2024",
@@ -16,7 +17,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312950/05e6eba0df78447a552a7b836711de0b.pdf",
    "secretario": "A informação não foi identificada na base de dados",
    "prefeito": "PAULO JOSE DA SILVA",
-   "data_consulta": "2022-06-03"
+   "data_consulta": "2022-06-03",
+   "email": ""
   },
   {
    "documento": "2º RDQA 2022",
@@ -104,7 +106,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312950/17f56911a03936c96e7a589bd94c248e.pdf",
    "secretario": "TANIA APARECIDA QUINTINO FERREIRA",
    "prefeito": "MARLENE APARECIDA DE SOUZA SILVA",
-   "data_consulta": "2024-02-20"
+   "data_consulta": "2024-02-20",
+   "email": "secretariasaude@ibia.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -180,7 +183,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312950/3327562fa9678ff5bb6e8af5aa667f65.pdf",
    "secretario": "ANA PAULA LUCAS NASCIMENTO FREITAS",
    "prefeito": "MARLENE APARECIDA DE SOUZA SILVA",
-   "data_consulta": "2025-03-12"
+   "data_consulta": "2025-03-12",
+   "email": "saude@ibia.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +256,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariasaude@ibia.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -336,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -390,6 +396,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312950/f3b86aeccddf75517d2f8419545b0945.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312950/f5d47f2a7d877a3b5a71163ad074fdc0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

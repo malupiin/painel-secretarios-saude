@@ -8,7 +8,8 @@
    "prefeito": "WILLIAN BATISTA DE CALAIS",
    "data_consulta": "2022-06-08",
    "formato": "exercicio",
-   "data_registro": "2022-06-08"
+   "data_registro": "2022-06-08",
+   "email": "saudebjg2017@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -16,7 +17,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310780/0222ae8f1fa50933953f4592be3d4ded.pdf",
    "secretario": "IDMAR LEITE DE SOUZA",
    "prefeito": "ANIBAL BORGES",
-   "data_consulta": "2022-11-30"
+   "data_consulta": "2022-11-30",
+   "email": "contabilidade@bomjesusdogalho.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jrcontass@gmail.com"
   }
  ],
  "lidos": [
@@ -344,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310780/d825df746331ee942e6cabb424d4001b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310780/d9c8d2ba140c9d9f2914c857bf6a0d08.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -168,7 +168,8 @@
    "prefeito": "BRUNO TEÓFILO ARAÚJO",
    "data_consulta": "2024-10-14",
    "formato": "exercicio",
-   "data_registro": "2024-10-14"
+   "data_registro": "2024-10-14",
+   "email": "marcos753antonio@bol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@pedrocanario.es.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "zenon-fv@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -412,6 +415,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320405/f061c99ed7bb07198c5d87231d887c9e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320405/f3a6b7f52a3dbb24e7ae7ee009bf8f72.pdf"
  ],
- "atualizado_em": "2026-12-15T18:42",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

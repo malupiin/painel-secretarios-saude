@@ -48,7 +48,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310510/ed0dbc45e9f594ab83ac6fff1159b8a2.pdf",
    "secretario": "ADRIANA MICHELE GONCALVES SILVA",
    "prefeito": "OLIVIO JOSÉ TEIXEIRA",
-   "data_consulta": "2023-12-12"
+   "data_consulta": "2023-12-12",
+   "email": "prestacaocontas.saude.bambui@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -174,7 +175,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310510/61ce2890f042727c625712714a6a2a7b.pdf",
    "secretario": "CLAUDIA DE OLIVEIRA SILVA",
    "prefeito": "OLIVIO JOSÉ TEIXEIRA",
-   "data_consulta": "2025-04-05"
+   "data_consulta": "2025-04-05",
+   "email": "gsusaude@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -238,7 +240,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@bambui.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -308,7 +311,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@bambui.mg.gov.br"
   }
  ],
  "lidos": [
@@ -344,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310510/f295856f127aa47b64494f99f067503b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310510/f4062db4df8f6ce96bc6d743547723af.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

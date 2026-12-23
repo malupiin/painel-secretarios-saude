@@ -180,7 +180,8 @@
    "prefeito": "OSVAN OTAVIO DAVID MIRANDA",
    "data_consulta": "2025-01-30",
    "formato": "periodo",
-   "data_registro": "2025-01-30"
+   "data_registro": "2025-01-30",
+   "email": "saude.rubelitamg@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@rubelita.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -351,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315650/dfc8b86093f2223fa0d8be6d80ff71fe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315650/ec5495e3cfd6b79b196ba025554f790f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

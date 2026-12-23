@@ -160,7 +160,8 @@
    "prefeito": "GERMANO ALMEIDA PESCHEL",
    "data_consulta": "2025-01-30",
    "formato": "periodo",
-   "data_registro": "2025-01-30"
+   "data_registro": "2025-01-30",
+   "email": "andreia.rod2016@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -180,7 +181,8 @@
    "prefeito": "GERMANO ALMEIDA PESCHEL",
    "data_consulta": "2025-02-26",
    "formato": "periodo",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "saude@buri.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secsaude@buri.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -344,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350800/ba57ac06a0bda666ca7099cda5609ea2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350800/e40c33a4ac503e811c0263f06ff09da2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

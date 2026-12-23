@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320465/9c8316a0bfa3a8228653296f9d5ab175.pdf",
    "secretario": "WALDIR FERONI JUNIOR",
    "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
-   "data_consulta": "2023-02-24"
+   "data_consulta": "2023-02-24",
+   "email": "tatianiandradefreitas@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -136,7 +137,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/26e814cf4b7a8b070c4b62a93256c034.pdf",
    "secretario": "ALESSANDRO NICCHIO",
    "prefeito": "ANA IZABEL MALACARNE DE OLIVEIRA",
-   "data_consulta": "2024-06-20"
+   "data_consulta": "2024-06-20",
+   "email": "alessandronicchio1@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +200,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "martamsossai@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -310,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudesdn@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -346,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/dd356e925b18789043045a781dda2038.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320465/f58350ff03b08006de51ec13f0404cb5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

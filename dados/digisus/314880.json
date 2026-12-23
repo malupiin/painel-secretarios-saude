@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314880/94c7f7173f1f6055cc7094ff11383ae1.pdf",
    "secretario": "LETICIA ELENA VIANA DOS REIS",
    "prefeito": "EDUARDO JOSE VIANA",
-   "data_consulta": "2024-05-01"
+   "data_consulta": "2024-05-01",
+   "email": "pmpacontab@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -142,7 +143,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314880/ffbbf1b86967df27c29493c94d5c170b.pdf",
    "secretario": "SUELI SAMPAIO NOGUEIRA",
    "prefeito": "EDUARDO JOSE VIANA",
-   "data_consulta": "2025-05-22"
+   "data_consulta": "2025-05-22",
+   "email": "ssnogueirapmpa@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -318,7 +320,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmpacontab@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -369,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314880/ff4fd0e147830ed59496f47b9871e292.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314880/ffbbf1b86967df27c29493c94d5c170b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

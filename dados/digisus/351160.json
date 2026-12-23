@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351160/cb82203975ed03a4d8cbfbec80f7a2d2.pdf",
    "secretario": "SANDRA PAULA FERNANDES JOIA",
    "prefeito": "RONALDO PAIS DE CAMARGO",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "uac@cesariolange.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cesariolange.sp.gov.br"
   }
  ],
  "lidos": [
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351160/eac30d471c5d569cbb6455627d49d0c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351160/fd1ed0c3c9e4e2b63312df0aa64a0832.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

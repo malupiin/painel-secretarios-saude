@@ -148,7 +148,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320517/1fc238abb08c5a5629697cf5149e56a2.pdf",
    "secretario": "KATIUCY LEONARDI TETZNER MULLER",
    "prefeito": "DAVID MOZDZEN PIRES RAMOS",
-   "data_consulta": "2025-02-11"
+   "data_consulta": "2025-02-11",
+   "email": "katiucytm@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adilsongeltner@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -271,6 +273,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320517/da1ce530f050ac75d1d9b45e3695f76a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320517/e2283f6f19f7aec229118110361a7173.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

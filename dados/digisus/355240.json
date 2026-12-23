@@ -16,7 +16,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/0447dc5ac5292591df12b5446a2e6408.pdf",
    "secretario": "CARLOS EDUARDO VICENTE",
    "prefeito": "LUIZ ALFREDO CASTRO RUZZA DALBEN",
-   "data_consulta": "2022-09-12"
+   "data_consulta": "2022-09-12",
+   "email": "carlos.vicente@sumare.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -250,7 +251,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "patricia.schiavinatto@sumare.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "frederico.almeida@sumare.sp.gov.br"
   }
  ],
  "lidos": [
@@ -298,6 +301,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/cf67fb7f0e580bba73f43baf58036f14.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355240/f2017c181d99cbd4b4b0430e27019de5.pdf"
  ],
- "atualizado_em": "2026-12-15T19:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

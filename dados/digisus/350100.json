@@ -42,7 +42,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/7a924cc4d064d632bd91c3d0878ce47e.pdf",
    "secretario": "GIANI MARA DE SOUZA CAVALCANTE",
    "prefeito": "JOSÉ ROBERTO FERRACIN MARQUES",
-   "data_consulta": "2025-03-25"
+   "data_consulta": "2025-03-25",
+   "email": "secretaria.saude@altinopolis.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -92,7 +93,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretaria.saude@altinopolis.sp.gov.br"
   }
  ],
  "lidos": [
@@ -107,6 +109,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350100/f7f86fcb2e3387ecf4b14c1134d54038.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350100/5ceded0cf15a3881ae6b3fbf0a2de2ee.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

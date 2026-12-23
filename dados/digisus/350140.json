@@ -282,7 +282,8 @@
    "prefeito": "ADILSON DE OLIVEIRA LOPES",
    "data_consulta": "2025-06-13",
    "formato": "periodo",
-   "data_registro": "2025-06-13"
+   "data_registro": "2025-06-13",
+   "email": "csalvarodecarvalho@bol.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "laionmuniz50@gmail.com"
   }
  ],
  "lidos": [
@@ -407,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350140/f5b92891a12b7b5bf3b7b00c6c11d666.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350140/fc1a379bdd3bc29e43ba1fc61b706068.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -206,7 +206,8 @@
    "prefeito": "HAMILTON LIMA PAULA",
    "data_consulta": "2024-07-22",
    "formato": "periodo",
-   "data_registro": "2024-07-22"
+   "data_registro": "2024-07-22",
+   "email": "daysonejane@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "anaprcampos@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314030/ec6b19751f29ddb2e258748a0eceb81c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314030/f8dba314e054c499a7443261d82c5e4f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

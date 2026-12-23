@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313750/53901f159a88f4f448846fa0dd95b472.pdf",
    "secretario": "JOVENTINA DA SILVA FERREIRA",
    "prefeito": "EDSON MACHADO DE ANDRADE",
-   "data_consulta": "2023-03-13"
+   "data_consulta": "2023-03-13",
+   "email": "saude@lagoaformosa.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -104,7 +105,8 @@
    "prefeito": "EDSON MACHADO DE ANDRADE",
    "data_consulta": "2024-06-06",
    "formato": "exercicio",
-   "data_registro": "2024-06-06"
+   "data_registro": "2024-06-06",
+   "email": "saude@lagoaformosa.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -164,7 +166,8 @@
    "prefeito": "EDSON MACHADO DE ANDRADE",
    "data_consulta": "2024-08-23",
    "formato": "exercicio",
-   "data_registro": "2024-08-23"
+   "data_registro": "2024-08-23",
+   "email": "thiago.bras@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -316,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lagoaformosa.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -367,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313750/d884c4bc5aa0cd04f19600ecca8a9aa8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313750/e7931662aacc4f80e01eaf598ec24a17.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

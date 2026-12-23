@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352230/6a72e69db417025e99a6c09d4a0f0dc6.pdf",
    "secretario": "JEFERSON RODRIGO BRUN",
    "prefeito": "SIMONE APARECIDA CURRALADAS DOS SANTOS",
-   "data_consulta": "2023-05-10"
+   "data_consulta": "2023-05-10",
+   "email": "gabinete.saudeitapetininiga@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saudeitapetininga@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352230/f302ed78aa5f217c9629ea0320cf64f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352230/f47f14759bb7feff97312b4dca3fefec.pdf"
  ],
- "atualizado_em": "2026-12-15T19:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

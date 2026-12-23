@@ -18,7 +18,8 @@
    "prefeito": "FERNANDO DA COSTA SILVA",
    "data_consulta": "2024-12-10",
    "formato": "periodo",
-   "data_registro": "2024-12-10"
+   "data_registro": "2024-12-10",
+   "email": "saude@naque.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -132,7 +133,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "almeidaariana957@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -188,7 +190,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "baiananaque@gmail.com"
   }
  ],
  "lidos": [
@@ -210,6 +213,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314435/cac5e52a978efd86ac89bcb98ff52cb1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314435/eded9f90dbb4a8d1c97865d5603919e3.pdf"
  ],
- "atualizado_em": "2026-12-15T14:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

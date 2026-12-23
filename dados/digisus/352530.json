@@ -44,7 +44,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "uac.saude@jau.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +199,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@jau.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -234,6 +236,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352530/56d1889f9a5a606a3c5d5db1cb89db72.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352530/7666a1b7278c9b6fd10fb79ac51cc0b4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

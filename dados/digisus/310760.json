@@ -112,7 +112,8 @@
    "prefeito": "NEI ANDRE FREIRE",
    "data_consulta": "2024-11-27",
    "formato": "periodo",
-   "data_registro": "2024-11-27"
+   "data_registro": "2024-11-27",
+   "email": "rosanabjp@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -254,7 +255,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "drogariabjp@gmail.com"
   }
  ],
  "lidos": [
@@ -284,6 +286,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310760/ea103327d43d7adbbd8877bff9eac750.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310760/fdf4344dddc197814e2d724f45250351.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

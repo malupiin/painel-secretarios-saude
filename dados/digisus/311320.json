@@ -128,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311320/22b1cb48ff8868ecfd6f6ff5fc57420a.pdf",
    "secretario": "JOSE CARLOS TEIXEIRA JUNIOR",
    "prefeito": "WASHINGTON LUIZ GRAVINA TEIXEIRA",
-   "data_consulta": "2024-09-30"
+   "data_consulta": "2024-09-30",
+   "email": "setorcontabil@carandai.mg.gv.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -156,7 +157,8 @@
    "prefeito": "WASHINGTON LUIZ GRAVINA TEIXEIRA",
    "data_consulta": "2025-03-29",
    "formato": "periodo",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "setorcontabilpmc@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -234,7 +236,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "denilson112020@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -279,6 +282,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311320/f937a9870f98650652cbc6ef485000df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311320/fd3fac47a762af3cb380cf671abb6a6f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

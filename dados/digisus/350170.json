@@ -258,7 +258,8 @@
    "prefeito": "DIRCEU BRAS PANO",
    "data_consulta": "2025-06-02",
    "formato": "periodo",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "saude.ubs@americobrasiliense.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -282,7 +283,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "dirce.adm@americobrasiliense.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -334,6 +336,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350170/cfb92d3c192c12d562ba2f914b77c07e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350170/f23849076a2c7838003a610bf01a6dfc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

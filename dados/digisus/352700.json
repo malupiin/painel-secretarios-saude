@@ -148,7 +148,8 @@
    "prefeito": "LUCIANO FRANCISCO DE GODOI LOPES",
    "data_consulta": "2025-03-25",
    "formato": "periodo",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "dir.saude@lindoia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -178,7 +179,8 @@
    "prefeito": "LUCIANO FRANCISCO DE GODOI LOPES",
    "data_consulta": "2025-06-28",
    "formato": "periodo",
-   "data_registro": "2025-06-28"
+   "data_registro": "2025-06-28",
+   "email": "gestao.saude@lindoia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -223,6 +225,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/6abda9af930a50bedf279a129c9ac9ad.pdf",
+   "secretario": "JESSICA DAIANE FORMAGIO",
+   "prefeito": "LUCIANO FRANCISCO DE GODOI LOPES",
+   "email": "dir.saude@lindoia.sp.gov.br",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/c925c7a473ddcb76efd47e27bc367b7e.pdf",
@@ -234,7 +251,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dir.saude@lindoia.sp.gov.br"
   }
  ],
  "lidos": [
@@ -248,6 +266,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/3d969a7c0ac17e7b05a037047cada82f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/4f5081084976c1fe479ddd24e2db75e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/560bb946f64f7ee828a06681b21487f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/6abda9af930a50bedf279a129c9ac9ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/7782aafc157f2630b9b83a5d0c14d6ae.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/84776ca303fb5bf2f960de872ffac033.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/8873d1a7c0b7ff6808ff65dd2eb74dec.pdf",
@@ -260,6 +279,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/e6b6c0f4e64a62018896bf755f8dfbdb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352700/e70621e2a54da4a6b1cbc0702af2937b.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

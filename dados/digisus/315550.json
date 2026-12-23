@@ -190,7 +190,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315550/a409b3f3b62153d8a20d30fb0d1cfaf6.pdf",
    "secretario": "MARCIA ELAINE SILVA",
    "prefeito": "VALDEMIR DIOGENES DA SILVA",
-   "data_consulta": "2025-06-17"
+   "data_consulta": "2025-06-17",
+   "email": "melainesilva@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smsrioparanaiba@yahoo.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsrioparanaiba@yahoo.com"
   }
  ],
  "lidos": [
@@ -349,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/e8451db79eb0f350709140c7134037fe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315550/ef2f5010c64a48d3f9188783ff305880.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

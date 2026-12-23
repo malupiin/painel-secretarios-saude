@@ -196,7 +196,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314810/c3c48d498a6cf94ea49f729ae19d97c5.pdf",
    "secretario": "FABIANA DE OLIVEIRA BUSTAMANTE",
    "prefeito": "DEIRO MOREIRA MARRA",
-   "data_consulta": "2024-09-30"
+   "data_consulta": "2024-09-30",
+   "email": "saude@patrocinio.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -204,7 +205,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314810/d0269598f7c805c9d62773173dd09b91.pdf",
    "secretario": "LUIZ EDUARDO SALOMAO MENDONCA",
    "prefeito": "DEIRO MOREIRA MARRA",
-   "data_consulta": "2025-03-11"
+   "data_consulta": "2025-03-11",
+   "email": "saude@patrocinio.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudepc@patrocinio.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -354,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314810/e759b5d4d1561698dc0fa827edaee10a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314810/f2059d11eeea8caa1cb329ffd5cb4373.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

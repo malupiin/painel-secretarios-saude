@@ -40,7 +40,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311340/4007549edca001952b55df6e6d1ad3a0.pdf",
    "secretario": "ERICK GONCALVES SILVA",
    "prefeito": "WELINGTON MOREIRA DE OLIVEIRA",
-   "data_consulta": "2023-11-30"
+   "data_consulta": "2023-11-30",
+   "email": "erickbiologo@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -198,7 +199,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311340/2f4639efe1bd2894b6f1808699f0ae68.pdf",
    "secretario": "GILBERTO EVANGELISTA DE OLIVEIRA",
    "prefeito": "WELINGTON MOREIRA DE OLIVEIRA",
-   "data_consulta": "2024-12-17"
+   "data_consulta": "2024-12-17",
+   "email": "secretaria@saude.caratinga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -214,7 +216,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311340/bb9ef227c450be450b4045041f078cee.pdf",
    "secretario": "SIMONE SOARES GOMES AVELINO",
    "prefeito": "WELINGTON MOREIRA DE OLIVEIRA",
-   "data_consulta": "2025-04-16"
+   "data_consulta": "2025-04-16",
+   "email": "saude4@saude.caratinga.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -254,7 +257,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@caratinga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -310,7 +314,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "pbunec@gmail.com"
   }
  ],
  "lidos": [
@@ -349,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311340/e2ab33c2781ad77cf8aebee3b6b06779.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311340/f6f989a1f7e3cae5c520a0030dded2f4.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

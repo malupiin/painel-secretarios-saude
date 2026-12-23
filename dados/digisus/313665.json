@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313665/eee2c37ab3e5395c37b52e7456054eb0.pdf",
    "secretario": "AMELIA AUGUSTA DA SILVA",
    "prefeito": "ANTONIO ADONIS PEREIRA",
-   "data_consulta": "2024-04-18"
+   "data_consulta": "2024-04-18",
+   "email": "compras.saudejuatuba@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -94,7 +95,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313665/4f9f782de50c994bcd3ab05cd6cfd565.pdf",
    "secretario": "MAGDO HELDER MARQUES",
    "prefeito": "ANTONIO ADONIS PEREIRA",
-   "data_consulta": "2024-05-27"
+   "data_consulta": "2024-05-27",
+   "email": "compras.saude@juatuba.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -142,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313665/5ee71d65de26a4cf778c1f7f318534d9.pdf",
    "secretario": "PEDRO HENRIQUE NUNES DE OLIVEIRA",
    "prefeito": "ANTONIO ADONIS PEREIRA",
-   "data_consulta": "2025-03-14"
+   "data_consulta": "2025-03-14",
+   "email": "compras.saude@juatuba.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -282,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@juatuba.mg.gov.br"
   }
  ],
  "lidos": [
@@ -315,6 +319,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313665/ecddeda0fb486c36d1356663a4e0c7ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313665/eee2c37ab3e5395c37b52e7456054eb0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

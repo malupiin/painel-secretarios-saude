@@ -300,7 +300,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@florestal.mg.gov.br"
   }
  ],
  "lidos": [
@@ -334,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312600/ea92d158799a767685f939a320e6c5b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312600/fe5507b7d846df4793d4edd0818878b2.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

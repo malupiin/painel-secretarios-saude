@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350970/b1ae562c78a524c41b6c26785b1c86f2.pdf",
    "secretario": "MARCUS VINICIUS MAIA DE REZENDE",
    "prefeito": "MARCELO PADOVAN",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "rezende.marcus@uol.com.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350970/13da6704e5c1c96581e49b894493ce8f.pdf",
    "secretario": "ANDREA GONCALVES REIS",
    "prefeito": "MARCELO PADOVAN",
-   "data_consulta": "2025-02-27"
+   "data_consulta": "2025-02-27",
+   "email": "saude@camposdojordao.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@camposdojordao.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -367,6 +370,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350970/f8b27e580c6c3261390b9cf67ae6fa8d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350970/fff25d369902fc96ac8c441a161c384f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

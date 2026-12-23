@@ -188,7 +188,8 @@
    "prefeito": "HAMILTON DE MOURA FILHO",
    "data_consulta": "2025-08-06",
    "formato": "periodo",
-   "data_registro": "2025-08-06"
+   "data_registro": "2025-08-06",
+   "email": "elisleleno@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cassianaff@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -330,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313260/f9f7a17802e87769e642606ead0841e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313260/fdd4f9bea15e30d450ad397cd4cee765.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

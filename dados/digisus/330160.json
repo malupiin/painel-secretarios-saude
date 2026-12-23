@@ -154,7 +154,8 @@
    "prefeito": "FABR¿CIO LUIZ LIMA AYRES",
    "data_consulta": "2024-08-22",
    "formato": "periodo",
-   "data_registro": "2024-08-22"
+   "data_registro": "2024-08-22",
+   "email": "diogocarino@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "robsoncalvo@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -452,7 +454,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "robsoncalvo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -480,7 +483,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rcalvo135@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -539,6 +543,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/f69b8552e82b2165ed49a5e777ef9c2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330160/fe28255c587119eca61c97e9f35be70f.pdf"
  ],
- "atualizado_em": "2026-12-15T14:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

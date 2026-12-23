@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353320/d906c04e9275ca29f4f8776a5251a98c.pdf",
    "secretario": "ANDREA PEREIRA DOS SANTOS PANIZO",
    "prefeito": "FERNANDO MACCHI SANTANA",
-   "data_consulta": "2023-03-03"
+   "data_consulta": "2023-03-03",
+   "email": "santos_panizo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "liamar.ap.masselani@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -332,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353320/f4b576d1b5ebc8625e066cf4b754cf2b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353320/fa8e3317e288c9cb63b9c97aeb0b0f65.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

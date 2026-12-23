@@ -180,7 +180,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@senhoradosremedios.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -236,7 +237,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "andreiacdamasceno2017@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@senhoradosremedios.mg.gov"
   },
   {
    "documento": "1º RDQA 2026",
@@ -376,7 +379,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@senhoradosremedios.mg.gov.br"
   }
  ],
  "lidos": [
@@ -417,6 +421,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316620/fc325f7039742feaea200ea5017c9330.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316620/ff566147446ea6919b7c79ac7f893da2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

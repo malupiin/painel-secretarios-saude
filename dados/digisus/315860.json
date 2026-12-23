@@ -32,7 +32,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "contabilidade@santanadodeserto.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -60,7 +61,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@santanadodeserto.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -85,6 +87,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/caf8f586f6b43b20f7698cd627178cc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315860/d6f4b8cee40cc61f9451e571d4a75f81.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

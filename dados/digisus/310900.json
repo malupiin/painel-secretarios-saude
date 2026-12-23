@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310900/1b8a70141dd8b0554200d8b55bcbf719.pdf",
    "secretario": "EDUARDO DINIZ CALLEGARI",
    "prefeito": "AVIMAR DE MELO BARCELOS",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "gabinete.saude@brumadinho.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cinthyapedrosa@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310900/f765d1c4d3a9fe29a6e20758169d6ae4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310900/fb2a9b12df92f4ac0af05f760d5a7831.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

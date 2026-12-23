@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316820/c659ed231a1ea3d86e59189d1bdbe0e7.pdf",
    "secretario": "CECILIA LUCAS E SILVA",
    "prefeito": "VANDERLEI CASSIANO DE RESENDE",
-   "data_consulta": "2025-05-27"
+   "data_consulta": "2025-05-27",
+   "email": "wfacontabilidade@live.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -194,7 +195,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "wfacontabilidade@live.com"
   }
  ],
  "lidos": [
@@ -220,6 +222,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316820/e2585964e41201952de66ea56bd34c5c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316820/e907536cad4cc45a73b35eaa8d59a8be.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

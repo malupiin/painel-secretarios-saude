@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/f3ddfbf94a158e3694988ad6c50c3e85.pdf",
    "secretario": "LUCIANA APARECIDA NAZAR ARANTES",
    "prefeito": "JOSE LUIZ PEREZ",
-   "data_consulta": "2023-10-18"
+   "data_consulta": "2023-10-18",
+   "email": "saude@brodowski.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "betto.loppes@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -244,6 +246,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/f3ddfbf94a158e3694988ad6c50c3e85.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350780/f8c97a94328da981e329b4b2724b6b14.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353325/2c3cdb6b1d039a1ecba45574b4337d6a.pdf",
    "secretario": "FLAVIO VEDOVATO ARANTES",
    "prefeito": "PAULO CESAR DIAS PINHEIRO",
-   "data_consulta": "2025-03-12"
+   "data_consulta": "2025-03-12",
+   "email": "contabilidade@novais.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@novais.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353325/cf062c64b422e444947a2ba9b8fcfdbd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353325/fc08b1a5200efe0d5c7a4cefafe81d9d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

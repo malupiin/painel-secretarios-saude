@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316443/b5dc0ca22ece20ac5ef6d9b353a20b6d.pdf",
    "secretario": "IASMIN PIZZIOLO DE ALMEIDA",
    "prefeito": "ARCEDINO JOSE DE ALMEIDA",
-   "data_consulta": "2023-09-13"
+   "data_consulta": "2023-09-13",
+   "email": "iasminp@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "flavia.mbr@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -361,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316443/de64e749f1a3809ae24b1d75c262556d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316443/ff1f641db2b14e68b5af42d15fa77c1c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

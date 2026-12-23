@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310660/83e89c81b5d0e0f172385a625995e0a0.pdf",
    "secretario": "GUIOR ANDRADE DA SILVA",
    "prefeito": "ARISTIDES ANGELO ROSSI DEPOLO",
-   "data_consulta": "2023-08-21"
+   "data_consulta": "2023-08-21",
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -180,7 +181,8 @@
    "prefeito": "ARISTIDES ANGELO ROSSI DEPOLO",
    "data_consulta": "2025-04-08",
    "formato": "periodo",
-   "data_registro": "2025-04-08"
+   "data_registro": "2025-04-08",
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -300,7 +302,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -364,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310660/f3e681d7923fb45d569e2f7808010c57.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310660/f4f34aae5090121e2b7b5d00390b1865.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

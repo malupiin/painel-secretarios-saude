@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/6d99392f3541882d5efc940d8893bc46.pdf",
    "secretario": "ROJANIA BORDONE DE FARIA",
    "prefeito": "WILMA PEREIRA MAFRA RIBEIRO",
-   "data_consulta": "2023-12-22"
+   "data_consulta": "2023-12-22",
+   "email": "saudesbl@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -313,6 +314,21 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/ea3756cddd8e51bb46a82d08a6e9c507.pdf",
+   "secretario": "MARCOS JOSE VIANA",
+   "prefeito": "JOSE GERALDO DE OLIVEIRA",
+   "email": "marcoss-viana@hotmail.com",
+   "data_consulta": "2026-05-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -345,10 +361,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/baed5465837797e1ca36dfa65cf90dea.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/cd3e09108713fa5e7f6b2cd502a2a17f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/dadd606e5be693c69f9f4a5f0d125a81.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/ea3756cddd8e51bb46a82d08a6e9c507.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/ec87779ecbe1fb1e807011f9ebe50687.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/f97947c9fbca5750b55b6ca78569e695.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315725/fed4d9509796e47642a1b0bb22cf5af5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

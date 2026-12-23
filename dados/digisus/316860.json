@@ -320,7 +320,8 @@
    "prefeito": "DANIEL BATISTA SUCUPIRA",
    "data_consulta": "2025-03-06",
    "formato": "periodo",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "andreiahirle@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -491,6 +492,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/42a0cbef74de0c7119ddc795955bbd6e.pdf",
+   "secretario": "CICERO MARCELO SARAIVA SANTANA",
+   "prefeito": "FABIO MARINHO DOS SANTOS",
+   "email": "cicerosaraivasantana@gmail.com",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-06-01",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -519,6 +535,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/2fb9eb14ba697e85fe3b7e13a7088cb4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/350954ce6ec297c97dc095da0877be78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/3a64ad144db3e641eac7f7828381cda8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/42a0cbef74de0c7119ddc795955bbd6e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/478a2085fab99e06ff7866930d867b02.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/5f784af61951cac720c07ea173c41047.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/694648a339d9ecf445c7f112894215d0.pdf",
@@ -548,6 +565,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/fac4e0fa9c80f3642a005b95c852d009.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316860/fdab4a69cfc35feb6c0aaf7af1ebd634.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

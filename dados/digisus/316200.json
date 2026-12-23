@@ -216,7 +216,8 @@
    "prefeito": "BRIAN MENDES DRAGO",
    "data_consulta": "2024-09-16",
    "formato": "periodo",
-   "data_registro": "2024-09-16"
+   "data_registro": "2024-09-16",
+   "email": "saude@saogoncalodosapucai.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -258,7 +259,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@saogoncalodosapucai.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -338,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/d86193e8fb5c4637dad2d478c88df329.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316200/e61915ce2887a00079355999a91e9ba8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

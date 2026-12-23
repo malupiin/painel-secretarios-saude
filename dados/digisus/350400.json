@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350400/dfcb0b67430db95d2e60e1b2a74e2eca.pdf",
    "secretario": "CRISTIANI SILVERIO DE ANDRADE BUSSINATI",
    "prefeito": "JOSÉ APARECIDO FERNANDES",
-   "data_consulta": "2024-11-18"
+   "data_consulta": "2024-11-18",
+   "email": "cristiani@femanet.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -194,7 +195,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350400/5294c8f1b9bb5807472e3785eccfc610.pdf",
    "secretario": "ALMIR MARTINES MORENO",
    "prefeito": "JOSÉ APARECIDO FERNANDES",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "almirmoreno27@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "amanda.mailio@saude.assis.sp.gov.br"
   }
  ],
  "lidos": [
@@ -322,6 +325,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350400/e40e0698099596d6dd65889030b7e5a8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350400/f27633961b600a29b88690d030c5009d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330560/b8a3438b6cce5e35555974ebfa6705b2.pdf",
    "secretario": "IBSON CARVALHO DAMES JUNIOR",
    "prefeito": "MAIRA BRANCO MONTEIRO",
-   "data_consulta": "2023-03-29"
+   "data_consulta": "2023-03-29",
+   "email": "juniordames@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -22,7 +23,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330560/3bdd6315f7bd68f0d813a9262ae636cc.pdf",
    "secretario": "THAIS DE OLIVEIRA GLASER",
    "prefeito": "MAIRA BRANCO MONTEIRO",
-   "data_consulta": "2024-09-13"
+   "data_consulta": "2024-09-13",
+   "email": "thais.glasernovo@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -64,7 +66,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "dr.willianpoliciano@gmail.com"
   }
  ],
  "lidos": [
@@ -75,6 +78,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330560/e6a4fee033fb17f1c9a21071bc93eb66.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330560/fc3ac52323370f11ca0936dcd30ea343.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

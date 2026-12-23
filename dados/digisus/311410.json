@@ -302,7 +302,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@carmodeminas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -336,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/f59b6e01f2522464c696a45e5f2b9e78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311410/fdd7e19c6a966378b355e624061cc980.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

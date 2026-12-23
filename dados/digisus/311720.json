@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/e4e58d401415d18e8a24ad6d2eaa8f7f.pdf",
    "secretario": "FLAVIA RENATA PEREIRA",
    "prefeito": "BENEDITO CARLOS PEREIRA",
-   "data_consulta": "2024-04-03"
+   "data_consulta": "2024-04-03",
+   "email": "saude@conceicaodaspedras.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -70,7 +71,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/c103cf7e71a0a0aaee383ebfca64ff46.pdf",
    "secretario": "THAIS APARECIDA ALMEIDA",
    "prefeito": "BENEDITO CARLOS PEREIRA",
-   "data_consulta": "2025-02-25"
+   "data_consulta": "2025-02-25",
+   "email": "saude@conceicaodaspedras.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -151,6 +153,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/d7989a2894ecc2b464356ba4292d9362.pdf",
+   "secretario": "ERICA ALEXSANDRA FARIA SILVA",
+   "prefeito": "BENEDITO CARLOS PEREIRA",
+   "email": "sescsaudepedra@gmail.com",
+   "data_consulta": "2026-12-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/cd137938bb52ed83b583fb816c072312.pdf",
+   "secretario": "ERICA ALEXSANDRA FARIA SILVA",
+   "prefeito": "BENEDITO CARLOS PEREIRA",
+   "email": "sescsaudepedra@gmail.com",
+   "data_consulta": "2026-12-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -167,10 +199,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/7ffdc18635ac98b5adc84af27a3dbf77.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/8354fcffef4801dd8096721ac60be574.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/c103cf7e71a0a0aaee383ebfca64ff46.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/cd137938bb52ed83b583fb816c072312.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/d5329356a1a8e692de09acef5c14f1d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/d7989a2894ecc2b464356ba4292d9362.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/e10ee7fa878199a9726b6555e7248fff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311720/e4e58d401415d18e8a24ad6d2eaa8f7f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -170,7 +170,8 @@
    "prefeito": "JOSE ROBERTO GARIFF GUIMARAES",
    "data_consulta": "2024-09-24",
    "formato": "exercicio",
-   "data_registro": "2024-09-24"
+   "data_registro": "2024-09-24",
+   "email": "vanildagoiabal@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -188,7 +189,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316340/72b4f58c0db5e23d94bf02d98e1c4f49.pdf",
    "secretario": "GERLANE FERREIRA GOMES",
    "prefeito": "JOSE ROBERTO GARIFF GUIMARAES",
-   "data_consulta": "2025-04-15"
+   "data_consulta": "2025-04-15",
+   "email": "saude@saojosedogoiabal.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -322,7 +324,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "convenio@saojosedogoiabal.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joseadrianolayer@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -405,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316340/f2b0deac1b5d07546dfe339d005ed1c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316340/fc99381eb958b41a04651496ccf165ae.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -346,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@arceburgo.gov.br"
   }
  ],
  "lidos": [
@@ -382,6 +383,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310410/ef65f728f259ce0fab1546bcfb56c4a4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310410/fe65e62a65ba62b1a8648e0387473a83.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

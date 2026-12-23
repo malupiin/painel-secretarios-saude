@@ -282,7 +282,8 @@
    "prefeito": "ANTONIO MARCOS BATISTA PEREIRA",
    "data_consulta": "2025-06-05",
    "formato": "periodo",
-   "data_registro": "2025-06-05"
+   "data_registro": "2025-06-05",
+   "email": "jose.17598@santanadeparnaiba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -380,7 +381,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "maria.42819@santanadeparnaiba.sp.gov.br"
   }
  ],
  "lidos": [
@@ -420,6 +422,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354730/f43d9e4668232d7d4c4343b84bfbdcf4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354730/fc2dda2de22a78d8da424daeb1a49d0b.pdf"
  ],
- "atualizado_em": "2026-12-15T14:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

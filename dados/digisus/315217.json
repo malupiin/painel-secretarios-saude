@@ -160,7 +160,8 @@
    "prefeito": "LEANDRO RAMOS SANTANA",
    "data_consulta": "2025-06-27",
    "formato": "periodo",
-   "data_registro": "2025-06-27"
+   "data_registro": "2025-06-27",
+   "email": "saudepvolantes@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -282,7 +283,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edilaniasms@yahoo.com"
   }
  ],
  "lidos": [
@@ -316,6 +318,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315217/da57d5cfff3c6a9bf93dd7cd7515dbb3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315217/fd951eec6ce044c4d7d13c40e098ac00.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

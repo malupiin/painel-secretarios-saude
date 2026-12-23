@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/99557d432b471cf5ff4238c4bdff3eb9.pdf",
    "secretario": "TATIANA CAROLINE AMARAL",
    "prefeito": "P¿TALA GON¿ALVES LACERDA",
-   "data_consulta": "2024-04-25"
+   "data_consulta": "2024-04-25",
+   "email": "f_zanetti@homtail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -166,7 +167,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350850/24b8427ba32a9963189858e100a4725a.pdf",
    "secretario": "FERNANDO LUIZ PIRINO ZANETTI",
    "prefeito": "P¿TALA GON¿ALVES LACERDA",
-   "data_consulta": "2025-03-25"
+   "data_consulta": "2025-03-25",
+   "email": "f_zanetti@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -223,6 +225,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/e56246dfd83396832f355e479501a03f.pdf",
+   "secretario": "IOLANDA KOBA DE MOURA",
+   "prefeito": "YAN LOPES DE ALMEIDA",
+   "email": "ti.smscacapava@gmail.com",
+   "data_consulta": "2026-12-18",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/150f8a834eb00795f943fcdedfe5d3db.pdf",
+   "secretario": "IOLANDA KOBA DE MOURA",
+   "prefeito": "YAN LOPES DE ALMEIDA",
+   "email": "ti.smscacapava@gmail.com",
+   "data_consulta": "2026-12-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -233,6 +265,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350850/7f180ee1f4efe2c820319ef13464e3f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350850/abbf84bce285d58a999e19dd0bd1a12d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/05ef99e8af1f303feaacca6d34f21ee0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/150f8a834eb00795f943fcdedfe5d3db.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/3e1021568765ec71beaf950208c376ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/44313af1e55217700f1d2e0e1c3814fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/4f7811fc8b4e9f68058a4247601be804.pdf",
@@ -249,9 +282,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/c016bc31574711ac7ebd98abdf1e7aea.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/c9a6cadf9d27c57092f31fce2a6d8e82.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/d2461fcfcab9e7eea3a4aeb45e468562.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/e56246dfd83396832f355e479501a03f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/f15010eb70b6bad2df6fe671953a0dba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350850/febc9195c15cff45c9471d31e0ead316.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

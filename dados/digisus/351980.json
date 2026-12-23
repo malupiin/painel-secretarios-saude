@@ -226,7 +226,8 @@
    "prefeito": "APARECIDA SALISSO",
    "data_consulta": "2025-06-24",
    "formato": "periodo",
-   "data_registro": "2025-06-24"
+   "data_registro": "2025-06-24",
+   "email": "saudediretoria@icem.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudediretoria@icem.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -287,6 +289,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351980/fd346fb9f310a6d2da4a65a8a2096611.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351980/fd4af038d1b8fc9f5a29df1827d41d4a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/7649d6d59ef8eb792a4e4287702ad503.pdf",
    "secretario": "VALDECI PEREIRA DA SILVA JUNIOR",
    "prefeito": "VANTOIL MEDEIROS MARTINS",
-   "data_consulta": "2023-05-02"
+   "data_consulta": "2023-05-02",
+   "email": "adv.vjunior@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -89,6 +90,17 @@
    "data_consulta": "2024-02-21"
   },
   {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/714f231f60cae36a2e96541d4f662366.pdf",
+   "secretario": "CARLA CRISTINA ALVES VALLE FREIRE",
+   "prefeito": "VANTOIL MEDEIROS MARTINS",
+   "email": "carlavalle000@gmail.com",
+   "data_consulta": "2024-02-21",
+   "formato": "periodo",
+   "data_registro": "2024-02-21"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2024-05-16",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/9dfa46cc692653019aa43af9a21ae9fa.pdf",
@@ -111,6 +123,17 @@
    "secretario": "CARLA CRISTINA ALVES VALLE FREIRE",
    "prefeito": "VANTOIL MEDEIROS MARTINS",
    "data_consulta": "2024-06-18"
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/3bc14d0038e5e2eef8a8454af75bd93b.pdf",
+   "secretario": "CARLA CRISTINA ALVES VALLE FREIRE",
+   "prefeito": "VANTOIL MEDEIROS MARTINS",
+   "email": "carlavalle000@gmail.com",
+   "data_consulta": "2024-06-18",
+   "formato": "periodo",
+   "data_registro": "2024-06-18"
   },
   {
    "documento": "RAG 2024",
@@ -173,6 +196,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/9d040f3583ed85214b5821190062a35d.pdf",
+   "secretario": "KARIN NETTO DE CASTRO",
+   "prefeito": "FABIO DE OLIVEIRA COSTA",
+   "email": "karinnetto.ig@gmail.com",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-09-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/3fa68d5456dbb38b49eaf2cb459aec6a.pdf",
@@ -195,21 +233,25 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/047e93169d3635868bc8b12299db1740.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/2b249cb1d7a81d541d8e76ea4166f729.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/39565563dcce880296876ac3c4094f53.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/3bc14d0038e5e2eef8a8454af75bd93b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/3fa68d5456dbb38b49eaf2cb459aec6a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/4ef7aca8d3e7e9ebe2c430a74d0d7b98.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/5a0acc5265de553b42f4193f83afb12e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/5a8ecd8a5870512f5ae9578e4c7ba57d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/5d8cf177941abdbff5789617429d6061.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/6335a3a2cd0b0717a30af66b93eeb95b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/714f231f60cae36a2e96541d4f662366.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/7649d6d59ef8eb792a4e4287702ad503.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/803a9536980cdc9060a6b2f4e094781b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/98b1f9d4a9321783f83c19b96cf5a7ee.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/9d040f3583ed85214b5821190062a35d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/9dfa46cc692653019aa43af9a21ae9fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/aad4263f64cc088a24fdf96010486ecd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/bf92a0c2a2bca82c1483de7d0933eda8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/c52b4eb72ba99af16222f9880d99e59c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330187/fb8633e530a5996d9fd268e710c6ffb9.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

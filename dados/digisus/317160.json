@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317160/1635f5252292283734dc2dafd0cd83f1.pdf",
    "secretario": "GUILHERME CELESTINO RAMOS LEMES",
    "prefeito": "DIOGÉNES TIMO SILVA",
-   "data_consulta": "2025-02-13"
+   "data_consulta": "2025-02-13",
+   "email": "saude@virgemdalapa.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -168,7 +169,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeitura@virgemdalapa.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -204,6 +206,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/e89a1288924780d2bdbcc5c208b48de4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317160/f743d33beb8f23684c93e70a4f1f86f9.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/5405fdac99b2fe892cbea93d388694ac.pdf",
    "secretario": "JOAO BATISTA ORTOLAN",
    "prefeito": "WILSON FERNANDES PIRES FILHO",
-   "data_consulta": "2022-09-11"
+   "data_consulta": "2022-09-11",
+   "email": "secretariadasaude@sertaozinho.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -110,7 +111,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/2f4adca2d4014b4286945550dbefc818.pdf",
    "secretario": "MARIA SORAIA AMEIXOEIRO STELLA",
    "prefeito": "WILSON FERNANDES PIRES FILHO",
-   "data_consulta": "2024-04-09"
+   "data_consulta": "2024-04-09",
+   "email": "secretariadasaude@sertaozinho.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -186,7 +188,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/f47c914e2d54c16120e96c6bc08178b7.pdf",
    "secretario": "PATRICIA MARQUES MORASQUI",
    "prefeito": "WILSON FERNANDES PIRES FILHO",
-   "data_consulta": "2025-03-11"
+   "data_consulta": "2025-03-11",
+   "email": "secretariadasaude@sertaozinho.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -338,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.adjunto@sertaozinho.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -408,6 +412,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/fd0d790dc60c25a5ca91accbd7d971fc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355170/feb2bc5d772ffdfb9afb3e7d2b6d194a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

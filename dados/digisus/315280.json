@@ -18,7 +18,8 @@
    "prefeito": "MARCEL VIEIRA RODRIGUES DA CUNHA",
    "data_consulta": "2022-09-08",
    "formato": "periodo",
-   "data_registro": "2022-09-08"
+   "data_registro": "2022-09-08",
+   "email": "saude@prata.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@prata.mg.gov.br"
   }
  ],
  "lidos": [
@@ -303,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/efbd7490824a24acf91b647923bbb3b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315280/fad156ffbeb643359b046529a7e2d760.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

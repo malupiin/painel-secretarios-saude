@@ -166,7 +166,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316295/34fcab055f47f241da0fdab030a4cef0.pdf",
    "secretario": "CARLOS HENRIQUE FERREIRA ALVES",
    "prefeito": "DIEGO ALVARO DOS SANTOS SILVA",
-   "data_consulta": "2024-09-30"
+   "data_consulta": "2024-09-30",
+   "email": "carloshenriqueenf@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "glauciamcruz@hotmail.com.br"
   }
  ],
  "lidos": [
@@ -357,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316295/cb231037e933068545e6b381951e6313.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316295/d26c6d310883a2776dce0990e5ff5c60.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

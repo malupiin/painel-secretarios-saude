@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315420/8508b4996a3dbdff8eaae9ec26fb44c3.pdf",
    "secretario": "GEORGIA ARAUJO RESENDE",
    "prefeito": "AURELIO SUENES DE RESENDE",
-   "data_consulta": "2022-05-31"
+   "data_consulta": "2022-05-31",
+   "email": "saude@resendecosta.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -30,7 +31,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315420/204076fd3c3ce3b4802ce57ba5f583e6.pdf",
    "secretario": "JOSE LUIZ DE RESENDE",
    "prefeito": "JOS¿ GOUV¿A FILHO",
-   "data_consulta": "2023-03-10"
+   "data_consulta": "2023-03-10",
+   "email": "saude@resendecosta.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosauderc@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -340,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315420/e94560e39d332ea0c0edccc8b9855dbc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315420/f131ceb2659717efcd5ea313c0da77ea.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

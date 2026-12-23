@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353810/db0e1872447411eb5c40a2e203296d4f.pdf",
    "secretario": "MARIA DO CARMO FIGLIOLI TRABUCO",
    "prefeito": "GERALDO FELIPPE JUNIOR",
-   "data_consulta": "2023-03-28"
+   "data_consulta": "2023-03-28",
+   "email": "saude@pindorama.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pindorama.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -324,6 +326,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353810/f4ef4b0b87b9e994a4dc18a5e3382419.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353810/f5391dfdc1d79c4d229b058e337bb9ec.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

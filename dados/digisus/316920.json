@@ -214,7 +214,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@prefeituratombos.mg.gov.br"
   }
  ],
  "lidos": [
@@ -240,6 +241,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316920/d3b60d133f7a30cfba198820cd7d48bb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316920/e109d359c2dca6bdf8ad8174e2096c29.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:52",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

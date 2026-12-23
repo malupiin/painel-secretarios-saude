@@ -306,7 +306,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@riversul.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -373,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354350/f6ab3387a781c9215ab80f94b890943c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354350/fb32172615474f735ac66f31859cf971.pdf"
  ],
- "atualizado_em": "2026-12-15T19:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -180,7 +180,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320190/916b7a47dc9ebdf2d16b06128fb3b4a0.pdf",
    "secretario": "ZULEIDE MARIA CARDOZO",
    "prefeito": "WANZETE KRUGER",
-   "data_consulta": "2024-09-16"
+   "data_consulta": "2024-09-16",
+   "email": "secsau@domingosmartins.es.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@domingosmartins.es.gov.br"
   }
  ],
  "lidos": [
@@ -347,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320190/f346f5a678c8c87213ea97c6aa683ca9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320190/fc3a8a1304ca4bad37d8f66fcf31bdf7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

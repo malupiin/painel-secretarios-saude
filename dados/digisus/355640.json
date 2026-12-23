@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355640/0443baf597bb91146bfb72a51e403247.pdf",
    "secretario": "MARIA HELENA ZAN",
    "prefeito": "AMARILDO DUZI MORAES",
-   "data_consulta": "2025-02-17"
+   "data_consulta": "2025-02-17",
+   "email": "contadora@vgsul.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -134,7 +135,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "mario.merlin@vgsul.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -198,6 +200,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/f039be9740f12607d220ba4638752866.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355640/f5064cd41161d8ae0a35dc3de3eb72ad.pdf"
  ],
- "atualizado_em": "2026-12-15T19:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

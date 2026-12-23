@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312050/9fd7cf2c5f016fc77a874c1aba70dbdd.pdf",
    "secretario": "TERESA VIRGINIA FRANKLIN LUDGERO",
    "prefeito": "RICARDO PEREIRA AZEVEDO",
-   "data_consulta": "2025-04-01"
+   "data_consulta": "2025-04-01",
+   "email": "secretariasaudecristina@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jtadeudasilva@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -315,6 +317,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312050/f6f5bb1ba33bca3995a1bf3130cc03f3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312050/ff2a2d52c42f90e30d09c8bcb9c38314.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

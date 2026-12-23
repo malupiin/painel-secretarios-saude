@@ -128,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320110/5d7f24bc7a748b6117bb43884141ccda.pdf",
    "secretario": "ROGERIO POEYS DOS SANTOS JUNIOR",
    "prefeito": "ANTONIO GUALHANO AZEVEDO",
-   "data_consulta": "2024-03-19"
+   "data_consulta": "2024-03-19",
+   "email": "saude@bomjesus.es.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -230,7 +231,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@bomjesus.es.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -258,7 +260,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "controleinterno@bomjesus.es.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -337,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320110/dbb22dc2b326a03f770522b9d5b15161.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320110/f6701d60fa3a1e0e11f1d19aa53141f7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

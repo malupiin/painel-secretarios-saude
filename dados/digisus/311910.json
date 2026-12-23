@@ -184,7 +184,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/63a73b9d34b356d6198fd0faabfaab95.pdf",
    "secretario": "IOLANDA AUXILIADORA DA SILVA CASTRO",
    "prefeito": "EVALDO PAULO DOS REIS",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "secretaria2saude@yahoo.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "deivson@corinto.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -319,6 +321,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/15fe5301ea6de7ea86d719e36f0fffc6.pdf",
+   "secretario": "MILTON GERALDO DA SILVA",
+   "prefeito": "EVALDO PAULO DOS REIS",
+   "email": "milton.geraldo13@yahoo.com.br",
+   "data_consulta": "2026-12-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -332,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/052f1c9496168fd78efd32eeb6231e0a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/063d9b37f39e275e81014b5424f4e13e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/09cf8c72e4430eb332d0a7f32cf2f66d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/15fe5301ea6de7ea86d719e36f0fffc6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/190bf578ec9edba051ab6d51724d228f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/19c325a83b0e9a15a0288c51256fd9b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/22a7ef433cf9f23b9ed78a9117449b08.pdf",
@@ -355,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/d7aea2dd6aae3408978b0d46741ddc54.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311910/f9ac42c2df333145e521dceef293f7fb.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

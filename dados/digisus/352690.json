@@ -160,7 +160,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352690/62de10b5110cd10009c922b5828f0b41.pdf",
    "secretario": "VITOR SERGIO COUTO DOS SANTOS",
    "prefeito": "MÁRIO CELSO BOTION",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "saude.gabinete@limeira.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -224,7 +225,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "helena.chen@limeira.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -269,6 +271,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352690/ee3925acbb451bda73a9af4c884f8c10.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352690/ff188c2520ab3be01c66924e9a6301e5.pdf"
  ],
- "atualizado_em": "2026-12-15T19:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

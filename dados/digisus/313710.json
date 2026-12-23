@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313710/9f05c213dca9f4a8c96a701ff502a7ae.pdf",
    "secretario": "VIVALDO DONIZETTI ALVES",
    "prefeito": "AURO JOSE PEREIRA",
-   "data_consulta": "2023-11-02"
+   "data_consulta": "2023-11-02",
+   "email": "contabilidade@lagamar.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -110,7 +111,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313710/9bc41f6a01937149fa0e3a5edefe200e.pdf",
    "secretario": "LEILA DE FATIMA DA CRUZ",
    "prefeito": "AURO JOSE PEREIRA",
-   "data_consulta": "2023-11-04"
+   "data_consulta": "2023-11-04",
+   "email": "saude@lagamar.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -190,7 +192,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313710/52fc7e1cd317465262daaf1feefe2d5a.pdf",
    "secretario": "LUIZ ANTONIO RODRIGUES",
    "prefeito": "AURO JOSE PEREIRA",
-   "data_consulta": "2025-05-09"
+   "data_consulta": "2025-05-09",
+   "email": "contabilidade@lagamar.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "hannah.terra.nutri@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -421,6 +425,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313710/dfaee4e214ecc4035f5fb33a0c8abdb2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313710/ed89e58f6a1f6f1dddf7e996620657b2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

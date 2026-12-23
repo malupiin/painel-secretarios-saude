@@ -26,7 +26,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353170/b363b185b024bc70f973e0103b62205a.pdf",
    "secretario": "EVA CRISTINA VILAS BOAS NUNES DA SILVA",
    "prefeito": "EDMAR JOS¿ DE ARA¿JO",
-   "data_consulta": "2024-09-17"
+   "data_consulta": "2024-09-17",
+   "email": "saude@monteirolobato.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -156,7 +157,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353170/13978785bc5543a9d89cbc0896de7a41.pdf",
    "secretario": "ELVIRA REGINA TAMAROZZI",
    "prefeito": "EDMAR JOS¿ DE ARA¿JO",
-   "data_consulta": "2025-01-07"
+   "data_consulta": "2025-01-07",
+   "email": "saude@monteirolobato.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -238,7 +240,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@monteirolobato.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -312,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353170/f9b1e16e8c60c00d06c8c17c12de8e81.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353170/fd3984a7205193df9ee23edc26bba1ce.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

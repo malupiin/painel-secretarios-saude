@@ -154,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316440/2a269b7577191b3425f90c0cf4a0653d.pdf",
    "secretario": "MARIO GUSTAVO DO NASCIMENTO",
    "prefeito": "RONALDO LAURINDO BUENO",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "mariogustavo78@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude.belavista@gmail.com"
   }
  ],
  "lidos": [
@@ -325,6 +327,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316440/e7db5fd3dae6988f4d1f73019d9a85e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316440/ed6971a2d7ceaedc09615156aa62918b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

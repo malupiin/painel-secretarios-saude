@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353270/a3b34367aeb8a9e2e6d4ddd6fe557bd1.pdf",
    "secretario": "SABRINA ELAINE DAS GRACAS BIANCHI MARQUESI",
    "prefeito": "JOS¿ PEDRO RAMPIM",
-   "data_consulta": "2023-12-19"
+   "data_consulta": "2023-12-19",
+   "email": "saude@nipoa.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@nipoa.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -348,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353270/dc1a4478950b6325b883cd0da0db85ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353270/f705fe967da5130e30d97a72e1be89c0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

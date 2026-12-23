@@ -172,7 +172,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355130/94a301f55648e5579fccbcc01ca2bccf.pdf",
    "secretario": "RAFAELA SERVIGNANI CURTI",
    "prefeito": "MANOEL ERANI LEITE MAGALHAES",
-   "data_consulta": "2025-02-07"
+   "data_consulta": "2025-02-07",
+   "email": "nfe@sebastianopolisdosul.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "megcristofoli@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355130/f223e136fc7af0031860d078ade60dff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355130/f48994a97f20aac85e08bbde16ca0c8b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -206,7 +206,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "diretoriasaude@montesiao.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -214,7 +215,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314340/67a56a6cc5554e162c9db32c2abab534.pdf",
    "secretario": "RAFAEL BATISTA DE SOUZA",
    "prefeito": "JOSÉ POCAI JUNIOR",
-   "data_consulta": "2025-06-09"
+   "data_consulta": "2025-06-09",
+   "email": "controle.interno@montesiao.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -242,7 +244,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ppmoreira38@yahoo.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -285,6 +288,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314340/c2bb1e142bbcc15c8a9b484e4fe6fb62.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314340/f804580d322adbe4679ed43333ccabc1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

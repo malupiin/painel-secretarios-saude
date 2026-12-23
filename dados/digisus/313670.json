@@ -104,7 +104,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313670/7c0c935dbd82567ff662d54c1070fd7c.pdf",
    "secretario": "IVAN CHARLES FONSECA CHEBLI",
    "prefeito": "MARIA MARGARIDA MARTINS SALOM¿O",
-   "data_consulta": "2024-05-06"
+   "data_consulta": "2024-05-06",
+   "email": "secretariadesaude@pjf.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -138,7 +139,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313670/36e65b08412e95a82427cc3b207571dd.pdf",
    "secretario": "ALFEU GOMES DE OLIVEIRA JUNIOR",
    "prefeito": "MARIA MARGARIDA MARTINS SALOM¿O",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "secretariadesaude@pjf.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -176,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313670/8b73e1478e4f9abfe1f8a628c6e1759e.pdf",
    "secretario": "ANA LUISA AFONSO GUIMARAES",
    "prefeito": "MARIA MARGARIDA MARTINS SALOM¿O",
-   "data_consulta": "2025-05-30"
+   "data_consulta": "2025-05-30",
+   "email": "secretariadesaude@pjf.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -298,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jonathanftomaz@gmail.com"
   }
  ],
  "lidos": [
@@ -333,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313670/f88ab3546fb1d4651458aa225c3920ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313670/fd1491cee2672fd7f7acfb71f332820b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

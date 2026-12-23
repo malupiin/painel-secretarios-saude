@@ -48,7 +48,8 @@
    "prefeito": "RODRIGO ZACARIAS DOS SANTOS",
    "data_consulta": "2025-06-27",
    "formato": "periodo",
-   "data_registro": "2025-06-27"
+   "data_registro": "2025-06-27",
+   "email": "secretaria@buritama.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saudedir@buritama.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -304,7 +306,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "michelefarina.saude2025@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -351,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350810/e9c1edc1f984740d5d4d207fc095311f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350810/ec10c643cebae6297e6c4b158aafa34b.pdf"
  ],
- "atualizado_em": "2026-12-15T14:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

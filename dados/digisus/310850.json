@@ -158,7 +158,8 @@
    "prefeito": "ANA PEREIRA NETA",
    "data_consulta": "2024-12-27",
    "formato": "exercicio",
-   "data_registro": "2024-12-27"
+   "data_registro": "2024-12-27",
+   "email": "saudebotumirim@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaudebotumirim@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310850/ea152d1102bbe6e09308a13360d3f30d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310850/ed28083fa15769fe66423f0a4636559f.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

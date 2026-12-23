@@ -290,7 +290,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@baraodeantonina.sp.gov.br"
   }
  ],
  "lidos": [
@@ -324,6 +325,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350500/f6626c9ec9ee2e63d8d75dea06f45d7f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350500/fb1a754de3a82bd06eeb1db1a7215baf.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

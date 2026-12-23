@@ -68,7 +68,8 @@
    "periodo_ref": [
     "2022-09-01",
     "2022-12-31"
-   ]
+   ],
+   "email": "saude@piranguinho.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -404,7 +405,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@piranguinho.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -483,6 +485,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315100/d8a0d518048ee9cd32d1cdbb933dce79.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315100/f3dcb2c5db0d7a9d434e1fc4def8b7e7.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

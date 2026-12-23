@@ -217,11 +217,27 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/8f408ad66c13b48cb02722a5204ac524.pdf",
+   "secretario": "KELLY CRISTINA DA COSTA",
+   "prefeito": "JERRI DE SOUZA NEIVA",
+   "email": "kelly.costaantunes@gmail.com",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/4cac5595cb5fa85704f651dd9c5b967e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/4d9845a5c26ab187c6fc14691aa7b178.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/8f408ad66c13b48cb02722a5204ac524.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/a41310f46bbcd2d089c2b823f18d8473.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/b3c215a9a536f2e36d27aebde694d10d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352200/bfb7a68f91c8d4707c2478bee73ff59f.pdf",
@@ -243,6 +259,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352200/e3313be1f118cb65f290d10d2dfe926d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352200/f51284818eb29e7bf9a72855045bd3bc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

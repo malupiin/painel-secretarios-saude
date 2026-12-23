@@ -8,7 +8,8 @@
    "prefeito": "JOSÉ FERNANDO COURA",
    "data_consulta": "2022-06-06",
    "formato": "periodo",
-   "data_registro": "2022-06-06"
+   "data_registro": "2022-06-06",
+   "email": "contador@delfimmoreira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -144,7 +145,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/529df5579eb9aae7f873b91b9aa12382.pdf",
    "secretario": "MARCIA DE OLIVEIRA",
    "prefeito": "EDILBERTO MARQUES DA CRUZ",
-   "data_consulta": "2024-07-24"
+   "data_consulta": "2024-07-24",
+   "email": "contabilidade.delfimmoreira@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fazenda@delfimmoreira.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -356,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/f063f5e47a3de122bf9ad094d4cce387.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312110/f47db616145fb36cd713167e121674a6.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

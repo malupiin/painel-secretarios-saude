@@ -120,7 +120,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/7a9731eb3c70a62c7e63a149e66ac101.pdf",
    "secretario": "ALEX WINGLER LUCAS",
    "prefeito": "VICTOR DA SILVA COELHO",
-   "data_consulta": "2024-05-06"
+   "data_consulta": "2024-05-06",
+   "email": "semus@cachoeiro.es.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -168,7 +169,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320120/b4ae06deed3892685d7cb4d709fcd894.pdf",
    "secretario": "GEDSON ALVES DA SILVA",
    "prefeito": "VICTOR DA SILVA COELHO",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "semus@cachoeiro.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -222,7 +224,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "aline.couto@cachoeiro.es.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -292,7 +295,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "semus@cachoeiro.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -343,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/fea7ae95832d94229b0faf239138b41d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320120/fec3a98e92ca7c7dd4a278e2dcc1067b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:42",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

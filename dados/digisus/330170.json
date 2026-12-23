@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/dbc7e5f56bd91286bb9d83cc5e72dc61.pdf",
    "secretario": "DANIEL CARVALHO PUERTAS DE SOUZA",
    "prefeito": "WASHINGTON REIS DE OLIVEIRA",
-   "data_consulta": "2023-07-19"
+   "data_consulta": "2023-07-19",
+   "email": "fmsduquedecaxias@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -337,6 +338,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/d9e0081b716c99f85eed5af15277377f.pdf",
+   "secretario": "CELIA SERRANO DA SILVA",
+   "prefeito": "JONATHAS REGO MONTEIRO PORTO NETO",
+   "email": "fmsduquedecaxias@gmail.com",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/f32e606b7478231da857c3dc8e6d8a79.pdf",
@@ -391,6 +407,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/b68aac6afebeb92f9aca15c5146a0f47.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/c5a05080461973887fbc4a96ede7e290.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/d7eb9da19825f3ab4dd92cccb9a0db27.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/d9e0081b716c99f85eed5af15277377f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/dbc7e5f56bd91286bb9d83cc5e72dc61.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/dbe124ffc1cc845731f448595bb30263.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/e09cb25a92f9749a5ce80b7ed3f3ca1f.pdf",
@@ -402,6 +419,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/f883f4368e264103726d3cfa3070ace2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330170/f8ccc15021d8c9ec54ba36f4b56aeddd.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

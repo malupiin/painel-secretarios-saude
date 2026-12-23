@@ -156,7 +156,8 @@
    "prefeito": "DANIEL SANTANA BARBOSA",
    "data_consulta": "2024-04-17",
    "formato": "periodo",
-   "data_registro": "2024-04-17"
+   "data_registro": "2024-04-17",
+   "email": "contabilidade@saomateus.es.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -186,7 +187,8 @@
    "prefeito": "DANIEL SANTANA BARBOSA",
    "data_consulta": "2025-02-26",
    "formato": "periodo",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "contabilidade@saomateus.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -196,7 +198,8 @@
    "prefeito": "DANIEL SANTANA BARBOSA",
    "data_consulta": "2025-02-26",
    "formato": "periodo",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "contabilidade@saomateus.es.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -236,7 +239,8 @@
    "prefeito": "MARCUS AZEVEDO BATISTA",
    "data_consulta": "2025-05-05",
    "formato": "periodo",
-   "data_registro": "2025-05-05"
+   "data_registro": "2025-05-05",
+   "email": "mercia.holanda@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +292,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "josielfarmacia@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -330,7 +335,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "robertoborgo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -358,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "flaviab.es@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -414,6 +421,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320490/e76d4a5dde95ddc5c87f5e4bc52fd95c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320490/e79926cecfac423b7a6d3516571fc600.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

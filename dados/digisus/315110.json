@@ -80,7 +80,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/7c0983bab64088969366c9e9d254130d.pdf",
    "secretario": "LARISSA ARLEU GOMES GARCIA",
    "prefeito": "LUIZ HENRIQUE PEREIRA DA COSTA",
-   "data_consulta": "2024-04-17"
+   "data_consulta": "2024-04-17",
+   "email": "sms_pirapetinga@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -96,7 +97,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/5d0761d4c4ca335fb1126a9d599c4e5a.pdf",
    "secretario": "JULIO MARCOS SEVIDANES",
    "prefeito": "LUIZ HENRIQUE PEREIRA DA COSTA",
-   "data_consulta": "2024-04-17"
+   "data_consulta": "2024-04-17",
+   "email": "sms_pirapetinga@yahoo.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -326,7 +328,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cristianegranjacosta@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -383,6 +386,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/d126d1bf7f1f9b845a3d82cd9a526268.pdf",
+   "secretario": "WALASE LAMIN DOS SANTOS",
+   "prefeito": "LUIZ HENRIQUE PEREIRA DA COSTA",
+   "email": "sms@pirapetinga.mg.gov.br",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -415,6 +433,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/9bb586f47af374284aea93d288288d09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/b7dc4c31b3311693e0838321340ab27b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/cb9a41c96e49d495197f596ecffdce6a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/d126d1bf7f1f9b845a3d82cd9a526268.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/e0186db4caf47c5a78b0528fc20004b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/e88d0436a65fd6bab7bc5a8465b218db.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/eaf5ec2fcbd564610658603e52f89fb1.pdf",
@@ -425,6 +444,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/f78475534bf573e76d086c0dcd68910e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315110/fec330eb3659fa89a3eec04ada27df6f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

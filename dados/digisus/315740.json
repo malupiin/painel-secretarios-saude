@@ -26,7 +26,8 @@
    "periodo_ref": [
     "2022-05-01",
     "2022-07-31"
-   ]
+   ],
+   "email": "policlinicasantacruz@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -82,7 +83,8 @@
    "periodo_ref": [
     "2023-01-01",
     "2023-04-30"
-   ]
+   ],
+   "email": "policlinicasantacruz@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -208,7 +210,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "policlinicasantacruz@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -243,6 +246,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315740/9de66141eab83f7475449ca905335f5a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315740/a30bec82a617879d924e4961ca60b512.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

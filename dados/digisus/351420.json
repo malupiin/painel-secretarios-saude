@@ -44,7 +44,8 @@
    "prefeito": "AMÉRICO RIBEIRO DO NASCIMENTO",
    "data_consulta": "2025-01-08",
    "formato": "periodo",
-   "data_registro": "2025-01-08"
+   "data_registro": "2025-01-08",
+   "email": "saudedolcinopolis@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -104,7 +105,8 @@
    "prefeito": "AMÉRICO RIBEIRO DO NASCIMENTO",
    "data_consulta": "2025-01-28",
    "formato": "periodo",
-   "data_registro": "2025-01-28"
+   "data_registro": "2025-01-28",
+   "email": "conalessandro@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -142,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351420/300af93561f7de05cd3ab09ee7e32ab1.pdf",
    "secretario": "AMERICO RIBEIRO DO NASCIMENTO",
    "prefeito": "AMÉRICO RIBEIRO DO NASCIMENTO",
-   "data_consulta": "2025-02-12"
+   "data_consulta": "2025-02-12",
+   "email": "saudedolcinopolis@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -222,7 +225,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@dolcinopolis.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -263,6 +267,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351420/fd4c88dec7b28e78058dcf51e625f418.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351420/ffd6147c408f35f0f1a8cb87c6608a7b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

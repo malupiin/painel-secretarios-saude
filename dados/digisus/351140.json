@@ -194,7 +194,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contadoria@cerqueiracesar.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -222,7 +223,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudecerqueira@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -251,6 +253,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/e263cbf4303a94ed5491e2dd4e32011d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351140/eb778af9b9216f9593fd9adfc5d8c95c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

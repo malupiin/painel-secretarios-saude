@@ -188,7 +188,8 @@
    "prefeito": "LEANDRO JOS¿ JESUS BAPTISTA",
    "data_consulta": "2025-06-24",
    "formato": "periodo",
-   "data_registro": "2025-06-24"
+   "data_registro": "2025-06-24",
+   "email": "hptaiuva@taiuva.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "enfsilvanadg@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -317,6 +319,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355320/e7955489c08af17b8321fcb677218b53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355320/f55dc7482a238e246596b3fd5a6ec847.pdf"
  ],
- "atualizado_em": "2026-12-15T19:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

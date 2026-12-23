@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320470/81bea72053788facddd62f225cea8640.pdf",
    "secretario": "ROBERTO MORANDI",
    "prefeito": "LUCELIA PIM FERREIRA DA FONSECA",
-   "data_consulta": "2022-07-27"
+   "data_consulta": "2022-07-27",
+   "email": "contabilidade@saogabriel.es.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -38,7 +39,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320470/974bc633bdef03cf9e460cba56a0315f.pdf",
    "secretario": "VALTAMIR FARONI",
    "prefeito": "TIAGO ROCHA",
-   "data_consulta": "2023-09-27"
+   "data_consulta": "2023-09-27",
+   "email": "contabilidade@saogabriel.es.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -54,7 +56,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320470/904ec030dc3b0f1c70da4bffd07e5764.pdf",
    "secretario": "FRANCIELI DA ROCHA AVILA",
    "prefeito": "TIAGO ROCHA",
-   "data_consulta": "2023-10-27"
+   "data_consulta": "2023-10-27",
+   "email": "contabilidade@saogabriel.es.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -292,7 +295,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@saogabriel.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -343,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320470/e64185456ba4450fe16057ec4aed739b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320470/eebaad922f7af477605eca969ad125de.pdf"
  ],
- "atualizado_em": "2026-12-15T19:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

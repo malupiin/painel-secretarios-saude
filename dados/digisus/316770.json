@@ -108,7 +108,8 @@
    "prefeito": "ROBERTO MOREIRA RODRIGUES JUNIOR",
    "data_consulta": "2025-04-11",
    "formato": "periodo",
-   "data_registro": "2025-04-11"
+   "data_registro": "2025-04-11",
+   "email": "smssobralia@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -282,7 +283,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "arturaracuai@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -328,6 +330,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316770/f1dbc67ec6a8396c4084967b8c774fb2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316770/fe1e8e108c8223f7b4f8486c500dc581.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

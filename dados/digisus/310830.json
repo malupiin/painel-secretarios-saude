@@ -48,7 +48,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/1b46020959ccdf10c989d46c1d1195d7.pdf",
    "secretario": "CELSO DO AMARAL",
    "prefeito": "AFONSO RAIMUNDO DE SOUZA",
-   "data_consulta": "2023-05-03"
+   "data_consulta": "2023-05-03",
+   "email": "saude@bordadamata.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -80,7 +81,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/ad2443be798a7d2c33b210b735ab88ec.pdf",
    "secretario": "JEFERSON JESSE DA SILVA",
    "prefeito": "AFONSO RAIMUNDO DE SOUZA",
-   "data_consulta": "2023-07-26"
+   "data_consulta": "2023-07-26",
+   "email": "saude@bordadamata.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -198,7 +200,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310830/aaeb8f3ca4e4d092211ed8a47cb4da3c.pdf",
    "secretario": "MAYSA MONTEIRO ROSA",
    "prefeito": "AFONSO RAIMUNDO DE SOUZA",
-   "data_consulta": "2025-03-16"
+   "data_consulta": "2025-03-16",
+   "email": "maysamonteirorosa2009@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -388,7 +391,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadosaude@bordadamata.mg.gov.br"
   }
  ],
  "lidos": [
@@ -431,6 +435,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/f953c425cdc32cd5dba783761b2b7ea4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310830/fd58e522bcd97dcfc31742f6cc48b362.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

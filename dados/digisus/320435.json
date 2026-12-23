@@ -154,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/7a8469079200d6b150fa1c9a6ec112b4.pdf",
    "secretario": "JOSIMARA MARANGONHA LAMEIRA",
    "prefeito": "EDIMILSON SANTO ELIZIARIO",
-   "data_consulta": "2024-11-25"
+   "data_consulta": "2024-11-25",
+   "email": "josimaramarangonha@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -257,6 +258,21 @@
    ]
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/3e2247b28c77d313fe84aa799a66a9cd.pdf",
+   "secretario": "LUCIANA MANTOVANELI AMORIM",
+   "prefeito": "BRUNO PELLA",
+   "email": "luciana.mantovaneli@gmail.com",
+   "data_consulta": "2025-12-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-04",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-07-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/d3b63bc5b3ac29f2f2040550ee68b230.pdf",
@@ -299,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/292fd3a9f1a16007b8a9448666cdfadb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/2b4791530bd08eea4d29b84cef18e321.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/3949cf24ed3f0df9a0a9848d045d4a9e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/3e2247b28c77d313fe84aa799a66a9cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/488f73d3a7b2b2bf668c8858314d17bd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/549a327a5722adb75ec91890e68814f0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/58d0a44a3b89fcf12e0a593b3c7debd2.pdf",
@@ -317,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/d6812554724240de48ea807ce3465bdd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320435/d972b627651f00dc900b226698a92866.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

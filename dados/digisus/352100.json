@@ -112,7 +112,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352100/fa6248d8441327741bbe02df54b24561.pdf",
    "secretario": "SINOMAR SOUSA SENE JUNIOR",
    "prefeito": "LEONARDO ROBERTO FOLIM",
-   "data_consulta": "2024-06-14"
+   "data_consulta": "2024-06-14",
+   "email": "sinomar.sene@ipero.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -144,7 +145,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352100/b964715d6d84be21be9a0bf076cbf158.pdf",
    "secretario": "GILCE MARIA VIDA APARECIDO",
    "prefeito": "LEONARDO ROBERTO FOLIM",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "gilcevida@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +320,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "convenios@ipero.sp.gov.br"
   }
  ],
  "lidos": [
@@ -357,6 +360,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352100/fa6248d8441327741bbe02df54b24561.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352100/faaa567f86de32e70d4488fc8fc8c1a3.pdf"
  ],
- "atualizado_em": "2026-12-15T19:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

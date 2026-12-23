@@ -202,7 +202,8 @@
    "prefeito": "EDER ELOI ALVES PENA",
    "data_consulta": "2025-06-25",
    "formato": "periodo",
-   "data_registro": "2025-06-25"
+   "data_registro": "2025-06-25",
+   "email": "ernanesesp@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@sempeixe.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -338,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316556/f420bf636d6964f2be7f9510a3a2420e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316556/ff28ce63e65f8940fbc856a989fc539a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

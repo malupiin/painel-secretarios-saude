@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351020/cb6c6e016f640695b54d127a2f258020.pdf",
    "secretario": "ROBERTO KAZUSHI TAMURA",
    "prefeito": "JULIO FERNANDO GALV¿O DIAS",
-   "data_consulta": "2025-01-23"
+   "data_consulta": "2025-01-23",
+   "email": "saude@capaobonito.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "enfamilanilins@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -271,6 +273,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351020/e92f9d70216ae258859c7ed9184ea78b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351020/f404eac2c25f8d7a57a4c31aee684a5a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

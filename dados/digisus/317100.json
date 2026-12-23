@@ -120,7 +120,8 @@
    "prefeito": "JACQUES SOARES GUIMARAES",
    "data_consulta": "2024-07-17",
    "formato": "exercicio",
-   "data_registro": "2024-07-17"
+   "data_registro": "2024-07-17",
+   "email": "fazenda@vazante.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -170,7 +171,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317100/defe5d9600d62a9b05c4e717db61dd67.pdf",
    "secretario": "FLAVIO ADEMIR DE MELO",
    "prefeito": "JACQUES SOARES GUIMARAES",
-   "data_consulta": "2025-03-30"
+   "data_consulta": "2025-03-30",
+   "email": "fazenda@vazante.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@vazante.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,6 +397,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317100/dee286c47bca2c6382518ad58ff3fc61.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317100/ee02d47ba28f814cf1fd171c549ef25e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

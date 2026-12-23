@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350610/66621aabe323f3106884a4778428f9b2.pdf",
    "secretario": "SILVERIA MARIA PEIXOTO LAREDO",
    "prefeito": "LUCAS GIBIN SEREN",
-   "data_consulta": "2024-03-16"
+   "data_consulta": "2024-03-16",
+   "email": "ti.gestao@bebedouro.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -244,7 +245,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "dms.diretoria@bebedouro.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -306,6 +308,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/dd079ba407e8f67383ca32edd9280d9b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350610/e372b3a97445c90c378e97f4946f4ac9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

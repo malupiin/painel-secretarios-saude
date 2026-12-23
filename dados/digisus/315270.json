@@ -186,7 +186,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/374fe98dcdab10d04f1d233600b5740a.pdf",
    "secretario": "RILDO COSTA",
    "prefeito": "LESTER REZENDE DANTAS JUNIOR",
-   "data_consulta": "2024-10-25"
+   "data_consulta": "2024-10-25",
+   "email": "saude@prados.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -220,7 +221,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315270/b93b91cc9742299b942f0a01b1673f83.pdf",
    "secretario": "PERLA CRISTINA CHAVES GUERSONI E SILVA",
    "prefeito": "LESTER REZENDE DANTAS JUNIOR",
-   "data_consulta": "2025-03-29"
+   "data_consulta": "2025-03-29",
+   "email": "saude.coordenacao@prados.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -553,6 +555,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f70fd54bcbc5d9db8e38581d17c6f9d1.pdf",
+   "secretario": "RICARDO COSTA",
+   "prefeito": "RILDO COSTA",
+   "email": "saude.coordenacao@prados.mg.gov.br",
+   "data_consulta": "2026-11-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -606,11 +623,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f006b0f3b7eab9dec32ae1a21428aa2b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f08e4f9ab1acf13e6d9e1b053e9e94b8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f0bbbd51844f76bdc7d20bfb627f50f2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f70fd54bcbc5d9db8e38581d17c6f9d1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f9a594297353d60de99f3c6c419b24e6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/f9f30aab00100fbb7b82bfa5624ea4fe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/fa919082b790937b6e909158e4e82c9c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315270/fc3458890385ae630ecb0680da866e6a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

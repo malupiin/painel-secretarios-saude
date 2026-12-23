@@ -26,7 +26,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330370/5c14a298ea4bfc31bfa384ed01024493.pdf",
    "secretario": "ANA CAROLINA BORGES VASCONCELOS",
    "prefeito": "DAYSE DEBORAH ALEXANDRE NEVES",
-   "data_consulta": "2023-01-26"
+   "data_consulta": "2023-01-26",
+   "email": "projetos.pmparaibadosul.rj@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -62,7 +63,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330370/f14928f2e95465ca504b7401bc81d725.pdf",
    "secretario": "RAPHAEL BORGES GOMES",
    "prefeito": "DAYSE DEBORAH ALEXANDRE NEVES",
-   "data_consulta": "2024-03-04"
+   "data_consulta": "2024-03-04",
+   "email": "raphael_borges@yahoo.com"
   },
   {
    "documento": "RAG 2023",
@@ -88,7 +90,8 @@
    "prefeito": "DAYSE DEBORAH ALEXANDRE NEVES",
    "data_consulta": "2024-10-09",
    "formato": "periodo",
-   "data_registro": "2024-10-09"
+   "data_registro": "2024-10-09",
+   "email": "eliz.mafra1@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -116,7 +119,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330370/004247d75f624728f1a44a0f67ef822e.pdf",
    "secretario": "JACQUELINE MARTINS DE JESUS CARVALHO",
    "prefeito": "DAYSE DEBORAH ALEXANDRE NEVES",
-   "data_consulta": "2025-04-14"
+   "data_consulta": "2025-04-14",
+   "email": "jacquelinemjcarvalho@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -255,11 +259,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/f03b217ee0cdb123259ccf72c24892b6.pdf",
+   "secretario": "ANTONIO CARLOS DE CASTILHO BRAZ FILHO",
+   "prefeito": "JULIO DE SOUZA BERNARDES",
+   "email": "smsparaibadosul@gmail.com",
+   "data_consulta": "2026-05-28",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-01",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/e15f3911f8615dbdec9e2812de8f24ab.pdf",
    "secretario": "ANTONIO CARLOS DE CASTILHO BRAZ FILHO",
    "prefeito": "JULIO DE SOUZA BERNARDES",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/49ffd331da67282f0b4bd6e3efa111a0.pdf",
+   "secretario": "ANTONIO CARLOS DE CASTILHO BRAZ FILHO",
+   "prefeito": "JULIO DE SOUZA BERNARDES",
+   "email": "smsparaibadosul@gmail.com",
    "data_consulta": "2026-08-05",
    "formato": "periodo",
    "data_registro": "2026-08-05",
@@ -281,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/0514c11090f5e5973fe2a0942d104e1e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/06cef342ec80345675bec230ff27a498.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/2b535f4ebe279944b6c3d9f47e9fc945.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/49ffd331da67282f0b4bd6e3efa111a0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/506c2d2326c8ce0a174defc1a05ee2b9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/5c469c4fb43878ae8c330bbade8a7030.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/742f28605929f244f56d191ec10a58fe.pdf",
@@ -294,8 +329,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/e15f3911f8615dbdec9e2812de8f24ab.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/e4714730c7cc00030b50988e8bab5a58.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/e64972f0609589d82254545d18f88303.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/ee0cecba2b2a49e2c2b748f577c2c022.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/ee0cecba2b2a49e2c2b748f577c2c022.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330370/f03b217ee0cdb123259ccf72c24892b6.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

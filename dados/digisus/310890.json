@@ -176,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310890/07e3cabff46d681d75d42d25d2484490.pdf",
    "secretario": "ALESSANDRA LANCETTI AVELINO",
    "prefeito": "CARLOS ALBERTO MORAIS",
-   "data_consulta": "2025-04-05"
+   "data_consulta": "2025-04-05",
+   "email": "saudebraz@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaude@brazopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -368,6 +370,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310890/fa4d238c4bd9d527af3ce9148bb52e4c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310890/ff5832795845ef4039fdd9c03cdb6a74.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

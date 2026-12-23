@@ -392,7 +392,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestao.saude@leopoldina.mg.gov.br"
   }
  ],
  "lidos": [
@@ -436,6 +437,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313840/f49f5326c4eb3641441684d83178e977.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313840/f72bccaaa3d06aa8da37fbaccae01c3e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

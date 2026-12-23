@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330227/c57ada19fb5deeadd06ce824095fd0ba.pdf",
    "secretario": "ANA LUIZA DE ALBUQUERQUE AFFONSO",
    "prefeito": "FERNANDA MACHADO ONTIVEROS",
-   "data_consulta": "2024-01-22"
+   "data_consulta": "2024-01-22",
+   "email": "fmsj@japeri.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fmsj@japeri.rj.gov.br"
   }
  ],
  "lidos": [
@@ -360,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330227/e06a4bbcd3bebe7b7db51a1036371045.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330227/e9750dba44e9c107aeb014350dc807d6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

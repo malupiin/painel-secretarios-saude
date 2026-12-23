@@ -273,11 +273,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/a53c9302bc5c0b12b16c6d32c63ec3d6.pdf",
+   "secretario": "DIOGO PEREIRA DOS SANTOS",
+   "prefeito": "DIEGO FERDINANDO MENDES OLIVEIRA",
+   "email": "sec.saudepp@gmail.com",
+   "data_consulta": "2026-06-30",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/47fb593acd7e0b1ed37f5043a354f0d7.pdf",
    "secretario": "DIOGO PEREIRA DOS SANTOS",
    "prefeito": "DIEGO FERDINANDO MENDES OLIVEIRA",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/03a82c928ef7c32f025d5fe8d9138dc1.pdf",
+   "secretario": "DIOGO PEREIRA DOS SANTOS",
+   "prefeito": "DIEGO FERDINANDO MENDES OLIVEIRA",
+   "email": "sec.saudepp@gmail.com",
    "data_consulta": "2026-10-01",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -295,6 +325,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314630/90e4f01aa5e5e13bab145433e0223e99.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314630/bf4ed1533e6f8b420a651e5e88c57153.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314630/d7b3dac7c46411bc4f4e6bd70d4be1b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/03a82c928ef7c32f025d5fe8d9138dc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/137bafbe9d2b475c5540d01c7231d0c8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/264b0c19581a189d2e89682920520876.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/297a4f319b42bba879b3745194d41635.pdf",
@@ -309,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/911ef4846340a7cdf6b33b33f66634cc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/a17b1bad2dcb7ef19900d35fdabfdafd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/a1826b9b7918584dfa0dfb3e492c458a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/a53c9302bc5c0b12b16c6d32c63ec3d6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/ad555e5932adbc1c79177c6edce801ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/b2cda69b6ca52a8df4b9b9ab17ed68d4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/b39536eb40e8357a1c825f144e51bedf.pdf",
@@ -317,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/db72bb3dc10c5c35c93976e07dbed0f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314630/e63e899101d4aba2ce3916d7c8bd3ba5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

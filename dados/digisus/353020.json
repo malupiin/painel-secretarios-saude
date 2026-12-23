@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353020/debba513a6bb42691218e8257bd7d120.pdf",
    "secretario": "ELLEN CRISTINA MENEZES DOURADO",
    "prefeito": "ATILA RAMIRO MENEZES DOURADO",
-   "data_consulta": "2023-03-27"
+   "data_consulta": "2023-03-27",
+   "email": "ellencam@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -174,7 +175,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353020/0958f02027ba4b55eda134c745c32a1f.pdf",
    "secretario": "ADRIANA LEONARDO DE MOURA SOUZA",
    "prefeito": "ATILA RAMIRO MENEZES DOURADO",
-   "data_consulta": "2025-01-08"
+   "data_consulta": "2025-01-08",
+   "email": "adrianaleonardo@mirante.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@mirante.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -390,6 +393,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353020/f4574f8329e98b49e209b9ddc3d1cae2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353020/faec0b6208bac5d440ff21987b28f317.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

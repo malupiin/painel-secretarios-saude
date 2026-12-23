@@ -160,7 +160,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313220/8584b6084133d1f7ff30a50d41309559.pdf",
    "secretario": "CHRISTIAN CHEBLY PRATA LIMA",
    "prefeito": "GERALDO DONIZETE DE LIMA",
-   "data_consulta": "2025-03-20"
+   "data_consulta": "2025-03-20",
+   "email": "christian.prata.lima@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "elizangela.r.marques@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313220/ed3614b6a0f3138131cf81fb77852f0b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313220/fd373063b85389e5e910aafab07d52b5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

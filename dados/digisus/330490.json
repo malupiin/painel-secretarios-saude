@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330490/d85ff2a3fe79e5858f23f8ed33e3f786.pdf",
    "secretario": "GLEISON ROCHA DA SILVA",
    "prefeito": "NELSON RUAS DOS SANTOS",
-   "data_consulta": "2024-06-03"
+   "data_consulta": "2024-06-03",
+   "email": "gleisonrocha@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +189,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330490/5364af5bb4483b60e98fc009c34a1336.pdf",
    "secretario": "BIANCA SEROUR MARIANO",
    "prefeito": "NELSON RUAS DOS SANTOS",
-   "data_consulta": "2025-05-21"
+   "data_consulta": "2025-05-21",
+   "email": "secretariodesaude@pmsg.rj.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabriel-sampaio-mello@hotmail.com"
   }
  ],
  "lidos": [
@@ -316,6 +319,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330490/df79760512c5720be539b002bc2001fe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330490/ee267367ce710a6298f0562a921599df.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

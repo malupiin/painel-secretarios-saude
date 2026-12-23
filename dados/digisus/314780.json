@@ -394,7 +394,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "smspvinte@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -520,7 +521,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@passavinte.mg.gov.br"
   }
  ],
  "lidos": [
@@ -564,6 +566,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314780/fa9c5c89774e0cb3a0947106ed0af628.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314780/fd8188ecc6257f32cd4d2a7b97333e92.pdf"
  ],
- "atualizado_em": "2026-12-15T14:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

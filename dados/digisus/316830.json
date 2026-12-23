@@ -68,7 +68,8 @@
    "periodo_ref": [
     "2022-08-01",
     "2022-12-31"
-   ]
+   ],
+   "email": "saude.taquracudeminas@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@taquaracudeminas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -251,6 +253,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316830/f697a755c66a7acb9e3c982ee73dc9af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316830/fb1a4c36834360b7b693c5e019f8e50d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

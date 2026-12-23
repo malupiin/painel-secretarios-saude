@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315990/768082c1dba3b37b3fcefd479cb9395e.pdf",
    "secretario": "PAULO HENRIQUE VIANA BATISTA",
    "prefeito": "CARLOS HENRIQUE AVELAR",
-   "data_consulta": "2025-02-16"
+   "data_consulta": "2025-02-16",
+   "email": "saude@santoantoniodoamparo.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -236,7 +237,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smssaamparo@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -280,6 +282,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315990/85374c008e9bd7484b23a22b0a4814f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315990/cc1f315a8042f0dc4a634c5124d4c17e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

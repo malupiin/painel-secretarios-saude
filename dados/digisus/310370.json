@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310370/40270d75bf10475215b46879eafe7eeb.pdf",
    "secretario": "GUSTAVO BRUNO PEREIRA DE SOUZA",
    "prefeito": "LUIZ HENRIQUE MACEDO TEIXEIRA",
-   "data_consulta": "2024-02-15"
+   "data_consulta": "2024-02-15",
+   "email": "secretariasaudearaponga@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -204,7 +205,8 @@
    "prefeito": "LUIZ HENRIQUE MACEDO TEIXEIRA",
    "data_consulta": "2024-12-06",
    "formato": "exercicio",
-   "data_registro": "2024-12-06"
+   "data_registro": "2024-12-06",
+   "email": "nicolassecretariosaudearaponga@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mariliasmsaraponga@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -406,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310370/f1cd5d59474d93332c5d4d001f4da17e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310370/f4986bb19bc04dd38458b6038631fba5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

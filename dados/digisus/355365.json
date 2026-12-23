@@ -172,7 +172,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355365/edeb626d7a3a55e52b64c2224c0c5597.pdf",
    "secretario": "LARA DE FREITAS",
    "prefeito": "PAULO SERGIO CARDOSO DE OLIVEIRA",
-   "data_consulta": "2025-03-31"
+   "data_consulta": "2025-03-31",
+   "email": "dptosaude@taquaral.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jose.tiago@taquaral.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "carlos.alexandre@taquaral.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -406,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355365/edeb626d7a3a55e52b64c2224c0c5597.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355365/fa7a61ae731f58b691d8faaa2f649da1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

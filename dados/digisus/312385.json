@@ -136,7 +136,8 @@
    "prefeito": "AILTON SILVEIRA DIAS",
    "data_consulta": "2024-12-04",
    "formato": "periodo",
-   "data_registro": "2024-12-04"
+   "data_registro": "2024-12-04",
+   "email": "renata_barbosa_resende@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsentrefolhas@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,6 +376,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312385/f4843cb099a94d596e306b9be96ef2b5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312385/fd62cf7a657fb6aacdb77f64b34d9c13.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

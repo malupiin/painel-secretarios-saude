@@ -190,7 +190,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314100/0d304e72d3e8c5036443bafe1e727dda.pdf",
    "secretario": "DAWIDSON FERNANDO NEVES",
    "prefeito": "OSCAR LISANDRO TEIXEIRA",
-   "data_consulta": "2024-11-10"
+   "data_consulta": "2024-11-10",
+   "email": "saudematoverde@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "herlaineoliversms@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -439,6 +441,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314100/f00e0bf7fbd416f0d862f969abb1c01c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314100/f5993e4f7b3059e1295796c59d89d9fc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

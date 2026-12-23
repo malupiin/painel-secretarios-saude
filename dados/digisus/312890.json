@@ -228,7 +228,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/ca8f539e0dc07c504fde897669b0a299.pdf",
    "secretario": "ALEX GUIMARAES NUNES",
    "prefeito": "ADILIO ALEX DOS REIS",
-   "data_consulta": "2025-01-15"
+   "data_consulta": "2025-01-15",
+   "email": "saude@guimarania.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -244,7 +245,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312890/91d1032b8bd75c55e96db1611dd7f9f4.pdf",
    "secretario": "DANIELLA QUEIROZ MOREIRA",
    "prefeito": "ADILIO ALEX DOS REIS",
-   "data_consulta": "2025-01-27"
+   "data_consulta": "2025-01-27",
+   "email": "saude@guimarania.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -398,7 +400,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fabiana12oliveira@icloud.com"
   }
  ],
  "lidos": [
@@ -445,6 +448,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/f5cc85c5a1cb0173865e6485b6ef2cb8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312890/f843f56d933b238587d41c0cc61799aa.pdf"
  ],
- "atualizado_em": "2026-12-15T19:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

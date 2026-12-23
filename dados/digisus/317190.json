@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/c8a1a4daeee5137ab74bc684c2ea8da5.pdf",
    "secretario": "AFONSO JOSE DE ALMEIDA",
    "prefeito": "JOSE ISMAR DE ASSIS NETO",
-   "data_consulta": "2024-07-02"
+   "data_consulta": "2024-07-02",
+   "email": "nenzinho15@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -315,6 +316,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/cbd33517dfa6fa132e5f3848a3b12196.pdf",
+   "secretario": "BEATRIZ FERREIRA TEODORO DOS SANTOS",
+   "prefeito": "JOSE ISMAR DE ASSIS NETO",
+   "email": "beatrizftoliver@outlook.com",
+   "data_consulta": "2026-11-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -344,6 +360,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/9cf638df5675e30cebf61a07853c9fd3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/9f6d0f2f92dfbc952eab5e80f58176ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/c8a1a4daeee5137ab74bc684c2ea8da5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/cbd33517dfa6fa132e5f3848a3b12196.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/cdb1451ae09f76f43854bd2f473ae70c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/d0fa6d73779f4a3bd81096af760502ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/ded815ee237541c051152903405832e1.pdf",
@@ -352,6 +369,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/e4dc8019fbb162a3ffec1bda115d2f7c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317190/e89ad6b4301c540a630fd75f6e42a232.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

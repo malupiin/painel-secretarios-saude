@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351710/eb15d91175ee518e8dd6b4e5e8fb4c59.pdf",
    "secretario": "ALEX MARQUES CRUZ",
    "prefeito": "ILDO DE SOUZA",
-   "data_consulta": "2022-09-03"
+   "data_consulta": "2022-09-03",
+   "email": "alexmarquescruz@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@glicerio.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351710/f2b533e96a582711c4c0aa41ed3305f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351710/fe8fceec581717ea0c6890983b3339d6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

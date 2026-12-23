@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330093/473756ca1bf3b202b1f1e09fc805ff5c.pdf",
    "secretario": "LEONARDO RIBEIRO DA SILVA MOCO",
    "prefeito": "CHRISTIANE MIRANDA DE ANDRADE CORDEIRO",
-   "data_consulta": "2022-06-09"
+   "data_consulta": "2022-06-09",
+   "email": "semsa@carapebus.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -70,7 +71,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330093/36fea1592e2dfc9255d9f3c52bc7ecac.pdf",
    "secretario": "ANSELMO PRATA VICENTE",
    "prefeito": "BERNARD TAVARES DIDIMO",
-   "data_consulta": "2023-05-30"
+   "data_consulta": "2023-05-30",
+   "email": "fms@carapebus.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -330,7 +332,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@carapebus.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -384,6 +387,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330093/da9274b3bd4c5038afdd05c5c55af6d7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330093/fdd388e97b4259b0ec5b36abfab136be.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

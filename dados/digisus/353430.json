@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/6c86a2c4655801155eee188dc3fd6394.pdf",
    "secretario": "CELIO CANDIDO DE ALMEIDA NEAIME",
    "prefeito": "OSWALDO RIBEIRO JUNQUEIRA NETO",
-   "data_consulta": "2022-07-06"
+   "data_consulta": "2022-07-06",
+   "email": "pmosaude@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -118,7 +119,8 @@
    "prefeito": "SERGIO AUGUSTO BORDIN JUNIOR",
    "data_consulta": "2025-03-10",
    "formato": "periodo",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "contabilidade@orlandia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -160,7 +162,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "diegomeloni72@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -197,6 +200,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/c9dbbc87d44ea2d010d8e233ac246aa2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353430/e207bb3bc7057ba90c829c7fc2888a14.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

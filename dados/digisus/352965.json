@@ -136,7 +136,8 @@
    "prefeito": "JOSE CARLOS DA SILVA",
    "data_consulta": "2025-02-03",
    "formato": "exercicio",
-   "data_registro": "2025-02-03"
+   "data_registro": "2025-02-03",
+   "email": "dougbortolo@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -164,7 +165,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contato@mesopolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -192,7 +194,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@mesopolis.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -233,6 +236,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/c0f563f647295cca954603031c06fdba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352965/c415e8400c6d0c1a496f900a823ca5ab.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

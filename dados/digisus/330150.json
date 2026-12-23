@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330150/8259329524802434f817335d0d376080.pdf",
    "secretario": "MARCUS DELFRARO DE PAULA CASTRO",
    "prefeito": "LEONAN LOPES MELHORANCE",
-   "data_consulta": "2024-08-30"
+   "data_consulta": "2024-08-30",
+   "email": "mdelfraro@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -174,7 +175,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330150/1075aaaf7a564953443c941af4ad4938.pdf",
    "secretario": "LAURIE DIAS ALVES HORATO GARCIA",
    "prefeito": "LEONAN LOPES MELHORANCE",
-   "data_consulta": "2025-05-15"
+   "data_consulta": "2025-05-15",
+   "email": "gabinete.saude@cordeiro.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@cordeiro.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -344,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330150/f6a19552dd05966f97787a9be9164639.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330150/ffb0193fcfda4c6df47f7ddcce4f260e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

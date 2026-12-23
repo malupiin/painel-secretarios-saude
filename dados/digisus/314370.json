@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314370/b1e12f43e204ce1b9d7c41e0a88b4bda.pdf",
    "secretario": "APARECIDA ASSIS DUARTE MATTOS",
    "prefeito": "JOSE DE MATOS VIEIRA NETO",
-   "data_consulta": "2024-11-11"
+   "data_consulta": "2024-11-11",
+   "email": "francisco.ti@morrodopilar.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@morrodopilar.mg.gov.br"
   }
  ],
  "lidos": [
@@ -371,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314370/fe6360295361eec0c0d5229510cf9924.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314370/ff21e07e5e283ec8025bfd2ad068b10e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

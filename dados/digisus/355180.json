@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355180/3be4811781b21fa8e0fc4131564043a5.pdf",
    "secretario": "LINEU PINTO",
    "prefeito": "DEAN ALVES MARTINS",
-   "data_consulta": "2025-04-24"
+   "data_consulta": "2025-04-24",
+   "email": "saudesb@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -164,7 +165,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudesb@gmail.com"
   }
  ],
  "lidos": [
@@ -186,6 +188,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355180/ebdaa0ba62f36df3f3644709f6b314e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355180/f07affb6f49927d251b2c279f1d23053.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

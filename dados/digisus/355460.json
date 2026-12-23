@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355460/364dd02e31de438c776eeb6f5dc44bf8.pdf",
    "secretario": "MARIA LUCIA MINOZZI DE SOUZA",
    "prefeito": "SILVIO CESAR SAVOGIN POLO",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "contabil.pmtimburi@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@timburi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,6 +387,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355460/fcd67edf1edb3e42d259450984e02136.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355460/fdab0277c11ad9f90c0a2010d8945e3d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

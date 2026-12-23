@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353690/25a10eff6579265e3c6c6ecf287c7e22.pdf",
    "secretario": "EDUARDO PIO DOS SANTOS",
    "prefeito": "MARCOS ADRIANO DA SILVA",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "prefeitura@pedranopolis.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pedranopolis.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -387,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353690/f42030cc8bc4c862d3e357f1d317e35a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353690/f6c8de153e68af6b2686efc8958bf6b3.pdf"
  ],
- "atualizado_em": "2026-12-15T19:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

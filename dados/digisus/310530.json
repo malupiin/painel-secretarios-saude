@@ -196,7 +196,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310530/4f5e98a0c26b114ccc26853b10e11be0.pdf",
    "secretario": "MARILZA NOGUEIRA DE SOUZA",
    "prefeito": "EDERVAN LEANDRO DE FREITAS",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "sms@bandeiradosul.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@bandeiradosul.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310530/e1e28e5ff65f65dc20679699f37f3df3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310530/f58cbebe7dc0354fbf3f8fcfb128b719.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:12",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

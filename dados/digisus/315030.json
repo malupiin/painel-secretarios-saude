@@ -112,7 +112,8 @@
    "prefeito": "JOSE FERNANDES NETO",
    "data_consulta": "2025-03-12",
    "formato": "periodo",
-   "data_registro": "2025-03-12"
+   "data_registro": "2025-03-12",
+   "email": "secretariaprg@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -248,7 +249,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@piedadedoriogrande.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -292,6 +294,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315030/fc7d0e7f4551a5276659c56e90f8e0ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315030/fde7a18db9e28db9a348ee1356b62f34.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

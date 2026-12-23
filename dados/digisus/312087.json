@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312087/c103d99d083dea0d9187aa0b7a9a67b2.pdf",
    "secretario": "JOAO INACIO DE SENA",
    "prefeito": "ADAILDO ROCHA MOREIRA",
-   "data_consulta": "2023-05-23"
+   "data_consulta": "2023-05-23",
+   "email": "joaoisena@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -74,7 +75,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312087/53a633e69f89f99afbe28653e1e470cc.pdf",
    "secretario": "MANOEL FAGUNDES DE OLIVEIRA NETO",
    "prefeito": "ADAILDO ROCHA MOREIRA",
-   "data_consulta": "2024-01-10"
+   "data_consulta": "2024-01-10",
+   "email": "neto10102011@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rva.ferreira47@gmail.com"
   }
  ],
  "lidos": [
@@ -344,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312087/c2ffd347f604c14fbbf4b840a2f7f252.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312087/e780a2879d90d76da83f899f6a6ac0bc.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

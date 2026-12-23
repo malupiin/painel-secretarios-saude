@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316730/8efd0a13ab1fb8c25a3f911f66e36b30.pdf",
    "secretario": "SIMONE DE PAULA CIRINO SERPA",
    "prefeito": "JANIO DAVID LAMAS",
-   "data_consulta": "2025-04-08"
+   "data_consulta": "2025-04-08",
+   "email": "contabilidade@silveirania.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@silveirania.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,6 +387,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316730/ef28c89b160960f7e2d4b2f97a171a56.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316730/f156cc22465c23119cf14aaefc3b735e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

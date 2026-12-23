@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312540/d0337b895face8955dc01a687ce39312.pdf",
    "secretario": "SALVADOR RAIMUNDO FERNANDES",
    "prefeito": "RICARDO JOSE ROCHA",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "saude@feliciodossantos.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@feliciodossantos.mg.gov.br"
   }
  ],
  "lidos": [
@@ -283,6 +285,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312540/dc860bd5c64e3a5ba38c17226732f5f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312540/ea27f9e69e94fccd76f56436e2925765.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

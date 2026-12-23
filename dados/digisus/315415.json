@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315415/e4c88f7db1e4a422c1dc44c2382c31b3.pdf",
    "secretario": "MURIEL RODRIGUES DE PAIVA",
    "prefeito": "DILC¿LIO DE OLIVEIRA HOTT",
-   "data_consulta": "2023-03-06"
+   "data_consulta": "2023-03-06",
+   "email": "murielpaiva8@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -38,7 +39,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315415/a1ebc946c949c4a8b483f198d2591f1a.pdf",
    "secretario": "ALVARO RIBEIRO LIMA",
    "prefeito": "DILC¿LIO DE OLIVEIRA HOTT",
-   "data_consulta": "2023-08-01"
+   "data_consulta": "2023-08-01",
+   "email": "alvaroribeirolima416@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -112,7 +114,8 @@
    "prefeito": "DILC¿LIO DE OLIVEIRA HOTT",
    "data_consulta": "2024-08-02",
    "formato": "periodo",
-   "data_registro": "2024-08-02"
+   "data_registro": "2024-08-02",
+   "email": "priscila.secsaudereduto@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -176,7 +179,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315415/394b9ce4dfe7b162da1b42bd9cd72784.pdf",
    "secretario": "PATRICIA MARTINS GOMES",
    "prefeito": "DILC¿LIO DE OLIVEIRA HOTT",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "saude@reduto.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude.reduto@gmail.com"
   }
  ],
  "lidos": [
@@ -347,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315415/ea17b4ae6562904fc64a390ae074debf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315415/ff3af48bcb22c4c1775379c5a6c20065.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

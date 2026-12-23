@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312480/440dc7b3c89b1326abd4e252c1d81871.pdf",
    "secretario": "FERNANDO GUIMARAES AZEVEDO",
    "prefeito": "DAYSE MARIA SILVA GALANTE",
-   "data_consulta": "2025-02-25"
+   "data_consulta": "2025-02-25",
+   "email": "fernandoazevedo2017@outlook.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsaude@estreladosul.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,6 +419,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312480/ddd233ec409cb4a4531af6a7e8ee2ee4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312480/f50e64cf4f223f724426c1c41a639da4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -48,7 +48,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354780/884873a74cdfff9b087b1857158a54b2.pdf",
    "secretario": "JOSE POLICE NETO",
    "prefeito": "PAULO HENRIQUE PINTO SERRA",
-   "data_consulta": "2023-03-07"
+   "data_consulta": "2023-03-07",
+   "email": "policeneto@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -136,7 +137,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354780/a4585be840274774a9dc13e3d9a4b15d.pdf",
    "secretario": "GILVAN FERREIRA DE SOUZA JUNIOR",
    "prefeito": "PAULO HENRIQUE PINTO SERRA",
-   "data_consulta": "2024-05-29"
+   "data_consulta": "2024-05-29",
+   "email": "gfsouza@santoandre.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -168,7 +170,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354780/d6063be511b097f947a3f6ade4a6e015.pdf",
    "secretario": "ACACIO MIRANDA DA SILVA FILHO",
    "prefeito": "PAULO HENRIQUE PINTO SERRA",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "acaciomirandafilho@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -250,7 +253,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "phrseno@santoandre.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -362,7 +366,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "esmelo@santoandre.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -390,7 +395,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dcmsantos@santoandre.sp.gov.br"
   }
  ],
  "lidos": [
@@ -433,6 +439,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354780/fc6de90932eb8d7cd4634a367859da2a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354780/ff3c8cb19a148a28b43c2908df152776.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

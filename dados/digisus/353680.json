@@ -180,7 +180,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saudepedrabela@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@pedrabela.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@pedrabela.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -369,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353680/f6dec875cc1d88d308bd5ccfa0e62316.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353680/fb02c20426b10394b87fc1b19256002d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

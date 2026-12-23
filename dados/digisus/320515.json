@@ -276,7 +276,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabil@vilapavao.es.gov.br"
   }
  ],
  "lidos": [
@@ -308,6 +309,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/fe5532cd8885002608f2072e8c055882.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320515/ff8753585b9cccdfebc74a0779745c1b.pdf"
  ],
- "atualizado_em": "2026-12-15T19:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -294,7 +294,8 @@
    "prefeito": "GILBERTO ABDOU HELOU",
    "data_consulta": "2025-06-13",
    "formato": "periodo",
-   "data_registro": "2025-06-13"
+   "data_registro": "2025-06-13",
+   "email": "gestaoaguas@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -412,7 +413,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eduardo.zucato@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -469,6 +471,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350050/f3dddb463d34508446ae0d883b7f30ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350050/ff0c70422b12544f698ac95800ce87ad.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

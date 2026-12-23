@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312020/6c20f105a75bf9a299b88ccf7e5c6945.pdf",
    "secretario": "JOAO LUCIO PINHEIRO DE CARVALHO",
    "prefeito": "DJALMA FRANCISCO CARVALHO",
-   "data_consulta": "2025-04-03"
+   "data_consulta": "2025-04-03",
+   "email": "saude@cristais.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -176,7 +177,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@cristais.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cristais.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -336,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312020/f9b52ccd752751b360cc55b92972a49b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312020/fe42a61593c9df0d25a18e52b8331311.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

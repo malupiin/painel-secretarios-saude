@@ -36,7 +36,8 @@
    "prefeito": "ANTONIO DE PADUA AQUISTI",
    "data_consulta": "2022-09-09",
    "formato": "periodo",
-   "data_registro": "2022-09-09"
+   "data_registro": "2022-09-09",
+   "email": "contabilidade@divinolandia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -396,7 +397,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@divinolandia.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -475,6 +477,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351390/eb862244a42a84baccf7f3693a67094d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351390/ed5e91f580e14ded99984b425bfecea6.pdf"
  ],
- "atualizado_em": "2026-12-15T14:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

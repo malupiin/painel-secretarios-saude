@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351490/77eb51f1342c98ac3c82d2a971ff26be.pdf",
    "secretario": "CLAUDINEI GROSSI",
    "prefeito": "MAURICIO BARONI BERNARDINETTI",
-   "data_consulta": "2025-05-12"
+   "data_consulta": "2025-05-12",
+   "email": "saude@eliasfausto.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -294,7 +295,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@eliasfausto.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -360,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351490/fbfb34df084b74815e90c65cea488d0d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351490/fde5b47eb55277f7490aed0b440193ae.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

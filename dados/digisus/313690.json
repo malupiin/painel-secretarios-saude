@@ -120,7 +120,8 @@
    "prefeito": "CELSO MARQUES JUNIOR",
    "data_consulta": "2024-07-24",
    "formato": "periodo",
-   "data_registro": "2024-07-24"
+   "data_registro": "2024-07-24",
+   "email": "sec.saude@juruaia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@juruaia.mg.gov.br"
   }
  ],
  "lidos": [
@@ -386,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313690/e1dc316d6d5f473c531e6aaae5b57f62.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313690/e1f5064b14ae6ae98274e50fcc13f329.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

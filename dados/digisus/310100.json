@@ -190,7 +190,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@aguasvermelhas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -212,6 +213,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310100/d16bb0413cbf8ad891a65513f1ad3733.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310100/eed6df968437b8e740bf41ac1863f4d1.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

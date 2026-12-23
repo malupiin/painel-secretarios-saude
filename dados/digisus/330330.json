@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330330/8ef7a57654078ce9bdcb75a089c9dc5f.pdf",
    "secretario": "RODRIGO ALVES TORRES OLIVEIRA",
    "prefeito": "AXEL SCHMIDT GRAEL",
-   "data_consulta": "2023-03-23"
+   "data_consulta": "2023-03-23",
+   "email": "gabinetesmsniteroi@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -158,7 +159,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330330/5cdf35b08a1d4f60a1564a49a4110301.pdf",
    "secretario": "ANAMARIA CARVALHO SCHNEIDER",
    "prefeito": "AXEL SCHMIDT GRAEL",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "gabinete@saude.niteroi.rj.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -276,7 +278,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete@saude.niteroi.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -326,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/fb2f20b211d33b29a3270a6658bbdbad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330330/fd2929319dd0413efa02d0ed649d10e5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

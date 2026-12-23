@@ -196,7 +196,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314200/3a414ca91cbf831a8eaccf7c1070e470.pdf",
    "secretario": "LUCIENE AFONSO DE MATOS",
    "prefeito": "LUCIANO RABELO VELOSO",
-   "data_consulta": "2025-05-05"
+   "data_consulta": "2025-05-05",
+   "email": "luccmatos@yaooh.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -274,7 +275,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@mirabela.mg.gov.br"
   }
  ],
  "lidos": [
@@ -307,6 +309,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314200/cbd8c446241df17254150259b2dd84a4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314200/d7c83981bb3aaa0a0413b74cf9b22fce.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

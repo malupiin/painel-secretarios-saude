@@ -24,7 +24,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355080/daa7816fb286556795814387ea17a34f.pdf",
    "secretario": "RITA DE CASSIA FERREIRA ANDRADE SENHORAS",
    "prefeito": "JOSE FRANCISCO MARTHA",
-   "data_consulta": "2024-03-23"
+   "data_consulta": "2024-03-23",
+   "email": "ritasenhoras@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -44,7 +45,8 @@
    "prefeito": "JOSE FRANCISCO MARTHA",
    "data_consulta": "2025-03-26",
    "formato": "periodo",
-   "data_registro": "2025-03-26"
+   "data_registro": "2025-03-26",
+   "email": "gerenciasaude@ssgrama.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -96,7 +98,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gerenciasaude@ssgrama.sp.gov.br"
   }
  ],
  "lidos": [
@@ -110,6 +113,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355080/faa942473b1aeeecb63f64be3b5556bb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355080/f98c30e03260700d2317e0a1f3a4ba23.pdf"
  ],
- "atualizado_em": "2026-12-15T19:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

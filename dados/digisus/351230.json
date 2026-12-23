@@ -1,6 +1,39 @@
 {
  "retratos": [
   {
+   "documento": "1º RDQA 2023",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/be0ecf73283f112ddcdf47ce315b2169.pdf",
+   "secretario": "DELCO ZAIA JUNIOR",
+   "prefeito": "JULIO TOMAZELA NETO",
+   "email": "contratos@conchas.sp.gov.br",
+   "data_consulta": "2024-07-19",
+   "formato": "periodo",
+   "data_registro": "2024-07-19"
+  },
+  {
+   "documento": "2º RDQA 2023",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/cac0cfbb85640251278ecf2860db9ae3.pdf",
+   "secretario": "DELCO ZAIA JUNIOR",
+   "prefeito": "JULIO TOMAZELA NETO",
+   "email": "contratos@conchas.sp.gov.br",
+   "data_consulta": "2024-07-19",
+   "formato": "periodo",
+   "data_registro": "2024-07-19"
+  },
+  {
+   "documento": "3º RDQA 2023",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/19f9dbdd16f91022668e8c47ab548605.pdf",
+   "secretario": "DELCO ZAIA JUNIOR",
+   "prefeito": "JULIO TOMAZELA NETO",
+   "email": "contratos@conchas.sp.gov.br",
+   "data_consulta": "2024-07-19",
+   "formato": "periodo",
+   "data_registro": "2024-07-19"
+  },
+  {
    "documento": "2º RDQA 2024",
    "emissao": "2026-03-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/5fe0034438c33d36bfe6673fb9abe5cc.pdf",
@@ -12,7 +45,8 @@
    "periodo_ref": [
     "2024-05-01",
     "2024-08-31"
-   ]
+   ],
+   "email": "saude@conchas.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -26,7 +60,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@conchas.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -265,6 +300,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/00d79387223819f216f5616e1b39de48.pdf",
+   "secretario": "MARIA MARLENE GAZONATO",
+   "prefeito": "PAULO NUNES DE ALMEIDA",
+   "email": "mmggazonato@terra.com.br",
+   "data_consulta": "2026-12-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/03eca4a6ef6f7cc067fcf90af73d381a.pdf",
+   "secretario": "MARIA MARLENE GAZONATO",
+   "prefeito": "FELIPE DOS REIS SILVEIRA",
+   "email": "mmggazonato@terra.com.br",
+   "data_consulta": "2026-12-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -275,6 +340,9 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351230/cd074c2a34ea054147596dddb4cc50f0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351230/d20b0958779fb3ac2cd6eca37e0f19b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351230/e90a7ae4e4160332d1b0e1357cddc5f5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/00d79387223819f216f5616e1b39de48.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/03eca4a6ef6f7cc067fcf90af73d381a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/19f9dbdd16f91022668e8c47ab548605.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/39865b002d76de568e80841596673db4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/47151b830ea50fe2ae6baeabc7845e18.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/4a8f2f5f7c0d5a1f288dd571478c0e61.pdf",
@@ -285,9 +353,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/9a96b0a5e126ee732c2b187d675a7385.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/a13318a06fb1727feda4dee1ecfe4863.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/a7f27041fbf345efabb8f1adcfbc9620.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/be0ecf73283f112ddcdf47ce315b2169.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/c48635bd3d2b44560130a4a6f6297090.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/cac0cfbb85640251278ecf2860db9ae3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351230/fc13e8b83bd139cf030285e8f307d41a.pdf"
  ],
- "atualizado_em": "2026-12-15T14:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:52",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -140,7 +140,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "convenios@rifaina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@rifaina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -327,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354360/eb0efdb8e03baae589a7e073fe4663e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354360/fd03e119ef5ca2fad1d27c0e5b32c645.pdf"
  ],
- "atualizado_em": "2026-12-15T18:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

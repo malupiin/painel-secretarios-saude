@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320370/32bafbfb8e3c8280deccb04e1c88670b.pdf",
    "secretario": "ROSANGELA DE ALMEIDA BARBOSA MORGADO",
    "prefeito": "CARLOS BRAHIM BAZZARELLA",
-   "data_consulta": "2022-07-14"
+   "data_consulta": "2022-07-14",
+   "email": "sec.saude@munizfreire.es.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -368,7 +369,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@munizfreire.es.gov.br"
   }
  ],
  "lidos": [
@@ -407,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320370/f49693734b9f6f4194396684d6959194.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320370/fcda64324b3acb0295d226d71244a231.pdf"
  ],
- "atualizado_em": "2026-12-15T19:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

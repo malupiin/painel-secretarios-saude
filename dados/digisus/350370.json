@@ -136,7 +136,8 @@
    "prefeito": "JOAMIR ROBERTO BARBOZA",
    "data_consulta": "2024-07-18",
    "formato": "exercicio",
-   "data_registro": "2024-07-18"
+   "data_registro": "2024-07-18",
+   "email": "marinalriva@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -146,7 +147,8 @@
    "prefeito": "JOAMIR ROBERTO BARBOZA",
    "data_consulta": "2025-01-28",
    "formato": "exercicio",
-   "data_registro": "2025-01-28"
+   "data_registro": "2025-01-28",
+   "email": "contabilidade@ariranha.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dirsaude@ariranha.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -368,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/d583b7502b24616fd25d01d66e0b0933.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350370/e7e5edaeab5c92985951ac208a88ede9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

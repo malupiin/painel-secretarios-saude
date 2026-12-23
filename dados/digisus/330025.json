@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330025/6e467195e62d6b1f136a70efd424d955.pdf",
    "secretario": "PAULO ROBERTO TRIPOLI FONTES",
    "prefeito": "RENATO MARTINS VIANNA",
-   "data_consulta": "2022-06-15"
+   "data_consulta": "2022-06-15",
+   "email": "gab.saude@arraial.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gab.saude@arraial.rj.gov.br"
   }
  ],
  "lidos": [
@@ -389,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330025/f2e6991739a992e38938a733a2109cc9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330025/fd9e63e9a848af5975f534cdee42ed27.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

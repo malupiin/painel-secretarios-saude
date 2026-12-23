@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315780/a96c61eda9b6568e2eaf8c191f2ccd87.pdf",
    "secretario": "NADIA CRISTINA DIAS DUARTE TOME",
    "prefeito": "LUIZ SERGIO FERREIRA COSTA",
-   "data_consulta": "2025-01-07"
+   "data_consulta": "2025-01-07",
+   "email": "nadiacddt@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -196,7 +197,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315780/0c092b061afb7203b24a3d0a29b22f0f.pdf",
    "secretario": "ADO ALESSANDRO MARTINS",
    "prefeito": "LUIZ SERGIO FERREIRA COSTA",
-   "data_consulta": "2025-02-12"
+   "data_consulta": "2025-02-12",
+   "email": "adomartins@santaluzia.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rodrigogazeto@santaluzia.mg.gov.br"
   }
  ],
  "lidos": [
@@ -326,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315780/f7fa401832bb26468111dbdd6d477c42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315780/fb4a560c2413f900fb451e60405424ac.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

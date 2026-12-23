@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354980/6dacb34ae013cbe7dcc4bd685081b0d8.pdf",
    "secretario": "ALDENIS ALBANEZE BORIM",
    "prefeito": "EDSON EDINHO COELHO ARAÚJO",
-   "data_consulta": "2023-05-19"
+   "data_consulta": "2023-05-19",
+   "email": "sms.fms@riopreto.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -102,7 +103,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354980/055e8039b98df91b5a46b4ede65e010e.pdf",
    "secretario": "ANDRE LUCIANO BAITELLO",
    "prefeito": "EDSON EDINHO COELHO ARAÚJO",
-   "data_consulta": "2024-03-07"
+   "data_consulta": "2024-03-07",
+   "email": "sms.fms@riopreto.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -166,7 +168,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354980/896b936f1b8d8cd82bb1de6c1fd23e97.pdf",
    "secretario": "ADILSON VEDRONI",
    "prefeito": "EDSON EDINHO COELHO ARAÚJO",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "sms.fms@riopreto.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dr@rubembottas.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354980/d3b54de760a1c04aaf322b3738a78e5a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354980/ebabd2799025f45d49a4cd079dcc7bc6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

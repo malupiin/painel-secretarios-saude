@@ -204,7 +204,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "secsaudegmor@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaudegmor@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312860/d93afe6827aa1ce6db489d1248dcc663.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312860/dde2d09548f899006a5338f3019ab4ac.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

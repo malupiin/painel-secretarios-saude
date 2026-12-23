@@ -198,7 +198,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312960/2fce14f0912b954132a020ff34d44dc2.pdf",
    "secretario": "DIANA APARECIDA DE JESUS CARDOSO NASCIMENTO",
    "prefeito": "SANDRA MARIA FONSECA CARDOSO",
-   "data_consulta": "2025-06-18"
+   "data_consulta": "2025-06-18",
+   "email": "admsaudeibiai@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibiai.mg.gov.br"
   }
  ],
  "lidos": [
@@ -401,6 +403,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312960/e978cacd21c8eeea0abedb45e7b72ea5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312960/ff9c2fe53c7d0f1907104740a4a470e4.pdf"
  ],
- "atualizado_em": "2026-12-15T19:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350760/c4a53fd8bfb52c756edc5da7ed43671e.pdf",
    "secretario": "MARINA DE FATIMA DE OLIVEIRA",
    "prefeito": "AMAURI SODRE DA SILVA",
-   "data_consulta": "2024-03-14"
+   "data_consulta": "2024-03-14",
+   "email": "fms.saudebp@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -180,7 +181,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/034026d72c01a7220f98cfa400486936.pdf",
    "secretario": "SEBASTIAO GONCALVES DE GODOY",
    "prefeito": "AMAURI SODRE DA SILVA",
-   "data_consulta": "2024-12-11"
+   "data_consulta": "2024-12-11",
+   "email": "fms.saudebp@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -196,7 +198,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/5174228c715d20c74798c9fe40d945f5.pdf",
    "secretario": "ROSICLEIA BENDER FERREIRA FRANCHI",
    "prefeito": "AMAURI SODRE DA SILVA",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "fms.saudebp@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +309,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fms.saudebp@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/d4b7264d19f0d780ed18a5b41767d77e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350760/eec07d8b6719ef54c83c6ab70f5b4a20.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

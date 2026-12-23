@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310090/f5df0483c5ae49486da155e6605e6bdd.pdf",
    "secretario": "JUCELIA ORNELAS CHRISTO",
    "prefeito": "CARLOS SOUZA",
-   "data_consulta": "2024-04-25"
+   "data_consulta": "2024-04-25",
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -408,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@aguasformosas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -453,6 +455,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310090/ec9d686705a0dca2f624104a180d71c6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310090/f5df0483c5ae49486da155e6605e6bdd.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354290/3d98df18a33f5caf42a4b466d1a68e60.pdf",
    "secretario": "VALDECIR JOEL BUENO",
    "prefeito": "ANTONIO CARLOS CAREGARO",
-   "data_consulta": "2025-01-15"
+   "data_consulta": "2025-01-15",
+   "email": "saude@ribeiraobonito.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -182,7 +183,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354290/303924f2ecfa710fc4bfe11168976b4b.pdf",
    "secretario": "LARISSA UNGARI CARON DE ALMEIDA PRADO",
    "prefeito": "ANTONIO CARLOS CAREGARO",
-   "data_consulta": "2025-02-19"
+   "data_consulta": "2025-02-19",
+   "email": "saude@ribeiraobonito.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "luizcarlosalboleia@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,6 +402,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354290/ec788d34d1ae5d00e25c16fd8caa1b85.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354290/fe48e3b9b0a1d0a5b4fb58f2efebc35a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

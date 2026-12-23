@@ -66,7 +66,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315770/cca5fdeaa9f530c6c4855942e50e87e5.pdf",
    "secretario": "NIUTON FERNANDES DE OLIVEIRA",
    "prefeito": "BELCHIOR ANTÔNIO DA SILVA",
-   "data_consulta": "2023-09-21"
+   "data_consulta": "2023-09-21",
+   "email": "contabilidade@santajuliana.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@santajuliana.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -376,6 +378,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315770/fbbe2155a84624eb309b00edb39d70fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315770/ff983215c66161e216b3a787d6a439aa.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

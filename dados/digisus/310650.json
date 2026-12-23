@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/2b21d581970edbc944e3ea37abcc2881.pdf",
    "secretario": "ROZELITA GOMES MUNIZ",
    "prefeito": "LÁZARO PEREIRA NEVES",
-   "data_consulta": "2022-08-01"
+   "data_consulta": "2022-08-01",
+   "email": "saudepmberilo@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saudepmberilo@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudepmberilo@gmail.com"
   }
  ],
  "lidos": [
@@ -280,6 +283,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/ea03fa1205f1ddfd7acc24d06c633cfe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310650/fcf29b2fd3fcbe568da26421fd49081e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

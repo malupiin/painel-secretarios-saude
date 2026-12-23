@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315380/d9a796ffaeedbf41d3a85f857df6a2dd.pdf",
    "secretario": "LUCIMEIRE PEREIRA DA SILVA",
    "prefeito": "DANILO RODRIGUES DE ALBUQUERQUE",
-   "data_consulta": "2024-10-12"
+   "data_consulta": "2024-10-12",
+   "email": "daniel_silva1983@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -248,7 +249,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "daniel_silva1983@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -326,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315380/f68ff92add34f7a027fe7ef1db6c081a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315380/f9d1c3b0323e1757a280236d9fb3eba9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

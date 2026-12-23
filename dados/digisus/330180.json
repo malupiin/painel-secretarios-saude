@@ -186,7 +186,8 @@
    "periodo_ref": [
     "2024-05-01",
     "2024-07-31"
-   ]
+   ],
+   "email": "andryelli.aires@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +209,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/917fae504845b58ef147e59ba0b69980.pdf",
    "secretario": "RIDER SANTIAGO ALCOBA",
    "prefeito": "JOS¿ EMMANOEL RODRIGUES ARTEMENKO",
-   "data_consulta": "2024-09-02"
+   "data_consulta": "2024-09-02",
+   "email": "cristianosiops@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -264,7 +266,8 @@
    "prefeito": "JOS¿ EMMANOEL RODRIGUES ARTEMENKO",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "cris.maga.151@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +291,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "leopsantos2012@outlook.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -373,6 +377,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/3f728a44fcf4e8fdea185d2460a04502.pdf",
+   "secretario": "GUILHERME HENRIQUE SOUTIER AGUERA",
+   "prefeito": "JOS¿ EMMANOEL RODRIGUES ARTEMENKO",
+   "email": "drguilhermesoutier@hotmail.com",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -393,6 +412,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/28be29cf840b6464e4cd316bc9c07f67.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/2a5f7369652523c051b2c8a9ae39776d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/3073d6a02e72bb0967880dcf58be8c82.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/3f728a44fcf4e8fdea185d2460a04502.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/5df0dc3ae43e2fcdd61fbc605dc9ca74.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/688319c1569af2bd61d79b7d27cd42d4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/6cc1771c8e888e65dd629ba05712ebd5.pdf",
@@ -412,6 +432,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/f2aaf1689d2bd0edf42d46780bca99b6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330180/ffaa744ad277e1073af2ce1b41492b15.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

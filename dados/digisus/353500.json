@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353500/e0ac1d7899c2596bb1a99254be5ba39f.pdf",
    "secretario": "CARLOS ALBERTO NACARATO",
    "prefeito": "REINALDO APARECIDO DA CUNHA",
-   "data_consulta": "2023-06-02"
+   "data_consulta": "2023-06-02",
+   "email": "saude@palestina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeiturapalestina@palestina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353500/f7cf74ea1b7d87f047448e1ce03fcfb0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353500/f9385b383379abb23ad1d81fe7ce2a66.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -188,7 +188,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312310/b5f1e1045267fb100a718c1cefeb1fe2.pdf",
    "secretario": "BRENDA LOPES CANCADO OLIVEIRA MELO",
    "prefeito": "WELERSON ¿LTIMO DE SOUZA",
-   "data_consulta": "2024-09-11"
+   "data_consulta": "2024-09-11",
+   "email": "contabilidade@doresdeguanhaes.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -212,7 +213,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312310/4fab78d45a8ed62e9b05a4276a8a3625.pdf",
    "secretario": "ALESSANDRA ANDRADE DE ALMEIDA SILVA",
    "prefeito": "WELERSON ¿LTIMO DE SOUZA",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "saude@doresdeguanhaes.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +334,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@doresdeguanhaes.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -387,6 +390,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312310/f4abbf2d7b52ad8943ae52ce4af7df7d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312310/f51a176d84f286b2e8d131b7380b0f83.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

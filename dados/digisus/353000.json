@@ -8,7 +8,8 @@
    "prefeito": "MARCIO HAMILTON CASTREQUINI BORGES",
    "data_consulta": "2022-06-07",
    "formato": "exercicio",
-   "data_registro": "2022-06-07"
+   "data_registro": "2022-06-07",
+   "email": "danilabotelho@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -186,7 +187,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/1b52d3d28a6e0140c489b5d0e04fe12d.pdf",
    "secretario": "ISIS CARLA DA SILVA CUSTODIO",
    "prefeito": "PRISCILLA FERNANDA COBACHO DO PRADO",
-   "data_consulta": "2024-11-04"
+   "data_consulta": "2024-11-04",
+   "email": "centrosaude@miraestrela.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "ubsmiraestrela@miraestrela.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ubsmiraestrela@miraestrela.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/fcceb252aaab0d114dc1955c1fc9b6cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353000/fda849cf11db71373aee6e010ac7571b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

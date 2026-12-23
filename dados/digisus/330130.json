@@ -26,7 +26,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330130/f0ab7b1ac9db7918a1159bbb7844e03a.pdf",
    "secretario": "LUCAS MAIA DE ALMEIDA VEIGA AMARAL",
    "prefeito": "RAMON DIAS GIDALTE",
-   "data_consulta": "2023-04-03"
+   "data_consulta": "2023-04-03",
+   "email": "lucas.deveiga@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -94,7 +95,8 @@
    "prefeito": "RAMON DIAS GIDALTE",
    "data_consulta": "2025-03-18",
    "formato": "periodo",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "pedrogadelha.sms@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -224,7 +226,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lucianadames@yahoo.com"
   }
  ],
  "lidos": [
@@ -250,6 +253,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/d595908257a8260033a0cf20a1c322e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330130/fb53100040d05370cc12b9355de19c67.pdf"
  ],
- "atualizado_em": "2026-12-15T19:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

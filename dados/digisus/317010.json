@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/029c7a9d91d38c33b87828862212bf25.pdf",
    "secretario": "IRACI JOSE DE SOUZA NETO",
    "prefeito": "PAULO PIAU NOGUEIRA",
-   "data_consulta": "2022-05-20"
+   "data_consulta": "2022-05-20",
+   "email": "enilda_lacerda@uberabadigital.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -38,7 +39,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/08ac0e0a7ed226384c06dee6096223ce.pdf",
    "secretario": "SETIMO BOSCOLO NETO",
    "prefeito": "ELISA GON¿ALVES DE ARA¿JO",
-   "data_consulta": "2023-03-09"
+   "data_consulta": "2023-03-09",
+   "email": "setimo.boscolo@uberaba.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -233,6 +235,17 @@
    "data_registro": "2025-03-27"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/72373e88686a457b4f9b3122676ed7f9.pdf",
+   "secretario": "VALDILENE ROCHA COSTA ALVES",
+   "prefeito": "ELISA GON¿ALVES DE ARA¿JO",
+   "email": "saude.uberaba@gmail.com",
+   "data_consulta": "2025-03-27",
+   "formato": "periodo",
+   "data_registro": "2025-03-27"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/b72bd8adbbb1e457b43eaf3719c11015.pdf",
@@ -347,6 +360,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/20cdfdf0df11a9e875f73420e7298f9b.pdf",
+   "secretario": "VALDILENE ROCHA COSTA ALVES",
+   "prefeito": "ELISA GON¿ALVES DE ARA¿JO",
+   "email": "saude.uberaba@gmail.com",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -354,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/46c397a169a711c26c83be821fea5ca3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/4cc4cd836374666890ad4cf2ff568d80.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/69cd66ec3667552f677fa7ee907f4f5a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/72373e88686a457b4f9b3122676ed7f9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/88f30d2bff0d30016b85b74e3837f62b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/b8739388af7aa46004ef7dda8d0d3b08.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317010/b9ed54fb5b9bfef18dc7e9da2b59d992.pdf",
@@ -365,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/0a0d8215ccacc04b37c24aa25495f078.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/0c522adf80418501009575ff48e24ba4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/15c850c5b747f1593487145f93aaed1e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/20cdfdf0df11a9e875f73420e7298f9b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/4c39671fe25650f5261b8213ae5359b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/577fae997fbe2a056bcc2142177238ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/618357cbb179c0f39812ec83c0b0e647.pdf",
@@ -386,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/f4fba03698338cc44843a405cf349890.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317010/fe993b77b26c80e6a43317417852eb25.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

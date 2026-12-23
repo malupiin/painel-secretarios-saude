@@ -140,7 +140,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313590/f32bab2cdba14b4e3fd297a1ed6d93ae.pdf",
    "secretario": "MARCIA APARECIDA DE AQUINO",
    "prefeito": "JOS¿ LA¿RCIO BRAND¿O DE CASTRO",
-   "data_consulta": "2024-12-10"
+   "data_consulta": "2024-12-10",
+   "email": "mqmarcia03@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -269,11 +270,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/ad5cfc0a3513cc0db673b69a39dd5049.pdf",
+   "secretario": "ANGELO DUARTE DE MENEZES ALVES",
+   "prefeito": "LUIZ FERNANDO NORONHA PEREIRA",
+   "email": "saude@jesuania.mg.gov.br",
+   "data_consulta": "2026-08-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-11",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/96c9ade7a72e2907b30883a82ad118de.pdf",
    "secretario": "ANGELO DUARTE DE MENEZES ALVES",
    "prefeito": "LUIZ FERNANDO NORONHA PEREIRA",
+   "data_consulta": "2026-12-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/a09584f8b34db7a99c6722aeab64c421.pdf",
+   "secretario": "ANGELO DUARTE DE MENEZES ALVES",
+   "prefeito": "LUIZ FERNANDO NORONHA PEREIRA",
+   "email": "saude@jesuania.mg.gov.br",
    "data_consulta": "2026-12-11",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -306,6 +337,8 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/8a5f3e8f8b6e3a00695adc2c195522ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/96c9ade7a72e2907b30883a82ad118de.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/9e2d96bfe6b6b182b2bd2fa6c8e2c28a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/a09584f8b34db7a99c6722aeab64c421.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/ad5cfc0a3513cc0db673b69a39dd5049.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/b6b0e15ae13ac75e690aca90cb528d2b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/c57dab49972a0cb317a4ca9c5a01b503.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/cdd999afbc2d8c7e694d50a7ffc9a410.pdf",
@@ -313,6 +346,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/f1df0973d7f7893a54586c28d054d94d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313590/fccc4906718f8852f5d4389e1d0c7845.pdf"
  ],
- "atualizado_em": "2026-12-15T19:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

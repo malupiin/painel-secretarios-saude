@@ -114,7 +114,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351660/c116867440d4bd43c6d00d5f3de5e8fc.pdf",
    "secretario": "ISRAEL SERGIO PAULO DI IORIO",
    "prefeito": "RENATO INACIO GONÇALVES",
-   "data_consulta": "2025-01-17"
+   "data_consulta": "2025-01-17",
+   "email": "financas@galia.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -234,7 +235,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "erlon@galia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -277,6 +279,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/e3c62ea526087a09e423288fb1303d85.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351660/ed2e5be5557df94a27180ac3e14b6418.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

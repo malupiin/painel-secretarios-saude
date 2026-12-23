@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/7343afe6fba2ae8afb8c3034527071d8.pdf",
    "secretario": "ELIANA PEREIRA DA SILVA",
    "prefeito": "MARCOS ROBERTO FRUGERI",
-   "data_consulta": "2023-03-15"
+   "data_consulta": "2023-03-15",
+   "email": "saudeguaranta@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -60,7 +61,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "deborah_beatriz12@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -87,6 +89,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/d681754b2aaa2ab0dc0765d12ca30795.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351810/ed15d8bdbf5337c1b71897405f6199e1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

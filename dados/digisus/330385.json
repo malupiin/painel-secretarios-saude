@@ -112,7 +112,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "fundo_saude@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -136,7 +137,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "fundo_saude@patydoalferes.rj.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -192,7 +194,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fundo_saude@patydoalferes.rj.gov.br"
   }
  ],
  "lidos": [
@@ -214,6 +217,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/bb9c6c8cc3ae5f94436d1238d85c0ed7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330385/e42041cd6a5fdbe25e3615930929cba2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315340/bb47ee7818925488649ba0c82f85c731.pdf",
    "secretario": "VANESSA BEATRIZ BORGES QUEIROZ",
    "prefeito": "RHENYS DA SILVA CAMBRAIA",
-   "data_consulta": "2023-11-08"
+   "data_consulta": "2023-11-08",
+   "email": "vanessabqueiroz@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -188,7 +189,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@po.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@po.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -300,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@po.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -351,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315340/eb8137adb263a220fb37d95b45b08d12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315340/f274ef1816862a9b49d23a73b1c90d8f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

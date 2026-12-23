@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355650/68a13fcf0e614c997fa5ce28855d39c3.pdf",
    "secretario": "ANDRE SILVA DE OLIVEIRA",
    "prefeito": "RODOLFO WILSON RODRIGUES BRAGA",
-   "data_consulta": "2022-09-08"
+   "data_consulta": "2022-09-08",
+   "email": "andre.oliveira@varzeapaulista.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -142,7 +143,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355650/a91533e90d65bede052f0e1606b2e829.pdf",
    "secretario": "FERNANDO APARECIDO COLLANGE",
    "prefeito": "RODOLFO WILSON RODRIGUES BRAGA",
-   "data_consulta": "2024-06-07"
+   "data_consulta": "2024-06-07",
+   "email": "dafsaudevp@varzeapaulista.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -182,7 +184,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355650/0a2f7afd0cf1a410842e36bf80ce17a3.pdf",
    "secretario": "JOAO PAULO DE SOUZA",
    "prefeito": "RODOLFO WILSON RODRIGUES BRAGA",
-   "data_consulta": "2024-06-21"
+   "data_consulta": "2024-06-21",
+   "email": "saude@varzeapaulista.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -198,7 +201,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355650/1272398b6b6e8de40ac0b14ab27d1a06.pdf",
    "secretario": "MARCELLO TREVENZOLI BRESCHI",
    "prefeito": "RODOLFO WILSON RODRIGUES BRAGA",
-   "data_consulta": "2024-07-23"
+   "data_consulta": "2024-07-23",
+   "email": "saude@varzeapaulista.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -354,7 +358,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@varzeapaulista.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355650/e19da0c6ba2fb059f7372e4cd7a89387.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355650/f3087dd9f1417eff0b36b441d6e161e6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

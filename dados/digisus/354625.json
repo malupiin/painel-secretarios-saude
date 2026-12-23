@@ -24,7 +24,8 @@
    "prefeito": "MARCOS ANTONIO BAZILIO",
    "data_consulta": "2023-02-22",
    "formato": "periodo",
-   "data_registro": "2023-02-22"
+   "data_registro": "2023-02-22",
+   "email": "lucimarvianap@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "roselifreiria84@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -404,7 +406,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@santacruzdaesperanca.sp.gov.br"
   }
  ],
  "lidos": [
@@ -445,6 +448,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354625/ee0474f72739bf88db4ce3f3e81ea5ac.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354625/f1547874775287b2adf96a272570c4b8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

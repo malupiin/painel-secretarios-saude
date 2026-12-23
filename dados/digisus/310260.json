@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/188f3800173661d1f00d8ef0716aa234.pdf",
    "secretario": "JOSIANE VALIM DIAS MOSCONI",
    "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "saude.josiane@andradas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -146,7 +147,8 @@
    "prefeito": "MARGOT NAVARRO GRAZIANI PIOLI",
    "data_consulta": "2024-09-10",
    "formato": "exercicio",
-   "data_registro": "2024-09-10"
+   "data_registro": "2024-09-10",
+   "email": "saude@andradas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@andradas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,6 +384,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/eb2bba85ba07b3cdb544fd4d4e8f9694.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310260/f1c052760284bf95d64c6fdea9049886.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

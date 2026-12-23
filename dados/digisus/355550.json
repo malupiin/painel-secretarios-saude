@@ -104,7 +104,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355550/f5e69186cfb89a8d3b82609c26ab0a00.pdf",
    "secretario": "GIOVANA GUERRA BOCARDI FERREIRA",
    "prefeito": "ADRIANA BOCARDI ALLEGRETTI",
-   "data_consulta": "2025-02-21"
+   "data_consulta": "2025-02-21",
+   "email": "adm@ubirajara.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ubirajara.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -301,6 +303,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/f0f213d264436ba6f24a4f1e60fe73e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355550/fddaaf02372ee47abc552ab8bab7ba93.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

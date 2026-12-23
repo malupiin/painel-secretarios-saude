@@ -148,7 +148,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/5cbaf6649ea1d4b8a533c19753a7ff25.pdf",
    "secretario": "MARIA DO CARMO POLESCA TEIXEIRA MUCIDA",
    "prefeito": "MARLEYDE DE PAULA MUCIDA MIRANDA",
-   "data_consulta": "2025-04-24"
+   "data_consulta": "2025-04-24",
+   "email": "jcizidorio@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -265,6 +266,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/18d079bc2066d065625d10b720c9dd31.pdf",
+   "secretario": "ANA MARIA SILVA REIS",
+   "prefeito": "RAIMUNDO ALBERTO GOMES",
+   "email": "luizteddo@gmail.com",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -280,6 +296,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/03259296d048c6618cc900d1d1bd4627.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/07d1c3c6c47f0fde259b3d5131a9f9af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/082ded444c9ff6b419425f57679aae3e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/18d079bc2066d065625d10b720c9dd31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/3a7593470fd7fe045050a7fc04ac6d5f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/3d6af4064a4cf96285c6cf276d82a012.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/44b68b386cdd1945dd6001838a9fbfea.pdf",
@@ -297,6 +314,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/e15f863e7c01d0a37846c3d515b1ba50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315490/f1777cc740d42a8f571bc4c9dd65693d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

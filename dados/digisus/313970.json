@@ -166,7 +166,8 @@
    "prefeito": "DIOVANE POLICARPO DE CASTRO",
    "data_consulta": "2024-08-26",
    "formato": "periodo",
-   "data_registro": "2024-08-26"
+   "data_registro": "2024-08-26",
+   "email": "anahelhasociall@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -266,7 +267,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@maravilhas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -299,6 +301,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313970/ed16c56869de7943c74f059774fc683c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313970/fe1f94915c8f3421b8230b371d8c9c9c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -328,7 +328,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "direcao.saude@saltinho.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,6 +381,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354515/f4bbc3a9575e971ef400bc7d14736c36.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354515/fe91d2c88e3e39d39ed3f87ee0c1490d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

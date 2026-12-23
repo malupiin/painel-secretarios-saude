@@ -182,7 +182,8 @@
    "prefeito": "MAURILEI APARECIDO DIAS DA SILVA",
    "data_consulta": "2025-04-08",
    "formato": "periodo",
-   "data_registro": "2025-04-08"
+   "data_registro": "2025-04-08",
+   "email": "ubspracinha@bol.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -224,7 +225,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "patycabral78@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pracinha.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -330,6 +333,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354085/f70dbe074aaeabe7ed372ca7fe643a12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354085/fe50f398b6f0ec7b8b5d70755c36bc89.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -288,7 +288,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@bilac.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -338,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350640/edc093db879ec75310ffebc75704f74b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350640/fa23fcb121a9ce7aef84ea06f1a2e26a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

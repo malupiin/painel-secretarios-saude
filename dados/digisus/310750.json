@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310750/a096a012dc7bcf5f94682e021a49e151.pdf",
    "secretario": "ANDREZA HELENA GOMES ALMEIDA",
    "prefeito": "JOAQUIM LA¿RCIO RODRIGUES",
-   "data_consulta": "2023-01-16"
+   "data_consulta": "2023-01-16",
+   "email": "saude@bomjardimdeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -144,7 +145,8 @@
    "prefeito": "JOSE FRANCISCO MATOS E SILVA",
    "data_consulta": "2024-08-05",
    "formato": "periodo",
-   "data_registro": "2024-08-05"
+   "data_registro": "2024-08-05",
+   "email": "saude@bomjardimdeminas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@bomjardimdeminas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -285,6 +288,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310750/e94cba49a922daf7be1ec0083be80cde.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310750/edb6398596bcc2f4f5e1bbd78515bf9f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

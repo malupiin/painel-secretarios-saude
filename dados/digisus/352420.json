@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352420/23922a67324f11588687f534e767b6b4.pdf",
    "secretario": "JOICE APARECIDA DA SILVA",
    "prefeito": "SILVIO VAZ DE ALMEIDA",
-   "data_consulta": "2024-04-05"
+   "data_consulta": "2024-04-05",
+   "email": "joicesecretariasaude@jaborandi.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "hospitalmunicipal@jaborandi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352420/e4b087c44d81669e1f541f6e3b55d699.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352420/fa46a56f5e2a112ac429c93bc5b91a30.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

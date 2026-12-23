@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/d85d99809fb9ba96f1bd3113478b1361.pdf",
    "secretario": "VANESSA GRACIELE NEVES OLIVEIRA",
    "prefeito": "CRISTIANO GERALDO DA SILVA",
-   "data_consulta": "2024-09-13"
+   "data_consulta": "2024-09-13",
+   "email": "vanessagracielle1985@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@capitolio.mg.gov.br"
   }
  ],
  "lidos": [
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/f99b43505ccb542728724ed82db6a237.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311280/fa330f9cfd6939f4a96da9bcbee43280.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

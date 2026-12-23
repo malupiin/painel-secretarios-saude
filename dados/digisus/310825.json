@@ -184,7 +184,8 @@
    "prefeito": "VANIA CARNEIRO DE CARVALHO",
    "data_consulta": "2025-01-31",
    "formato": "exercicio",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "saude@bonitodeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@bonitodeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gestaosaudebonitodeminas@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bonitodeminas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,6 +406,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310825/db3b760af7a64163a233fe411e4bdfeb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310825/fe34e9f8900f4fae9f21cede3d42cc0c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -74,7 +74,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353660/23e6eaf9e66e64cca8b0d23dfff0758e.pdf",
    "secretario": "VALERIA GONCALVES SILVA",
    "prefeito": "MARIO DE FELICIO NETO",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "valeriagsilva_pf@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "conceicao@paulodefaria.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -230,6 +232,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353660/e54748394d3c4939a59fac11b9cd917d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353660/f2ae00ce3bd44a5d23a916648c16f6a0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

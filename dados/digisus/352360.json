@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352360/9a66c4341c75d9a412e417f5a3ff2882.pdf",
    "secretario": "WLAUKIA SANCHES LEMOS PERONDI",
    "prefeito": "MARIA DA GRA¿A ZUCCHI MORAES",
-   "data_consulta": "2025-04-07"
+   "data_consulta": "2025-04-07",
+   "email": "fazenda@itirapina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -154,7 +155,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secsaude5@itirapina.sp.gov.br"
   }
  ],
  "lidos": [
@@ -177,6 +179,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352360/ddeb8156dbc71dbbcf6a82ff910635e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352360/fd977fb1cdce593e4ea8a96a65183b51.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

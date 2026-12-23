@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/1f013b0294ed789348ca5df2c999cfd6.pdf",
    "secretario": "MARISTELA SIQUEIRA MACEDO DE PAULA SANTOS",
    "prefeito": "MARCUS AUGUSTIN SOLIVA",
-   "data_consulta": "2024-11-04"
+   "data_consulta": "2024-11-04",
+   "email": "subsaude@guaratingueta.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "financassaude@guaratingueta.sp.gov.br"
   }
  ],
  "lidos": [
@@ -339,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/e57004757e39ce27547cfcc1a9aeb9e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351840/fae418ced39332de72357fe4e6487e73.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

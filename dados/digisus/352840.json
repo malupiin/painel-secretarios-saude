@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/c0c60bd7a662563ab77cdc5c0825f12a.pdf",
    "secretario": "MARGARETH ANDREOLI PINTO",
    "prefeito": "ANTONIO ALEXANDRE GEMENTE",
-   "data_consulta": "2023-01-16"
+   "data_consulta": "2023-01-16",
+   "email": "contabilidade@mairinque.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -14,7 +15,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/878c062124e43656285efc7d06a43bb2.pdf",
    "secretario": "VALDIR DE SOUZA PAIXAO",
    "prefeito": "ANTONIO ALEXANDRE GEMENTE",
-   "data_consulta": "2023-01-17"
+   "data_consulta": "2023-01-17",
+   "email": "contabilidade@mairinque.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -68,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/b1a188430ad447f64ec0c86e1631901f.pdf",
    "secretario": "SUELI REGINA ALVES DE MELO",
    "prefeito": "ANTONIO ALEXANDRE GEMENTE",
-   "data_consulta": "2023-05-24"
+   "data_consulta": "2023-05-24",
+   "email": "sueli.melo@mairinque.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -116,7 +119,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/0726edd28ff2125fac1d91910dd48bda.pdf",
    "secretario": "DANIELA CAROLINA DIAS GROKE SILVA",
    "prefeito": "ANTONIO ALEXANDRE GEMENTE",
-   "data_consulta": "2024-03-08"
+   "data_consulta": "2024-03-08",
+   "email": "saude@mairinque.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +192,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352840/91b7a6c394f47bd3a41d0b8fd65ed6f5.pdf",
    "secretario": "ROBERTA GONZALEZ DELLADEA",
    "prefeito": "ANTONIO ALEXANDRE GEMENTE",
-   "data_consulta": "2025-03-14"
+   "data_consulta": "2025-03-14",
+   "email": "roberta.gonzalez@mairinque.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -340,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joao.vieira@mairinque.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,6 +400,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/f9b67f561a461a10c44444207a592ce5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352840/fa6e9a5ee3fd0ba4f520ab8a8c9fcc4f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

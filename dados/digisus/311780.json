@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311780/0567c7a98a18e9b9c79650a59b1bea09.pdf",
    "secretario": "RENNEE LICANDRA ALVES",
    "prefeito": "LU¿S FERNANDO ROSA DE CASTRO",
-   "data_consulta": "2022-09-06"
+   "data_consulta": "2022-09-06",
+   "email": "saude@conceicaodosouros.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -110,7 +111,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311780/2bea2952cbbfb545c40af4eab35a60d0.pdf",
    "secretario": "ALEXANDRE VIEIRA AFFONSO",
    "prefeito": "LU¿S FERNANDO ROSA DE CASTRO",
-   "data_consulta": "2024-04-01"
+   "data_consulta": "2024-04-01",
+   "email": "alexandredasaude123@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -204,7 +206,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "prefeitura@conceicaodosouros.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -218,7 +221,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "prefeitura@conceicaodosouros.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -274,7 +278,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cigma@cigmaconsultoria.com.br"
   }
  ],
  "lidos": [
@@ -309,6 +314,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311780/edd2dfda5c172e031e1c9bfdd8f4902d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311780/fd7bad971667d6d17d7273b5205df361.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

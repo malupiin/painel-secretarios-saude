@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314470/43224f983e1d9a6a3fa0bc98fd98871e.pdf",
    "secretario": "WALDER GONCALVES DRUMOND SIMAO",
    "prefeito": "TXAI SILVA COSTA",
-   "data_consulta": "2023-05-31"
+   "data_consulta": "2023-05-31",
+   "email": "saude@novaera.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novaera.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -319,6 +321,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314470/f22963ddaedcec33d07a3383913cf5e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314470/fab737ea5dffe3734bf75c7e9e8cf8e2.pdf"
  ],
- "atualizado_em": "2026-12-15T19:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350480/00f79b3e64ece20c9d4c219bddaaae18.pdf",
    "secretario": "MANUEL JOSE LUIZ DA SILVA",
    "prefeito": "CARLOS EDUARDO CARMONA LOURENÇO",
-   "data_consulta": "2024-07-22"
+   "data_consulta": "2024-07-22",
+   "email": "pbalsamo@terra.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -258,7 +259,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "pbalsamo@terra.com.br"
   }
  ],
  "lidos": [
@@ -292,6 +294,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350480/f5913784a308918868c3fc21f6ec85a1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350480/fdcee5acbcb8169cdcefacaf222d9dbf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

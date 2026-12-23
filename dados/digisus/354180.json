@@ -8,7 +8,8 @@
    "prefeito": "ANA VIRTUDES MIRON SOLER",
    "data_consulta": "2022-06-28",
    "formato": "exercicio",
-   "data_registro": "2022-06-28"
+   "data_registro": "2022-06-28",
+   "email": "saude@queiroz.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@queiroz.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/e03d0726b2f0f668cda96f53fe6ab9e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354180/ec5fe1e78294ceaacf6ffaa57d9f5baa.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

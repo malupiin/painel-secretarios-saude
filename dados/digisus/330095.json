@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/9f27a79abbdd654af2a0dbbde3985fff.pdf",
    "secretario": "ADRIANO SEIXAS VASCONCELOS",
    "prefeito": "CLAUDIO MANNARINO",
-   "data_consulta": "2022-11-22"
+   "data_consulta": "2022-11-22",
+   "email": "saudelevygasparian@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -164,7 +165,8 @@
    "prefeito": "CLAUDIO MANNARINO",
    "data_consulta": "2025-05-05",
    "formato": "periodo",
-   "data_registro": "2025-05-05"
+   "data_registro": "2025-05-05",
+   "email": "saudelevygasparian@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -216,7 +218,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "yuanla55@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -244,7 +247,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "mgqadvocacia@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -290,6 +294,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/f833690bfbe5f9e996e95ba9d3d5e35e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330095/f8a3d7ba752699d57652d68c783ecc2f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

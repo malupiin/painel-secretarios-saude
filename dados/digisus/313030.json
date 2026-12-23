@@ -8,7 +8,8 @@
    "prefeito": "IVONE RODRIGUES LEITE",
    "data_consulta": "2022-07-05",
    "formato": "periodo",
-   "data_registro": "2022-07-05"
+   "data_registro": "2022-07-05",
+   "email": "saude@iguatama.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -148,7 +149,8 @@
    "prefeito": "LUCAS VIEIRA LOPES",
    "data_consulta": "2025-02-18",
    "formato": "periodo",
-   "data_registro": "2025-02-18"
+   "data_registro": "2025-02-18",
+   "email": "saude@iguatama.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -246,7 +248,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaude@iguatama.mg.gov.br"
   }
  ],
  "lidos": [
@@ -276,6 +279,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313030/d78f69ecc0d1794ffea24ad202098be3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313030/f2d86c63cb7f4151a1e4be3084345f8d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

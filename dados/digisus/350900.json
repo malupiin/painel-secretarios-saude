@@ -72,7 +72,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350900/f850a1ce844b54d5c82b7f50b812a226.pdf",
    "secretario": "RENATA APARECIDA DE LIMA MARCELINO CORNELIO",
    "prefeito": "GILMAR SOARES VICENTE",
-   "data_consulta": "2023-06-06"
+   "data_consulta": "2023-06-06",
+   "email": "renata.lima@caieiras.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -88,7 +89,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350900/95d27899c2898c865c2119a95cbff1ee.pdf",
    "secretario": "JULIO DE SOUZA RODRIGUES FILHO",
    "prefeito": "GILMAR SOARES VICENTE",
-   "data_consulta": "2023-12-07"
+   "data_consulta": "2023-12-07",
+   "email": "genilson.geraldo@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -154,7 +156,8 @@
    "prefeito": "GILMAR SOARES VICENTE",
    "data_consulta": "2024-09-25",
    "formato": "exercicio",
-   "data_registro": "2024-09-25"
+   "data_registro": "2024-09-25",
+   "email": "genilson.geraldo@caieiras.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -194,7 +197,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350900/10246af76a9b185ca7d3017b58a74ec1.pdf",
    "secretario": "VIVIANE APARECIDA DE JESUS COGHI",
    "prefeito": "GILMAR SOARES VICENTE",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "viviane.coghi@caieiras.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +348,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eduardo.santos@caieiras.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,6 +405,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350900/f850a1ce844b54d5c82b7f50b812a226.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350900/f9835ca2be25ed65e07ee81d7fdc2252.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

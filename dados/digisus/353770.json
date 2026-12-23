@@ -96,7 +96,8 @@
    "prefeito": "EUCLASIO GARRUTTI",
    "data_consulta": "2024-02-28",
    "formato": "periodo",
-   "data_registro": "2024-02-28"
+   "data_registro": "2024-02-28",
+   "email": "karinacgambera@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -224,7 +225,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@piacatu.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudepiacatu@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -327,6 +330,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353770/e7165e041aa9401604253db516d82398.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353770/ee9e29780ddfcb765bb959a36250b052.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

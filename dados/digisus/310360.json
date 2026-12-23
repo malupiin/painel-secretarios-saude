@@ -8,7 +8,8 @@
    "prefeito": "FRANCISCO CARLOS FERREIRA ALVES",
    "data_consulta": "2022-05-05",
    "formato": "periodo",
-   "data_registro": "2022-05-05"
+   "data_registro": "2022-05-05",
+   "email": "saude@arantina.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -126,7 +127,8 @@
    "prefeito": "EDIMAR LUIS DE OLIVEIRA",
    "data_consulta": "2025-04-30",
    "formato": "periodo",
-   "data_registro": "2025-04-30"
+   "data_registro": "2025-04-30",
+   "email": "saude@arantina.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -154,7 +156,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alex.saude.arantina@gmail.com"
   }
  ],
  "lidos": [
@@ -176,6 +179,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310360/dc19c96dbeb11dd9551cfa3fa5aa0ede.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310360/fdacc1b4c4583bc6f89d89edfb498f1a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

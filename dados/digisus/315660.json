@@ -122,7 +122,8 @@
    "prefeito": "ALENCAR SOUTO DE OLIVEIRA",
    "data_consulta": "2024-02-09",
    "formato": "exercicio",
-   "data_registro": "2024-02-09"
+   "data_registro": "2024-02-09",
+   "email": "marcosteba@bol.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -176,7 +177,8 @@
    "prefeito": "ALENCAR SOUTO DE OLIVEIRA",
    "data_consulta": "2024-12-02",
    "formato": "periodo",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "smsrubimmg@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsrubimmg@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,6 +369,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315660/e90dee50c8c4da3ae3bb9cbe480115c6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315660/ec601a98a2cb03c53e08186f703c4072.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

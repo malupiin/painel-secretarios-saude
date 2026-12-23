@@ -170,7 +170,8 @@
    "prefeito": "MAUR¿LIO DIAS MASSENSINI",
    "data_consulta": "2024-03-06",
    "formato": "periodo",
-   "data_registro": "2024-03-06"
+   "data_registro": "2024-03-06",
+   "email": "pmcoimbracontab@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -399,11 +400,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/7b0195c2d1ba97fdaff5c029d5169990.pdf",
+   "secretario": "RAISSA ARAUJO MORAIS",
+   "prefeito": "MAUR¿LIO DIAS MASSENSINI",
+   "email": "raissa17moraes@yahoo.com.br",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/7924f0d96e38fd2b3ee3efffa6a49291.pdf",
    "secretario": "RAISSA ARAUJO MORAIS",
    "prefeito": "MAUR¿LIO DIAS MASSENSINI",
+   "data_consulta": "2026-12-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/3b9c1796a8f31bd28314ff6586044b75.pdf",
+   "secretario": "RAISSA ARAUJO MORAIS",
+   "prefeito": "MAUR¿LIO DIAS MASSENSINI",
+   "email": "raissa17moraes@yahoo.com.br",
    "data_consulta": "2026-12-10",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -426,6 +457,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/346152fb575119eb835b139f0b7ab29e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/352f2b6364082b8fe8ed62a365762e7f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/36c7b17ab6a5e7e6cd33275304a89f51.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/3b9c1796a8f31bd28314ff6586044b75.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/555d215341638e949de138226faf6f05.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/55892930f36333585044c31512f4a6f2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/5b94d9364da5948ec6ee9984f398473c.pdf",
@@ -433,6 +465,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/68545f78f2fd3fe7a479d97a4be73079.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/74f36b29e222008cdcf6bed2fe4b8cf3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/7924f0d96e38fd2b3ee3efffa6a49291.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/7b0195c2d1ba97fdaff5c029d5169990.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/83cf6b32b6717f9bc74386bba5b6d787.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/88e1bdf38bca985fa8e4f8c8fc72186c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/8b83da8bb41acaeb0df477f37b538a9a.pdf",
@@ -449,6 +482,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/fb95fb902416a8b17270148f89ca6d38.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311670/fd9c688d7174e5c21dd6635c32811f12.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

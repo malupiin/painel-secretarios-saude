@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/ebc89367783ffee36010f3259752ecc9.pdf",
    "secretario": "JACKSON MACHADO PINTO",
    "prefeito": "ALEXANDRE KALIL",
-   "data_consulta": "2022-05-31"
+   "data_consulta": "2022-05-31",
+   "email": "racastro@pbh.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -54,7 +55,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/874de645f1c977308229136abb43c5d7.pdf",
    "secretario": "CLAUDIA NAVARRO CARVALHO DUARTE LEMOS",
    "prefeito": "FUAD JORGE NOMAN FILHO",
-   "data_consulta": "2023-05-03"
+   "data_consulta": "2023-05-03",
+   "email": "claudianavarro@pbh.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fernanda.couto@pbh.gov.br"
   }
  ],
  "lidos": [
@@ -332,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/ebc89367783ffee36010f3259752ecc9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310620/f0a7b52f9829b6945ad16de9cb587278.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:12",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

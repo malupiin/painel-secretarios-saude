@@ -18,7 +18,8 @@
    "prefeito": "JOS¿ BONIF¿CIO FERREIRA NOVELLINO",
    "data_consulta": "2022-09-08",
    "formato": "periodo",
-   "data_registro": "2022-09-08"
+   "data_registro": "2022-09-08",
+   "email": "felipe.uff@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -98,7 +99,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330070/4a22e3aafaffde1b2009ade203791921.pdf",
    "secretario": "JANIO DOS SANTOS MENDES",
    "prefeito": "JOS¿ BONIF¿CIO FERREIRA NOVELLINO",
-   "data_consulta": "2023-09-06"
+   "data_consulta": "2023-09-06",
+   "email": "gabinete@saude.cabofrio.rjgov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -206,7 +208,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330070/0026d3d9b0a4ce50d8c3e8b803e1c1f2.pdf",
    "secretario": "BRUNO ALPACINO VENDRAME REIS",
    "prefeito": "MAGDALA FURTADO",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "gabinete@saude.cabofrio.rj.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -302,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@saude.cabofrio.rj.gov.br"
   }
  ],
  "lidos": [
@@ -338,6 +342,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330070/e98203985aea62c8f7a15ab3204173b6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330070/edaa493c85ae3964c6356fdb3ccd34dc.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

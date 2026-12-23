@@ -150,7 +150,8 @@
    "prefeito": "SILAS VIEIRA",
    "data_consulta": "2024-04-26",
    "formato": "periodo",
-   "data_registro": "2024-04-26"
+   "data_registro": "2024-04-26",
+   "email": "suporte@carangola.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -168,7 +169,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311330/39610087806c887e75248406e6931780.pdf",
    "secretario": "RALPH ANCHIETA MACHADO",
    "prefeito": "SILAS VIEIRA",
-   "data_consulta": "2024-04-29"
+   "data_consulta": "2024-04-29",
+   "email": "carangolaregulacao@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "suporte@carangola.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -375,6 +378,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311330/f0c407958068d4fd03ea8accccff08bf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311330/f14f652894c5f010d25a7075d345c83a.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

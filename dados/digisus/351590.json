@@ -158,7 +158,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351590/e90f107218bc783287806e511ba46faa.pdf",
    "secretario": "LUIS ALBERTO BERGAMASCO",
    "prefeito": "NORIVAL FRANCISCO GARCIA JUNIOR",
-   "data_consulta": "2025-02-13"
+   "data_consulta": "2025-02-13",
+   "email": "ivanger@floreal.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "csfloreal@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -303,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/f471f3ac4f40af509de72c29a945063a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351590/fa505506af7bb2c42386ac2cd3c58f4f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

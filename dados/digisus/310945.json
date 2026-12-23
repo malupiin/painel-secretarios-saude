@@ -56,7 +56,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310945/c827b34581344963f57ce4e3f46d87af.pdf",
    "secretario": "TATIANA KARINE DE ARAUJO",
    "prefeito": "ELDSON AMORIM DUARTE",
-   "data_consulta": "2023-09-26"
+   "data_consulta": "2023-09-26",
+   "email": "fisiopalmital@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -88,7 +89,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310945/8948ccec18d70199a83cfe51a722d73a.pdf",
    "secretario": "ANGELA NUNES HILARINO MARTINS",
    "prefeito": "ELDSON AMORIM DUARTE",
-   "data_consulta": "2024-02-23"
+   "data_consulta": "2024-02-23",
+   "email": "angelahilarino@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -132,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310945/f49706dfda534fac49e5c58a766c4fbb.pdf",
    "secretario": "LUYZA AXHCAR SANTANA",
    "prefeito": "ELDSON AMORIM DUARTE",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "cms@cabeceiragrande.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -142,7 +145,8 @@
    "prefeito": "ELBER DE OLIVEIRA SILVA",
    "data_consulta": "2025-04-09",
    "formato": "periodo",
-   "data_registro": "2025-04-09"
+   "data_registro": "2025-04-09",
+   "email": "sasaupmcg@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -236,7 +240,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sesaupmcg@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -264,7 +269,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sesaupmcg@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -310,6 +316,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310945/ebadabc0c594f4e3ad56d93bb025c41b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310945/f49706dfda534fac49e5c58a766c4fbb.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353490/9eaf7dd3d18db30097b13361895661c3.pdf",
    "secretario": "MARIANA VALENCA DE SOUZA MICALI",
    "prefeito": "JOAO FRANCISCO MUGNAI NEVES",
-   "data_consulta": "2024-05-21"
+   "data_consulta": "2024-05-21",
+   "email": "saude@pacaembu.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alquimista_adamantina@hotmail.com"
   }
  ],
  "lidos": [
@@ -298,6 +300,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353490/f42a122cd8f354838bc5806ef7364167.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353490/fabda640d2f001d5771327e39f596fd7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

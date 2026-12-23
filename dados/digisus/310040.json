@@ -178,7 +178,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "brunopetroscm@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -220,7 +221,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "brunopetroscm@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "brunopetroscm@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -292,6 +295,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/e307bef4a50f7b34271515636c75a945.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310040/f1cb060feef30798a077a8ce53be270e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

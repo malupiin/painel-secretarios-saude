@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352980/82c25677fa12294aa6264e07fb70eb6d.pdf",
    "secretario": "KATIANE PECEGUINI DIAS",
    "prefeito": "GEZIEL PEREIRA LIMA",
-   "data_consulta": "2025-03-30"
+   "data_consulta": "2025-03-30",
+   "email": "saude@mineirosdotiete.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "LUIZ GUSTAVO FERRAREZ",
    "data_consulta": "2025-05-25",
    "formato": "periodo",
-   "data_registro": "2025-05-25"
+   "data_registro": "2025-05-25",
+   "email": "gilsonscatimburgo@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@mineirosdotiete.sp.gov.br"
   }
  ],
  "lidos": [
@@ -325,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352980/df8811220776811d57d41f9fe8d8e980.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352980/e50ee8924944f82e1bc768a070493d22.pdf"
  ],
- "atualizado_em": "2026-12-15T19:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

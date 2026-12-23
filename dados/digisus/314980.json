@@ -128,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314980/ff86f17ec821aa9616071f59c66d52cd.pdf",
    "secretario": "SAN TIAGO DA COSTA GONDIM",
    "prefeito": "ANT¿NIO ROBERTO BERGAMASCO",
-   "data_consulta": "2025-05-03"
+   "data_consulta": "2025-05-03",
+   "email": "contasperdizes@netperdizes.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretariadasaude@netperdizes.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -393,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314980/ff86f17ec821aa9616071f59c66d52cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314980/ffdd8921f4147ce1f9c9540413832d10.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

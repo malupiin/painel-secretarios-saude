@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320501/6a1753c10fa5f874611e8de3f153bfc8.pdf",
    "secretario": "MARA BROEDEL PAQUELE",
    "prefeito": "ALESSANDRO BROEDEL TOREZANI",
-   "data_consulta": "2022-09-06"
+   "data_consulta": "2022-09-06",
+   "email": "saude@sooretama.es.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -120,7 +121,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320501/5e97834c4e24b1fa36351839fc977ff9.pdf",
    "secretario": "WESLEY COSTA SILVEIRA",
    "prefeito": "ALESSANDRO BROEDEL TOREZANI",
-   "data_consulta": "2024-03-04"
+   "data_consulta": "2024-03-04",
+   "email": "saude@sooretama.es.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesaude@sooretama.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -361,6 +364,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320501/ce46ef551de6e8c6c48e26addddef0e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320501/d4504b17b4b89078d9e09a7a99ca53f6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:42",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -202,7 +202,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@fama.mg.gov.br"
   }
  ],
  "lidos": [
@@ -227,6 +228,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312520/dc85d77de69a8d4aeb5d0f5ddc74aeaf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312520/e5d987ef1a12f788554d7bfe8247604a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

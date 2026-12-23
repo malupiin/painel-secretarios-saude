@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/6fd4146fa7e9dc0d1929310dee318c9c.pdf",
    "secretario": "SILVIA MARIA AUGUSTO ESTEVES",
    "prefeito": "MIGUEL VIEIRA MACHADO NETO",
-   "data_consulta": "2023-11-06"
+   "data_consulta": "2023-11-06",
+   "email": "saude1@bofete.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -188,7 +189,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/c2cfafb5861ca7ba3b0b684a64106d8a.pdf",
    "secretario": "LAURA DA GLORIA MARTINS PEREIRA",
    "prefeito": "MIGUEL VIEIRA MACHADO NETO",
-   "data_consulta": "2024-12-31"
+   "data_consulta": "2024-12-31",
+   "email": "saude1@anhembi.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -210,7 +212,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@anhembi.sp.gov.br"
   }
  ],
  "lidos": [
@@ -240,6 +243,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/f3f40290ed2cf13907649e1332c2f1e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350230/fba9ebdc7e2207225f5f3c7aac014604.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:12",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

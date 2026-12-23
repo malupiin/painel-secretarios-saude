@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315440/f8e4df5c6ff680fd2ab7c011e70b759a.pdf",
    "secretario": "VERIDIANE DOS REMEDIOS MILAGRES",
    "prefeito": "MANOEL DA SILVA RIBEIRO",
-   "data_consulta": "2023-03-15"
+   "data_consulta": "2023-03-15",
+   "email": "verimilagres2015@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -374,7 +375,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315440/3f2eccb325da12cecd3aa411a0d9fac8.pdf",
    "secretario": "DANIELA DE ASSIS SILVA GAMA",
    "prefeito": "MANOEL DA SILVA RIBEIRO",
-   "data_consulta": "2025-06-17"
+   "data_consulta": "2025-06-17",
+   "email": "saude@ressaquinha.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -468,7 +470,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@ressaquinha.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -524,7 +527,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ressaquinha.mg.gov.br"
   }
  ],
  "lidos": [
@@ -582,6 +586,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315440/f8e4df5c6ff680fd2ab7c011e70b759a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315440/fb2231df307cd4d2dae97f75135df47f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

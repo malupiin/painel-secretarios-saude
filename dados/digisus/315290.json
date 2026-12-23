@@ -186,7 +186,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315290/068337a1c68482a72ab0836ad810235a.pdf",
    "secretario": "ROSILENE ANTONIA SILVA DOS SANTOS",
    "prefeito": "DENISE ALVES DE SOUZA NEVES",
-   "data_consulta": "2025-04-01"
+   "data_consulta": "2025-04-01",
+   "email": "contabilidade@pratapolis.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joaoluiz@pratapolis.mg.gov.br"
   }
  ],
  "lidos": [
@@ -389,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315290/f5411fd0e569f5d8cf04c6396b050146.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315290/fa54640524ade225a877f8e8d9a1f4bd.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

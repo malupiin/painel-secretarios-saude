@@ -52,7 +52,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351940/7ce7878b9ad8998d44931d8f067aa8fd.pdf",
    "secretario": "ERUSKA APARECIDA BUENO",
    "prefeito": "EDVARD ALBERTO COLOMBO",
-   "data_consulta": "2025-06-05"
+   "data_consulta": "2025-06-05",
+   "email": "eruskabueno@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -158,7 +159,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude2@ibira.sp.gov.br"
   }
  ],
  "lidos": [
@@ -176,6 +178,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351940/ed78edc32f0ccd79a0db677f30b35ca4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351940/f6b5574b2763a4d49323c6e69963d621.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

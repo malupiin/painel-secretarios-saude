@@ -178,7 +178,8 @@
    "prefeito": "ALEXANDRE NONATO ALMEIDA VIVAS",
    "data_consulta": "2025-03-11",
    "formato": "periodo",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "cristinalourenco@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@saotiago.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -313,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316500/ebcabde81ff3a46141840738a0787d31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316500/f81681c79daa3e6d51691398d4fc69a2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

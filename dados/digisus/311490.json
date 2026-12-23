@@ -488,7 +488,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@casagrande.mg.gov.br"
   }
  ],
  "lidos": [
@@ -528,6 +529,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311490/ebd59115a8feaf0990541e8a7c3ea751.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311490/feb58e9c44155ccbdfc94a46df402a07.pdf"
  ],
- "atualizado_em": "2026-12-15T14:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

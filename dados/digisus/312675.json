@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312675/f8233d3b91175d6f2e3fb10cc3618187.pdf",
    "secretario": "DAIANY KIVIA DOS SANTOS NICK",
    "prefeito": "NILTON DOS SANTOS COIMBRA",
-   "data_consulta": "2023-03-10"
+   "data_consulta": "2023-03-10",
+   "email": "preffranciscopolis@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "preffranciscopolis@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -327,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312675/f3685dd29cde54b75f1b55cd52a846e3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312675/fcce1232bc0c89c7d6de9e4bd02243fa.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

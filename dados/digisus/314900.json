@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314900/5b8887dd90a8a1aaad009a9e47dbeaf8.pdf",
    "secretario": "ALEXANDER ALVES JOSINO",
    "prefeito": "FAGNER FERREIRA VEIGA",
-   "data_consulta": "2023-06-06"
+   "data_consulta": "2023-06-06",
+   "email": "alexander.alvesk@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -422,7 +423,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@pedradourada.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -474,6 +476,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314900/dc595541ab694268d111af68ec545dc7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314900/eef5e57ef719200d14ecd032dcecdaee.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320500/c8553e6ee9f920871fe4874cee1731e8.pdf",
    "secretario": "IRANILSON CASADO PONTES",
    "prefeito": "ANT¿NIO SERGIO ALVES VIDIGAL",
-   "data_consulta": "2023-09-15"
+   "data_consulta": "2023-09-15",
+   "email": "iranilson.pontes@serra.es.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -94,7 +95,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320500/02e1487a64abfbfb6e67bc984d796389.pdf",
    "secretario": "BERNADETE COELHO XAVIER",
    "prefeito": "ANT¿NIO SERGIO ALVES VIDIGAL",
-   "data_consulta": "2023-11-28"
+   "data_consulta": "2023-11-28",
+   "email": "fms.sesa@serra.es.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -366,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fernanda.mota@serra.es.gov.br"
   }
  ],
  "lidos": [
@@ -407,6 +410,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320500/e702ed0e65f25f285b64e5875f25a7a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320500/e9f83a3a4c1a4de1508ef23f9978c296.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

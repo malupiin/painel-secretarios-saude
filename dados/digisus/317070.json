@@ -44,7 +44,8 @@
    "prefeito": "VERDI LUCIO MELO",
    "data_consulta": "2024-03-13",
    "formato": "periodo",
-   "data_registro": "2024-03-13"
+   "data_registro": "2024-03-13",
+   "email": "katiucia.padua@varginha.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -132,7 +133,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/146a5af6537477ae8b390aaa7bca0d3e.pdf",
    "secretario": "ADRIAN NOGUEIRA BUENO",
    "prefeito": "VERDI LUCIO MELO",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "katiucia.padua@varginha.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -146,7 +148,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinete.semus@varginha.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -174,7 +177,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.semus@varginha.mg.gov.br"
   }
  ],
  "lidos": [
@@ -197,6 +201,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/f6f4ae4c03e5a88be04e58a49a8b7af6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317070/ff9c5056d817e938300e18ef42d48f88.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

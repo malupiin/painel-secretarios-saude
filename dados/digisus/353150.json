@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/55561c71f1c4fc4f2db92fb8b60a5f27.pdf",
    "secretario": "CAMILA BATISTA DE OLIVEIRA",
    "prefeito": "MARCELO OTAVIANO DOS SANTOS",
-   "data_consulta": "2025-01-09"
+   "data_consulta": "2025-01-09",
+   "email": "gabinete@monteazulpaulista.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lenon.rm@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -289,6 +291,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/e9a20d4fe2ca6f9be1117ef8d8c16870.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353150/eeb4fdc1298a6412bbea1538d789ec96.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

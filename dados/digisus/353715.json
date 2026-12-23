@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353715/46a1886eea5df917cc84ab31d6628ffb.pdf",
    "secretario": "IVANETE ROSATTO GIANNETTA",
    "prefeito": "FREDDIE COSTA NICOLAU",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "cias1@pedrinhaspaulista.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -317,6 +318,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/964443744f9925f11b9c0b61b0a54b3b.pdf",
+   "secretario": "LIAMAR DIORIO BIANCO",
+   "prefeito": "FREDDIE COSTA NICOLAU",
+   "email": "cias1@pedrinhaspaulista.sp.gov.br",
+   "data_consulta": "2026-10-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -345,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/6b1a20ed92a47ae5b4d7771c223441bd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/7f2a53460cf907e71c5fa78dc74e4748.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/8817fa157c723f2c39bc21b83a2a8022.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/964443744f9925f11b9c0b61b0a54b3b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/98ed2836429cb6cf47d75f7dbe379e98.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/a4b862b85eaa284e8b10bb8fbf5d3d8b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/bb9cbd029b231c036a3deb24d5477bbb.pdf",
@@ -354,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/f419bbe6cf297865ea70d34753fb9e0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353715/f4fd245a5c50ce40269864e968724803.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

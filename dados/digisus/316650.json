@@ -24,7 +24,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316650/ada43aedad01b72baa43dfda6b9251b6.pdf",
    "secretario": "VALDINEIA GONCALVES NASCIMENTO",
    "prefeito": "LEONARDO DO CARMO COELHO",
-   "data_consulta": "2023-05-09"
+   "data_consulta": "2023-05-09",
+   "email": "saude@serraazuldeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -132,7 +133,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "randerlemos@hotmai.com"
   },
   {
    "documento": "RAG 2025",
@@ -165,6 +167,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316650/db9aa1898123f2f920a1fdb799206cf5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316650/f3c62ac86834c45b63c68bf33f935794.pdf"
  ],
- "atualizado_em": "2026-12-15T18:43",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

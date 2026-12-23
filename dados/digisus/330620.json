@@ -234,7 +234,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330620/b81dbea36b12ba4596787352df0d0b57.pdf",
    "secretario": "SEVERINO ANANIAS DIAS FILHO",
    "prefeito": "SEVERINO ANANIAS DIAS FILHO",
-   "data_consulta": "2024-01-03"
+   "data_consulta": "2024-01-03",
+   "email": "cristianosiops@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinetesmsvassouras@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -454,7 +456,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesmsvassouras@gmail.com"
   }
  ],
  "lidos": [
@@ -506,6 +509,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330620/ee7089a2982d0c9d9f417b662f9fbc62.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330620/ef02f4c70abc5a62386bd0a617fc94b5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

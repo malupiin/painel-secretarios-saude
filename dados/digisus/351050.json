@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351050/3551101ddcc4a2476766f88e1588e9da.pdf",
    "secretario": "GUSTAVO ALEXEY BOHER LOPES",
    "prefeito": "JOSE PEREIRA DE AGUILAR JUNIOR",
-   "data_consulta": "2025-02-20"
+   "data_consulta": "2025-02-20",
+   "email": "fms.saude@caraguatatuba.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +189,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "raphaelghetti@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -301,6 +303,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d293b8ca6c13b7688d06bd03a6ba641c.pdf",
+   "secretario": "SERGIO ARNALDO BRAZ",
+   "prefeito": "MATEUS VENEZIANI DA SILVA",
+   "email": "sergiobraz@adv.oabsp.org.br",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -331,10 +348,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/aefe8c6564b7607f10fbb506bf3ccb15.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/c07c580b03d34cbe366d6cdcaffd8f7a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d098bcc25755220e090f83359f709a76.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d293b8ca6c13b7688d06bd03a6ba641c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d53fdc823cc131693db29bcf57e5586d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/d74292a6f23c35bc03399c2b767fea86.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351050/f890f486b494075798fb2d5200a1e410.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

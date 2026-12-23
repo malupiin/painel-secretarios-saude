@@ -238,7 +238,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351640/101ab7d33a3e82b6aff9f569275e481b.pdf",
    "secretario": "THAIS MARQUES LOPEZ RIVERA",
    "prefeito": "NIVALDO DA SILVA SANTOS",
-   "data_consulta": "2025-06-17"
+   "data_consulta": "2025-06-17",
+   "email": "thais.rivera@francodarocha.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gra.joa@htmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -360,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adriana.lima@francodarocha.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -431,6 +434,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351640/fd8575cb49a25a06d5caad9731ddc2b0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351640/ff26ffa49c9d238732b1a0efb1c47985.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

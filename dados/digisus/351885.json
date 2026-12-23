@@ -104,7 +104,8 @@
    "prefeito": "JURACI COSTA DA SILVA",
    "data_consulta": "2024-09-24",
    "formato": "exercicio",
-   "data_registro": "2024-09-24"
+   "data_registro": "2024-09-24",
+   "email": "jovelindadesousa70@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -120,7 +121,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351885/c98f7da7aa94af1aedab9de60fbdb074.pdf",
    "secretario": "ROSANA APARECIDA LUCAS",
    "prefeito": "VICENTE LUCAS FILHO",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "saude1@guatapara.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -174,7 +176,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude1@guatapara.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -286,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude1@guatapara.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -335,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351885/f4da41a5dd7e2023c6b94a189ed5f682.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351885/fb24a83a06d092a74b06e70b6ba1dae0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

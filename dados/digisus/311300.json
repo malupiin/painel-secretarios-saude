@@ -184,7 +184,8 @@
    "prefeito": "HEBER GOMES NEIVA",
    "data_consulta": "2025-04-08",
    "formato": "periodo",
-   "data_registro": "2025-04-08"
+   "data_registro": "2025-04-08",
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "teodoro_publicus@hotmail.com"
   }
  ],
  "lidos": [
@@ -369,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311300/f5062eca5e865284e3934f113af656d8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311300/fa33c39ea8bde15e5ed2a31dd2e1e1e7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

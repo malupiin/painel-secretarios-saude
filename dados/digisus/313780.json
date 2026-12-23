@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313780/4572e54f017e7cb55304d843eee8f471.pdf",
    "secretario": "ANGELO DUARTE DE MENEZES ALVES",
    "prefeito": "MARCELO GIOVANI DE SOUSA",
-   "data_consulta": "2024-10-07"
+   "data_consulta": "2024-10-07",
+   "email": "angeloduartesaude@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@lambari.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -266,7 +268,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudepml@lambari.mg.gov.br"
   }
  ],
  "lidos": [
@@ -296,6 +299,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313780/fa1f9a2259b21d1eb32f68b38e64f641.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313780/fdeb60384834d132bf4a4e7d0bbb4961.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

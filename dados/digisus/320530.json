@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320530/da15d25f34d090d1c6c0b5dbdc229fad.pdf",
    "secretario": "THAIS CAMPOLINA COHEN AZOURY",
    "prefeito": "LORENZO SILVA DE PAZOLINI",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "tccohen@correio1.vitoria.es.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -48,7 +49,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320530/fdec39c06d129c3c28f8fd592289dee9.pdf",
    "secretario": "JOANNA D ARC VICTORIA BARROS DE JAEGHER",
    "prefeito": "LORENZO SILVA DE PAZOLINI",
-   "data_consulta": "2023-06-26"
+   "data_consulta": "2023-06-26",
+   "email": "jdvbjaegher@vitoria.es.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mclamborghini@vitoria.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320530/da15d25f34d090d1c6c0b5dbdc229fad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320530/fdec39c06d129c3c28f8fd592289dee9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

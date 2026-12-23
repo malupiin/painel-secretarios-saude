@@ -246,7 +246,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352030/b1d72f875a7545878f3588bc6720f71b.pdf",
    "secretario": "JOAO MITSUJI SAKO",
    "prefeito": "WILSON ALMEIDA LIMA",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saude@iguape.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "gabinete@iguape.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@iguape.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -310,7 +313,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@iguape.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -361,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352030/c6b6aab2a193ca8b9a94672fa4ef189c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352030/eb5565e6d2be21d3bfba9cd9771193a9.pdf"
  ],
- "atualizado_em": "2026-12-15T19:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

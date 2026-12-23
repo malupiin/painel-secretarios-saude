@@ -204,7 +204,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352610/6fe9d1178bf503cf7f59a889aae5d54e.pdf",
    "secretario": "CLAUDINELLY MARIA DAS NEVES MORAIS ZAGHI",
    "prefeito": "GILBERTO TADASHI MATSUSUE",
-   "data_consulta": "2024-12-17"
+   "data_consulta": "2024-12-17",
+   "email": "saude@juquia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -232,7 +233,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/597b0621ed520f05e893ecc3628c595c.pdf",
    "secretario": "ODAIR FERNANDO DE MATTOS FILHO",
    "prefeito": "CICERO CIRILO DOS SANTOS",
-   "data_consulta": "2025-06-20"
+   "data_consulta": "2025-06-20",
+   "email": "saude@juquia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "departamentosaude@juquia.sp.gov.br"
   }
  ],
  "lidos": [
@@ -334,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/df077c3dd474cab7e329af86b02d0a6f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352610/ebd5cf58b2fbb5e173ab81e6bb4bb70d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

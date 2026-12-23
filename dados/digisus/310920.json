@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310920/40b9448dcedbc3619b00d8e9a9a54bed.pdf",
    "secretario": "VALDICK CALIXTO FERREIRA",
    "prefeito": "CÉLIO SANTANA",
-   "data_consulta": "2024-12-19"
+   "data_consulta": "2024-12-19",
+   "email": "administracao@buenopolis.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -150,7 +151,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310920/d45ac93c9cf6876c9afb7ed33ba2fa88.pdf",
    "secretario": "PRISCILLA MOREIRA GONCALVES PEREIRA",
    "prefeito": "CÉLIO SANTANA",
-   "data_consulta": "2025-02-19"
+   "data_consulta": "2025-02-19",
+   "email": "saudebue12@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -172,7 +174,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saudebue12@yahoo.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -312,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudebue12@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310920/ea7117da9c024250f08eeba56aefdbec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310920/fab8fb263a133c5bb1719cb1f0c69b69.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

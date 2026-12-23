@@ -282,7 +282,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@saquarema.rj.gov.br"
   }
  ],
  "lidos": [
@@ -317,6 +318,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/f70bd3ea15062e1614e99aa9fe245afc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330550/fc6528f6724febb35c9b601fdc0ee4be.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

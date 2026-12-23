@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352560/5dccdb359bd9439f8399cde00ddc7fc5.pdf",
    "secretario": "MARCO ANTONIO RODRIGUES DA SILVA",
    "prefeito": "ADELMO ALVES",
-   "data_consulta": "2024-12-09"
+   "data_consulta": "2024-12-09",
+   "email": "marcowilly44@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -160,7 +161,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352560/b848fef98c2a34d39462bd132857a0e0.pdf",
    "secretario": "DANTE AUGUSTO DALLA PRIA",
    "prefeito": "DIRCE DA CONCEICAO BUBOLA VALEJO",
-   "data_consulta": "2025-05-27"
+   "data_consulta": "2025-05-27",
+   "email": "secretaria.saude@joaoramalho.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -212,7 +214,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretaria.saude@joaoramalho.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -268,7 +271,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@joaoramalho.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -316,6 +320,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352560/dcf03f8909b72a177aa4ce1222351e8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352560/e7adb2e2d7a72955664fa6ffb3ebc378.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

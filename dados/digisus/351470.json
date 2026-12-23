@@ -140,7 +140,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351470/98f465fc407987a485cffdc14b096044.pdf",
    "secretario": "SERGIO APARECIDO RIBEIRO",
    "prefeito": "LUIS GUSTAVO EVANGELISTA",
-   "data_consulta": "2025-04-21"
+   "data_consulta": "2025-04-21",
+   "email": "saude@echapora.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fazenda@echapora.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -349,6 +351,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351470/ef9bcd4aac87352f4e6401b086c289a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351470/f372f312406e0caabd2c4e5bf107688d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

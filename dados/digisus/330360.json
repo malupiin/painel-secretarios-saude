@@ -242,7 +242,8 @@
    "prefeito": "LUCIMAR CRISTINA DA SILVA FERREIRA",
    "data_consulta": "2025-06-03",
    "formato": "periodo",
-   "data_registro": "2025-06-03"
+   "data_registro": "2025-06-03",
+   "email": "fms.paracambi@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaudeparacambi@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,6 +364,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/fd7364976ca71a095d8b760c2721c452.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330360/fdb99596b99b99c2862d10e4811c4ad3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

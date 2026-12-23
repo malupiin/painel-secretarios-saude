@@ -90,7 +90,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310560/d94788980caf637bd337e8dd358fa4c4.pdf",
    "secretario": "ARINOS BRASIL DUARTE FILHO",
    "prefeito": "CARLOS AUGUSTO SOARES DO NASCIMENTO",
-   "data_consulta": "2023-09-25"
+   "data_consulta": "2023-09-25",
+   "email": "polyana.monteiro@barbacena.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -192,7 +193,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310560/ea7775274cfa8fcd28aaffcce221da08.pdf",
    "secretario": "SINARA RAFAELA CAMPOS",
    "prefeito": "CARLOS AUGUSTO SOARES DO NASCIMENTO",
-   "data_consulta": "2024-12-17"
+   "data_consulta": "2024-12-17",
+   "email": "polyana.monteiro@barbacena.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -304,7 +306,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete.saude@barbacena.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -357,6 +360,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310560/ec98f7490b19a14062342c725370e037.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310560/ee33870a5d7727690d7cc6203c4b06d3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

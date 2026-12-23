@@ -384,7 +384,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudetapirai@bol.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -440,7 +441,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@tapirai.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -495,6 +497,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355350/faffda6b6ac54e27c3e1ef4ad388218c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355350/ffb3a0b4af07ebaf98305bcbe7ea8057.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

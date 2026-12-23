@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352020/d5e89cb67accca52582af9a46fa41a2b.pdf",
    "secretario": "TATIANY PEREIRA DE OLIVEIRA",
    "prefeito": "ELZO ELIAS DE OLIVEIRA SOUZA",
-   "data_consulta": "2025-02-28"
+   "data_consulta": "2025-02-28",
+   "email": "saude@igarata.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@igarata.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@igarata.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -373,6 +376,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352020/efafffb28e6a153b0b1e6c0dc12c6a2b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352020/f24dad1bda34930efc33b3f0aef7a202.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

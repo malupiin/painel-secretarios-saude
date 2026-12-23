@@ -138,7 +138,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355390/6a03fcb939ca94ea0132456e49e4420d.pdf",
    "secretario": "ELIANA RODRIGUES",
    "prefeito": "JOSE ROQUE DA SILVA LIRA",
-   "data_consulta": "2025-02-28"
+   "data_consulta": "2025-02-28",
+   "email": "compras.saude@tarabai.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretaria@tarabai.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -311,6 +313,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355390/e1b942ed110573a252235556ab031080.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355390/f1ed2cb6d64586668af1bcd6fabddecd.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

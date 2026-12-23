@@ -130,7 +130,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/c8723e01914a14a1da4b0602a9b0d161.pdf",
    "secretario": "BRUNO CESAR DA CUNHA",
    "prefeito": "GERALDO MAGELA DA SILVA",
-   "data_consulta": "2024-02-29"
+   "data_consulta": "2024-02-29",
+   "email": "saude@araujos.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -176,7 +177,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saudearaujos@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daniela.ricardo@gmail.com"
   }
  ],
  "lidos": [
@@ -322,6 +325,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/e65e49bbba1e41ca8129cacb65a7c996.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310390/fb0a6cd8b10feb54d6d1d563c73b3917.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

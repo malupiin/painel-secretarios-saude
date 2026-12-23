@@ -222,7 +222,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/189bed0399c6e44e3e91095f6f63cb65.pdf",
    "secretario": "MARINA DE BRITO E SILVA",
    "prefeito": "RAIMUNDO MENEZES DE CARVALHO FILHO",
-   "data_consulta": "2024-12-02"
+   "data_consulta": "2024-12-02",
+   "email": "saude@ferros.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -360,7 +361,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "mirellediascampossilveira@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -419,6 +421,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/e135da11963ef5abf162df9565072840.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312590/f67835e3b6614e5684608ad1e52b6903.pdf"
  ],
- "atualizado_em": "2026-12-15T19:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

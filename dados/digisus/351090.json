@@ -92,7 +92,8 @@
    "prefeito": "EUR¿PEDES JORGE DA ROCHA FILHO",
    "data_consulta": "2024-05-08",
    "formato": "periodo",
-   "data_registro": "2024-05-08"
+   "data_registro": "2024-05-08",
+   "email": "saudecassia@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -176,7 +177,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudecassia@cassiadoscoqueiros.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -211,6 +213,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/fa2c8df1b36fd08d8859f9e9fbe4c94b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351090/fb43ba13cb0217a081fc04934b7576b5.pdf"
  ],
- "atualizado_em": "2026-12-15T14:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

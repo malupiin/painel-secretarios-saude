@@ -226,7 +226,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "alessandralimafisio@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -352,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "patriciaicmpk@hotmail.com"
   }
  ],
  "lidos": [
@@ -392,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320430/e213dfbeae1184605210cfeab243791a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320430/e9f54378f7acf27f4efc841dc2a147ad.pdf"
  ],
- "atualizado_em": "2026-12-15T19:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

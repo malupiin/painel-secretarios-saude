@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352400/a4bdd5c5967bd176f969e4e732149cac.pdf",
    "secretario": "JULIANA ALEIXO MANTOVANI",
    "prefeito": "ANGELO DANTE LORENCAO",
-   "data_consulta": "2024-02-26"
+   "data_consulta": "2024-02-26",
+   "email": "sec.saude@itupeva.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "catarina.giovanni@itupeva.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352400/d9a4dbe28f233d7f68a32d61a4724901.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352400/ed85f99033ee5c4466e58426cb653cc8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

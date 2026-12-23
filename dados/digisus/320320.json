@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320320/8b80aa2106480e841c122f4deb7634a8.pdf",
    "secretario": "VALDIR MASSUCATTI",
    "prefeito": "GUERINO LUIZ ZANON",
-   "data_consulta": "2022-08-30"
+   "data_consulta": "2022-08-30",
+   "email": "dc@linhares.es.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -62,7 +63,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320320/91d64f87ea5b058591ddfa0f9c904723.pdf",
    "secretario": "SAULO RODRIGUES MEIRELLES",
    "prefeito": "BRUNO MARGOTTO MARIANELLI",
-   "data_consulta": "2023-08-29"
+   "data_consulta": "2023-08-29",
+   "email": "dc@linhares.es.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -134,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320320/b99d4e0bb246029ead354a78ab7f56da.pdf",
    "secretario": "SONIA MARIA DALMOLIM DE SOUZA",
    "prefeito": "BRUNO MARGOTTO MARIANELLI",
-   "data_consulta": "2024-11-19"
+   "data_consulta": "2024-11-19",
+   "email": "dc@linhares.es.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -228,7 +231,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "dc@linhares.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -294,7 +298,8 @@
    "prefeito": "BRUNO MARGOTTO MARIANELLI",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "dc@linhares.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -444,7 +449,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alexandre.marim@linhares.es.gov.br"
   }
  ],
  "lidos": [
@@ -490,6 +496,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320320/f6c2a330bf123e598df1d2395637a073.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320320/f900d76c336a00ee503a01da6561e25c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

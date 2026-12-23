@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316470/1e31b3b406e2ac67a9270f993d510544.pdf",
    "secretario": "WANDILSON APARECIDO BICEGO",
    "prefeito": "WALKER AMERICO OLIVEIRA",
-   "data_consulta": "2022-05-20"
+   "data_consulta": "2022-05-20",
+   "email": "saude.secretaria@ssparaiso.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -128,7 +129,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316470/e090f37e77d259d91209e259b7602ff0.pdf",
    "secretario": "MARCELO DE MORAIS",
    "prefeito": "MARCELO DE MORAIS",
-   "data_consulta": "2025-03-05"
+   "data_consulta": "2025-03-05",
+   "email": "contabilidade.saude@ssparaiso.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -232,7 +234,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316470/4b4e5079abf5986f149ef56fd7787335.pdf",
    "secretario": "ADRIANA ROGERI FRANCO",
    "prefeito": "MARCELO DE MORAIS",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "saude.secretaria@ssparaiso.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -342,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saude@ssparaiso.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -398,6 +402,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316470/f251bc7c9c32b3b420ad0743c3770dc7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316470/fef99f2eebcc6430e95a78614ea83467.pdf"
  ],
- "atualizado_em": "2026-12-15T19:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

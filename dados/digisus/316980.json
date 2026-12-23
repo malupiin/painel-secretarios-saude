@@ -92,7 +92,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/022945877b7b24071c539d45f0475a4a.pdf",
    "secretario": "JHONATAN PAULINO BATISTA RODRIGUES",
    "prefeito": "JOSE NELSON MARTINS",
-   "data_consulta": "2024-02-23"
+   "data_consulta": "2024-02-23",
+   "email": "renataribe@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -134,7 +135,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "renataribe@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -152,6 +154,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/ea47b80cb9d98d3152e39906d11beaf3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316980/eed0651ddd593bc55652f0e56b99b541.pdf"
  ],
- "atualizado_em": "2026-12-15T18:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

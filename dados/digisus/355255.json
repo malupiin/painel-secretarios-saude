@@ -90,7 +90,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355255/a267e7302846b22768b4dde029d8743e.pdf",
    "secretario": "JESSICA RAMOS DE OLIVEIRA",
    "prefeito": "JOSE LUIZ GAVA",
-   "data_consulta": "2024-03-25"
+   "data_consulta": "2024-03-25",
+   "email": "jessica.ramos92@outlook.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -122,7 +123,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355255/51407890210cb65e389d3e8d23afd16f.pdf",
    "secretario": "ALYNE FERNANDA GAVA SANDES",
    "prefeito": "JOSE LUIZ GAVA",
-   "data_consulta": "2024-03-25"
+   "data_consulta": "2024-03-25",
+   "email": "alyne_gava@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -426,7 +428,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@suzanapolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -482,7 +485,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@suzanapolis.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -593,6 +597,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355255/edc56c2a6712997c764aa31d43bff596.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355255/fa27fdbc00e81cf0a4a8dda63e945c8b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

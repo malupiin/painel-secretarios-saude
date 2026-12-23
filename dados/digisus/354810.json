@@ -252,7 +252,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "financeiro.diretoria@sajardim.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financeiro.diretoria@sajardim.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -328,6 +330,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354810/d110728dc0fd385c66c7f97585ad27a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354810/ef1afd5b0dd9f6fec4bffb3aebd795db.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

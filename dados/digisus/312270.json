@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312270/f285d4eabf2afc6adf4d0819fbc2073e.pdf",
    "secretario": "SIMONE RIBEIRO PENA",
    "prefeito": "JOS¿ BR¿ULIO ALEIXO",
-   "data_consulta": "2023-09-21"
+   "data_consulta": "2023-09-21",
+   "email": "gabinete@domsilverio.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -104,7 +105,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312270/b509385dff7a104cd2fcd91d24769882.pdf",
    "secretario": "CLAUDIA NATALICIA SANTOS SOARES",
    "prefeito": "JOS¿ BR¿ULIO ALEIXO",
-   "data_consulta": "2025-03-20"
+   "data_consulta": "2025-03-20",
+   "email": "contabilidade@domsilverio.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@domsilverio.mg.gov.br"
   }
  ],
  "lidos": [
@@ -284,6 +287,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312270/f166f8141784b28bc2664b00e72213aa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312270/f285d4eabf2afc6adf4d0819fbc2073e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

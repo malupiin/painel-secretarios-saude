@@ -200,7 +200,8 @@
    "prefeito": "NIVALDO MORAES SANTANA",
    "data_consulta": "2025-07-02",
    "formato": "periodo",
-   "data_registro": "2025-07-02"
+   "data_registro": "2025-07-02",
+   "email": "karlacristinasilva@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "leoniceribeiro2002@gmail.com"
   }
  ],
  "lidos": [
@@ -315,6 +317,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311350/ef7aabfa46177eba30653b46f80315f0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311350/ef8b8fff091aaab0f7359db3ac34a7d8.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312990/ee646dcfd7dbd0c0c038b1d36a40354e.pdf",
    "secretario": "GEAN CARLOS MENOSSI",
    "prefeito": "ALEXANDRE DE CASSIO BORGES",
-   "data_consulta": "2023-01-02"
+   "data_consulta": "2023-01-02",
+   "email": "saude@ibitiurademinas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -176,7 +177,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312990/5ef3c8fad2eb141043bfd9b0e478f2fa.pdf",
    "secretario": "ANA CLAUDIA APARECIDA PEREIRA",
    "prefeito": "ALEXANDRE DE CASSIO BORGES",
-   "data_consulta": "2024-11-21"
+   "data_consulta": "2024-11-21",
+   "email": "contabilidade@ibitiurademinas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibitiurademinas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -354,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312990/ee646dcfd7dbd0c0c038b1d36a40354e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312990/fdbc2c070d6c772a2fd9410271f00e6e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

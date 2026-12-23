@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316850/bffe0d5c5d1b56eb81d64b1dab59a79c.pdf",
    "secretario": "FABIO BRAGA TEIXEIRA",
    "prefeito": "NIVALDO RITA",
-   "data_consulta": "2024-05-09"
+   "data_consulta": "2024-05-09",
+   "email": "saude@teixeiras.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@teixeiras.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -390,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316850/edda497b8464fa3810b70d4401351c76.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316850/ee67928cd7eb5798e275cd9e3741c598.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

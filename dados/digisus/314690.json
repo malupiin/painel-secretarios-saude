@@ -251,6 +251,17 @@
    "data_registro": "2025-03-24"
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/2134187ae1a15476756c7db0c7c10df6.pdf",
+   "secretario": "DANILO LOPES SANTANA",
+   "prefeito": "RISLAINE DE FARIA CANCADO",
+   "email": "sms@papagaios.mg.gov.br",
+   "data_consulta": "2025-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-03-24"
+  },
+  {
    "documento": "RAG 2025",
    "emissao": "2026-03-27",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314690/844b39f0bf5bd08e275d474fa9b6bc48.pdf",
@@ -291,6 +302,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/7d932b30617e8126070e6a15e884c06d.pdf",
+   "secretario": "DANILO LOPES SANTANA",
+   "prefeito": "RISLAINE DE FARIA CANCADO",
+   "email": "sms@papagaios.mg.gov.br",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -303,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/03974caa765df9f1fc54d8f7f4e9d67f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/05e8d8dc197b68c15a6e12cecbbd74c5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/099601853980b4d530223798bf60adf0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/2134187ae1a15476756c7db0c7c10df6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/22521435b1ac7a57243924ad4925f3b8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/22d42ef23178044e04e8d655501b0379.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/2965119c2b7ee22b68d0d9a46f43201c.pdf",
@@ -312,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/62c10ea437fca27c053201a84be3fd85.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/6ba312be5b58e336d995ebe46ddbf54c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/6d70dea907e5dc8c7d0648aa6f36bb83.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/7d932b30617e8126070e6a15e884c06d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/8140ed626ddd3851d713c2f9a5b1270b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/88fcef0e3480daf8005223dae7b9f0b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/8fcbf035646a7f7029225decfeec6871.pdf",
@@ -327,6 +355,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/e895bf6a5d1d31bb122dc68aab39650d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314690/efcc4b069256a9094068135f940b6f0b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

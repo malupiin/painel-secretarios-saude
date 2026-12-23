@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352450/1cbe913a61b6f9241ffef5d4549c25ca.pdf",
    "secretario": "GABRIEL AUGUSTO LAZARO",
    "prefeito": "VALERIA PERPETUO GUIMARAES HENRIQUE",
-   "data_consulta": "2022-12-08"
+   "data_consulta": "2022-12-08",
+   "email": "prefetura@jaci.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@jaci.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352450/f90a4c3f2f79aa2020e3646cd564014c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352450/fc9d413f535d0618bb3cd1503430374b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

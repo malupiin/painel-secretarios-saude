@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312290/555392bb47231f6baa2261c1fa2a6760.pdf",
    "secretario": "GERCY RODRIGUES PEREIRA",
    "prefeito": "MANOEL FRANKLIN RODRIGUES",
-   "data_consulta": "2024-12-06"
+   "data_consulta": "2024-12-06",
+   "email": "saudedonaeuzebia@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -360,7 +361,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.donaeuzebia@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,6 +419,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312290/fe28fd3632d6964786a1c82f95e39b3d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312290/fe38b56e28b6b8da9e85ff5f7a5d5c76.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

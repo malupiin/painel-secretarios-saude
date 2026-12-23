@@ -176,7 +176,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "rlopes@saude.itatiba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "claudia.swenson@saude.itatiba.sp.gov.br"
   }
  ],
  "lidos": [
@@ -337,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352340/e946c832545ac1d2fb1943df14993e2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352340/f3b8afd6698db58ea414fddb7d7e6680.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -158,7 +158,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/e102ab4f857f40906c4443635455f0b2.pdf",
    "secretario": "HELIO MUSCIO FILHO",
    "prefeito": "BENEDITO RODRIGUES DA SILVA FILHO",
-   "data_consulta": "2024-12-26"
+   "data_consulta": "2024-12-26",
+   "email": "heliomuscio@bjperdoes.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -194,7 +195,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350710/dded2ed78a11f77ce57fc5e271cb3741.pdf",
    "secretario": "MARIA GORETI PINAFFI HEGER",
    "prefeito": "BENEDITO RODRIGUES DA SILVA FILHO",
-   "data_consulta": "2025-03-08"
+   "data_consulta": "2025-03-08",
+   "email": "gabinete@bjperdoes.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -228,7 +230,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "sec.saude@bjperdoes.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -326,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@bjperdoes.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,6 +399,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/fb2a4af4effaf1ad620a89f7df01d166.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350710/fd032b6c4a1f943c12f3a681ad3d4e25.pdf"
  ],
- "atualizado_em": "2026-12-15T19:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

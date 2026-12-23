@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320390/2f5c98382e3d1d7b94795bbbef0c6fa9.pdf",
    "secretario": "JULIANO BETTIM MOTTA",
    "prefeito": "ANDRE WILER SILVA FAGUNDES",
-   "data_consulta": "2023-01-26"
+   "data_consulta": "2023-01-26",
+   "email": "contabilidadesaude@novavenecia.es.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -200,7 +201,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320390/d7993de8c63a761b4cb65478bceb5db8.pdf",
    "secretario": "JOSIEL SANTANA",
    "prefeito": "ANDRE WILER SILVA FAGUNDES",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "contabilidad.saude@novavenecia.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade.saude@novavenecia.esgov.br"
   },
   {
    "documento": "RAG 2025",
@@ -329,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320390/f22cf11af757a9de07ecf758003aa519.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320390/fc9f027547720959fe6039f89fdff524.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

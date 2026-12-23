@@ -40,7 +40,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312750/759774bf32212dc111f9261f8c69be0f.pdf",
    "secretario": "CASSIA ALVES DA SILVA",
    "prefeito": "EFIGENIA MARIA MAGALHAES",
-   "data_consulta": "2023-03-03"
+   "data_consulta": "2023-03-03",
+   "email": "prefeitura@gonzaga.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -80,7 +81,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312750/efe579c863674466ccbe0d9158b6ed5f.pdf",
    "secretario": "LEONARDO PATRYC MARQUES DE SOUZA",
    "prefeito": "EFIGENIA MARIA MAGALHAES",
-   "data_consulta": "2023-09-27"
+   "data_consulta": "2023-09-27",
+   "email": "prefeitura@gonzaga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "josiante9@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -336,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@gonzaga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -390,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312750/df520c976aa23fcece90ad34938f3b11.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312750/efe579c863674466ccbe0d9158b6ed5f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

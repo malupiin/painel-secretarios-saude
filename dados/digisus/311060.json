@@ -168,7 +168,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311060/889ed6cdcb5efb9712e2aef564c1b1e6.pdf",
    "secretario": "RODRIGO CESAR BUENO",
    "prefeito": "TALES TADEU TAVARES",
-   "data_consulta": "2025-04-01"
+   "data_consulta": "2025-04-01",
+   "email": "saudecambui@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@prefeituradecambui.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "adm@jtcsus.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -362,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311060/dec53c27031d005117ef4b2004ec137d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311060/fd1f70762b2facb06f33895f1fc8b328.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

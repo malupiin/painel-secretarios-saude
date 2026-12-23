@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/f22d1ad0d6c3bda77a78b026b1dc8fdc.pdf",
    "secretario": "LEANDRO BRITO DE ANDRADE",
    "prefeito": "ADEMIR COSTA GOBIRA",
-   "data_consulta": "2025-02-13"
+   "data_consulta": "2025-02-13",
+   "email": "atendimento@primesolucao.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -216,7 +217,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@almenara.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -261,6 +263,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/f22d1ad0d6c3bda77a78b026b1dc8fdc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310170/feafa8c57ec33f57381cc2500650eefb.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

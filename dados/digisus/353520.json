@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353520/60c061502ffd1765ceef66404f1f0c60.pdf",
    "secretario": "IZILDINHA APARECIDA QUIERICO",
    "prefeito": "REINALDO SAVAZI",
-   "data_consulta": "2024-02-08"
+   "data_consulta": "2024-02-08",
+   "email": "natanaelcco2015@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -80,7 +81,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saudepalmeira@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -206,7 +208,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "vivianpnrocha@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -244,6 +247,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353520/f4368ff4f4da4077873a16f530c90df2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353520/fbf90dd42f360691e9538a67bb883316.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

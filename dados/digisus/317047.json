@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317047/367acd4dd20fe8f55a2606cd0ce762a6.pdf",
    "secretario": "CLEITON DE SOUZA MONTEIRO",
    "prefeito": "TANIA MENEZES LEPESQUEUR",
-   "data_consulta": "2023-04-03"
+   "data_consulta": "2023-04-03",
+   "email": "cleitonsm@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -224,7 +225,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317047/e71bd392bb0011a0fe4b2dbc3d19cc7d.pdf",
    "secretario": "JANAINA PEREIRA RODRIGUES",
    "prefeito": "TANIA MENEZES LEPESQUEUR",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "janaina.saude23@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -404,7 +406,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@uruanademinas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -451,6 +454,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317047/ee1d4337dccdfa52a725fb727fd706be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317047/f8cfb4151ac6137d3ddf9f26d2c5af6b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

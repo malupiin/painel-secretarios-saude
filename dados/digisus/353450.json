@@ -146,7 +146,8 @@
    "prefeito": "LUIZ ANTONIO ROMANO",
    "data_consulta": "2024-11-18",
    "formato": "periodo",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "gestorsaude@oscarbressane.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "centrodesaude@oscarbressane.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -320,6 +322,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353450/ebffbe1ca514e80c780545346b67d9a1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353450/f2f897466a343b77f22a6b1c83350c3a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

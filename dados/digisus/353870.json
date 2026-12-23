@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353870/19dc241b8b32136d85559de996cb8579.pdf",
    "secretario": "AUGUSTO MUZILLI JUNIOR",
    "prefeito": "LUCIANO SANTOS TAVARES DE ALMEIDA",
-   "data_consulta": "2024-11-14"
+   "data_consulta": "2024-11-14",
+   "email": "amuzilli@piracicaba.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -102,7 +103,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353870/85507d9dbce51d493417169c2972b1bc.pdf",
    "secretario": "FILEMON DE LIMA SILVANO",
    "prefeito": "LUCIANO SANTOS TAVARES DE ALMEIDA",
-   "data_consulta": "2024-11-14"
+   "data_consulta": "2024-11-14",
+   "email": "fsilvano@piracicaba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -126,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353870/72e4ab73058f26a2d63732968eb51c4a.pdf",
    "secretario": "MARCELO PINTO DE CARVALHO",
    "prefeito": "LUCIANO SANTOS TAVARES DE ALMEIDA",
-   "data_consulta": "2025-04-23"
+   "data_consulta": "2025-04-23",
+   "email": "mpcarvalho@piracicaba.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -260,7 +263,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sems@piracicaba.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -288,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sems@piracicaba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -336,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353870/de447b44cb2819f3053c7c3476c1c2b9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353870/e4c403a76524d2f7f8a3bcabab257c3e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

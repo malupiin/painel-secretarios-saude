@@ -88,7 +88,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354550/319c4b60c513d0c8d9eb0982840c81ac.pdf",
    "secretario": "LUZIA CRISTINA DE OLIVEIRA ALVES",
    "prefeito": "FRANCISCO MENDES DA SILVA",
-   "data_consulta": "2024-04-04"
+   "data_consulta": "2024-04-04",
+   "email": "smssandova@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marisalatini@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354550/eac31942be2f3443809682a7573bc0ba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354550/f22a7d9a25936b2e3cc3e4e85d1c1758.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -136,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/d63cc7b2204a2b2b9ec0ea5a33bf5b5a.pdf",
    "secretario": "LEONARDO AUGUSTO DE OLIVEIRA",
    "prefeito": "CARLOS ROBERTO DE REZENDE",
-   "data_consulta": "2024-08-05"
+   "data_consulta": "2024-08-05",
+   "email": "saudecristiano@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cristianootoni.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/d699edf8b3fc09dad207d302bfd5358f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312040/dc096a222c935bf1974fb77209158b5a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -333,6 +333,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/3aeade0f4d65fb76ca60439eb44704f2.pdf",
+   "secretario": "EMERSON TRINDADE DA COSTA",
+   "prefeito": "ALEX MAROTO DE OLIVEIRA",
+   "email": "fundomunicipaldesaude@mesquita.rj.gov.br",
+   "data_consulta": "2026-05-29",
+   "formato": "periodo",
+   "data_registro": "2026-05-29",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -351,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/248cfe4907c22287307e6554f694d952.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/2f1c2d4509596bc5cc3e73a591dede34.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/3abea8e09a298255e5ecb74e111adbf2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/3aeade0f4d65fb76ca60439eb44704f2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/508fdad0219b00db0ebef175bffc9ff2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/55b5d691eeebb7f761a9f5f355043923.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/5c511f560ba2f4f8026e6f628da770cc.pdf",
@@ -372,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/e4206066c99c8347f8b59a20e2905f6d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330285/f6819016b1893854a11e81084ec10e7a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

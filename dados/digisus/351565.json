@@ -292,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@fernao.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -342,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351565/fba4eb5b377dfb65b7f981b97d6ff0ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351565/ff89a2447f55250410db8c54b410ab24.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

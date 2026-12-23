@@ -138,7 +138,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "lorena.saude@yahoo.com"
   },
   {
    "documento": "RAG 2024",
@@ -222,7 +223,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saudecampoazul@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudecampoazul@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "reservacampoazul@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -384,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311115/e54633374c5e4ae7dae5d7c57f69070f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311115/e8c18421b58a83f8dac17c80ac5dc85a.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

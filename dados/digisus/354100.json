@@ -188,7 +188,8 @@
    "prefeito": "RAQUEL AUXILIADORA CHINI",
    "data_consulta": "2025-02-12",
    "formato": "periodo",
-   "data_registro": "2025-02-12"
+   "data_registro": "2025-02-12",
+   "email": "sesap@praiagrande.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sesap@praiagrande.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -369,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354100/fb20134a1b5f3a718f4564459988b439.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354100/ff665e097f7777cace3b100c82796800.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

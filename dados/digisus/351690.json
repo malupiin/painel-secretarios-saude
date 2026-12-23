@@ -182,7 +182,8 @@
    "prefeito": "MAURO GILBERTO FANTINI",
    "data_consulta": "2025-03-31",
    "formato": "periodo",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "paulohrp87@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "alinefernanda9111@gmail.com"
   }
  ],
  "lidos": [
@@ -370,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351690/f0608903b4720624d73d45c9df6d91c3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351690/fe6113bfa92e8fbfc6907798bea2edf0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

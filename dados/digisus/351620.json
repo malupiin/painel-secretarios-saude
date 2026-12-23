@@ -240,7 +240,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesaude@franca.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -279,6 +280,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351620/e38bfd087f7a885a16c93bd5af1b5b3d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351620/fc58576eafb194355a23bdaa1a890c54.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

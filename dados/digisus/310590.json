@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310590/3fe96b2404b455298bf38dad723beb8f.pdf",
    "secretario": "ANDRESSA APARECIDA SEVERO",
    "prefeito": "ANDERSON GERALDO DE PAULA",
-   "data_consulta": "2023-07-12"
+   "data_consulta": "2023-07-12",
+   "email": "andressasaude@barroso.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -406,7 +407,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@barroso.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -484,6 +486,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310590/fa4192c625bc5875654c28bdd96d7257.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310590/fe37f98b9dd47c82e3f38c658126c7f8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

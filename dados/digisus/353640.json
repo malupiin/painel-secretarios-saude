@@ -320,7 +320,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "marquinhodasaude@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -377,6 +378,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/7b03c1b1679e8527a55e359941596f32.pdf",
+   "secretario": "CRISTINA FERNANDES BAZILIO",
+   "prefeito": "ANTONIO SIMONATO",
+   "email": "coordenadoriasaudepauliceia@gmail.com",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -401,6 +417,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/40851715fe6d3c40c8b3f03fdccc91e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/6976340f2b7b3cb0f3012c91a1d269df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/77af21c9f300abfe5849575961760347.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/7b03c1b1679e8527a55e359941596f32.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/80d4bf40674406369252f3d6886619b5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/81ee5d837db0b4bf7ae23610c068b639.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/8da0c35ab252d667756ae9b1fa24ae5a.pdf",
@@ -421,6 +438,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/ee6340a5abf3677608c8dd86c6f0c1a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353640/f9a1f3ef30ec4efc0b5709507095b752.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

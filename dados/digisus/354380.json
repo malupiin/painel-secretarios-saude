@@ -342,7 +342,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/38df63a59641a112d07e1cd4175cd9c5.pdf",
    "secretario": "JOCILANDRA MELISA VELASQUES LEAL YAMASSAKI",
    "prefeito": "JOSE FERREIRA DE OLIVEIRA NETO",
-   "data_consulta": "2025-01-30"
+   "data_consulta": "2025-01-30",
+   "email": "jo.csrinopolis@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -412,7 +413,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "acpsaude@outlook.com"
   }
  ],
  "lidos": [
@@ -465,6 +467,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/f7823bd11b19d5408bff822a4ae518d0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354380/f9cbcfef4afe80990dfc3571aa831919.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

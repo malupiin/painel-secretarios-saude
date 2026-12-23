@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351040/a7434144f1fcfdd1fd19922184ed12a0.pdf",
    "secretario": "VLADIA DE FREITAS GUIMARAES MONTEIRO",
    "prefeito": "VITOR HUGO RICCOMINI",
-   "data_consulta": "2025-03-12"
+   "data_consulta": "2025-03-12",
+   "email": "secretario.saude@capivari.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@capivari.sp.gov.br"
   }
  ],
  "lidos": [
@@ -321,6 +323,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351040/d92912d665bec32817903a2ec85837ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351040/e1bbc23e378de7c1ed379c87c1deb511.pdf"
  ],
- "atualizado_em": "2026-12-15T19:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

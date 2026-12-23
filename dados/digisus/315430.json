@@ -166,7 +166,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315430/9030f55e93c8357427a39b5a3579a41a.pdf",
    "secretario": "AGNALDO DE OLIVEIRA SOUSA",
    "prefeito": "DIOGO SCARABELLI JUNIOR",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "saude@resplendor.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@resplendor.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sandrasmsresplendor@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -419,6 +422,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315430/ee8b62968977972411970cb8adcb5955.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315430/eff4ab701b97273a6332e1e5370230bb.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

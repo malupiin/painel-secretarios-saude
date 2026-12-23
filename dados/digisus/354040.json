@@ -200,7 +200,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354040/7baadbeb06e5e485272de8c09e3b8e44.pdf",
    "secretario": "JOSIANE GONCALVES DE SOUZA LOBO",
    "prefeito": "ADAUTO PINTO",
-   "data_consulta": "2025-03-01"
+   "data_consulta": "2025-03-01",
+   "email": "saude@populina.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete@populina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -366,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "le.popu@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,6 +427,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354040/ed9895f87be2f8043ed3b2582e6d1522.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354040/f6ffcbd1e69d6bd7095c57e40abfc2a8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:23",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

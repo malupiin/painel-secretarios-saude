@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320330/2cd973798457d9e2076d713d918695d8.pdf",
    "secretario": "HILDEBRANDO PINTO NETO",
    "prefeito": "HERMINIO BENJAMIN HESPANHOL",
-   "data_consulta": "2023-04-13"
+   "data_consulta": "2023-04-13",
+   "email": "saude@mantenopolis.es.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -190,7 +191,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320330/0d0e6b082a8c96abbbeffd42e4dccddb.pdf",
    "secretario": "RODOLPHO THEODORO DE SOUZA",
    "prefeito": "HERMINIO BENJAMIN HESPANHOL",
-   "data_consulta": "2025-04-03"
+   "data_consulta": "2025-04-03",
+   "email": "saude@mantenopolis.es.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -338,7 +340,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@mantenopolis.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,6 +398,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320330/f8c6f2c7826dd67c451bc70a9ac5700c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320330/ff527d31f724b2bb90a7aede1c2b3557.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314420/301da4d7d4d45415299f7052677edd38.pdf",
    "secretario": "GERALDO RODRIGUES GARAJAU",
    "prefeito": "EDUARDO ANTONIO DE OLIVEIRA",
-   "data_consulta": "2023-06-12"
+   "data_consulta": "2023-06-12",
+   "email": "garajau0806@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -138,7 +139,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314420/a1ff868e76d57ced3b80b67f0da0b248.pdf",
    "secretario": "JULIANA DOMINGOS DE FIGUEIREDO",
    "prefeito": "EDUARDO ANTONIO DE OLIVEIRA",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "julianafigueiredo1983@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -246,7 +248,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@nacipraydan.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -292,6 +295,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314420/f47d5208ec14f2c911677533ff43c254.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314420/ffda0f0c98c7b07c508982edfa774e14.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

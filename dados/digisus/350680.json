@@ -200,7 +200,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@bocaina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@bocaina.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -303,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350680/ccfe3891820a77bd5fe476b5a53010b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350680/d5bc20533ac49fed11c6affc2b8d4dbc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

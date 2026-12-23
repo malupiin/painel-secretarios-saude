@@ -398,7 +398,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmjm.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -503,6 +504,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313620/f7f5f10c447e1e05bd3457b48cc4ba95.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313620/fdfca4e2e2c64000273a2cf8e39ab046.pdf"
  ],
- "atualizado_em": "2026-12-15T18:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

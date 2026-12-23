@@ -144,7 +144,8 @@
    "prefeito": "GERALDO EUSTÁQUIO MAIA DA SILVA",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "saudemonjolos@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "angela.assis834@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -311,6 +313,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314250/eb371042abfd980e69c6890b8a7e0374.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314250/ecc6662d3b22cc880b6def5aa35161d5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

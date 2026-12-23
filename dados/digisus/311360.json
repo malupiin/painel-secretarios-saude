@@ -202,7 +202,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311360/19b46ac59dfd0b0ced44fef33e2a42a0.pdf",
    "secretario": "EUGENIO RIBEIRO DOS SANTOS NETO",
    "prefeito": "TOVAR DOS SANTOS BARROSO",
-   "data_consulta": "2024-10-01"
+   "data_consulta": "2024-10-01",
+   "email": "smsaudecareacu@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -416,7 +417,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsaudecareacu@gmail.com"
   }
  ],
  "lidos": [
@@ -460,6 +462,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311360/f26eb7020d38ab1039679f48c88d0481.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311360/f365a89c821d10a75b57c768473c3279.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

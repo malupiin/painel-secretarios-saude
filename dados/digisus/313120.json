@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313120/e908e5d89b21f421fc23ff1c6dd822c6.pdf",
    "secretario": "LETICIA RODRIGUES MACHADO OLIVEIRA",
    "prefeito": "JULIO FONTOURA DE MORAES JUNIOR",
-   "data_consulta": "2023-03-14"
+   "data_consulta": "2023-03-14",
+   "email": "saudeipanema@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313120/3acbbaaaebd37a3507dfbcea993a6019.pdf",
    "secretario": "MARCIO LUIZ DA GAMA OLIVEIRA",
    "prefeito": "JULIO FONTOURA DE MORAES JUNIOR",
-   "data_consulta": "2025-01-20"
+   "data_consulta": "2025-01-20",
+   "email": "saude@ipanema.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesms.ipanema@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -337,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313120/f6265099e1599a7b86999ceb07856a54.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313120/f91dffde0046738f053727fa8412d505.pdf"
  ],
- "atualizado_em": "2026-12-15T18:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

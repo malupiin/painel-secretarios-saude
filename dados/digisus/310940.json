@@ -248,7 +248,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@buritizeiro.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@buritizeiro.mg.gov.br"
   }
  ],
  "lidos": [
@@ -295,6 +297,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310940/fc2aa548bc88ce47bb80cb43878eb111.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310940/fcc887f288317436bb29eb2af50ebfb5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

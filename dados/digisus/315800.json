@@ -277,11 +277,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/925bf0b5e914a769caefa1274aa65d08.pdf",
+   "secretario": "ISABELA LOTT DRUMOND DUARTE",
+   "prefeito": "ANDRE LUCIO TORRES",
+   "email": "sec.saude@santamariadeitabira.mg.gov.br",
+   "data_consulta": "2026-04-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-16",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/2a020a17bcf27eb150742c5bdd8fc20b.pdf",
    "secretario": "ISABELA LOTT DRUMOND DUARTE",
    "prefeito": "ANDRE LUCIO TORRES",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/7b8c1b54cee62a39f058bcee4909481e.pdf",
+   "secretario": "ISABELA LOTT DRUMOND DUARTE",
+   "prefeito": "ANDRE LUCIO TORRES",
+   "email": "sec.saude@santamariadeitabira.mg.gov.br",
    "data_consulta": "2026-12-02",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -308,8 +338,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/4b1fe473cd6c2c9fdb758de230ee50b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/4c045032e8b25e64c0f3bd8e8280bfe9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/5e42fc48682792340aa2e40bd682b9bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/7b8c1b54cee62a39f058bcee4909481e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/7ee022f8b3427ad57a92cd264789df73.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/8a5cc47f854f6794ab669beaeae6a22b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/925bf0b5e914a769caefa1274aa65d08.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/9997516d04f2d3882c098303320205e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/9f555eb160db8718c82f128703ec16ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/ae549a3352fb97feeed5187d4046862b.pdf",
@@ -322,6 +354,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/f05237ad1282ab41fcd670ac33593e4f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315800/f8ca7d867f783e58e99df130bac44c3f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

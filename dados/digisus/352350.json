@@ -250,7 +250,8 @@
    "prefeito": "JOAO BOSCO BORGES",
    "data_consulta": "2025-05-29",
    "formato": "exercicio",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "contabilidade@itatinga.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@itatinga.sp.gov.br"
   }
  ],
  "lidos": [
@@ -393,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352350/e3a211dc19e67aa5e9fc9e8c36792ac3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352350/f8bc46ea6b3dda0b2c659a659c12a46d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

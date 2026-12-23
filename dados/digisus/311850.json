@@ -192,7 +192,8 @@
    "prefeito": "ROGILSON APARECIDO MARQUES NOGUEIRA",
    "data_consulta": "2025-04-04",
    "formato": "exercicio",
-   "data_registro": "2025-04-04"
+   "data_registro": "2025-04-04",
+   "email": "secretariasaude@consolacao.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -226,7 +227,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311850/4db2f40ec88a7705f5039ff13d4347d9.pdf",
    "secretario": "MARIA ADRIELI SILVA NOGUEIRA",
    "prefeito": "ROGILSON APARECIDO MARQUES NOGUEIRA",
-   "data_consulta": "2025-04-08"
+   "data_consulta": "2025-04-08",
+   "email": "secretariadesaude@consolacao.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -460,7 +462,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariosaude@consolacao.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -529,6 +532,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311850/edd4f26832397d14a2f1a70125f4c561.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311850/f94f171a1296d0f206ca7941bb671a9c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

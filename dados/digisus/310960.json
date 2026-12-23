@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310960/7c51e48a911b0dd91fd86aa76084175d.pdf",
    "secretario": "PATRICIA JULIANA RODRIGUES COSTA",
    "prefeito": "CLECIO GONCALVES DA SILVA",
-   "data_consulta": "2024-11-25"
+   "data_consulta": "2024-11-25",
+   "email": "paty.anjo@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@cachoeiradaprata.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310960/f6741288e66e5a1dc94d80d4a876a691.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310960/f7fa401832bb26468111dbdd6d477c42.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

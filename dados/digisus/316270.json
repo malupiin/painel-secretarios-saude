@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/0b847b11af3613983179e3f22357a8a5.pdf",
    "secretario": "SIMONE MATOS SILVA",
    "prefeito": "SELMA MARIA MORAIS DOS SANTOS",
-   "data_consulta": "2023-02-06"
+   "data_consulta": "2023-02-06",
+   "email": "simonematosjp@bol.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -325,6 +326,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/999523fd1e408f7877626ab2a0a91a21.pdf",
+   "secretario": "RENATA MORAIS DOS SANTOS",
+   "prefeito": "SELMA MARIA MORAIS DOS SANTOS",
+   "email": "prefeita@sjparaiso.mg.gov.br",
+   "data_consulta": "2026-08-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -354,6 +370,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/7c6a86324d0eceac99b4bda9c1d53dee.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/80867838be2fc61370bb0d3f54b897f3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/94f59f43a8db4a4f8415878a96d90039.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/999523fd1e408f7877626ab2a0a91a21.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/99d456834455128496804e7213f15ec5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/b2de91a179b40258bcf2f3583f656b2e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/d5326df6df1aea54155a7f449f49b570.pdf",
@@ -362,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/f68ce63c2aa1d02b455720b39fdcd336.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316270/fdbdfcc6dc8e2241d78f09308ef5b8fa.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314140/c16f2f4bc0f582b068a3af02756b6039.pdf",
    "secretario": "TATYANA FIGUEIREDO NAVARRO",
    "prefeito": "EVALDO LUCIO PEIXOTO SENA",
-   "data_consulta": "2024-02-14"
+   "data_consulta": "2024-02-14",
+   "email": "saudemedina@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -142,7 +143,8 @@
    "prefeito": "EVALDO LUCIO PEIXOTO SENA",
    "data_consulta": "2024-08-06",
    "formato": "exercicio",
-   "data_registro": "2024-08-06"
+   "data_registro": "2024-08-06",
+   "email": "faturamento.smsmedina@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -152,7 +154,8 @@
    "prefeito": "EVALDO LUCIO PEIXOTO SENA",
    "data_consulta": "2025-03-03",
    "formato": "periodo",
-   "data_registro": "2025-03-03"
+   "data_registro": "2025-03-03",
+   "email": "faturamento.smsmedina@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -308,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@medina.mg.gov.br"
   }
  ],
  "lidos": [
@@ -343,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314140/ed766fcda837a827fd52772889606dba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314140/f8e94f9d7283c1fad47b0e351ce89bd0.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

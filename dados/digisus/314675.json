@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/18d1ad6bf51fe12bbd3679d0011765b8.pdf",
    "secretario": "KAIQUE TRINDADE COSTA",
    "prefeito": "MARCELO FERNANDES DE ALMEIDA",
-   "data_consulta": "2023-03-08"
+   "data_consulta": "2023-03-08",
+   "email": "atendimento@primesolucao.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -234,7 +235,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314675/42eddf58ef5f52134b57070d4d9f32a5.pdf",
    "secretario": "TAYNA BOTELHO SOUZA",
    "prefeito": "MARCELO FERNANDES DE ALMEIDA",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "tayna.enfermeira@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -399,6 +401,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/262e3eee469f1e1419b7489989b19bd8.pdf",
+   "secretario": "JACO PEREIRA MARQUES",
+   "prefeito": "LEANDRO PINTO ROCHA",
+   "email": "jacobmarquess@gmail.com",
+   "data_consulta": "2026-06-11",
+   "formato": "periodo",
+   "data_registro": "2026-06-11",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -416,6 +433,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/14512e65c252c336a8565ee571587230.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/18d1ad6bf51fe12bbd3679d0011765b8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/22601ba90be59fba1b3f8e9aa37da2f1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/262e3eee469f1e1419b7489989b19bd8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/27d986a14868e4ff28f86f314e654127.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/2d3988a5480852d8455a105a187114d3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/30c3d5fe5d85cc66891dfcb203b1ab89.pdf",
@@ -441,6 +459,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/f1996f59618fc53382de34c23374d1fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314675/fb2d7ad5ab539f3f45d580fea13a36d8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/9123e2463efd7db8ce9c1dc50fd3eb7a.pdf",
    "secretario": "LILIAN SOUZA DA SILVA FRUCTUOSO",
    "prefeito": "BRENDA VANESSA SQUIAPATI",
-   "data_consulta": "2022-05-05"
+   "data_consulta": "2022-05-05",
+   "email": "saude@altair.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -86,7 +87,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/85001da7e9e1a2cbb039561fd7b1ea44.pdf",
    "secretario": "LETICIA ANDRADE DOS SANTOS",
    "prefeito": "MARCO ANTONIO FERREIRA",
-   "data_consulta": "2023-09-06"
+   "data_consulta": "2023-09-06",
+   "email": "ferrari@altair.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -444,7 +446,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ferrari@altair.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -514,7 +517,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@altair.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -602,6 +606,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/f9e0b993f81efe6a9256450f7f4c7c2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350090/fe1d60140dac8f59bc061e8590fbdfe8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

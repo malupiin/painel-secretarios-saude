@@ -170,7 +170,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353860/6ddaf1da1076f50ff48ee9ba888be3b2.pdf",
    "secretario": "MARIA APARECIDA PERPETUA BATISTA PINHEIRO",
    "prefeito": "JOSE SILVINO CINTRA",
-   "data_consulta": "2025-03-14"
+   "data_consulta": "2025-03-14",
+   "email": "contabilidade@piracaia.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +199,8 @@
    "prefeito": "ANDRE HENRIQUE ROGERIO",
    "data_consulta": "2025-05-30",
    "formato": "exercicio",
-   "data_registro": "2025-05-30"
+   "data_registro": "2025-05-30",
+   "email": "saude@piracaia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -222,7 +224,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@piracaia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -320,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@piracaia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -373,6 +377,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353860/df7992b5da5135134af2c22354e81ebc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353860/f758cd12237ce2319ec4c0151195da9c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

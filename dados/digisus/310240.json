@@ -72,7 +72,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310240/c4f0f12d008e3fb2fae87c6b7a4e5b63.pdf",
    "secretario": "SIDICLEI DIAS DE ALMEIDA",
    "prefeito": "VALTER ANTONIO COSTA",
-   "data_consulta": "2023-11-13"
+   "data_consulta": "2023-11-13",
+   "email": "saude@alvoradademinas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -160,7 +161,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310240/8305c8515f4000cae26f1442548d22fa.pdf",
    "secretario": "FERNANDA IRACEMA AMARAL SIMOES",
    "prefeito": "VALTER ANTONIO COSTA",
-   "data_consulta": "2025-02-17"
+   "data_consulta": "2025-02-17",
+   "email": "saude@alvoradademinas.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ribeiroaparecida136@gmail.com"
   }
  ],
  "lidos": [
@@ -347,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310240/fb90c6a7cc87157119ec9680aef273f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310240/ffde709f39d1b6ed5099c4f6e008b02b.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320070/2ff9880f9bbbf55ccebe47958ca5df25.pdf",
    "secretario": "GRACELI ESTEVAO SILVA",
    "prefeito": "JOSEMAR MACHADO FERNANDES",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "saude@pmav.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "carvalhoandrea91@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -354,6 +356,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320070/f03a47189f721be97ff04878be66a3c1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320070/fffc5008509e99bde88b9fb0a5543dc7.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

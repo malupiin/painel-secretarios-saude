@@ -122,7 +122,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313010/28ec2fff834ce65da13eb3bee6fac8e5.pdf",
    "secretario": "LEONARDO ROBERTO BARBERA",
    "prefeito": "ARNALDO DE OLIVEIRA CHAVES",
-   "data_consulta": "2024-06-28"
+   "data_consulta": "2024-06-28",
+   "email": "compras@saude.igarape.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "brunaprado.nutri@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -284,6 +286,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313010/eaaf232478c23bcd9a2e4fa2c0a68740.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313010/f0c1055ff1aaa9ef0d02c2cb4409ee1d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

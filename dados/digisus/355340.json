@@ -190,7 +190,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355340/b64d63f8158fbb779125e49a76040dcf.pdf",
    "secretario": "SORAYA CARVALHO TEIXEIRA",
    "prefeito": "NORAIR CASSIANO DA SILVEIRA",
-   "data_consulta": "2024-07-12"
+   "data_consulta": "2024-07-12",
+   "email": "saude@tanabi.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -390,7 +391,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tanabi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -452,6 +454,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355340/edebdddefd844ed46c3ac117eb0251b0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355340/ffa65ae1ec75ff203b30775a14a35ba2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

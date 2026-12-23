@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311730/1dc9995c06967d034ce84dc387c03238.pdf",
    "secretario": "JOSIANE MENDES DA SILVA",
    "prefeito": "IVAINA REIS DE OLIVEIRA",
-   "data_consulta": "2025-06-02"
+   "data_consulta": "2025-06-02",
+   "email": "paulocesar.branco@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "nathalia.fhmjh@hotmail.com"
   }
  ],
  "lidos": [
@@ -347,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311730/efb42f9df9a4e02af48b36a65c93112e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311730/f30b48eda8c35108666cd3d6aaf03f74.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

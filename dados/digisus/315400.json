@@ -372,7 +372,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315400/9e3107dcdd5c816e753a8aa2001388d1.pdf",
    "secretario": "BIANCA STHEFANY BARCANTE SANTANA",
    "prefeito": "AM¿RICO DE ALMEIDA C¿ZAR",
-   "data_consulta": "2025-06-10"
+   "data_consulta": "2025-06-10",
+   "email": "sec.saude@raulsoares.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -652,7 +653,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@raulsoares.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -749,6 +751,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315400/f6224f8e9d7e7d390c65d5b52040db42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315400/fefa10e4d13a0da1f20704ece359761d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

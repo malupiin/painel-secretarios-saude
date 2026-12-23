@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355030/b8e7e2dcca579229ae7b7de7b9b1758b.pdf",
    "secretario": "EDSON APARECIDO DOS SANTOS",
    "prefeito": "BRUNO COVAS LOPES",
-   "data_consulta": "2023-03-17"
+   "data_consulta": "2023-03-17",
+   "email": "edsonaparecido@prefeitura.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinetesaude@prefeitura.sp.gov.br"
   }
  ],
  "lidos": [
@@ -336,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355030/b8e7e2dcca579229ae7b7de7b9b1758b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355030/bbd2337162a9778a8e9dbc0c20118ec9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

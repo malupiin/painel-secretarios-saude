@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310980/5e81a2ff61bcbc27630314a8e59f6f5a.pdf",
    "secretario": "LARISSA PEREIRA DE ARAUJO",
    "prefeito": "ALEANDRO FRANCISCO DA SILVA",
-   "data_consulta": "2023-01-15"
+   "data_consulta": "2023-01-15",
+   "email": "lari.psic@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -54,7 +55,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310980/44807624cbca783933528f1caeb5a487.pdf",
    "secretario": "SIRLEI ARAUJO DA SILVA",
    "prefeito": "ALEANDRO FRANCISCO DA SILVA",
-   "data_consulta": "2023-09-16"
+   "data_consulta": "2023-09-16",
+   "email": "secsaude.adm@cachoeiradourada.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude.adm@cachoeiradourada.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -343,6 +346,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310980/ccea79b868446a4dff0589d94f3efba0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310980/ec0f526935106b860f532e8e4c517ede.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

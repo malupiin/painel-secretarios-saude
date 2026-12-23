@@ -136,7 +136,8 @@
    "prefeito": "FABIANO HENRIQUE DOS PASSOS",
    "data_consulta": "2024-05-23",
    "formato": "exercicio",
-   "data_registro": "2024-05-23"
+   "data_registro": "2024-05-23",
+   "email": "thomasmartinspassos@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "franciscadalilagomesdasilva@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -401,6 +403,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310480/eee1195bf733dac58022515c1d688970.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310480/f1df152c3f8b33742322e56520ad6c43.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -192,7 +192,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314450/ea299f6fe0845e68c359ce5f7a57ae4f.pdf",
    "secretario": "JULIANA SILVESTRE BARRETO PINTO",
    "prefeito": "JOSE HEITOR GUIMARAES DE CARVALHO",
-   "data_consulta": "2025-04-02"
+   "data_consulta": "2025-04-02",
+   "email": "juliana.smsnaz@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -360,7 +361,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@nazareno.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,6 +419,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314450/fb95900f261d85cb315001cb021123f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314450/fe8510624e850abcf4837a273462f371.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

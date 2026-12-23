@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351410/21486160d57730e556657777d87f4887.pdf",
    "secretario": "ELAINE SCARPIM NAIS",
    "prefeito": "RUY DIOMEDES FAVARO",
-   "data_consulta": "2024-09-18"
+   "data_consulta": "2024-09-18",
+   "email": "saude@doiscorregos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@doiscorregos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -360,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351410/e81db1254089a224d3f9f6e2f583006a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351410/e9092a06f7fba73e6c4312629e5cd21f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

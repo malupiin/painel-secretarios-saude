@@ -162,7 +162,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351680/8cbe42e9fd202667b5c285f9d7bc65bb.pdf",
    "secretario": "QUITERIA RODRIGUES MARQUES",
    "prefeito": "SEBASTI¿O FELISBERTO FERNANDES",
-   "data_consulta": "2025-01-30"
+   "data_consulta": "2025-01-30",
+   "email": "prefeitura@gastaovidigal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@gastaovidigal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351680/d59a938cb9e32bfe5d429b00a030a393.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351680/f67409fa3dc3061a1dedc04e55c4265f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

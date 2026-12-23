@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330300/61d2d7311efbc44ce7e9f33da4b57a74.pdf",
    "secretario": "VANESSA GUTTERRES SILVA",
    "prefeito": "CLOVIS TOSTES DE BARROS",
-   "data_consulta": "2025-01-08"
+   "data_consulta": "2025-01-08",
+   "email": "pierre.felippe@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -138,7 +139,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contasolucoes@contasolucoes.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -250,7 +252,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contasolucoes@contasolucoes.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -293,6 +296,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330300/e3e2327217165b808b8b55bb7cc38296.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330300/e56a2683a7caaa68e1300fef00567fb6.pdf"
  ],
- "atualizado_em": "2026-12-15T19:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

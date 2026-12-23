@@ -204,7 +204,8 @@
    "prefeito": "ROGÉRIO CÉSAR DE MATOS AVELAR",
    "data_consulta": "2024-10-20",
    "formato": "periodo",
-   "data_registro": "2024-10-20"
+   "data_registro": "2024-10-20",
+   "email": "rosemarysalomao@lagoasanta.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -215,6 +216,47 @@
    "data_consulta": "2024-10-20",
    "formato": "periodo",
    "data_registro": "2024-10-20"
+  },
+  {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/e042e6e7b726df04d654c0df9a83648a.pdf",
+   "secretario": "ALLAN DIEGO FALCI",
+   "prefeito": "BRENO SALOMAO GOMES",
+   "email": "fms@lagoasanta.mg.gov.br",
+   "data_consulta": "2025-04-28",
+   "formato": "periodo",
+   "data_registro": "2025-04-28"
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/1a6347336644e4b5a3aea48e60be9ad8.pdf",
+   "secretario": "ALLAN DIEGO FALCI",
+   "prefeito": "BRENO SALOMAO GOMES",
+   "email": "fms@lagoasanta.mg.gov.br",
+   "data_consulta": "2026-01-28",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/98727d38dfb0eb34245983fe90738c1b.pdf",
+   "secretario": "DIVINO VALERO MARTINS",
+   "prefeito": "BRENO SALOMAO GOMES",
+   "email": "fms@lagoasanta.mg.gov.br",
+   "data_consulta": "2025-12-15",
+   "formato": "periodo",
+   "data_registro": "2025-12-15",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   },
   {
    "documento": "RAG 2025",
@@ -259,6 +301,36 @@
    ]
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/a7bc6032a20088c53a849a28a6b6d749.pdf",
+   "secretario": "DIVINO VALERO MARTINS",
+   "prefeito": "BRENO SALOMAO GOMES",
+   "email": "fms@lagoasanta.mg.gov.br",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/d649882ad0d8ddcb5e7bb7042f7a906f.pdf",
+   "secretario": "DIVINO VALERO MARTINS",
+   "prefeito": "BRENO SALOMAO GOMES",
+   "email": "fms@lagoasanta.mg.gov.br",
+   "data_consulta": "2026-03-18",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-08-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/ae417e3fa222327b4dc9c5855ffacb49.pdf",
@@ -284,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@lagoasanta.mg.gov.br"
   }
  ],
  "lidos": [
@@ -293,14 +366,17 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/8354cb8f2f061021b52303e93fe68851.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/969065769201bd303a2380ece32b9098.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/a7b7046d8fe3ffb588c68b5bfbc128a9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/a7bc6032a20088c53a849a28a6b6d749.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/b1eae8f27e3f7a3ba4bcab597cdeb4e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/b73ddfb46243577f1e404f2267f150cc.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/d649882ad0d8ddcb5e7bb7042f7a906f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/e308e20c474cc6908cfc79673f4dcf8d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/ebfc601539f5d4ee85999b6be3da24f5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/ed44eecaa23131992df7448d500396df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313760/fdbd365007d08da494508b578101b72b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/03321404cf16b8e845d6c17bba91bbe4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/16475ca4cef287ae65bc1f6e3facc900.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/1a6347336644e4b5a3aea48e60be9ad8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/1b4f9611ab1005685d21026ade9a1e81.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/1b7417c4d22525c5c13f1ed10a0af7c6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/1c756b9ba89883bf6d11741b9fffb19a.pdf",
@@ -313,12 +389,15 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/6df3e130db37a1e5e04b2e145ac83eb3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/8e147998f19480694925806ebc80c394.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/94b6c2cb94b73d77b948999747d09b33.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/98727d38dfb0eb34245983fe90738c1b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/ae417e3fa222327b4dc9c5855ffacb49.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/c3a8e89649836e1e8238faa68747e184.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/d623793b9df1d17938a462a228d9e844.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/e042e6e7b726df04d654c0df9a83648a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/f75d66f9e4c1f5970ffc27454b3159d2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313760/ff809a608a044ddb30310eda5cc7f429.pdf"
  ],
- "atualizado_em": "2026-12-15T19:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

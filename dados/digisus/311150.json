@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311150/309860b7983ca3541c94ca3c880cd9ae.pdf",
    "secretario": "ELIAS BORGES RODRIGUES",
    "prefeito": "PAULO CEZAR DE ALMEIDA",
-   "data_consulta": "2024-01-25"
+   "data_consulta": "2024-01-25",
+   "email": "semusa@camposaltos.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +189,8 @@
    "prefeito": "PAULO CEZAR DE ALMEIDA",
    "data_consulta": "2025-03-23",
    "formato": "periodo",
-   "data_registro": "2025-03-23"
+   "data_registro": "2025-03-23",
+   "email": "semusa@camposaltos.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "semusa@camposaltos.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311150/f2cff478d1f1776619251e8e27ba0a41.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311150/f613aef26637c11d505bcb77a70940a6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

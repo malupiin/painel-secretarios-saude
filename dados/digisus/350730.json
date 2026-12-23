@@ -228,7 +228,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "mhscipioni@boraceia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@boraceia.sp.gov.br"
   }
  ],
  "lidos": [
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350730/e8cc99fac340b3deec14ee1a69b453a5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350730/f117dc6b3c89182f7f7903a9bd330949.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

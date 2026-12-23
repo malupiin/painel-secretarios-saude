@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316700/db5fad4114d116e45111d4d50f9abb92.pdf",
    "secretario": "AFRANIO MARQUES DE OLIVEIRA",
    "prefeito": "REINALDO BATISTA ARANTES",
-   "data_consulta": "2022-07-26"
+   "data_consulta": "2022-07-26",
+   "email": "prefeitura@serranos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -144,7 +145,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316700/81cd6e564ed72eee4c6a573f86f89156.pdf",
    "secretario": "ADRIENE LANDIM RAMOS",
    "prefeito": "MARCELO AZEVEDO CARVALHO",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "saude@serranos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -158,7 +160,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "dra.palomamc@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -242,7 +245,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude_serranos@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -272,6 +276,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316700/db5fad4114d116e45111d4d50f9abb92.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316700/fc5148a5535cabc24a045b5598a61b9c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

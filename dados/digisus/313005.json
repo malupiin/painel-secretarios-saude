@@ -390,7 +390,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "coordenacaoaps@icaraideminas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -425,6 +426,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313005/e7eeb1e0c41b865b5a13009e2d625381.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313005/fcefd2742c6c3e41fd09c2e657ea5eeb.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

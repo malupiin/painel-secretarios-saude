@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312820/f27f182a71d1cd3db71383bb7745cc0e.pdf",
    "secretario": "ERICA DE SANTANA FAUSTINO",
    "prefeito": "ADEMAR FERNANDES MOREIRA",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saude@guaraciaba.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@guaraciaba.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -319,6 +321,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312820/e825da98a3ef967256109f74c1c1b1f9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312820/f7d6989babfa377244330a4a9d01343e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

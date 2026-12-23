@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314545/d71bc57c6dcd8795e73e5f9a39a87d6e.pdf",
    "secretario": "EDINA MARIA SANTOS ALVES",
    "prefeito": "RONE DOUGLAS DIAS",
-   "data_consulta": "2024-09-24"
+   "data_consulta": "2024-09-24",
+   "email": "edinasaude2021@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -164,7 +165,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314545/185a6f8c9697d9a5c95d3b67522d2a65.pdf",
    "secretario": "CARLOS JOSE DIAS",
    "prefeito": "RONE DOUGLAS DIAS",
-   "data_consulta": "2025-06-05"
+   "data_consulta": "2025-06-05",
+   "email": "carlossaude2024@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -226,7 +228,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smsdeolhosdagua.mg@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -240,7 +243,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "celsosaude25@gmail.com"
   }
  ],
  "lidos": [
@@ -270,6 +274,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314545/d8865fc7a0440966714f784da1a954ea.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314545/fe34c394b9b1de6f96573b8737f8eb3f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

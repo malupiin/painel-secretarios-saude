@@ -164,7 +164,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350750/8d31267250f418dc88bcc13d1b9b29a0.pdf",
    "secretario": "MARCELLO LANEZA FELICIO",
    "prefeito": "MARIO EDUARDO PARDINI AFFONSECA",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "bruno.gushi@botucatu.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -182,7 +183,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350750/a4eaa2d39b0554faf1d6d97f26c3a094.pdf",
    "secretario": "EDER APARECIDO LUPPI",
    "prefeito": "FABIO VIEIRA DE SOUZA LEITE",
-   "data_consulta": "2025-05-19"
+   "data_consulta": "2025-05-19",
+   "email": "andre.spadaro@botucatu.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -318,7 +320,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "andre.spadaro@botucatu.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350750/e8390ee41ae9d53db2928392dd7223da.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350750/fa2aee5ad43368873e89a7091642230b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

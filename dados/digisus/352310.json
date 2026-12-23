@@ -8,7 +8,8 @@
    "prefeito": "EDUARDO BOIGUES QUEROZ",
    "data_consulta": "2024-03-19",
    "formato": "periodo",
-   "data_registro": "2024-03-19"
+   "data_registro": "2024-03-19",
+   "email": "kellygasparini@itaquaquecetuba.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -18,7 +19,8 @@
    "prefeito": "EDUARDO BOIGUES QUEROZ",
    "data_consulta": "2024-03-21",
    "formato": "periodo",
-   "data_registro": "2024-03-21"
+   "data_registro": "2024-03-21",
+   "email": "ariana.juliao@itaquaquecetuba.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -26,7 +28,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352310/a14aa7d357937e68970332a151902395.pdf",
    "secretario": "KELLY CRISTIAN GASPARINI COSTA NUNES",
    "prefeito": "EDUARDO BOIGUES QUEROZ",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "kellygasparini@itaquaquecetuba.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -60,7 +63,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rochag378@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -86,6 +90,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352310/7ea73b68344e3e40121f1ca48dd85599.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352310/f73ce5a91466da145686e1f1dc488560.pdf"
  ],
- "atualizado_em": "2026-12-15T19:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352130/e02f6801e03c7e2d6cf4ebea08802ca7.pdf",
    "secretario": "WAGNER FERREIRA DE OLIVEIRA",
    "prefeito": "RONYWERTON MARCELO ALVES PEREIRA",
-   "data_consulta": "2024-01-08"
+   "data_consulta": "2024-01-08",
+   "email": "prowagner@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -238,7 +239,8 @@
    "prefeito": "RONYWERTON MARCELO ALVES PEREIRA",
    "data_consulta": "2025-01-13",
    "formato": "exercicio",
-   "data_registro": "2025-01-13"
+   "data_registro": "2025-01-13",
+   "email": "josefrancisco23@msn.com"
   },
   {
    "documento": "RAG 2024",
@@ -394,7 +396,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "priscilapmipua@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -455,6 +458,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352130/ebcb2dbfa5c0915775ed4915dc7d1616.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352130/ff8fdd0ba98774e7d16a83a878312e28.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

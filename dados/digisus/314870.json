@@ -48,7 +48,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314870/794dda2e4798cce5dfbe1a22374a8425.pdf",
    "secretario": "NEILE MENDES LIMA",
    "prefeito": "MARCIO FERREIRA SOUTO",
-   "data_consulta": "2023-09-04"
+   "data_consulta": "2023-09-04",
+   "email": "neilemlima@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -287,6 +288,21 @@
    ]
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/a99f08fe3b96abad87f6913301fc5499.pdf",
+   "secretario": "MARIA APARECIDA ALVES DE ALMEIDA",
+   "prefeito": "MARCIO FERREIRA SOUTO",
+   "email": "cidaalmeidaenfermeira@gmail.com",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-07-24",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314870/25ffcd54cdea8628044f71f2d631e80e.pdf",
@@ -324,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/8a2709ed64cc2fa40104a0bb815ab45c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/8e79c7b4a6ab16f511b6c3e1500fc466.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/a71a138cf155c54142adfab35e2f16f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/a99f08fe3b96abad87f6913301fc5499.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/bd0d656df16f1bc3ab2467a34c99ce4e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314870/e9bdc0dbe4100f93447dd1d65b1d9c1b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314870/007ce5f4af95d3ec14860a4dd26cdf26.pdf",
@@ -349,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314870/d84814b4d721b329e50d9d8214305ccb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314870/efb07d5092b774c2389d7013c2b87c3c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

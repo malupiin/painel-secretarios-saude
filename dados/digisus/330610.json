@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330610/d1d5fa363224d862efdf8deb19e5322d.pdf",
    "secretario": "MARCIO RONCALLI ALMEIDA PETRILLO",
    "prefeito": "LUIZ FERNANDO FURTADO DA GRAÇA",
-   "data_consulta": "2023-10-06"
+   "data_consulta": "2023-10-06",
+   "email": "sms@valeca.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -156,7 +157,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330610/397b895ad9b1471f04ae5313baa518dd.pdf",
    "secretario": "PAULO ROBERTO RUSSO",
    "prefeito": "LUIZ FERNANDO FURTADO DA GRAÇA",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "paulorussobr@yahoo.com"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +270,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rrafaeltavares@icloud.com"
   }
  ],
  "lidos": [
@@ -299,6 +302,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330610/e3fcf581bcf7d2d2effd25a88c5cfbaf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330610/f4d3d2bf3ee5102c40d8527576187372.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

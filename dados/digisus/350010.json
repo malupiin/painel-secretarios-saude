@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350010/310abf329385e61eb6d6329ff1b9f2f9.pdf",
    "secretario": "GUSTAVO TANIGUCHI RUFINO",
    "prefeito": "MÁRCIO CARDIM",
-   "data_consulta": "2023-09-14"
+   "data_consulta": "2023-09-14",
+   "email": "victor.ni@adamantina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -174,7 +175,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350010/34019130f57476ec91d5a7150af1ebc0.pdf",
    "secretario": "FRANCIELE APARECIDA ANSELMO DE CAMPOS",
    "prefeito": "MÁRCIO CARDIM",
-   "data_consulta": "2024-09-23"
+   "data_consulta": "2024-09-23",
+   "email": "nisaude@adamantina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "nisaude@adamantina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -347,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350010/f2c7cfdad1795078cd518e7b58696bc3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350010/f52355ecef67bca68cf737474dc20195.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

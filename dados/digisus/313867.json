@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313867/1478526306e7e01100419c3cc9b3fdfc.pdf",
    "secretario": "WESLEY DA SILVA CAETANO",
    "prefeito": "OTENIDES DOS SANTOS HOTT PRA¿A",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "saude@luisburgo.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@luisburgo.mg.gov.br"
   }
  ],
  "lidos": [
@@ -335,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313867/ef1a48eef9d34229d63309f5e6676d42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313867/ff04985c44fe551901c06a0ba8e1ac16.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

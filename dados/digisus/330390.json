@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330390/4a2f3f6a24396f4148f5ddacc614bbb7.pdf",
    "secretario": "ANDRE LUIS BORGES POMBO",
    "prefeito": "RUBENS JOSÉ FRANÇA BOMTEMPO",
-   "data_consulta": "2022-07-05"
+   "data_consulta": "2022-07-05",
+   "email": "andrepombo@petropolis.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -232,7 +233,8 @@
    "prefeito": "RUBENS JOSE FRANCA BOMTEMPO",
    "data_consulta": "2025-06-23",
    "formato": "periodo",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "marcuscurvelo40@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -246,7 +248,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "ssa@petropolis.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -260,7 +263,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ssa@petropolis.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -274,7 +278,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ssa@petropolis.rj.gov.br"
   }
  ],
  "lidos": [
@@ -308,6 +313,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330390/f802ed9dc1098a2a9a11c87affd95c97.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330390/fadc723712e70f7b9a6f32bfacc693d0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

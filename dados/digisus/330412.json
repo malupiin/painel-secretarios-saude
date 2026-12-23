@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330412/9d9a26204e6f003942bdee53bcee2f57.pdf",
    "secretario": "CLAUDIA DE SA XAVIER MONTEIRO",
    "prefeito": "ALU¿SIO MAX ALVES D ELIAS",
-   "data_consulta": "2023-04-24"
+   "data_consulta": "2023-04-24",
+   "email": "smsquatis@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dcfmsq@gmail.com"
   }
  ],
  "lidos": [
@@ -369,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330412/edb03d0b344ac971df50f0af51f1b649.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330412/ffc620e0f2e4981234db87f0d637d008.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

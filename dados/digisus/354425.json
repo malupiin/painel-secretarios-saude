@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/b79b88534d549768223cd5c31199378d.pdf",
    "secretario": "CLAUDAIR GARCIA DOS REIS",
    "prefeito": "SILVIO GABRIEL",
-   "data_consulta": "2024-04-11"
+   "data_consulta": "2024-04-11",
+   "email": "contabilidade@rosana.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -160,7 +161,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354425/63148a4d834f9ef3dba57571b5a7c21a.pdf",
    "secretario": "ANTONIO CEZAR DA SILVA",
    "prefeito": "SILVIO GABRIEL",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "contabilidade@rosana.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@rosana.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -335,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/e87e272420a56374071162929d6247e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354425/ee6ba55feefca59c90b0d497bf7ae2bf.pdf"
  ],
- "atualizado_em": "2026-12-15T19:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

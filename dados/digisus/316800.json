@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/18abfeb5c04349d22e21cfa0c2aec008.pdf",
    "secretario": "EDUARDO LUIZ DA SILVA",
    "prefeito": "DENERVAL GERMANO DA CRUZ",
-   "data_consulta": "2024-04-02"
+   "data_consulta": "2024-04-02",
+   "email": "contabilidade@taiobeiras.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -174,7 +175,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "marlonhalisson@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -213,6 +215,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/ebd36f5f57ffeafdf5357322e3a7f407.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316800/ec255f37107f513c1fb682bfb43d224c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:44",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

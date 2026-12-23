@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354910/b5d09798e49cd04e947547bc0140dd85.pdf",
    "secretario": "FABIO SILVERIO FERRAZ",
    "prefeito": "MARIA TERESINHA DE JESUS PEDROZA",
-   "data_consulta": "2025-03-17"
+   "data_consulta": "2025-03-17",
+   "email": "fabio.ferraz@saojoao.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -112,7 +113,8 @@
    "prefeito": "VANDERLEI BORGES DE CARVALHO",
    "data_consulta": "2025-04-14",
    "formato": "periodo",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "saude_diretoria@saojoao.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -142,6 +144,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354910/c9ada5dbf2bffbef8acf3e77764bd256.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354910/e4164cebab9eae47e5a9f188b392ed33.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

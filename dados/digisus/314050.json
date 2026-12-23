@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314050/3e43f8d1135878c6d4889fc1b5eb4d1f.pdf",
    "secretario": "JAKLINE APARECIDA LEMOS PEREIRA DOS SANTOS",
    "prefeito": "WILSON CORREA ALVES AFONSO DE CARVALHO",
-   "data_consulta": "2024-02-22"
+   "data_consulta": "2024-02-22",
+   "email": "jaklinepereira@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mjcampos1305@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -416,6 +418,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314050/ea4a450d0146c8be7a1b6f5215810fc8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314050/f1b122144a549c2aa3b5dc03f7fb32cd.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

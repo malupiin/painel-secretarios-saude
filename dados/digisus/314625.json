@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314625/d0e0fca5871a6f69ca638579355fd123.pdf",
    "secretario": "FABIANA FELIX DA SILVA",
    "prefeito": "JOSE NILSON BISPO DE SA",
-   "data_consulta": "2025-01-22"
+   "data_consulta": "2025-01-22",
+   "email": "ssaudepc@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "viniciusguimaraesneto@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/ed2095e5b0265936bbc9be61d8afdfc2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314625/f7735c2aae061362d65be3bb381262ad.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

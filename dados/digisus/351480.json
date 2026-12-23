@@ -306,7 +306,8 @@
    "periodo_ref": [
     "2023-05-01",
     "2023-08-31"
-   ]
+   ],
+   "email": "saude@eldorado.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -376,7 +377,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@eldorado.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -447,6 +449,66 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/e3312cd45b594e9e47afffa760fd3e70.pdf",
+   "secretario": "LINEU PINTO",
+   "prefeito": "NOEL CASTELO DA COSTA",
+   "email": "saude@eldorado.sp.gov.br",
+   "data_consulta": "2026-11-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/8752d4fc80cba85277a8b3c4ce87fa5a.pdf",
+   "secretario": "LINEU PINTO",
+   "prefeito": "NOEL CASTELO DA COSTA",
+   "email": "saude@eldorado.sp.gov.br",
+   "data_consulta": "2026-11-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/30b052f946f5651fcbff134b91a3f3f7.pdf",
+   "secretario": "LINEU PINTO",
+   "prefeito": "NOEL CASTELO DA COSTA",
+   "email": "saude@eldorado.sp.gov.br",
+   "data_consulta": "2026-12-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/4e04106aeec0ab5d12460f504fcf87c3.pdf",
+   "secretario": "LINEU PINTO",
+   "prefeito": "NOEL CASTELO DA COSTA",
+   "email": "saude@eldorado.sp.gov.br",
+   "data_consulta": "2026-12-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -462,16 +524,19 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/0bc7edd49e8fa71809409c95eb57cede.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/11872be4491ee0970615b7674bfce7f5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/1fbebf0a76ff3bc2a05ce1747a31c315.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/30b052f946f5651fcbff134b91a3f3f7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/3256e71f0f9ac61cec3e15edf117742d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/347db98317be538decc8839ef9929243.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/3d4e93c00851e2c5434787afc8103c0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/445d28e5713dc7100a6abc8a890dc60c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/4b02bf7d645c37c73bfc4aec8e054d58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/4e04106aeec0ab5d12460f504fcf87c3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/5bba4e313908f7c0af1da14bac34c4c8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/6687fd202a6315f8caaeff20642987a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/736f6ac629a8e1134e6a2a2e3629e935.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/7d9357fe5630d47747a2f0d5cfbfdc8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/7e609f669d1830071ae7bd64e4ca500d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/8752d4fc80cba85277a8b3c4ce87fa5a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/9410ee8c95e5c326124703cff6122ec7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/99108b0f27f266e0ab76648f2cae1269.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/a210c54892bc7bbfa280e46c2033e9a5.pdf",
@@ -481,8 +546,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/df85c9970a432ea58dcc5d823d7909b3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/e0bfdae344b960f68e16fde2f656f403.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/e1c70c20964fedcd15f941a7bcebcf85.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/e3312cd45b594e9e47afffa760fd3e70.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351480/fc26a1305f73a72988d7f350d78ed53f.pdf"
  ],
- "atualizado_em": "2026-12-15T14:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

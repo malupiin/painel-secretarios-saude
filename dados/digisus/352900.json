@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352900/110f1ff0c5d602f61d8d05c722b98ffc.pdf",
    "secretario": "CASSIO LUIZ PINTO JUNIOR",
    "prefeito": "DANIEL ALONSO",
-   "data_consulta": "2024-04-17"
+   "data_consulta": "2024-04-17",
+   "email": "cassinho.saude@marilia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352900/278b15c3c69d26008e2f93763f78a88f.pdf",
    "secretario": "OSVALDO FERIOLI PEREIRA",
    "prefeito": "DANIEL ALONSO",
-   "data_consulta": "2024-08-06"
+   "data_consulta": "2024-08-06",
+   "email": "ss@marilia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -158,7 +160,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352900/1943b885ffc6344c6e197db286e968ac.pdf",
    "secretario": "MARCELO GALLO JORGE ESTEVES",
    "prefeito": "DANIEL ALONSO",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "ss@marilia.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -312,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ss@marilia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352900/f278e4db11b92d33e2401298f97310be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352900/f7dfdeaee89efe835e0582ddcdb8f14e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -184,7 +184,8 @@
    "prefeito": "ANDERSON FERREIRA ALVES",
    "data_consulta": "2025-01-01",
    "formato": "periodo",
-   "data_registro": "2025-01-01"
+   "data_registro": "2025-01-01",
+   "email": "saude@mariocampos.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@mariocampos.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -371,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314015/d9c489e399339e6b916c5339e1e62417.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314015/f222601aca00fea3c2534c5029b8a552.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

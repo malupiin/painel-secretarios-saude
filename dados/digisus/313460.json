@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313460/784066cea591dd4513969b0d316e9a95.pdf",
    "secretario": "ARLEN DE ARAUJO MARQUES",
    "prefeito": "ENEIMAR ADRIANO MARQUES",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "saude@jaboticatubas.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@jaboticatubas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -323,6 +325,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313460/d52d983f64f4c58161bb873c09940a71.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313460/d975c5c90d55cb683ceb4cbeae176d88.pdf"
  ],
- "atualizado_em": "2026-12-15T19:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

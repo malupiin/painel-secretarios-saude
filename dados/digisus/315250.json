@@ -172,7 +172,8 @@
    "prefeito": "JOSE DIMAS DA SILVA FONSECA",
    "data_consulta": "2024-08-14",
    "formato": "periodo",
-   "data_registro": "2024-08-14"
+   "data_registro": "2024-08-14",
+   "email": "smsaude2017@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -302,7 +303,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315250/3ae916062b217e5b55c4048286d31b76.pdf",
    "secretario": "ROSALY ESTHER VILAS BOAS MATOZZO",
    "prefeito": "JOSE DIMAS DA SILVA FONSECA",
-   "data_consulta": "2024-11-22"
+   "data_consulta": "2024-11-22",
+   "email": "saude@pousoalegre.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -472,7 +474,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsaudepousoalegre@gmail.com"
   }
  ],
  "lidos": [
@@ -526,6 +529,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315250/ddfe3b96f6a3963fd875dfd0d89ca869.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315250/ff74a3a2d7043418fe61fc4c455852c4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "IVAN CLEBER VICENSOTTI",
    "data_consulta": "2022-05-18",
    "formato": "periodo",
-   "data_registro": "2022-05-18"
+   "data_registro": "2022-05-18",
+   "email": "sandrabaringaido@uol.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -18,7 +19,8 @@
    "prefeito": "LUCAS SIA RISSATO",
    "data_consulta": "2022-09-06",
    "formato": "periodo",
-   "data_registro": "2022-09-06"
+   "data_registro": "2022-09-06",
+   "email": "saude@arturnogueira.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -134,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/99cb032f7f7751e69b061979ebe0590f.pdf",
    "secretario": "AMARILDO BOER",
    "prefeito": "LUCAS SIA RISSATO",
-   "data_consulta": "2024-02-19"
+   "data_consulta": "2024-02-19",
+   "email": "saude.secretario@arturnogueira.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -164,7 +167,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/293f3bef47608fe4d150bd2ab4afb6f0.pdf",
    "secretario": "ANGELA PULZ DELGADO",
    "prefeito": "LUCAS SIA RISSATO",
-   "data_consulta": "2025-06-13"
+   "data_consulta": "2025-06-13",
+   "email": "saude.secretario@arturnogueira.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -246,7 +250,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretaria.gabinete@arturnogueira.sp.gov"
   },
   {
    "documento": "RAG 2025",
@@ -293,6 +298,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/f1ad16924f6a2a6fa6b01f35b3e6d15e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350380/f4c33fdca8657847e69fef2b42580c3b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

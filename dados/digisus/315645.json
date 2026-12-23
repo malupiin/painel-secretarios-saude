@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315645/e3cb8309a86c7ccb900a5301790d1f8b.pdf",
    "secretario": "ISONEL DORIS GERONIMO",
    "prefeito": "JOSE MARIA PINTO DA SILVA",
-   "data_consulta": "2025-03-25"
+   "data_consulta": "2025-03-25",
+   "email": "saude@rosariodalimeira.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@rosariodalimeira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -345,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315645/d2691bcaad621303b722911bac05eef2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315645/f218e3f76fe5a6cc69b4080e99431b33.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

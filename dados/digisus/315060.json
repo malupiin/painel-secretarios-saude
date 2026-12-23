@@ -332,7 +332,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@piracema.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315060/d5581213d6072122d7ac18f53c3c5b7d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315060/f67d7b5741faac5537a1ba343b23c745.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

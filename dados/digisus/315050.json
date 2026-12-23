@@ -308,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosms@pimenta.mg.gov.br"
   }
  ],
  "lidos": [
@@ -345,6 +346,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/feb3a3cbeb88452114ea1794819b5fbb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315050/ff8f5659f0d48602e878b776e1933694.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

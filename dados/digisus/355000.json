@@ -128,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355000/8635bc89ed02fe67c9899139ae14a894.pdf",
    "secretario": "ANA SILVIA DE CARVALHO FERREIRA",
    "prefeito": "ANA LUCIA BILARD SICHERLE",
-   "data_consulta": "2024-01-26"
+   "data_consulta": "2024-01-26",
+   "email": "financeiro@saoluizdoparaitinga.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -152,7 +153,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/bc1d093154ec438ef24ef682c91d13d5.pdf",
    "secretario": "LISBETH CRISTINA DE MENDONCA LOPES ALMEIDA",
    "prefeito": "ANA LUCIA BILARD SICHERLE",
-   "data_consulta": "2024-05-14"
+   "data_consulta": "2024-05-14",
+   "email": "saude@saoluizdoparaitinga.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaudeslp@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -379,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/fc86da6fdb5d4944dde2e41546cb5ca4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355000/fdefd57d6097dd3c1ace78e49a7de254.pdf"
  ],
- "atualizado_em": "2026-12-15T19:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

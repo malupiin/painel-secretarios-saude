@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315970/ed96ac2889999ca73d1646cf92122ac2.pdf",
    "secretario": "LEONARDO SIMIAO FREIRE",
    "prefeito": "JOSE HUMBERTO RIBEIRO",
-   "data_consulta": "2022-11-07"
+   "data_consulta": "2022-11-07",
+   "email": "convenios@santarosadaserra.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -926,7 +927,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@santarosadaserra.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -1034,6 +1036,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315970/fd5269f150e4e4c96509391751701d25.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315970/fe77bb9932cae47d1d1e7eb10c0ad25f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

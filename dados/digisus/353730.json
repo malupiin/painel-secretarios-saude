@@ -406,7 +406,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@penapolis.sp.gov.br"
   }
  ],
  "lidos": [
@@ -456,6 +457,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353730/f798c83f65a56a9ff7eb642a2e7ef3b5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353730/f8be9f252dc63bfcb18e9f3fe5c76bc4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:52",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

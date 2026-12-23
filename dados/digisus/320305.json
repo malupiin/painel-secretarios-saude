@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320305/424ebc437fc6310248dce58a987bd83c.pdf",
    "secretario": "TANIA MARIA PARIZ XAVIER",
    "prefeito": "MARCOS ANTONIO GUERRA WANDERMUREM",
-   "data_consulta": "2023-01-26"
+   "data_consulta": "2023-01-26",
+   "email": "saude@jaguare.es.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@jaguare.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,6 +402,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320305/f130487eee2e5e00d339d59a6ebac2b2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320305/f43e10613be0068a7ea4b29c21ee7d99.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

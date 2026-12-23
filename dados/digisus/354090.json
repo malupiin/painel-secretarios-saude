@@ -138,7 +138,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354090/b036759b05c46ba0b12a4c9e4e6b4285.pdf",
    "secretario": "MARIA OTILIA FERRAZ",
    "prefeito": "SILVIO MARTINS",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "alex.moronta@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daiana_pio@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -317,6 +319,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354090/db985647312f849b2f43b3b1c8e8c9d1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354090/fc9acd64f60fe8d7caf2ac22130433cf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

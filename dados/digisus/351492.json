@@ -333,6 +333,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/0c92a479b514aad25c9eac5f77467f86.pdf",
+   "secretario": "RENATA FERNANDES NARDI",
+   "prefeito": "CASSIO ROBERTO BERTELLI",
+   "email": "pmelisiario@elisiario.sp.gov.br",
+   "data_consulta": "2026-08-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-09",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -344,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351492/e661f6852743e223920448cf14612de6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351492/e8081b824a1f91ee24d1bd8f6b0e748f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351492/f0122311f887a2f19c988d1182daa245.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/0c92a479b514aad25c9eac5f77467f86.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/0f0c69c55f4cf09865983d54fd0203a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/1b26d2ea2f7559ea20db4ea0c11e299d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/3b4bbba14801068fc31e9f6ec28ee885.pdf",
@@ -372,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/f7591c0de3cbc14222858f0263e9088e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351492/ff44361c3ade14d2624e092e5c93ab5d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -88,7 +88,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313720/f68654079d293b921bb5b5395a611e73.pdf",
    "secretario": "MARGARETE BORGES DE LACERDA DIAS",
    "prefeito": "DI GIANNE DE OLIVEIRA NUNES",
-   "data_consulta": "2024-01-16"
+   "data_consulta": "2024-01-16",
+   "email": "margareteborges@lagoadaprata.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sabrinaelennovaes@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -461,6 +463,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313720/e7938d498b8294e3254c17925079675b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313720/fe322ffefb629d0df640d981531ad70f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

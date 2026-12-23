@@ -220,7 +220,8 @@
    "prefeito": "MARCOS ROBERTO ESTEVAM",
    "data_consulta": "2025-06-09",
    "formato": "periodo",
-   "data_registro": "2025-06-09"
+   "data_registro": "2025-06-09",
+   "email": "contabilidade@delta.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jlsooares28@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -400,6 +402,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312125/d1a402dfe6b7ff761e1aadecbcc15f8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312125/da8e5c893db132c02a5021a149d43071.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:34",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

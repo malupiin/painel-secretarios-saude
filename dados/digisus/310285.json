@@ -162,7 +162,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310285/f62de05c0a7dad2a86992310f4319208.pdf",
    "secretario": "ANA DE FATIMA NUNES DOS SANTOS",
    "prefeito": "JOÃO PAULO BATISTA DE SOUZA",
-   "data_consulta": "2025-03-31"
+   "data_consulta": "2025-03-31",
+   "email": "saude@angelandia.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@angelandia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -342,6 +344,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310285/f094571d48954b0358f7fdc5f57b04eb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310285/f62de05c0a7dad2a86992310f4319208.pdf"
  ],
- "atualizado_em": "2026-12-15T18:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

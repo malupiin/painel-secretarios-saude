@@ -154,7 +154,8 @@
    "prefeito": "WAGNER ANTUNES SPOSITO",
    "data_consulta": "2024-12-09",
    "formato": "periodo",
-   "data_registro": "2024-12-09"
+   "data_registro": "2024-12-09",
+   "email": "saude@ninheira.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jacquecamargosms@hotmail.com"
   }
  ],
  "lidos": [
@@ -268,6 +270,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/deb1d70e9427ecee61965a97b180fce5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314465/e7faffebc4be685da2e021b5264b323e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

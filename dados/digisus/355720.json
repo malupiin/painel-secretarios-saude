@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355720/b18394fec6d9a6f9c29141543361bccf.pdf",
    "secretario": "CATIA REGINA RIBEIRO",
    "prefeito": "MARCIO DE JESUS DO REGO",
-   "data_consulta": "2024-03-07"
+   "data_consulta": "2024-03-07",
+   "email": "catia.arruda20@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -118,7 +119,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355720/fb268b6a3dc6095b9941dd7e48fbf73d.pdf",
    "secretario": "LUCIANA SHIBATA",
    "prefeito": "MARCIO DE JESUS DO REGO",
-   "data_consulta": "2024-10-01"
+   "data_consulta": "2024-10-01",
+   "email": "sms.chavantes@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms.chavantes@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -336,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355720/ee4f475349e363a41435c93d6980d87f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355720/fb268b6a3dc6095b9941dd7e48fbf73d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

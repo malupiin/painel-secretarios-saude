@@ -144,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352440/419d660c9b7a374de2cc8ade8b1f69d0.pdf",
    "secretario": "ROSANA GRAVENA",
    "prefeito": "IZAIAS JOSÉ DE SANTANA",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "gabinete@jacarei.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -194,7 +195,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "financeiro.saude@jacarei.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saude@jacarei.sp.gov.br"
   }
  ],
  "lidos": [
@@ -401,6 +404,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352440/f76d741f8f789853e4663dadf8a828aa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352440/fef6619c210f36e9d64adfa82de3dba2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

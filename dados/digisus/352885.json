@@ -64,7 +64,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/b48df1c96483ea0a894448132cbe788c.pdf",
    "secretario": "VANESSA MENEGUESSO ROTA",
    "prefeito": "MARCIO PERPETUO AUGUSTO",
-   "data_consulta": "2023-03-27"
+   "data_consulta": "2023-03-27",
+   "email": "csmarapoama@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -184,7 +185,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/1ae5bc69d027717d2919946cab3a658a.pdf",
    "secretario": "LUIS HOMERO PACHECO DE MELLO",
    "prefeito": "MARCIO PERPETUO AUGUSTO",
-   "data_consulta": "2025-03-11"
+   "data_consulta": "2025-03-11",
+   "email": "gabinete@marapoama.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -297,6 +299,51 @@
    ]
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/7213bff2fbfd671ff11c505f3db1bfe6.pdf",
+   "secretario": "LUIZ JOSE CHIQUIM FILHO",
+   "prefeito": "LOURENCO LORENCETI",
+   "email": "saude@marapoama.sp.gov.br",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/709a820897509d2a17b3b3fc7e229482.pdf",
+   "secretario": "LUIZ JOSE CHIQUIM FILHO",
+   "prefeito": "LOURENCO LORENCETI",
+   "email": "saude@marapoama.sp.gov.br",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/74ef65ab3f40063d7fe816406d348743.pdf",
+   "secretario": "LUIZ JOSE CHIQUIM FILHO",
+   "prefeito": "LOURENCO LORENCETI",
+   "email": "saude@marapoama.sp.gov.br",
+   "data_consulta": "2026-02-19",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-11-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/5e8573bc5134acdb1f273edb9d1545c3.pdf",
@@ -372,7 +419,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/5e8573bc5134acdb1f273edb9d1545c3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/61bee05573c321e01954154ef7d023d0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/63ec8aa4dc2ad966cc60ae8eea6c949a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/709a820897509d2a17b3b3fc7e229482.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/71c92510e1a5ce0b5eeb087f9fed54ea.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/7213bff2fbfd671ff11c505f3db1bfe6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/74ef65ab3f40063d7fe816406d348743.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/756f8e6379ccdead03d345f43be579f2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/76970eac10c7bd8783d79621dadf8f2b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/8866f0f36494159c3e09cd637a61eca3.pdf",
@@ -392,6 +442,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/f68d26efc43ffe1cee8062a1679c07fb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352885/f81e09435106eb849d66fe3f64b0670b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

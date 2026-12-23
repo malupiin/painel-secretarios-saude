@@ -122,7 +122,8 @@
    "prefeito": "ELDER CORREA DE FREITAS",
    "data_consulta": "2025-02-24",
    "formato": "exercicio",
-   "data_registro": "2025-02-24"
+   "data_registro": "2025-02-24",
+   "email": "semusa@leandroferreira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "enfstefhaniealves@gmail.com"
   }
  ],
  "lidos": [
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313830/f0a4dfea07a9c34f36b6b4d64df1d67c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313830/ffe33efc1891d6b578bda315e5c9effc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

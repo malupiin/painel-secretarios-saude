@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/2cc91d7e7c86705f34cfbe534ae0cf20.pdf",
    "secretario": "JULIANO DA SILVA FRANCA",
    "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
-   "data_consulta": "2022-09-12"
+   "data_consulta": "2022-09-12",
+   "email": "contabilidadepmn@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -66,7 +67,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/7bf0eb4f37955c9480ee591625755b3e.pdf",
    "secretario": "MARILIA MACHADO SERRANO DO NASCIMENTO",
    "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
-   "data_consulta": "2023-02-27"
+   "data_consulta": "2023-02-27",
+   "email": "contabilidadepmn@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -196,7 +198,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/5d5c0818a1c3720d008ef88be806d674.pdf",
    "secretario": "ADRIANA DE MARQUE MULLER",
    "prefeito": "SEVERIANO ANTÔNIO DOS SANTOS REZENDE",
-   "data_consulta": "2025-01-07"
+   "data_consulta": "2025-01-07",
+   "email": "contabilidadepmn@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -206,7 +209,8 @@
    "prefeito": "FABRICIO LIMA COUTINHO",
    "data_consulta": "2025-06-16",
    "formato": "periodo",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "contabilidadepmn@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -300,7 +304,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadepmn@gmail.com"
   }
  ],
  "lidos": [
@@ -337,6 +342,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/dbfab443432808cda3e3235fdf2b0652.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330310/fce21095f7d7621a9d2b9a92b8fa9027.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

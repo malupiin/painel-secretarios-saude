@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355070/1f332791e088af1e5887d3634fdbb246.pdf",
    "secretario": "HENRIQUE SIMOES RODRIGUES DA SILVA",
    "prefeito": "FELIPE AUGUSTO",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "gabinetesaude@saosebastiao.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -144,7 +145,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355070/c3c5a314e3c1498acc4101f4e59d148f.pdf",
    "secretario": "REINALDO ALVES MOREIRA FILHO",
    "prefeito": "FELIPE AUGUSTO",
-   "data_consulta": "2024-06-10"
+   "data_consulta": "2024-06-10",
+   "email": "reinaldo_amf@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -270,7 +272,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "laysapires@hotmail.com"
   }
  ],
  "lidos": [
@@ -304,6 +307,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355070/d6b46db436ff4bb0a72d762ab5877bb5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355070/daec44b80644a98420f97db87359be6c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

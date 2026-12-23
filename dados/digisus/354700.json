@@ -92,7 +92,8 @@
    "prefeito": "JOSIAS ZANI NETO",
    "data_consulta": "2024-05-16",
    "formato": "periodo",
-   "data_registro": "2024-05-16"
+   "data_registro": "2024-05-16",
+   "email": "evandro@santamariadaserra.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -230,7 +231,8 @@
    "prefeito": "JOSIAS ZANI NETO",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "jufmourao@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -376,7 +378,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "evandro@santamariadaserra.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -445,6 +448,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354700/e55656fa1d9e4cd42edc6e68633d1fb6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354700/e85b6cc97b0b1c6c3282ac5883dcf226.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

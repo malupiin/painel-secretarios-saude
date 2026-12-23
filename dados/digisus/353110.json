@@ -168,7 +168,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353110/0ce82287fb456920f51c586b8f4fd894.pdf",
    "secretario": "MARCELO VEIGA DO MARCO",
    "prefeito": "M¿RCIO MELO GOMES",
-   "data_consulta": "2025-02-10"
+   "data_consulta": "2025-02-10",
+   "email": "saude@mongagua.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -184,7 +185,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353110/3008eab57b1882e3ce7f997b1eba69f7.pdf",
    "secretario": "EDUARDO RODRIGUES GONCALVES",
    "prefeito": "LUIZ BERBIZ DE OLIVEIRA",
-   "data_consulta": "2025-05-09"
+   "data_consulta": "2025-05-09",
+   "email": "gabinete@mongagua.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@mongagua.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -386,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353110/efc3254b77c2261f199eba6d15ae5a8e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353110/f6edc2559bf06e41a751f4b1a88f1823.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

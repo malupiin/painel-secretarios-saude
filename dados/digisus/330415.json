@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330415/7341800542beafdba17561969bd0ec8c.pdf",
    "secretario": "LINALDO DE SOUZA LYRA",
    "prefeito": "MARIA DE FÁTIMA PACHECO",
-   "data_consulta": "2022-09-12"
+   "data_consulta": "2022-09-12",
+   "email": "fmssaude.quissama@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -78,7 +79,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330415/71d3dd142e612692fdfeb5d8d371511d.pdf",
    "secretario": "NILTON PINTO",
    "prefeito": "MARIA DE FÁTIMA PACHECO",
-   "data_consulta": "2023-09-01"
+   "data_consulta": "2023-09-01",
+   "email": "semsaquissama@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -184,7 +186,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330415/8d1799e532ed1aa1eeaa4b13a3050e25.pdf",
    "secretario": "MILENA DA PAIXAO GONCALVES VIANA",
    "prefeito": "MARIA DE FÁTIMA PACHECO",
-   "data_consulta": "2025-05-06"
+   "data_consulta": "2025-05-06",
+   "email": "fmssaude.quissama@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -226,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "fmssaude.quissama@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -324,7 +328,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fmssaude.quissama@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330415/ed299e5b0282fbfd4c73a4010a3adea2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330415/efe5db244e0c96383337051508c091cf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

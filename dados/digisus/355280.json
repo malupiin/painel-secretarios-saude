@@ -108,7 +108,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355280/7b1c10814e1892fca65a2a2928de280f.pdf",
    "secretario": "JOSE ALBERTO TARIFA NOGUEIRA",
    "prefeito": "JOSE APRIGIO DA SILVA",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "albertotarifa@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -414,7 +415,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ailtonbjunior2012@gmail.com"
   }
  ],
  "lidos": [
@@ -455,6 +457,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/eec498618876196e91dc5c49276efc09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355280/f678df2e558f92eb4ded2a24768adf63.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:11",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

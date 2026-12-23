@@ -172,7 +172,8 @@
    "prefeito": "SUELY ALVES FERREIRA LEMOS",
    "data_consulta": "2025-04-02",
    "formato": "periodo",
-   "data_registro": "2025-04-02"
+   "data_registro": "2025-04-02",
+   "email": "contabilidade@delfinopolis.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@delfinopolis.mg.gov.br"
   }
  ],
  "lidos": [
@@ -334,6 +336,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/f54fce2d07a60ddad6ec4837bfb5c061.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312120/fef6f7acfc1170d9ff908938eef042a5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

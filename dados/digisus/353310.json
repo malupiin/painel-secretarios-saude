@@ -212,7 +212,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353310/293a048ee34b661180eb7c7c13621c88.pdf",
    "secretario": "ROSINEIA GOMES DE ASSIS",
    "prefeito": "VAGNER ALVES DE LIMA",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "saude@novaguataporanga.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novaguataporanga.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -423,6 +425,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353310/f434c9a1fd8b95909b5cd9359e83b54a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353310/f6756e68eb5f1e1de6ca735586d1dbdf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

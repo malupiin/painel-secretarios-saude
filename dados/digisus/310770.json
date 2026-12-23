@@ -98,7 +98,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310770/21537793d45ff1f54248a3894170a41b.pdf",
    "secretario": "TAYNARA JUNIA SHIRLEY SANTOS COUTO",
    "prefeito": "PEDRO DOS SANTOS MOREIRA",
-   "data_consulta": "2024-08-02"
+   "data_consulta": "2024-08-02",
+   "email": "taynaracouto29@yahoo.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -122,7 +123,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310770/858c9ee1e3e20ff0db9130584152dac0.pdf",
    "secretario": "ANAMARIA PESSOA",
    "prefeito": "PEDRO DOS SANTOS MOREIRA",
-   "data_consulta": "2024-08-14"
+   "data_consulta": "2024-08-14",
+   "email": "anamariapessoabja@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -232,7 +234,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@bomjesusdoamparo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -288,7 +291,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bomjesusdoamparo.mg.gov.br"
   }
  ],
  "lidos": [
@@ -321,6 +325,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310770/efaa7b1eeb7470aebdc58c9b7801c3ee.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310770/f0179126f6fca3a2c5276543618cb504.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -260,7 +260,8 @@
    "prefeito": "AÉCIO GUEDES SOARES",
    "data_consulta": "2025-05-20",
    "formato": "periodo",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "pmmn@uai.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -381,11 +382,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/1978f004d964d51131f78406baa432d6.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "email": "smsminasnovas@yahoo.com.br",
+   "data_consulta": "2026-12-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-09-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/23bca90b6c7879c5933135b99433b344.pdf",
    "secretario": "GLAC MARION GOMES",
    "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/918ef8f244b92dbc07ca04856c232c6f.pdf",
+   "secretario": "GLAC MARION GOMES",
+   "prefeito": "ALESSANDRO MOTA BARBOSA",
+   "email": "smsminasnovas@yahoo.com.br",
    "data_consulta": "2026-09-23",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -414,6 +445,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/0da1a4dd4aa9d15a14eaf8da7e08e448.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/0f5671928c613e987e5658446e05ab22.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/17e20cdf35a2fc117fd7133a3701f10f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/1978f004d964d51131f78406baa432d6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/23bca90b6c7879c5933135b99433b344.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/29263317c8260de8780a2f5ccb987752.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/2b3fa0a4e85c89e7930eb085cf9a3f74.pdf",
@@ -429,6 +461,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/6902d2e9323e453dad4bad241584b510.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/75d4cc8a322b2d78575bc67c648cd90c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/7cf788dee80d1191675aee95c79ca0f7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/918ef8f244b92dbc07ca04856c232c6f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/ae351bbab8594b943d59a7ab7932bb4f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/bbcf6a9714a4af93ac0377664a5a7bea.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/c56a1d2611f5fa1609edaabf09c63b23.pdf",
@@ -437,6 +470,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/e150d495c72576449a9ae6a8acc515a1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314180/f38a3300083fef8980dba7ad18a959af.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

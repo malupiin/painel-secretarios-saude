@@ -148,7 +148,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/a15a7646c729dacec455e16f975d668a.pdf",
    "secretario": "MARCIO CONRADO",
    "prefeito": "LAERTE SONSIN J¿NIOR",
-   "data_consulta": "2024-12-31"
+   "data_consulta": "2024-12-31",
+   "email": "josi.ch@salto.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -156,7 +157,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354520/f8be3275f9fc71a33e3c4d31c6959e1e.pdf",
    "secretario": "MARCIA VIEIRA FERNANDES BATISTA",
    "prefeito": "LAERTE SONSIN J¿NIOR",
-   "data_consulta": "2025-03-11"
+   "data_consulta": "2025-03-11",
+   "email": "josi.ch@salto.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -194,7 +196,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "josi.ch@salto.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -266,6 +269,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/cabb5022d61de8ed294ca68c65424782.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354520/f19a71ba6fef3e07418fe9fe3baf84e8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

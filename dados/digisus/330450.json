@@ -78,7 +78,8 @@
    "prefeito": "VICENTE DE PAULA DE SOUZA GUEDES",
    "data_consulta": "2025-02-22",
    "formato": "periodo",
-   "data_registro": "2025-02-22"
+   "data_registro": "2025-02-22",
+   "email": "smsriodasflores@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -120,7 +121,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secfazenda@riodasflores.rj.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -152,6 +154,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330450/f9495368f0671ea2a0aa3550f546b845.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330450/fb3f3d814f761872cb759a135e61c3e7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:34",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

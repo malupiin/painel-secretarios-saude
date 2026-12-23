@@ -196,7 +196,8 @@
    "prefeito": "JOSE ADINAN ORTOLAN",
    "data_consulta": "2024-12-03",
    "formato": "periodo",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "vane@cordeiropolis.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "kelen.saude@cordeiropolis.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -420,7 +422,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@cordeiropolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -448,7 +451,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mjane.ssilveira@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -504,6 +508,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351240/b22bce87db2bb6dcfb6b653040b83acc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351240/fca0ede83675357543d698f037bf674f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

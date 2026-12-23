@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/6e4157bdbce47aadef07aa8e7e97e85f.pdf",
    "secretario": "ANA JULIA DE BRITTO",
    "prefeito": "LINDON CARLOS RESENDE DA CRUZ",
-   "data_consulta": "2024-04-02"
+   "data_consulta": "2024-04-02",
+   "email": "secsaude@novaponte.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -110,7 +111,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/474c5ab429f806004e3cf83fd482a29a.pdf",
    "secretario": "LILIAN CRISTINA OLIVEIRA DINATO",
    "prefeito": "LINDON CARLOS RESENDE DA CRUZ",
-   "data_consulta": "2024-04-02"
+   "data_consulta": "2024-04-02",
+   "email": "ldinato1977@yahoo.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -204,7 +206,8 @@
    "prefeito": "LINDON CARLOS RESENDE DA CRUZ",
    "data_consulta": "2025-03-31",
    "formato": "periodo",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "secsaude@novaponte.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -397,6 +400,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/55cf6deb2118676c24d1f4ea98a58381.pdf",
+   "secretario": "RITA DE CASSIA FERREIRA",
+   "prefeito": "JOSE DIVINO DA SILVA",
+   "email": "contabilidade@novaponte.mg.gov.br",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-05-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/6e049dbbb23185101c70041dc837f0b1.pdf",
+   "secretario": "RITA DE CASSIA FERREIRA",
+   "prefeito": "JOSE DIVINO DA SILVA",
+   "email": "contabilidade@novaponte.mg.gov.br",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-05-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -415,10 +448,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/2fdb919b94e87ef8d6ad0e3bef06fc1f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/406c585a5d40abdeb00b6043e7ca67f0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/474c5ab429f806004e3cf83fd482a29a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/55cf6deb2118676c24d1f4ea98a58381.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/576b90c24b7655924e5e0781a6f9f07c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/5c343aa386cca0d879880d0dcffcc152.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/67564d191682205f3cd98bcfcda912b0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/6a21b090c40f822fc3c5c7f6bf5967b1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/6e049dbbb23185101c70041dc837f0b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/6e4157bdbce47aadef07aa8e7e97e85f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/71e98b919d1291fc2d4cf68410cc86c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/76dafa98126f31c3523981a188852ad8.pdf",
@@ -436,6 +471,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/f722cd7b4d15c5670a6ef73b8aaf54df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314500/fa06e694ee02425d2826eca7106c58f2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

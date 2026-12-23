@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350560/a4dde3cb5ae057da7feb0d3addac29d8.pdf",
    "secretario": "MARCOS ANTONIO BEZAM",
    "prefeito": "JOSE MARCOS MARTINS",
-   "data_consulta": "2025-02-28"
+   "data_consulta": "2025-02-28",
+   "email": "mbezam@atima.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmbarrinha@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -357,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350560/fb9e5ab1a183adc788fb6d1f4bf2f846.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350560/fc42e7ce3a87b36f4caef3a1a7b3fd79.pdf"
  ],
- "atualizado_em": "2026-12-15T19:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

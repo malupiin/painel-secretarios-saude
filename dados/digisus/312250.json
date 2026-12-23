@@ -176,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312250/7a762b7a30d9564d07b107ef634a0631.pdf",
    "secretario": "CLEIDE SOARES PEREIRA",
    "prefeito": "JOSÉ SANTANA JUNIOR",
-   "data_consulta": "2024-12-09"
+   "data_consulta": "2024-12-09",
+   "email": "cleidesaude@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "josimariamoreira31@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "crissousadc@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -390,6 +393,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312250/f5220ef74735bdf0dbc6473b98d950e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312250/f7ed1704df6b9c7c598fea7c2dac6723.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

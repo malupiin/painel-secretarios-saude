@@ -112,7 +112,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354620/0e4229d51176b38a10dfc36ff40c306c.pdf",
    "secretario": "REGIANE CRISTINA FERREIRA MARIA",
    "prefeito": "CARLOS EDUARDO ARANHA DE ALBUQUERQUE",
-   "data_consulta": "2024-10-07"
+   "data_consulta": "2024-10-07",
+   "email": "saude@santacruzdaconceicao.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@santacruzdaconceicao.sp.gov.br"
   }
  ],
  "lidos": [
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354620/f254f5f19c2137e8615c276450f4c161.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354620/fd1b6a302103b59de6e7aff44336d260.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

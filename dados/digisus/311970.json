@@ -160,7 +160,8 @@
    "prefeito": "FÚVIO OLÍMPIO DE OLIVEIRA PINTO",
    "data_consulta": "2025-03-29",
    "formato": "periodo",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "saude@coronelxavierchaves.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@coronelxavierchaves.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,6 +402,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/ec759d20576be8dec78355b82ca42d58.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311970/f3676d45db4eb7074133d91c2b158685.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

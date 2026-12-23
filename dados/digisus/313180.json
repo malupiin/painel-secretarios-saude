@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313180/a29789f32d9235bf10f57b0020dbc8bc.pdf",
    "secretario": "ROBERTO HAIKAL XAVIER",
    "prefeito": "LUCAS COIMBRA DONADIA",
-   "data_consulta": "2022-09-01"
+   "data_consulta": "2022-09-01",
+   "email": "saude@itabirinha.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "hulle@trassessoria.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313180/edbdde8a8f70f2bdd1633b72c48a1bcd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313180/f5369c1c09e3280d192b49e85eaacda4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

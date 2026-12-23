@@ -158,7 +158,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316610/1fb19c9d6d1d80f6253ec2455a41bd78.pdf",
    "secretario": "FABRICIO PEREIRA DE CASTRO",
    "prefeito": "RONAN JOS¿ PORTILHO",
-   "data_consulta": "2024-12-28"
+   "data_consulta": "2024-12-28",
+   "email": "saude@senhoradoporto.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@senhoradoporto.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316610/d6e42e25aba9abe25bd8a44f9c1fa29b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316610/d7d6d04f571cfa72639db12e7cf63110.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

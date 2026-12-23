@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355500/6ef30077c967504ce3ba81d92479f66b.pdf",
    "secretario": "MIGUEL ANGELO DE MARCHI",
    "prefeito": "CAIO KANJI PARDO AOQUI",
-   "data_consulta": "2025-03-17"
+   "data_consulta": "2025-03-17",
+   "email": "saudeexpediente@tupa.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -254,7 +255,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@tupa.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rosangelas.urel@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -347,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355500/fb5c2fe324b89277698cc8091df03a91.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355500/ff5beb0b470c9addc908de151f937274.pdf"
  ],
- "atualizado_em": "2026-12-15T19:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

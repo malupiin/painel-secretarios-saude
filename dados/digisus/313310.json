@@ -126,7 +126,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313310/669d06e1a93f8048d79ba5d4b5f61a6d.pdf",
    "secretario": "ALINE DO NASCIMENTO E SILVA",
    "prefeito": "PAULO HENRIQUE PINTO MONTEIRO",
-   "data_consulta": "2024-03-06"
+   "data_consulta": "2024-03-06",
+   "email": "planejamento@itanhandu.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "planejamento@itanhandu.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -330,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313310/eb52566061b92e028b915fee8fddd660.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313310/f357de5b0dea712a9364aeaa5aeed7c2.pdf"
  ],
- "atualizado_em": "2026-12-15T19:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

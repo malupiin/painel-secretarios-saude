@@ -124,7 +124,8 @@
    "prefeito": "ANTONIO CARLOS MAIA FERREIRA",
    "data_consulta": "2025-04-14",
    "formato": "periodo",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "gestao.saude@getulina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -154,7 +155,8 @@
    "prefeito": "ANTONIO CARLOS MAIA FERREIRA",
    "data_consulta": "2025-04-14",
    "formato": "periodo",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "saude@getulina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gestao.saude@getulina.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -379,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351700/fafc75b0e347254c4acc1814bfb37f36.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351700/fe76f6474d375fb5c6cd0707499b453c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

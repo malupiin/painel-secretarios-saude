@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320250/23fc8d02fbd77a11c65fef1e67ea78f6.pdf",
    "secretario": "ROSICLEA PELISSARI OLIVEIRA",
    "prefeito": "EDUARDO MAROZZI ZANOTTI",
-   "data_consulta": "2022-07-26"
+   "data_consulta": "2022-07-26",
+   "email": "sec.saude@ibiracu.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -234,7 +235,8 @@
    "prefeito": "DIEGO KRENTZ",
    "data_consulta": "2025-01-07",
    "formato": "periodo",
-   "data_registro": "2025-01-07"
+   "data_registro": "2025-01-07",
+   "email": "sec.saude@ibiracu.es.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@ibiracu.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320250/f79835059a9c1b2ca024d3fe90aaa961.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320250/fbfe2c8075a39d299147e9c7e5c392a9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

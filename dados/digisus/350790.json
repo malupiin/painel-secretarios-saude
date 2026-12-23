@@ -136,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350790/76adf939ad401e968e814b45a18d51d5.pdf",
    "secretario": "MARCELO JOSE OLIVATO",
    "prefeito": "LEANDRO CORREA",
-   "data_consulta": "2024-12-11"
+   "data_consulta": "2024-12-11",
+   "email": "marcelojolivato@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -382,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaude@brotas.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -442,6 +444,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350790/ebdf034870824fe5aac68604227bfa90.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350790/f0e94c67b52c43c736972e72eae7d632.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

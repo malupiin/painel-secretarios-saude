@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355660/ec1da96ead0a20fd0f10e14ff73eaeb4.pdf",
    "secretario": "ERICA DE CASSIA BONADIO DAL ROVERI",
    "prefeito": "RODOLFO SILVA DAVOLI",
-   "data_consulta": "2023-07-14"
+   "data_consulta": "2023-07-14",
+   "email": "diretoriasaude@veracruz.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "diretoriasaude@veracruz.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355660/f96ef501f7d061a98d1374b6f1e06895.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355660/ffa94e3bf0784cb8ac46d3fb19d12191.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

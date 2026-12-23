@@ -170,7 +170,8 @@
    "prefeito": "MOIS¿S FERREIRA VAZ",
    "data_consulta": "2024-11-21",
    "formato": "periodo",
-   "data_registro": "2024-11-21"
+   "data_registro": "2024-11-21",
+   "email": "contabilidade@congonhal.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@congonhal.mg.gov.br"
   }
  ],
  "lidos": [
@@ -341,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311790/cc77964c40dc03e627d151b4a7d3ce8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311790/ee71c73ac8f7c47fc0e44aa026fe48ca.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

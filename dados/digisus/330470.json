@@ -339,6 +339,51 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/495e2921cd1e6ba3ab1f5346cd936df8.pdf",
+   "secretario": "RAFAEL LYONS",
+   "prefeito": "PAULO ROBERTO PINHEIRO PINTO",
+   "email": "saude@padua.rj.gov.br",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/3171f4cfc2af0238f0eb8fa37a3df6ca.pdf",
+   "secretario": "RAFAEL LYONS",
+   "prefeito": "PAULO ROBERTO PINHEIRO PINTO",
+   "email": "saude@padua.rj.gov.br",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/fb14b8d716931862b177676b6febb8c4.pdf",
+   "secretario": "RAFAEL LYONS",
+   "prefeito": "PAULO ROBERTO PINHEIRO PINTO",
+   "email": "saude@padua.rj.gov.br",
+   "data_consulta": "2026-09-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -352,10 +397,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330470/f27eb51e68537c76147c2c5a2f5b4c72.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330470/f666078af68bfc962ea90fe2416ef6bb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/13148e13f7c671555fe972d7ea091f49.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/3171f4cfc2af0238f0eb8fa37a3df6ca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/3475a32b025e28b06ec72120bba016d2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/38d448fd531a07a1d5af70b3e6d049c8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/3f44a98045581ed7e2e7148303f82e8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/448d8c52f7a8aa39c09bbe3fcdae3714.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/495e2921cd1e6ba3ab1f5346cd936df8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/4c3d2d600af8140039be8482c90e8969.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/5b76175c924d91e5fd9124cd64c21f4d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/61191a407d68f47f026e6b5d6d5c45cd.pdf",
@@ -373,8 +420,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/ede2af81790511bc73198501898dfe87.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/f3a2386dad805a7dbf820d7f499766f9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/f505e172f4204186d775b8d3c915a0f9.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/f95f74f1892f7d9d56c4fa0d9b894872.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/f95f74f1892f7d9d56c4fa0d9b894872.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330470/fb14b8d716931862b177676b6febb8c4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -204,7 +204,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311600/9457ffe27cfcb851661ccedd949091e3.pdf",
    "secretario": "REGINALDO DIAS RAPOSO",
    "prefeito": "CARLOS RODRIGUES DA SILVA",
-   "data_consulta": "2025-06-01"
+   "data_consulta": "2025-06-01",
+   "email": "saudechale@yahoo.om.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudechale@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,6 +426,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311600/f2a2bca3c9c696038ae84c22170d80d5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311600/fb7ae5845bd741af3ab6da2ddfac14e1.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312400/c87939e3a1f0320fc7427e267fb18d9c.pdf",
    "secretario": "POLYANNE APARECIDA PEREIRA CAETANO",
    "prefeito": "ELOISIO ANTONIO DE CASTRO",
-   "data_consulta": "2024-09-11"
+   "data_consulta": "2024-09-11",
+   "email": "smservaliapc@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -386,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ervalia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,6 +446,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312400/e263da99a158f0e9be9216a6c634c65a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312400/e9fdbfded8841925f1a1319cb6fa5468.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

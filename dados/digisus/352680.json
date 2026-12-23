@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352680/a37e5b58acdce968a02853dd0563332e.pdf",
    "secretario": "RICARDO CONTI BARBEIRO",
    "prefeito": "ANDERSON PRADO DE LIMA",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "gabinete@lencoispaulista.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudelencois@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -373,6 +375,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/da93a97e4f656d89afca3c6d67fd2c77.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352680/f21c2e145d5114839942797e3e79dd81.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

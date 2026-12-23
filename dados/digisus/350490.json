@@ -339,6 +339,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/b958444a454889934ee97b0847e7ee40.pdf",
+   "secretario": "CLAUDIO DE SOUZA",
+   "prefeito": "WILLIAM LANDIM DA SILVA",
+   "email": "administrativo@bananal.sp.gov.br",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/ba166b81f22c16dda3fe252b934a3a90.pdf",
+   "secretario": "CLAUDIO DE SOUZA",
+   "prefeito": "WILLIAM LANDIM DA SILVA",
+   "email": "administrativo@bananal.sp.gov.br",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -370,6 +400,8 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/b0281e4f3c36f47b7405246835dfed40.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/b109618e1ae4f52950ff0e5e35dcda53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/b1bbab27f2039174d8e794955c17abbe.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/b958444a454889934ee97b0847e7ee40.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/ba166b81f22c16dda3fe252b934a3a90.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/c6a85d212b6fd672a389797acb0dcd08.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/c8eb76e40dbfa034257117678716bc65.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/cfd9fcdb8e536486af47b85e427908f8.pdf",
@@ -378,6 +410,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/f839b963b670691de74bc82ac6f9103a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350490/f92f200da19b21f0644387f6a644043f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

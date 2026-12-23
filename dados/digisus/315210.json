@@ -144,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315210/383301511f89f2941615c09b5662998d.pdf",
    "secretario": "ERIKA APARECIDA DE OLIVEIRA",
    "prefeito": "WAGNER MOL GUIMARÃES",
-   "data_consulta": "2024-02-06"
+   "data_consulta": "2024-02-06",
+   "email": "erikaapoli@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@pontenova.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315210/f3e1bd4638b509493356741fbbdc7203.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315210/fd0ad9b09bf67e7b95cd9ba8471efe48.pdf"
  ],
- "atualizado_em": "2026-12-15T19:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

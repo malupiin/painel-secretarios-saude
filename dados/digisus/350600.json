@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/83221485195d5bf31db8fb4401ab0517.pdf",
    "secretario": "ORLANDO COSTA DIAS",
    "prefeito": "SUELLEN SILVA ROSIM",
-   "data_consulta": "2022-09-05"
+   "data_consulta": "2022-09-05",
+   "email": "orlandodias@bauru.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -118,7 +119,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/be7c0a9838479b3b36e66c5c72f49796.pdf",
    "secretario": "ALANA TRABULSI BURGO",
    "prefeito": "SUELLEN SILVA ROSIM",
-   "data_consulta": "2023-06-28"
+   "data_consulta": "2023-06-28",
+   "email": "alanaburgo@bauru.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -240,7 +242,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350600/7ab1a7a87820912b135c322550c1a94b.pdf",
    "secretario": "GIULIA DA CUNHA FERNANDES PUTTOMATTI",
    "prefeito": "SUELLEN SILVA ROSIM",
-   "data_consulta": "2024-03-01"
+   "data_consulta": "2024-03-01",
+   "email": "saude@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bauru.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -446,6 +450,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/f47dcd774aec88385a4b3ca26a9b041e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350600/f7e70005a95f0b75891e70c7baaca4ef.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

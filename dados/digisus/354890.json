@@ -58,7 +58,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354890/b243c7184426dbbb549e4c95fe6418f4.pdf",
    "secretario": "MARCOS ANTONIO PALERMO",
    "prefeito": "AIRTON GARCIA FERREIRA",
-   "data_consulta": "2024-08-20"
+   "data_consulta": "2024-08-20",
+   "email": "saude@saocarlos.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -86,7 +87,8 @@
    "prefeito": "AIRTON GARCIA FERREIRA",
    "data_consulta": "2025-03-26",
    "formato": "periodo",
-   "data_registro": "2025-03-26"
+   "data_registro": "2025-03-26",
+   "email": "jora.porfirio@saocarlos.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -176,7 +178,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "leandro.santos@saocarlos.sp.gov.br"
   }
  ],
  "lidos": [
@@ -197,6 +200,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354890/b36a4f4281444a14e5d915a2632412cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354890/ee48eb68c362ed5b6ad58c3900092d65.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -210,7 +210,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saudetorrinha@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -378,7 +379,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@torrinha.sp.gov.br"
   }
  ],
  "lidos": [
@@ -420,6 +422,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/f4e8a0df022754d3eef3d0045566b79e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355470/faf44a489be9ce06b4f2d4e9825b5b4d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

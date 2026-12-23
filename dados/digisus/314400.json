@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314400/afa19c74940c0178bc730aaccb9f81a4.pdf",
    "secretario": "EUNICE MEDEIROS COSTA",
    "prefeito": "PAULO ANTONIO ALVES",
-   "data_consulta": "2023-12-12"
+   "data_consulta": "2023-12-12",
+   "email": "fazenda@mutum.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@mutum.mg.gov.br"
   }
  ],
  "lidos": [
@@ -349,6 +351,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314400/ecf523467cb0b5e775042fe6f318fc40.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314400/f73e856e1844cf77dc397cf5e44f252f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

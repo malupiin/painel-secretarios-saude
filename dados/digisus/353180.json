@@ -8,7 +8,8 @@
    "prefeito": "THIAGO GIATTI ASSIS",
    "data_consulta": "2022-06-01",
    "formato": "exercicio",
-   "data_registro": "2022-06-01"
+   "data_registro": "2022-06-01",
+   "email": "secretaria.sms@montemor.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -192,7 +193,8 @@
    "prefeito": "EDIVALDO ANT¿NIO BRISCHI",
    "data_consulta": "2025-03-11",
    "formato": "periodo",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "eliane.piai@montemor.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "anderson.alexandre@montemor.sp.gov.br"
   }
  ],
  "lidos": [
@@ -395,6 +398,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/d7e8cdf5353a0a30a6508687c22a3e82.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353180/d8ae2851ab065f6d957c24f730b952c8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

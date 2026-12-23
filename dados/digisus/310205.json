@@ -162,7 +162,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310205/e85e44f7139439f1bd204879430fc46c.pdf",
    "secretario": "MARCO ANTONIO LOVANTINO",
    "prefeito": "JOS¿ JACOMEL J¿NIOR",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "jacimardede@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -184,7 +185,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@altocaparao.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admchystian@gmail.com"
   }
  ],
  "lidos": [
@@ -391,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310205/f23d5c66a56318ace229d234fb81eed4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310205/fa53ae3bc9e4b4b40d8f14ceb7ad0ebc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

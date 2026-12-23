@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354390/6412af446614172387c3a172ea698ce5.pdf",
    "secretario": "GIULIA DA CUNHA FERNANDES PUTTOMATTI",
    "prefeito": "GUSTAVO RAMOS PERISSINOTTO",
-   "data_consulta": "2024-01-22"
+   "data_consulta": "2024-01-22",
+   "email": "gabinete@saude-rioclaro.org.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dir.financeira@saude-rioclaro.org.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,6 +405,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354390/fc95ab1a9bade6062c03de997b9515e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354390/fd33fefd4b86244eaba4447f9841e42e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

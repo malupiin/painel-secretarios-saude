@@ -198,7 +198,8 @@
    "prefeito": "VALTER JOSÉ NICOLI",
    "data_consulta": "2024-06-11",
    "formato": "periodo",
-   "data_registro": "2024-06-11"
+   "data_registro": "2024-06-11",
+   "email": "prefeitura@itueta.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -352,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itueta.mg.gov.br"
   }
  ],
  "lidos": [
@@ -392,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313410/f512516b82e8ed08cc8f5e1c19d1a525.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313410/f5d303909b96fa4da9e39570bec88e0a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

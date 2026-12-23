@@ -168,7 +168,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311265/06c4adadf2462fc738cc9de79b91bd0d.pdf",
    "secretario": "BRUNO BRAULIO DE OLIVEIRA",
    "prefeito": "AROLDO MIRANDA DA SILVA",
-   "data_consulta": "2025-02-05"
+   "data_consulta": "2025-02-05",
+   "email": "brunobrauliosep@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "hullealves@gmail.com"
   }
  ],
  "lidos": [
@@ -362,6 +364,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311265/f2b01cd5b50ca0184286d86b0def7d43.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311265/f4d315773fa3c9047fa563c7da678bae.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

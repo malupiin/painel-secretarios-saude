@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313450/dbdd30b81b10dc44a294896934690296.pdf",
    "secretario": "VIVIANE APARECIDA DA SILVA ALVES",
    "prefeito": "RODINELI ANT¿NIO DO NASCIMENTO",
-   "data_consulta": "2022-09-09"
+   "data_consulta": "2022-09-09",
+   "email": "semus@itutinga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -130,7 +131,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313450/e4a869b6d2276755625034ce3875cc31.pdf",
    "secretario": "KATIA APARECIDA DE SOUZA",
    "prefeito": "RODINELI ANT¿NIO DO NASCIMENTO",
-   "data_consulta": "2024-06-21"
+   "data_consulta": "2024-06-21",
+   "email": "semus@iutinga.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -168,7 +170,8 @@
    "prefeito": "RODINELI ANT¿NIO DO NASCIMENTO",
    "data_consulta": "2025-06-04",
    "formato": "exercicio",
-   "data_registro": "2025-06-04"
+   "data_registro": "2025-06-04",
+   "email": "semus@itutinga.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -234,7 +237,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alineapsilva1998@gmail.com"
   }
  ],
  "lidos": [
@@ -264,6 +268,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313450/e4a869b6d2276755625034ce3875cc31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313450/fb408442b8a905e7d632cf6997861b8b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

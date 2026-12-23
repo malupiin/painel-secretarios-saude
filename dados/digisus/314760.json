@@ -128,7 +128,8 @@
    "prefeito": "HENRIQUE NOGUEIRA GON¿ALVES",
    "data_consulta": "2024-11-28",
    "formato": "exercicio",
-   "data_registro": "2024-11-28"
+   "data_registro": "2024-11-28",
+   "email": "secsaudep4@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -162,7 +163,8 @@
    "prefeito": "HENRIQUE NOGUEIRA GON¿ALVES",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "secsaudep4@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -240,7 +242,8 @@
    "prefeito": "MARCIO HENRIQUE DE SIQUEIRA RIBEIRO",
    "data_consulta": "2025-04-15",
    "formato": "periodo",
-   "data_registro": "2025-04-15"
+   "data_registro": "2025-04-15",
+   "email": "secsaudep4@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -264,7 +267,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaudep4@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -314,6 +318,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314760/e3283a547ade3ff9522f9f30a9260ea0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314760/eec6656d8141952364412a4c13283d41.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

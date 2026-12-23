@@ -198,7 +198,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320316/e8e45094e153fcdfdb99b4dec7b0d11b.pdf",
    "secretario": "CARLOS ALBERTO JARSKE",
    "prefeito": "JOSAFÁ STORCH",
-   "data_consulta": "2024-12-03"
+   "data_consulta": "2024-12-03",
+   "email": "hospital@laranjadaterra.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -396,7 +397,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@laranjadaterra.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -456,6 +458,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320316/ec8844aa7be10bef3a5be917366467c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320316/f472c6c33e210379ac476acccf3e60f5.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

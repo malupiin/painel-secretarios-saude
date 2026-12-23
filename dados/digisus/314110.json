@@ -248,7 +248,8 @@
    "prefeito": "Z¿LIA ALVES PEZZINI",
    "data_consulta": "2025-01-07",
    "formato": "periodo",
-   "data_registro": "2025-01-07"
+   "data_registro": "2025-01-07",
+   "email": "apolije@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@matozinhos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaude@matozinhos.mg.gov.br"
   }
  ],
  "lidos": [
@@ -408,6 +411,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314110/f234e5f8bf07b6b6239cdb95740329bd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314110/fc648711931bd7b899fb5f5321ff9f0b.pdf"
  ],
- "atualizado_em": "2026-12-15T14:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

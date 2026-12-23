@@ -308,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@carrancas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -343,6 +344,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311460/ed87bd423865773ff1e92b7e1d5385d1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311460/fe2a987f2ca2e381e228cf5f3e9e3bf8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

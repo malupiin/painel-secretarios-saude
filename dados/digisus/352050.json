@@ -190,7 +190,8 @@
    "prefeito": "NILSON ALCIDES GASPAR",
    "data_consulta": "2024-05-21",
    "formato": "periodo",
-   "data_registro": "2024-05-21"
+   "data_registro": "2024-05-21",
+   "email": "saude.secretario@indaiatuba.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "heloisa.salatino@indaiatuba.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -313,6 +315,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/6336792ea9b81f4e8e02176e745ec0a1.pdf",
+   "secretario": "FLAVIO DE SOUZA BRITO",
+   "prefeito": "CUSTODIO TAVARES DIAS NETO",
+   "email": "saude.secretario@indaiatuba.sp.gov.br",
+   "data_consulta": "2026-06-24",
+   "formato": "periodo",
+   "data_registro": "2026-06-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -335,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/5a2809920a654a774fb6d055e8c44f7e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/5abad1509207ad6b1adf3d5adf24f6cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/5d7023697c789b7309c4d6a342261025.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/6336792ea9b81f4e8e02176e745ec0a1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/7ccf39b2dbb35ba5b5b733aad781234d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/99a96853ac5fe8ae7fbb2a26dc41f6fb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/a0bb23ca9c12321931f4e5a2bf5d419e.pdf",
@@ -349,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/ed5b67edf1e200bb6593f8fe87858639.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352050/fa42a4d3d816fdbfe0910cfd419f6b5e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

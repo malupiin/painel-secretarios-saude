@@ -164,7 +164,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316255/0833981a33bfa04f0836170b90793cac.pdf",
    "secretario": "FELIPE GOMES FONSECA",
    "prefeito": "SERGIO LÚCIO CAMILO",
-   "data_consulta": "2025-03-25"
+   "data_consulta": "2025-03-25",
+   "email": "felipigf@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saojoaodomanhuacu.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316255/e6e1fec453b35b5b3c83fb339cb16a9e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316255/fddb1f1de2a2f596a39f39d82529c31c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

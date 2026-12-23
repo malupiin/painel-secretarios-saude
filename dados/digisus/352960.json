@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352960/da8b702d40ef16027413aa76268d9745.pdf",
    "secretario": "BEATRIZ APARECIDA ADRIANO DE LIMA GARUTI",
    "prefeito": "MARCIA CRISTINA ADRIANO DE LIMA",
-   "data_consulta": "2023-03-24"
+   "data_consulta": "2023-03-24",
+   "email": "diretorubs@meridiano.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -78,7 +79,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352960/976635805d8c90ab93cdac903cae7326.pdf",
    "secretario": "JOSE AUGUSTO FINOTTI",
    "prefeito": "MARCIA CRISTINA ADRIANO DE LIMA",
-   "data_consulta": "2024-02-08"
+   "data_consulta": "2024-02-08",
+   "email": "saude@meridiano.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -110,7 +112,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352960/1400dd5cb09769e15d2ce2a805013cb7.pdf",
    "secretario": "ROSELI FONDELO CINTRA",
    "prefeito": "FABIO PASCHOALINOTO",
-   "data_consulta": "2024-07-25"
+   "data_consulta": "2024-07-25",
+   "email": "ubs@meridiano.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -226,7 +229,8 @@
    "prefeito": "FABIO PASCHOALINOTO",
    "data_consulta": "2025-06-25",
    "formato": "periodo",
-   "data_registro": "2025-06-25"
+   "data_registro": "2025-06-25",
+   "email": "ubs@meridiano.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -306,7 +310,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ubs@meridiano.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -358,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352960/f94ad0486afe879371e3c3dbb8d0be73.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352960/fd24ff51966849fa425cdd0389a06eb9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -170,7 +170,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/ea88c319b71ef9e2abbc796a29c5260b.pdf",
    "secretario": "MARIANA DA CONCEICAO NUNES",
    "prefeito": "WANDER JOSÉ GODDARD BORGES",
-   "data_consulta": "2024-12-27"
+   "data_consulta": "2024-12-27",
+   "email": "fundomunicipal@sabara.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@sabara.mg.gov.br"
   }
  ],
  "lidos": [
@@ -373,6 +375,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/ece9f17c1a347ef739d875105502f8ae.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315670/f351b48a628746b0ae428a296e822066.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

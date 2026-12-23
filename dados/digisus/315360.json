@@ -122,7 +122,8 @@
    "prefeito": "JOCIMAR C¿SAR BRAND¿O",
    "data_consulta": "2024-06-04",
    "formato": "exercicio",
-   "data_registro": "2024-06-04"
+   "data_registro": "2024-06-04",
+   "email": "josevangelistasantos@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contato@prudentedemorais.mg.gov.br"
   }
  ],
  "lidos": [
@@ -269,6 +271,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/e59c4824f055a9d5e815e66190f2da6a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315360/e85ba6360a2f7ea0304714276ef495ce.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

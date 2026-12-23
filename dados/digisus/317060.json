@@ -112,7 +112,8 @@
    "prefeito": "SAMUEL ALVES DE MATOS",
    "data_consulta": "2024-11-14",
    "formato": "exercicio",
-   "data_registro": "2024-11-14"
+   "data_registro": "2024-11-14",
+   "email": "lidleao@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -178,7 +179,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@vargembonita.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -262,7 +264,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidadesrminas@gmail.com"
   }
  ],
  "lidos": [
@@ -293,6 +296,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317060/eaf045edeb859d96ec0a4183b11adb1a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317060/f233f53944c06c5399d6083fcbe432de.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

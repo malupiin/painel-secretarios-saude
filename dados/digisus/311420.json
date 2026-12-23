@@ -152,7 +152,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "planejamentocarmodocajuru@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -196,7 +197,8 @@
    "prefeito": "EDSON DE SOUZA VILELA",
    "data_consulta": "2025-06-29",
    "formato": "periodo",
-   "data_registro": "2025-06-29"
+   "data_registro": "2025-06-29",
+   "email": "saude@carmodocajuru.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -220,7 +222,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "glauciasbampato@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -346,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmcc@carmodocajuru.mg.gov.br"
   }
  ],
  "lidos": [
@@ -384,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311420/f258691d4b4c0c00fd474d874da22c4d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311420/fb7156adce72a7a9ae1f058e6b91ca57.pdf"
  ],
- "atualizado_em": "2026-12-15T17:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

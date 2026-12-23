@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313290/c13739c480415fc383843d348b6a7321.pdf",
    "secretario": "PRISCILA MARCOMINI DIAS",
    "prefeito": "RONALDO PEREIRA DIAS",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saude@itamogi.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@itamogi.mg.gov.br"
   }
  ],
  "lidos": [
@@ -351,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/d0fcc8b976069def3deec7f967d664a6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313290/f35f693276c8ca9a645f3a30e6b4a84a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

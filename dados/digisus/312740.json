@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312740/e79c44b6ac79ac6cb40133b7226866d3.pdf",
    "secretario": "JOSE DONIZETTI DA SILVEIRA",
    "prefeito": "LUIZ ROSA DA SILVA",
-   "data_consulta": "2022-06-08"
+   "data_consulta": "2022-06-08",
+   "email": "saude@goncalves.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -152,7 +153,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312740/0d1004f9d481645af0b9e0a94d58eb7f.pdf",
    "secretario": "ANGELICA DE FATIMA BARBOSA",
    "prefeito": "MARCIO DONIZETTI DE OLIVEIRA",
-   "data_consulta": "2025-01-29"
+   "data_consulta": "2025-01-29",
+   "email": "saude@goncalves.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -176,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312740/e2823fda1b4ca926877c82200c7853fe.pdf",
    "secretario": "GESSICA SAYURI SILVA AWATA",
    "prefeito": "MARCIO DONIZETTI DE OLIVEIRA",
-   "data_consulta": "2025-06-03"
+   "data_consulta": "2025-06-03",
+   "email": "saude@goncalves.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +319,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@goncalves.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -384,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312740/e728fade94af3abf685bed9e2f14a4d2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312740/e79c44b6ac79ac6cb40133b7226866d3.pdf"
  ],
- "atualizado_em": "2026-12-15T19:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

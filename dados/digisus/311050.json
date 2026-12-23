@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/05e3e295a31fda6d77ff7e1a46be5bc1.pdf",
    "secretario": "SHIRLEY ANDRADE BRANDAO",
    "prefeito": "RODRIGO ALVES DE OLIVEIRA",
-   "data_consulta": "2024-11-04"
+   "data_consulta": "2024-11-04",
+   "email": "contabilidade2@camanducaia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -291,6 +292,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/5c24c089f83ec3b3f7108d008a9e3935.pdf",
+   "secretario": "VANESSA TIEMI KASAYA",
+   "prefeito": "RODRIGO ALVES DE OLIVEIRA",
+   "email": "saude@camaducaia.mg.gov.br",
+   "data_consulta": "2026-11-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/35413b099a85f3872dbad19e8f43f893.pdf",
+   "secretario": "VANESSA TIEMI KASAYA",
+   "prefeito": "RODRIGO ALVES DE OLIVEIRA",
+   "email": "saude@camaducaia.mg.gov.br",
+   "data_consulta": "2026-11-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -304,11 +335,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/01594302d96e51db68a017cb72cdf3e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/05e3e295a31fda6d77ff7e1a46be5bc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/2ce0ca677e277421b331dfcbcb918d12.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/35413b099a85f3872dbad19e8f43f893.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/3ff776fc5f9d6d8d8aa0392e6d8ec174.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/48eac746b67f21aa810b9f43f5ab42e4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/4e6b656d24a740e3cd7abe836a94a1d5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/51c8d7424e3f0fe5cf91c88a6eddbcff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/586c93326376626ca6ba4d8d5733d495.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/5c24c089f83ec3b3f7108d008a9e3935.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/64896b28206eaad7452424535a0af6a6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/6d97ea04afc6bedabc0502ac707a0cca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/764729822a9eee13afdc9abe302e1f5f.pdf",
@@ -326,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/f211c1f221970e66f6e44b3cf2d93afa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311050/fca32692e063365718115004ff2e3a6c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

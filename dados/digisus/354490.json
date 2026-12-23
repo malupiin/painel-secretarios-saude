@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354490/d606d26454d06a43e8225eff0fd92f5e.pdf",
    "secretario": "PRICILA REZIO PRADO",
    "prefeito": "F¿BIO GODOY GRATON",
-   "data_consulta": "2024-03-18"
+   "data_consulta": "2024-03-18",
+   "email": "math-pri@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -248,7 +249,8 @@
    "prefeito": "F¿BIO GODOY GRATON",
    "data_consulta": "2025-06-26",
    "formato": "periodo",
-   "data_registro": "2025-06-26"
+   "data_registro": "2025-06-26",
+   "email": "alinelioni@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -300,7 +302,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@salesoliveira.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -354,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354490/e37941feacc57af881226a6090ac3f8d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354490/ee020f5f2f8ec2d76edcdd8ce465e33b.pdf"
  ],
- "atualizado_em": "2026-12-15T19:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

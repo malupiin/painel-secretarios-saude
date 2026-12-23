@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/317020/d863dc741ec2a70398a2d430c52fc7cd.pdf",
    "secretario": "GLADSTONE RODRIGUES DA CUNHA FILHO",
    "prefeito": "ODELMO LEÃO CARNEIRO SOBRINHO",
-   "data_consulta": "2023-03-27"
+   "data_consulta": "2023-03-27",
+   "email": "dps@uberlandia.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -162,7 +163,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317020/13bf6d37edc853b73e7a921cdc7eacb2.pdf",
    "secretario": "CLAUBER LOURENCO",
    "prefeito": "ODELMO LEÃO CARNEIRO SOBRINHO",
-   "data_consulta": "2024-04-22"
+   "data_consulta": "2024-04-22",
+   "email": "sms@uberlandia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adenilson@uberlandia.mg.gov.br"
   }
  ],
  "lidos": [
@@ -347,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317020/e17912ba2892c64287cf14f8bbafa6f9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317020/ee4b514a1118c0cc586e83068d4a4fae.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

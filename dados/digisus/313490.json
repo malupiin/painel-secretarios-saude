@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313490/2c16b7ae87d9044c1a842a3dd21430ab.pdf",
    "secretario": "PEDRO PEREIRA DE AGUIAR",
    "prefeito": "MELQUIADES DE ARAUJO",
-   "data_consulta": "2025-06-17"
+   "data_consulta": "2025-06-17",
+   "email": "saude@jacutinga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -170,7 +171,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@jacutinga.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -204,6 +206,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313490/f3f9d962752b5af73022ba7160df30af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313490/f626d3d37f3fc926b4e2604265af4d1b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

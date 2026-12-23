@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320030/fcedbc891206341c8c323d8d354d2f57.pdf",
    "secretario": "SILVIA PINTO FERREIRA",
    "prefeito": "FERNANDO VIDEIRA LAFAYETTE",
-   "data_consulta": "2025-01-24"
+   "data_consulta": "2025-01-24",
+   "email": "edilezia.alves@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tesourariapmac@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -357,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320030/f17dd2157da85018fcd1991117fa0309.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320030/f9b654f686ac4b69460edf19a2dec1d9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -144,7 +144,8 @@
    "prefeito": "LETICIA APARECIDA BELATO MARTINS",
    "data_consulta": "2024-07-11",
    "formato": "exercicio",
-   "data_registro": "2024-07-11"
+   "data_registro": "2024-07-11",
+   "email": "lenusa_ribeiro@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -307,11 +308,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/9b68be66792c2d7531b7aa3e2a5b7341.pdf",
+   "secretario": "LETICIA MENDES TRINDADE",
+   "prefeito": "FLAVIANO AMERICO RIBEIRO",
+   "email": "saude@monsenhorpaulo.mg.gov.br",
+   "data_consulta": "2026-06-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-05",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/bd1227fdf43f30e6e6cae037ea437db6.pdf",
    "secretario": "LETICIA MENDES TRINDADE",
    "prefeito": "FLAVIANO AMERICO RIBEIRO",
+   "data_consulta": "2026-09-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/359c05f5bdf68c10b33b41f0a03894f6.pdf",
+   "secretario": "LETICIA MENDES TRINDADE",
+   "prefeito": "FLAVIANO AMERICO RIBEIRO",
+   "email": "saude@monsenhorpaulo.mg.gov.br",
    "data_consulta": "2026-09-24",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -330,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314260/7fa177cdca3ca3a857848ac40779dea3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314260/8711e02559ae29eb2e6b72b6f2a2b20e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314260/d2a5d2e45a9027938e8c7748dd7c7d1f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/359c05f5bdf68c10b33b41f0a03894f6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/3a328a547519d909557ef97a73ac4acd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/5e20bf2ef95b32f0ebbdf46b36d54dcc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/5fc7de9065d951e243aa3fd65ee79743.pdf",
@@ -340,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/805ab98619788b7136b9ebacd70ae060.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/8cd05b6bdbbc4e04dc562f052c3345a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/9b10812597dc7ea7bc6d52d9ef4648e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/9b68be66792c2d7531b7aa3e2a5b7341.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/a4c2e15f526de0faa7fca12fccdeed27.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/a95d546cbc50a3f52d9ac2813071a85f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/aba3da76d29aac24ab1ba5b9c7783fcc.pdf",
@@ -356,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/faf3b2e10c842aed5a7d779bc5a7013b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314260/fd2221dc746c433197e18c6473673526.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

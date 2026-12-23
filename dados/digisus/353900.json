@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353900/d98bd7177a04f4be51b13c651b80c642.pdf",
    "secretario": "NELCIANE MESTRINER SACHI",
    "prefeito": "ANGELA MARIA BUSNARDO",
-   "data_consulta": "2023-04-17"
+   "data_consulta": "2023-04-17",
+   "email": "saude@pirangi.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -86,7 +87,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353900/07f1e693843c178f26dee46738361d85.pdf",
    "secretario": "RELTON UILIAN ARDENGUE",
    "prefeito": "ANGELA MARIA BUSNARDO",
-   "data_consulta": "2024-09-10"
+   "data_consulta": "2024-09-10",
+   "email": "relton@pirangi.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -158,7 +160,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353900/32b89dcd662fc8131a4ef44a5c09769f.pdf",
    "secretario": "PAULO MARCELINO BRUNHARA",
    "prefeito": "ANGELA MARIA BUSNARDO",
-   "data_consulta": "2025-05-29"
+   "data_consulta": "2025-05-29",
+   "email": "saude@pirangi.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -294,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "diretoria.saude@pirangi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -344,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353900/df04718fd704feb6bc45932fab35a12b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353900/e4b549043ffa62c4baf445cf2e5ab003.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -180,7 +180,8 @@
    "prefeito": "IVAN PEREIRA NUNES",
    "data_consulta": "2025-02-27",
    "formato": "periodo",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "administracao@tiros.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eder07059@gmail.com"
   }
  ],
  "lidos": [
@@ -360,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316890/e6f0812beba3b876113e01963f1c6436.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316890/e86aff1fb22079b8f0701726dbe5b194.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

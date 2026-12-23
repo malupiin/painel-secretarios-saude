@@ -142,7 +142,8 @@
    "prefeito": "MARCIO GUSTAVO BERNARDES REIS",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "dco@jaguariuna.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eliene.dco@jaguariuna.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -325,6 +327,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352470/f7aa4b987760ba22eb22a91820782601.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352470/ff261a0eb041ada8656f0c8349988777.pdf"
  ],
- "atualizado_em": "2026-12-15T19:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

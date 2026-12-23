@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310050/704f7d82ae91e97af863b64e91285b99.pdf",
    "secretario": "JOELMA ALVES GUIMARAES",
    "prefeito": "RAULISSON MORAIS",
-   "data_consulta": "2024-03-11"
+   "data_consulta": "2024-03-11",
+   "email": "saude@acucena.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -172,7 +173,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "rodolfoamiranda@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +272,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gestor.acucena@gmail.com"
   }
  ],
  "lidos": [
@@ -302,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310050/ecabdf3070bc8ad1722a6a7ebec5a82a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310050/f94701aa1676f92767c16dcdc3a5d140.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

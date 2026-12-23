@@ -146,7 +146,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/f62b4a9fa70daafe290c6dcfc09171e1.pdf",
    "secretario": "WAGNER MAGESTY SILVEIRA",
    "prefeito": "ELIAS DINIZ",
-   "data_consulta": "2024-05-17"
+   "data_consulta": "2024-05-17",
+   "email": "gabinete-saude@parademinas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -162,7 +163,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/b089054fe61c687141e1435613524795.pdf",
    "secretario": "ANA CLARA TELES MEYTRE",
    "prefeito": "ELIAS DINIZ",
-   "data_consulta": "2024-09-04"
+   "data_consulta": "2024-09-04",
+   "email": "anameytre@parademinas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gilbertodenoziro@parademinas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -331,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/f62b4a9fa70daafe290c6dcfc09171e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314710/fdeb8bcafbd8f0cf283514dc99a2093c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/e5d613c16850600945cd1fda0acf41bc.pdf",
    "secretario": "LIVIA MENDES SIMOES COELHO",
    "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
-   "data_consulta": "2023-04-30"
+   "data_consulta": "2023-04-30",
+   "email": "dr.liviacoelho@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -54,7 +55,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/b692f3c618b2c9d4d88439c10e20b92f.pdf",
    "secretario": "MARIA DE FATIMA MORAES OLIVEIRA",
    "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
-   "data_consulta": "2023-04-30"
+   "data_consulta": "2023-04-30",
+   "email": "pmec.audesp@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -118,7 +120,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/d0ea37a7b8890eed617d5ec205c105aa.pdf",
    "secretario": "JOSE HENRIQUE FAGUNDES DE GOUVEA",
    "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
-   "data_consulta": "2024-01-24"
+   "data_consulta": "2024-01-24",
+   "email": "contabilidade@pmec.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -174,7 +177,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351515/d9123abaedc10bca8237e6eb7bcda7b0.pdf",
    "secretario": "JOSIANE CAMARGO",
    "prefeito": "ZEEDIVALDO ALVES DE MIRANDA",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "sec.saude@pmec.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +314,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@pmec.sp.gov.br"
   }
  ],
  "lidos": [
@@ -346,6 +351,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/e5d613c16850600945cd1fda0acf41bc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351515/f56bbaacc370d273dd14bf512b28f0cb.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/78599ca2ba4ca4d1b204c5056c5929eb.pdf",
    "secretario": "RAFAEL CARVALHO FRANCO",
    "prefeito": "ANTONIO CARLOS MINEIRO",
-   "data_consulta": "2024-08-22"
+   "data_consulta": "2024-08-22",
+   "email": "saude@cachoeirapaulista.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -120,7 +121,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/4d46d88f310d483a3dd2d9fce18c5c7d.pdf",
    "secretario": "BEATRIS FREITAS TEBERGA",
    "prefeito": "AILTON VIEIRA",
-   "data_consulta": "2024-09-13"
+   "data_consulta": "2024-09-13",
+   "email": "beatristeberga@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -152,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/edfb06dcfdba7afcfa73f0c4bb2e29ed.pdf",
    "secretario": "ROSIANE ARAUJO FERREIRA",
    "prefeito": "ANTONIO CARLOS MINEIRO",
-   "data_consulta": "2024-11-01"
+   "data_consulta": "2024-11-01",
+   "email": "saude@cachoeirapaulista.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -200,7 +203,8 @@
    "prefeito": "BRENO BARBOSA ANAYA XAVIER",
    "data_consulta": "2025-06-09",
    "formato": "periodo",
-   "data_registro": "2025-06-09"
+   "data_registro": "2025-06-09",
+   "email": "gabinete@cachoeirapaulista.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -242,7 +246,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@cachoeirapaulista.sp.gov.br"
   }
  ],
  "lidos": [
@@ -274,6 +279,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/de34d491ba9bc2673567fc89506ed17a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350860/edfb06dcfdba7afcfa73f0c4bb2e29ed.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -162,7 +162,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353740/9db20a213102391f5067364c9750c97e.pdf",
    "secretario": "MARCIA MITIKO ANAMI YAMAMOTO",
    "prefeito": "JOAO DE ALTAYR DOMINGUES",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "secretariasaude@pereirabarreto.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "vanessa.silva@pereirabarreto.sp.gov.br"
   }
  ],
  "lidos": [
@@ -288,6 +290,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/f8a3ae523b8607f7852b670e8c84b79c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353740/fef70e9f16f76de2bc1efe48e2e062d9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

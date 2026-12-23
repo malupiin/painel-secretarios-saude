@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/7417ef51f2db4053c097c0159985cc2a.pdf",
    "secretario": "ROBERTO ELIAS TEIXEIRA BEDRAN",
    "prefeito": "JOSÉ VICENTE BARBOSA",
-   "data_consulta": "2022-05-31"
+   "data_consulta": "2022-05-31",
+   "email": "saude.vasc@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310163/fd82c9396207d684d7db955fabb6cda3.pdf",
    "secretario": "LUCIANO OTAVIO BAETA CHARTONE DE PAULA",
    "prefeito": "AMARILIO ANTONIO FERREIRA",
-   "data_consulta": "2025-03-29"
+   "data_consulta": "2025-03-29",
+   "email": "contabilidade@alfredovasconcelos.mg.gov"
   },
   {
    "documento": "RAG 2024",
@@ -224,7 +226,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@alfredovasconcelos.mg.gov.br"
   }
  ],
  "lidos": [
@@ -253,6 +256,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/ca116e54733737a577719571a49323c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310163/d9ae03ebaeb81e87e48e73c07f0440db.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

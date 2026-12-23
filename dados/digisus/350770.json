@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350770/e040680a0b6d61cbd27d05703632b13b.pdf",
    "secretario": "ALAN BERGE GUIMARAES",
    "prefeito": "HEITOR VERDU",
-   "data_consulta": "2023-09-11"
+   "data_consulta": "2023-09-11",
+   "email": "assessoriaalanguimaraes@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@brauna.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,6 +390,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350770/eee6eb3a0ffa62b1f15cf1ec7d26c00d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350770/f4fa16c433c59d2263b2ddfb3ab283fd.pdf"
  ],
- "atualizado_em": "2026-12-15T19:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

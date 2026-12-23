@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312150/9af899f74ac55fce41345fbc4ed8e6a3.pdf",
    "secretario": "LUIZ ANTONIO DE MELO COELHO",
    "prefeito": "MAYARA GARCIA LOPES DA SILVA TAFURI",
-   "data_consulta": "2025-02-23"
+   "data_consulta": "2025-02-23",
+   "email": "saude@desterrodomelo.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@desterrodomelo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -346,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312150/f4f4dcda35ddabdd9b11dadcc0768cf9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312150/f8a80dea9fdc4bbb4f1aa567e5317cec.pdf"
  ],
- "atualizado_em": "2026-12-15T19:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350980/423e34ce8c2955f9fdf6f822e7b2dce9.pdf",
    "secretario": "MIRIAM BORGES DE FREITAS",
    "prefeito": "FLAVIO FERMINO EUFLAUZINO",
-   "data_consulta": "2023-04-18"
+   "data_consulta": "2023-04-18",
+   "email": "contabilidade@camposnovospaulista.sp.gov"
   },
   {
    "documento": "RAG 2022",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rb.fa@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -371,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350980/f30aff11c72fae963cb6928cc8b32dd4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350980/ff05c39e499dce74b81237e5c50f9e37.pdf"
  ],
- "atualizado_em": "2026-12-15T19:28",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

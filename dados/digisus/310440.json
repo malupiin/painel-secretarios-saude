@@ -222,7 +222,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310440/d4e6843d321568c6851161edbd72a0eb.pdf",
    "secretario": "ROVANA CARMO FURTADO",
    "prefeito": "ALEX ANDRADE ANZOLIN",
-   "data_consulta": "2025-05-29"
+   "data_consulta": "2025-05-29",
+   "email": "contabilidade@argirita.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@argirita.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -416,6 +418,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310440/f617662e6690f0312c0253e337dc3a24.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310440/fe069d65abeaa9958e9f29da817acc4f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

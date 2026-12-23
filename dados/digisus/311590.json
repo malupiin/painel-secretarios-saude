@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311590/16f584def25044356c008aab678eb737.pdf",
    "secretario": "CLEIDIANE INES DE SOUSA SANTOS",
    "prefeito": "JUCELIO FERNANDES DE OLIVEIRA",
-   "data_consulta": "2023-08-03"
+   "data_consulta": "2023-08-03",
+   "email": "saude@chacara.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -199,11 +200,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/9d37ead36015f037bc897cd3b54a4f21.pdf",
+   "secretario": "CARLOS FABIO MACHADO",
+   "prefeito": "JUCELIO FERNANDES DE OLIVEIRA",
+   "email": "saude@chacara.mg.gov.br",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-23",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/8dad1ea3059cf4110169b17ce11d39e6.pdf",
    "secretario": "CARLOS FABIO MACHADO",
    "prefeito": "JUCELIO FERNANDES DE OLIVEIRA",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-19",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/8707965cb80a8afc2324f4375a5eb77a.pdf",
+   "secretario": "CARLOS FABIO MACHADO",
+   "prefeito": "JUCELIO FERNANDES DE OLIVEIRA",
+   "email": "saude@chacara.mg.gov.br",
    "data_consulta": "2026-08-19",
    "formato": "periodo",
    "data_registro": "2026-08-19",
@@ -227,13 +258,16 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/45136d64edfba87afa23444157b78300.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/7de5e36ce9f3d70fc8209c86ec68c45e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/7fe3a0cb33a6e21489643046cce9ce72.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/8707965cb80a8afc2324f4375a5eb77a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/8dad1ea3059cf4110169b17ce11d39e6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/9d37ead36015f037bc897cd3b54a4f21.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/a8c5715b3fab1196d36e9b29c4fb9403.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/bc57ede572c715c13ae49e723f7a292a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/d910787b8a1ea7e7907ca97af9b9fe1f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/da9610c34f546f6e1e8260b34d52e436.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311590/f606f9dc54dcc508b7793aae0f298c52.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

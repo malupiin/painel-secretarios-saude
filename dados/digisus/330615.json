@@ -160,7 +160,8 @@
    "prefeito": "SILVESTRE JOSÉ GORINI",
    "data_consulta": "2024-06-04",
    "formato": "exercicio",
-   "data_registro": "2024-06-04"
+   "data_registro": "2024-06-04",
+   "email": "fundosaudevarresai@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -194,7 +195,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330615/2ad7d013b88879283cc01d51a487b442.pdf",
    "secretario": "DARLENSON ANTONIO LIMA VARGAS",
    "prefeito": "SILVESTRE JOSÉ GORINI",
-   "data_consulta": "2025-03-02"
+   "data_consulta": "2025-03-02",
+   "email": "fundosaudevarresai@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -210,7 +212,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330615/36232d91ffccbfbcffa3ac56eee5c9a1.pdf",
    "secretario": "JOSE MANOEL FERREIRA NETO",
    "prefeito": "LAURO ABIB FABRI",
-   "data_consulta": "2025-06-04"
+   "data_consulta": "2025-06-04",
+   "email": "fundosaudevarresai@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -234,7 +237,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "fundosaudevarresai@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -360,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fundosaudevarresai@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,6 +422,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330615/e3864b1332c90b9972479ae254f210c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330615/f8626bad8f5f851fc0e957a857817fbe.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -326,7 +326,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311230/733f2ff3698a1feb3356f9251a3d8fec.pdf",
    "secretario": "ERICA SOUSA NOGUEIRA",
    "prefeito": "TADEU FILIPE FERNANDES DE ABREU",
-   "data_consulta": "2025-03-31"
+   "data_consulta": "2025-03-31",
+   "email": "saude@pmcapelinha.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -370,7 +371,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidade@pmcapelinha.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -482,7 +484,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@pmcapelinha.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -585,6 +588,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311230/fe3cfdb39b09edfd83984f1641824f25.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311230/ff57247e5a0423d122351e8817f4ce1f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

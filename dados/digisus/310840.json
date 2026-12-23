@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310840/70654dd1b544f0e89f7779e7be4546ea.pdf",
    "secretario": "CILMARA SOUZA PAULINO",
    "prefeito": "EDUARDO JOSE ALVES DE OLIVEIRA",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "secsaude3@botelhos.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaude@botelhos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@botelhos.mg.gov.br"
   }
  ],
  "lidos": [
@@ -312,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310840/bafe709d65c3942e5cf6a1809b61b545.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310840/e13cffe9fd557ef3ddfd82f948923dc6.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

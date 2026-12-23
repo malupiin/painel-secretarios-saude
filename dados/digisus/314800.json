@@ -358,7 +358,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "saude.fms@patosdeminas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -386,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.fms@patosdeminas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -446,6 +448,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314800/e95979eab2cb536f655dcdb659512250.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314800/f6143e22f57f5d26fc4af0bf6e3931ab.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

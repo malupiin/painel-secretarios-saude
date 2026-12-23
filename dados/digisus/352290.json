@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352290/6215976dec9a05db0a0bed4b806bed2d.pdf",
    "secretario": "PAULO SERGIO PICHELLI",
    "prefeito": "ANTONIO ALVARO DE SOUZA",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "assessoriasaude@itapui.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -204,7 +205,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "marianafinez@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -264,6 +266,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352290/c4f886ef55352719445d9f08485a34c1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352290/f3c112503cf92fc3be0e35f55e722be7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

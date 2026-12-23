@@ -18,7 +18,8 @@
    "prefeito": "JOSÉ MARIA NOVATO",
    "data_consulta": "2022-09-13",
    "formato": "periodo",
-   "data_registro": "2022-09-13"
+   "data_registro": "2022-09-13",
+   "email": "saude@ewbankdacamara.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -90,7 +91,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/8087ece4d14878e5ca99e800d9a0fac1.pdf",
    "secretario": "ERICA LUZIA MENDES",
    "prefeito": "JOSÉ MARIA NOVATO",
-   "data_consulta": "2024-03-22"
+   "data_consulta": "2024-03-22",
+   "email": "saude@ewbankdacamara.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rconstantinomendes@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,6 +421,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/f2d8452df4c42fd0e5d994cb3c530a54.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312500/ff0cad809a72bc029f0f52b2cfebb94c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

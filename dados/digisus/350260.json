@@ -92,7 +92,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/cbb72b8473d5cb8f07402ab4a6068ab6.pdf",
    "secretario": "PAULO PRONI CABRAL",
    "prefeito": "IZAIAS APARECIDO SANCHEZ",
-   "data_consulta": "2024-02-19"
+   "data_consulta": "2024-02-19",
+   "email": "contabil@pmaparecidadoeste.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -333,6 +334,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/4571e7d80e34a87872bf97b0a84f2f50.pdf",
+   "secretario": "GLAUCIA CRISTINA FIGUEIREDO SOUSA",
+   "prefeito": "IZAIAS APARECIDO SANCHEZ",
+   "email": "saude@pmaparecidadoeste.sp.gov.br",
+   "data_consulta": "2026-10-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/f7c3b8942b2f2e21b0a80189efbdb100.pdf",
+   "secretario": "GLAUCIA CRISTINA FIGUEIREDO SOUSA",
+   "prefeito": "IZAIAS APARECIDO SANCHEZ",
+   "email": "saude@pmaparecidadoeste.sp.gov.br",
+   "data_consulta": "2026-10-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -351,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/165effe77eedbd9ecf128814e560793b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/1973b223935b6f7a59de0d333d7c6edb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/3cb99a478c2cf84da28cdab659e63d87.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/4571e7d80e34a87872bf97b0a84f2f50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/4c132d368c97f492f05ecdb70c99eb12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/626149718ff8bf3d6d7500f4dadd0652.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/7225b3b88953ae6fc747dea2502e6fb7.pdf",
@@ -372,8 +404,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/eef51704d4a9b3a68a1f5ca3cb77bf8f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/f18c62004fb5b58f03fec3ea6b10a35a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/f335061f5db9c4e8a0eddfd8e5cd19b8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/f7c3b8942b2f2e21b0a80189efbdb100.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350260/f874f9d34933db828f227c35786d5fb3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

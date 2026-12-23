@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312550/2720e683de6c432ce8ee9af605913736.pdf",
    "secretario": "LUCINDA NEVES",
    "prefeito": "DILSON DE F¿TIMA MOREIRA",
-   "data_consulta": "2023-09-11"
+   "data_consulta": "2023-09-11",
+   "email": "saude@saogoncalodoriopreto.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -150,7 +151,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312550/f74f617b202c9ea821443e6376590bf7.pdf",
    "secretario": "JOAO PEDRO SOARES",
    "prefeito": "DILSON DE F¿TIMA MOREIRA",
-   "data_consulta": "2024-09-17"
+   "data_consulta": "2024-09-17",
+   "email": "jp300596@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saogoncalodoriopreto.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,6 +384,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312550/f74f617b202c9ea821443e6376590bf7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312550/fdf243a9758dcd79cdd8a1650fa9bdda.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

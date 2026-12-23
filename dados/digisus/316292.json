@@ -234,7 +234,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secret.saude@saojoaquimdebicas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -281,6 +282,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/cabac42fcd7ba09bb160c9eccf070c8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316292/dfa51b431f97296b0e9bab9281487fff.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

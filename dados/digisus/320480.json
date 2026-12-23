@@ -176,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320480/918c30b1debd872d9b5c4013c10a732f.pdf",
    "secretario": "JULIERME COSTA DE ALMEIDA",
    "prefeito": "ANT¿NIO COIMBRA DE ALMEIDA",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "sms.sjccalcado@outlook.com"
   },
   {
    "documento": "RAG 2024",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "cassyos@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -266,7 +268,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cassyuss@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -344,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320480/fd6f8cfda40899be2388aabb8819f6e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320480/fe39379b26c8e49fb8597c9e73b7357a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

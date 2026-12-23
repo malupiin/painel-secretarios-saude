@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312083/498b9942b2ee5324bb95dfab36a20d33.pdf",
    "secretario": "LEONEL VICENTE DE OLIVEIRA",
    "prefeito": "ROG¿RIO VICENTE MENDES",
-   "data_consulta": "2024-01-30"
+   "data_consulta": "2024-01-30",
+   "email": "leonelv@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudecuparaque@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,6 +352,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/f61b0eb894804011a5e2e3e6628961a4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312083/f8447d633b4d011241fc6182ce8b5856.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

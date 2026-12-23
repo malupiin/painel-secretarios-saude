@@ -178,7 +178,8 @@
    "prefeito": "FRANCISCO ANTONIO PEREIRA",
    "data_consulta": "2024-10-30",
    "formato": "exercicio",
-   "data_registro": "2024-10-30"
+   "data_registro": "2024-10-30",
+   "email": "contabilidadeibituruna@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "thamiresfisio13@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -335,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/dd45900f370d365412037f9dfa932b9b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313000/e1028eec3deaa4ad5159250d4ba43ca0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -12,7 +12,8 @@
    "periodo_ref": [
     "2023-09-01",
     "2023-12-31"
-   ]
+   ],
+   "email": "saude@viscondedoriobranco.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -167,6 +168,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/7aeaa3fec8cd06d2ad5a0470244eeb42.pdf",
+   "secretario": "WILLIAM DE FREITAS CARLOS",
+   "prefeito": "LUIZ FABIO ANTONUCCI FILHO",
+   "email": "saude@viscondedoriobranco.mg.gov.br",
+   "data_consulta": "2026-10-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -179,10 +195,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/0a5e2251a5b95fc6eeec77f7bd705dc5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/1ef76d398bfa99a9c9783020cbe9e127.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/70221910ad682382149db05d0af1ae37.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/7aeaa3fec8cd06d2ad5a0470244eeb42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/a514db94012526438183cf157a9114a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/c0c2e404cf684ec4753f359a68ac8c55.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317200/dda09721c3c38f5e7bdc62c6f39a32c2.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

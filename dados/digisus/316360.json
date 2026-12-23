@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316360/7e9399259bd426b2e3498552916a8db8.pdf",
    "secretario": "KEILA CRISTINA SILVA",
    "prefeito": "HELIO MARCIO GOMES",
-   "data_consulta": "2024-09-14"
+   "data_consulta": "2024-09-14",
+   "email": "pmsjmant@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -236,7 +237,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316360/660b613a9ddba955e06acc78d0566dc8.pdf",
    "secretario": "LEONARDO DIAS LACERDA",
    "prefeito": "HELIO MARCIO GOMES",
-   "data_consulta": "2025-06-01"
+   "data_consulta": "2025-06-01",
+   "email": "pmsjmant@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -380,7 +382,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmsjmantimento.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -439,6 +442,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316360/e5e09c94a89ce0503fd879c90400be78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316360/e70c6308b85f599d9342f9030542a4aa.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

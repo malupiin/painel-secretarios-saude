@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354880/8279f9f82131b9acae86f36242cbaacb.pdf",
    "secretario": "MARCO ANTONIO CEZARIO DE MELO JUNIOR",
    "prefeito": "JOSE AURICCHIO JUNIOR",
-   "data_consulta": "2023-10-23"
+   "data_consulta": "2023-10-23",
+   "email": "marco.junior@saocaetanodosul.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -198,7 +199,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354880/1b19172049ebc50694c3dd547bd47e2b.pdf",
    "secretario": "REGINA MAURA ZETONE GRESPAN",
    "prefeito": "JOSE AURICCHIO JUNIOR",
-   "data_consulta": "2024-09-30"
+   "data_consulta": "2024-09-30",
+   "email": "regina.maura@saocaetanodosul.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@saocaetanodosul.sp.gov.br"
   }
  ],
  "lidos": [
@@ -393,6 +396,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354880/ee41786669be86efe6034bb1f8071f59.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354880/f8ce07d47b46a181ad083053e1cbcea9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

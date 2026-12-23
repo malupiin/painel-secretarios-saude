@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354323/294257ffc5fd8a93867a8f86f138ae48.pdf",
    "secretario": "MARCIA HELENA NOCHELLI DA ROCHA",
    "prefeito": "JOSÉ AMAURI LENZONI",
-   "data_consulta": "2022-08-29"
+   "data_consulta": "2022-08-29",
+   "email": "pmri@ribeiraodosindios.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "dianatshibuya@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -230,7 +232,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ribeiraodosindios.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -258,7 +261,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ribeiraodosindios.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -304,6 +308,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354323/eb71f067547aac20de46bfa0ad16cd49.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354323/f1fd5b1f33eaf57050a4292a62aadcc3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

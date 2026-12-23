@@ -144,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350280/a9fcd3df185cc0dc48e9ee1e547fac29.pdf",
    "secretario": "CARMEM SILVIA GUARIENTE",
    "prefeito": "DILADOR BORGES DAMASCENO",
-   "data_consulta": "2025-03-20"
+   "data_consulta": "2025-03-20",
+   "email": "contas.smsa@aracatuba.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -248,7 +249,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "daniel.ferreira@aracatuba.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -276,7 +278,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lucila.bistaffa@aracatuba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -325,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350280/fc25cba49e80d49e26a628d5975341fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350280/ff45d7d89817e6863157f124e5071f03.pdf"
  ],
- "atualizado_em": "2026-12-15T19:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350030/80207db3855a5370808e0463c2525083.pdf",
    "secretario": "SILVIA MARIA RODRIGUES TEIXEIRA VALOTA",
    "prefeito": "JOSÉ ALEXANDRE PEREIRA DE ARAÚJO",
-   "data_consulta": "2022-06-30"
+   "data_consulta": "2022-06-30",
+   "email": "silviavalota@aguai.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "claudia.mariano@aguai.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350030/f2349f134b1035eb305a3c72b4aaedf9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350030/fdab9baa35b995f51e94c3189e7f28f4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

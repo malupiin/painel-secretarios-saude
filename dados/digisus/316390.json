@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316390/02a379bb09511e1df99bddf2db100443.pdf",
    "secretario": "MARILZA SILVEIRA SILVA",
    "prefeito": "CUSTODIO RIBEIRO GARCIA",
-   "data_consulta": "2022-08-12"
+   "data_consulta": "2022-08-12",
+   "email": "social@saopedrodauniao.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -38,7 +39,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316390/e1909a07e973aa5d43a87daaeed4ea73.pdf",
    "secretario": "GUILHERME AUGUSTO DE LIMA",
    "prefeito": "CUSTODIO RIBEIRO GARCIA",
-   "data_consulta": "2023-03-08"
+   "data_consulta": "2023-03-08",
+   "email": "saude@saopedrodauniao.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saopedrodauniao.mg.gov.br"
   }
  ],
  "lidos": [
@@ -357,6 +360,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316390/e943815a22b817ae13c51974e612f5ef.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316390/ec1b1c18efa8cc3997566a6798444b93.pdf"
  ],
- "atualizado_em": "2026-12-15T18:43",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

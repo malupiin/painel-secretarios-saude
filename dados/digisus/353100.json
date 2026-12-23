@@ -140,7 +140,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "ubsmoncoes@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "danieldsaude454@gmail.com"
   }
  ],
  "lidos": [
@@ -232,6 +234,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353100/bad963088aac58175667dc82b990b2bb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353100/e8e8d75c831e972c2ce9f32a9f3dcb84.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -176,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/0ee1322309b66d6c5bd9838232fa2182.pdf",
    "secretario": "ATLOS CACIO DE SOUZA PEREIRA GOMES",
    "prefeito": "PAULO ELIAS RODRIGUES",
-   "data_consulta": "2024-10-28"
+   "data_consulta": "2024-10-28",
+   "email": "prefcontabil@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -192,7 +193,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313810/b82fc6bf5b23482afb409c5763b1dc6c.pdf",
    "secretario": "RENATA DINIZ FERREIRA RODRIGUES",
    "prefeito": "PAULO ELIAS RODRIGUES",
-   "data_consulta": "2025-02-28"
+   "data_consulta": "2025-02-28",
+   "email": "renatadinizferreira@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lassance.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -391,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/efea7049073637250c54cb2e77bd5371.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313810/fddb89ace380cfa6b2b87f3a68ad204f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

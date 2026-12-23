@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350115/48b8c361d3cd7303d1e394da112ad7a1.pdf",
    "secretario": "ANTONIO PIASSENTINI",
    "prefeito": "ANTONIO PIASSENTINI",
-   "data_consulta": "2025-05-27"
+   "data_consulta": "2025-05-27",
+   "email": "gabinetedoprefeito@aluminio.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabineteprefeita@aluminio.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -361,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350115/d9b45141dfdc5ebeb4dbd87bd11ae4bf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350115/f92992dd0191e4824d23434df4ad0d09.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

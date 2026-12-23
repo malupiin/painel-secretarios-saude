@@ -396,7 +396,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@pmsaa.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -456,6 +457,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316000/faf34fb89933cbaa2bc2ce493e91eeab.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316000/fe33b064cc485123e52bd4a56b743d3e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

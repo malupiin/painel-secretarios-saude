@@ -72,7 +72,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320420/50ff5463b0a441b41e673c3147db1a7c.pdf",
    "secretario": "MARIANA METRI MIRANDA",
    "prefeito": "PAULO CELSO COLA PEREIRA",
-   "data_consulta": "2023-05-16"
+   "data_consulta": "2023-05-16",
+   "email": "contabilidade@piuma.es.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -154,7 +155,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320420/e19cca4b941e76df0816e6b91c9380bc.pdf",
    "secretario": "WERITON AZEVEDO SOROLDONI",
    "prefeito": "PAULO CELSO COLA PEREIRA",
-   "data_consulta": "2024-06-06"
+   "data_consulta": "2024-06-06",
+   "email": "wsoroldoni@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -360,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "caioguacui@hotmail.com"
   }
  ],
  "lidos": [
@@ -403,6 +406,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320420/fb54e4fdcb41c8c3806445a5021e5045.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320420/fea341645743940784ec2a10c345f532.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:33",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

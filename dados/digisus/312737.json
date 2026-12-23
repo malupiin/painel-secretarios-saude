@@ -274,7 +274,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@goiabeira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -321,6 +322,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312737/e00d4035bb74d2a7f52ca20935df42b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312737/ead678e0f2c59d72bba767231d72be6e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

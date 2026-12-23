@@ -390,7 +390,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@pirangucu.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -438,6 +439,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315090/fa1156ea53d46b6267f81844caa34321.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315090/ff8bb2b3ab3848fa0158e1ffba1da66f.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

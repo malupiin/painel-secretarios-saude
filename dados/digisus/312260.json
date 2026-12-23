@@ -128,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312260/b5df18b1fb1942471c106231f14f9a19.pdf",
    "secretario": "HUENERSON HENRIQUE CELESTINO",
    "prefeito": "GERALDO ADILSON GONCALVES",
-   "data_consulta": "2024-09-25"
+   "data_consulta": "2024-09-25",
+   "email": "huenersonhc@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -184,7 +185,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "wellmascarenhas25@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lilicalopesdj@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -376,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312260/f22cb66540592ce95b92d4cefe201ac1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312260/f5523363a8d79b6224abdea9917e2a49.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

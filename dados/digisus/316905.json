@@ -172,7 +172,8 @@
    "prefeito": "GIVANILDO JOSE DA SILVA",
    "data_consulta": "2025-01-30",
    "formato": "periodo",
-   "data_registro": "2025-01-30"
+   "data_registro": "2025-01-30",
+   "email": "gabi.pereira92@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tocosdomoji.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,6 +394,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316905/e74c5b582973c9ee24adb0f6ec95b6f2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316905/f9ddaf648b37e638dad281f4cd67e668.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "LEONARDO PAES BARRETO COUTINHO",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "contabilsaudeporciuncula@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -124,7 +125,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/dff6058c6202270336e8b792fdcfe622.pdf",
    "secretario": "HIGINO REIS LIRA",
    "prefeito": "LEONARDO PAES BARRETO COUTINHO",
-   "data_consulta": "2024-10-10"
+   "data_consulta": "2024-10-10",
+   "email": "sms.porciuncula@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -134,7 +136,8 @@
    "prefeito": "GUILHERME FONSECA CARDOSO",
    "data_consulta": "2025-06-23",
    "formato": "periodo",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "rafaelfabbri@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -186,6 +189,22 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
+   ],
+   "email": "ana.paulanavarro@proton.me"
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/c7997b4e21348a35d34b384b2c9a1708.pdf",
+   "secretario": "ROGERIO ALVES FERREIRA",
+   "prefeito": "GUILHERME FONSECA CARDOSO",
+   "email": "sms.porciuncula@gmail.com",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
    ]
   }
  ],
@@ -208,9 +227,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/b1ac4acaba4a4aa87f3ff18d97c81bce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/b665a39cee19a372672b194faad11413.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/b8071fea9ccbc8229dfb4dcab81ee347.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/c7997b4e21348a35d34b384b2c9a1708.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/dff6058c6202270336e8b792fdcfe622.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330410/e7ffb55bbef1c8cdcfd856cd7be73464.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:34",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

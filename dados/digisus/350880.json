@@ -136,7 +136,8 @@
    "prefeito": "TAIS FERNANDA MAIMONI CONTIERI SANTANA",
    "data_consulta": "2024-10-08",
    "formato": "periodo",
-   "data_registro": "2024-10-08"
+   "data_registro": "2024-10-08",
+   "email": "secsaudecafelandia@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -380,7 +381,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaudecafelandia@gmail.com"
   }
  ],
  "lidos": [
@@ -423,6 +425,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350880/e9984f7df3ea69fe33d278804c41e6e6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350880/f16ddf2e503f1bbb70176c8db37b8e2d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

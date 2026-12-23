@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354020/431538206e8621486137aa706d84357d.pdf",
    "secretario": "JULIENE PEDRO BERCHAN",
    "prefeito": "JOSE CARLOS NEVES SILVA",
-   "data_consulta": "2023-03-29"
+   "data_consulta": "2023-03-29",
+   "email": "saude@pontal.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -164,7 +165,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "anamari_machado@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -276,7 +278,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@pontal.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -323,6 +326,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354020/f781f1846f6e269f89fbb28aceba7095.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354020/f802e685ab98b333d0d6b241a5f158d1.pdf"
  ],
- "atualizado_em": "2026-12-15T19:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

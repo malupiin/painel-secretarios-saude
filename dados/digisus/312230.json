@@ -232,7 +232,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/954da28fd26d252201bc6e3e417b2a71.pdf",
    "secretario": "ALAN RODRIGO DA SILVA",
    "prefeito": "GLEIDSON GONTIJO DE AZEVEDO",
-   "data_consulta": "2024-01-31"
+   "data_consulta": "2024-01-31",
+   "email": "casalan30@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -457,6 +458,17 @@
    "data_registro": "2025-06-23"
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312230/30a4b82cf8e035c35f43451dc88b2a90.pdf",
+   "secretario": "SHEILA SALVINO",
+   "prefeito": "GLEIDSON GONTIJO DE AZEVEDO",
+   "email": "semusadivinopolis@gmail.com",
+   "data_consulta": "2025-06-23",
+   "formato": "periodo",
+   "data_registro": "2025-06-23"
+  },
+  {
    "documento": "2º RDQA 2025",
    "emissao": "2025-09-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/0022df2b7856cb0b48e55c088c461452.pdf",
@@ -501,6 +513,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/1e7e2df72f1d47a7319f4e3871b537a6.pdf",
+   "secretario": "SHEILA SALVINO",
+   "prefeito": "GLEIDSON GONTIJO DE AZEVEDO",
+   "email": "semusadivinopolis@gmail.com",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-09-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/675a3e5322453b574080bf5a18961f19.pdf",
@@ -516,6 +543,7 @@
   }
  ],
  "lidos": [
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312230/30a4b82cf8e035c35f43451dc88b2a90.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312230/54e5e69aed6fb79d00567c806ba7c6fd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312230/64f8a704111e762bd55f232e466b6fd5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312230/72d4de53f20a2cf9b2ec594f8f643385.pdf",
@@ -529,6 +557,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/068ad5fdfb37c9c7582e7357da273ea3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/1068ac4ce31e6d3dc4b63ca6d53ce83f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/15c5d61889d10924a1840817913e050f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/1e7e2df72f1d47a7319f4e3871b537a6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/2253251e7a3a73a435cae0c91f3c1901.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/3824296d1abee3c449573e85afbf4964.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/419920d6f47d654de154327d4612fd0e.pdf",
@@ -570,6 +599,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/f869454ff54f8952fcd0a70593c93466.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312230/fe1b78629404ff315eb820b5bcce351b.pdf"
  ],
- "atualizado_em": "2026-12-15T19:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

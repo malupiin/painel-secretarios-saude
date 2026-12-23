@@ -112,7 +112,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353760/0d1625cd756862514b5d2893294805f5.pdf",
    "secretario": "ANA PAULA CARDOSO LOPES RODRIGUES",
    "prefeito": "LUIZ MAURÍCIO PASSOS DE CARVALHO PEREIRA",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "girleidediniz@peruibe2.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "paolobianchi@peruibe2.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -301,6 +303,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353760/efacad9534af344f44b513dec3b53131.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353760/fae03d9c33923d00b93920de4e0c35ac.pdf"
  ],
- "atualizado_em": "2026-12-15T19:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

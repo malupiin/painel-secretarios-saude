@@ -188,7 +188,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314160/635605e21fd51699c631ca3d168124dc.pdf",
    "secretario": "BRENDA FERREIRA DA SILVA",
    "prefeito": "WANDERLUCIO BARBOSA",
-   "data_consulta": "2025-05-29"
+   "data_consulta": "2025-05-29",
+   "email": "ferreirabrenda972@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -208,7 +209,8 @@
    "prefeito": "WANDERLUCIO BARBOSA",
    "data_consulta": "2025-06-05",
    "formato": "periodo",
-   "data_registro": "2025-06-05"
+   "data_registro": "2025-06-05",
+   "email": "kleitianagomes@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -222,7 +224,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "moreira.lucas.alves@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -250,7 +253,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@merces.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -306,7 +310,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "douglasvscontabeis@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -334,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@merces.mg.gov.br"
   }
  ],
  "lidos": [
@@ -371,6 +377,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314160/ea57a738fb04bf04591a12df9c612196.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314160/fd72ba49ac8148e64d5ea9d7383afa69.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355260/0ea039840e3d85a4e9468373d86ed78d.pdf",
    "secretario": "KARYNA CAMILLO PINTO IGLESIAS",
    "prefeito": "MARIA FELICIDADE PERES CAMPOS ARROYO",
-   "data_consulta": "2022-06-10"
+   "data_consulta": "2022-06-10",
+   "email": "contabilidade@tabapua.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -154,7 +155,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355260/c0101ab72539b36f20e82e9dad08d8a9.pdf",
    "secretario": "FERNANDO FACHIN FRANZOTI",
    "prefeito": "SILVIO CESAR SARTORELLO",
-   "data_consulta": "2024-10-31"
+   "data_consulta": "2024-10-31",
+   "email": "pmt.contabil@tabapua.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tabapua.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +375,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355260/e87cf14b3e2a4cd336bf36e535d24bcf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355260/f9d837a3c88c053ca8f89dbb204d5b93.pdf"
  ],
- "atualizado_em": "2026-12-15T18:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

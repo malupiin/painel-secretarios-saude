@@ -196,7 +196,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313862/df98015c202f888d0c3a81cf5e34eb7a.pdf",
    "secretario": "EDER AGUIAR TEIXEIRA",
    "prefeito": "ENEDINO PEREIRA FILHO",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "sec.saude.limeiradooeste@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sec.saude.limeiradooeste@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -391,6 +393,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313862/f3c7bcce0e2cf09a4296cc75651e1322.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313862/fe23f92b7e4bddaa322c189e165c8b75.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

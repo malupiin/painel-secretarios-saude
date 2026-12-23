@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351300/5b4a071ee0f63196b71f80f0db01c587.pdf",
    "secretario": "MAGNO SAUTER FERREIRA DE ANDRADE JUNIOR",
    "prefeito": "ROGERIO CARDOSO FRANCO",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "saude@cotia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "geancarlos@cotia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -238,7 +240,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "geancarlos@cotia.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -314,6 +317,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351300/fecc4f4810aacf529b23929b346602a8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351300/ffb12cc770de1c79ee010169b03bf1ce.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

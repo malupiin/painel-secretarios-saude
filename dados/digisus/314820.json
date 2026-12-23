@@ -98,7 +98,8 @@
    "prefeito": "PAULO AZIZ DAHER",
    "data_consulta": "2025-03-19",
    "formato": "periodo",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "financeiro@patrociniodomuriae.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -228,7 +229,8 @@
    "prefeito": "PAULO AZIZ DAHER",
    "data_consulta": "2025-04-07",
    "formato": "periodo",
-   "data_registro": "2025-04-07"
+   "data_registro": "2025-04-07",
+   "email": "fernandomello.patrocinio@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -398,7 +400,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financeiro@patrociniodomuriae.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -454,6 +457,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314820/d4ab4eb7c48c32b1b5d42080f794cdfb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314820/e60362ffeafcc81d1b18749ac9268007.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

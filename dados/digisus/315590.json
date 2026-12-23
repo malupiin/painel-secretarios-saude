@@ -78,7 +78,8 @@
    "prefeito": "INÁCIO DE LOYOLA MACHADO FERREIRA",
    "data_consulta": "2025-02-27",
    "formato": "periodo",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "marcelosimoes13@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -140,7 +141,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "daniel.paiva.consultor@gmail.com"
   }
  ],
  "lidos": [
@@ -158,6 +160,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/d0b260c352a3aa384fb91eeae0ec6143.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315590/e13de9af0e93683a34c21cf823276b0e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

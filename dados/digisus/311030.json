@@ -196,7 +196,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "contabilidadecaldas@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -266,7 +267,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidadecaldas@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -327,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311030/f6dd976c94a8478a039f48ec54c35fc6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311030/fa920b0c598e6a5ea4762071f17dbb29.pdf"
  ],
- "atualizado_em": "2026-12-15T18:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

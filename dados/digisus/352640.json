@@ -184,7 +184,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352640/4bbb9a7994a89d2aed65aa2aa63ef587.pdf",
    "secretario": "MARIA MARLENE GAZONATO",
    "prefeito": "ALCIDES DE MOURA CAMPOS JUNIOR",
-   "data_consulta": "2025-02-27"
+   "data_consulta": "2025-02-27",
+   "email": "faturalaranjal@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "admsaudelaranjal@laranjalpaulista.sp.gov"
   },
   {
    "documento": "1º RDQA 2026",
@@ -319,6 +321,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352640/f2eb91620468ef00d7aa14cbfba16113.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352640/f74543563da81226f29b59d05915e546.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

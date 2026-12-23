@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350890/73e99718cbcf42d015f709f904449045.pdf",
    "secretario": "CLEIA VIEIRA",
    "prefeito": "SUELEN NARA MATOS MATIVE",
-   "data_consulta": "2022-09-08"
+   "data_consulta": "2022-09-08",
+   "email": "contabilidade@caiabu.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -86,7 +87,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350890/f5411e3882ad3ef3f25a3f2b0e68ea48.pdf",
    "secretario": "MARCIA RAPHAEL",
    "prefeito": "SUELEN NARA MATOS MATIVE",
-   "data_consulta": "2024-02-26"
+   "data_consulta": "2024-02-26",
+   "email": "contabilidade@caiabu.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -104,7 +106,8 @@
    "prefeito": "SUELEN NARA MATOS MATIVE",
    "data_consulta": "2024-06-12",
    "formato": "exercicio",
-   "data_registro": "2024-06-12"
+   "data_registro": "2024-06-12",
+   "email": "daniel_adao76@outlook.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "katia@caiabu.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -369,6 +373,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350890/f5411e3882ad3ef3f25a3f2b0e68ea48.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350890/fd04dc07803ef50e979220ffd39475e0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

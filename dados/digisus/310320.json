@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310320/4e3b677b26d32e0da41fda221640bb26.pdf",
    "secretario": "ONEI ANGELA KOHL RODRIGUES DA ROCHA",
    "prefeito": "MARCIO GONZAGA DIAS DE OLIVEIRA",
-   "data_consulta": "2024-03-18"
+   "data_consulta": "2024-03-18",
+   "email": "oakrr@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "stellakennia@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -376,6 +378,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310320/dc63bb87d5419a50b272b4b1b647949d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310320/f694a8e9d0f738b42f33ac42d3eb6f11.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

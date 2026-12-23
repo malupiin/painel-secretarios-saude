@@ -240,7 +240,8 @@
    "prefeito": "SADY RIBEIRO DAMAS",
    "data_consulta": "2025-04-22",
    "formato": "periodo",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "smscoluna1720@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -361,11 +362,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/cccf6de659c139f3b0ede40c02b5f91b.pdf",
+   "secretario": "CARLOS EDUARDO CUNHA DE SOUSA",
+   "prefeito": "NILSON ROCHA DOS ANJOS",
+   "email": "carloseduardo.coluna@hotmail.com",
+   "data_consulta": "2026-05-14",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-08",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/d2b0b48fcc11d1e3b7716c287ff9d043.pdf",
    "secretario": "CARLOS EDUARDO CUNHA DE SOUSA",
    "prefeito": "NILSON ROCHA DOS ANJOS",
+   "data_consulta": "2026-11-10",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/7bbabe77c7c0275edff8b3e5a4b3aff3.pdf",
+   "secretario": "CARLOS EDUARDO CUNHA DE SOUSA",
+   "prefeito": "NILSON ROCHA DOS ANJOS",
+   "email": "carloseduardo.coluna@hotmail.com",
    "data_consulta": "2026-11-10",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -401,6 +432,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/6fbf04118e3548b6ace102ec278066d7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/74d02c87d8c39c7183edf01619f6c3d7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/791b7da50635b53ac89b0f37121b5227.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/7bbabe77c7c0275edff8b3e5a4b3aff3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/7e76fb8b271ade7d1db37e6cf31f8bc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/868c90f06bbd17195d9bf88ab6d3e2a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/8f022162d731414e02eb0edf6d02da6b.pdf",
@@ -408,6 +440,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/bfe86834d034b759ead9c220f716277a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/c05a7ab8155559d97e5bc975a2e5acca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/c7f2321c5d7218ebc9373f37fd63653f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/cccf6de659c139f3b0ede40c02b5f91b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/d2b0b48fcc11d1e3b7716c287ff9d043.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/e5d5b7d2eb112093188deddabcf1904b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/ec5db368cd99560aa3913ba526eb31c1.pdf",
@@ -415,6 +448,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/fa2fa4b6d1c42706bb3052c825e56c2e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311680/fe72b49fa85c9a44f6cf5b0c8426235c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

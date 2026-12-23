@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316510/9ffe7d6a7ae402154162457bd6c7f042.pdf",
    "secretario": "ISABELA GUIRALDELLI MOREIRA",
    "prefeito": "DANIEL FERREIRA DA SILVA",
-   "data_consulta": "2023-04-24"
+   "data_consulta": "2023-04-24",
+   "email": "hospitalstaquino@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudestaquino@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -367,6 +369,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316510/ee27d9ae1082e85235339ae7f3368114.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316510/f928a7e0df64cc587156bd5d2722e8f6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

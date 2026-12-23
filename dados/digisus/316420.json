@@ -154,7 +154,8 @@
    "prefeito": "MARCELO MEIRELES DE MENDONÇA",
    "data_consulta": "2025-01-31",
    "formato": "periodo",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "valenicole@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudesaoromao@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -368,6 +370,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316420/ca82e643794231251df5f003f1868764.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316420/e75ea835c80c36aaca0ce790bf52b879.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

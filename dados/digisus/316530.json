@@ -194,7 +194,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316530/95252bb420debb90b459658ec9589436.pdf",
    "secretario": "KARINA APARECIDA JULIO",
    "prefeito": "JACINTO ALAIR DE PAULA",
-   "data_consulta": "2024-11-28"
+   "data_consulta": "2024-11-28",
+   "email": "saude@saovicentedeminas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "isadorafcarielo@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tecnologia@saovicentedeminas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -397,6 +400,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316530/f8873a172fa3e9d327df23cd234f1f3e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316530/ff99c260841d12e0425d02c9c490e973.pdf"
  ],
- "atualizado_em": "2026-12-15T18:43",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

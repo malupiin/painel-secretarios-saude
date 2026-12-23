@@ -168,7 +168,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311560/700dd8613b1b6eaa7471907984d8fa9f.pdf",
    "secretario": "CASSIA MARIA DOS SANTOS",
    "prefeito": "LUIZ ANTONIO DE SOUSA",
-   "data_consulta": "2024-06-04"
+   "data_consulta": "2024-06-04",
+   "email": "sms@cedrodoabaete.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "helderandrade.saude@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -298,7 +300,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "controle@cedrodoabaete.mg.gov.br"
   }
  ],
  "lidos": [
@@ -335,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/fb12d2d6af8b7f40927dfc54358c74f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311560/fbb13e12b073e36f228b9049a70f5bfd.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

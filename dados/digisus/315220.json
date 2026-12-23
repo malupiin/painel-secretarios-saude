@@ -202,7 +202,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315220/59b86af5889ae01008310475a2d3267e.pdf",
    "secretario": "DJALMA ANTUNES FILHO",
    "prefeito": "JURACI FREIRE MARTINS",
-   "data_consulta": "2025-04-13"
+   "data_consulta": "2025-04-13",
+   "email": "djalmaantunesfilho@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -446,7 +447,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fabio.leoneto@yahoo.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -510,6 +512,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315220/dee25e73f1aa36c0173367e4c366ac2e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315220/f78e0ff8a19af55db8ae84a2c6c60079.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -286,7 +286,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353700/d82792e025aea816e2c01816886cf4b6.pdf",
    "secretario": "VILMA CONSUELO DE AMORIM TEODORO DA SILVA",
    "prefeito": "DIRCEU POLO FILHO",
-   "data_consulta": "2025-03-16"
+   "data_consulta": "2025-03-16",
+   "email": "vcatsilva@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "prefeito": "DIRCEU POLO FILHO",
    "data_consulta": "2025-06-07",
    "formato": "periodo",
-   "data_registro": "2025-06-07"
+   "data_registro": "2025-06-07",
+   "email": "cs2@pedregulho.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -468,7 +470,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jusarreta@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -523,6 +526,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353700/dcb1d611f0ec7230565c0eca89ee3621.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353700/f1798a4e94b2470957826cd458c9e86c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

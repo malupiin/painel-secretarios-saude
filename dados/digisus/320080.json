@@ -256,7 +256,8 @@
    "prefeito": "LASTENIO LUIZ CARDOSO",
    "data_consulta": "2025-02-25",
    "formato": "periodo",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "elisangelacuba3@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -356,7 +357,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "viniciusgobbo@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,6 +415,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/e0735ecc81d77e4dbeea3fa638cc71d1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320080/ec2d6d8683fcc5971b62a27d7f66cc64.pdf"
  ],
- "atualizado_em": "2026-12-15T19:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

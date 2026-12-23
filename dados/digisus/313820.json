@@ -120,7 +120,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313820/dde858f45bffb187b418c6086cc29d3f.pdf",
    "secretario": "IARA MENICUCCI NOGUEIRA",
    "prefeito": "JUSSARA MENICUCCI DE OLIVEIRA",
-   "data_consulta": "2024-03-27"
+   "data_consulta": "2024-03-27",
+   "email": "imnogueira@lavras.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -234,7 +235,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gestorsaude@lavras.mg.gov.br"
   }
  ],
  "lidos": [
@@ -265,6 +267,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313820/caa8dd6d165277e3b81d86fd544d40f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313820/fae99a58b34ec01422f6d231edb70c0e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

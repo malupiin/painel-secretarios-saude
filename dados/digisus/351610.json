@@ -244,7 +244,8 @@
    "prefeito": "PAULO EDUARDO PINTO",
    "data_consulta": "2025-05-12",
    "formato": "periodo",
-   "data_registro": "2025-05-12"
+   "data_registro": "2025-05-12",
+   "email": "prefeitura@florinea.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@florinea.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -337,6 +339,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351610/e6294e6df4ea87b5f6041999610e6f29.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351610/e7027a361f4fd5d452e622bc1b0f27a1.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

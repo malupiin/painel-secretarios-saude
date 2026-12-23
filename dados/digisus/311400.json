@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311400/faebca3767be3246770d9105e71d2ea9.pdf",
    "secretario": "RONALDO RODRIGUES",
    "prefeito": "JOSE CARLOS LOBATO",
-   "data_consulta": "2024-01-24"
+   "data_consulta": "2024-01-24",
+   "email": "tesourariacmata@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -162,7 +163,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311400/368e7c97a85f9a4f06b56d5c6d19eba2.pdf",
    "secretario": "SUZANETE DOS SANTOS",
    "prefeito": "JOSE CARLOS LOBATO",
-   "data_consulta": "2025-02-20"
+   "data_consulta": "2025-02-20",
+   "email": "suzanetesantos@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -338,7 +340,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@carmodamata.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/ec739762572e98bf0531fc47ecbb429b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311400/f6706eb15658bb7502ade5799bb11d3f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

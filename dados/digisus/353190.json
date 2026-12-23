@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353190/7fde042a60ebdf66351f5b8632115acb.pdf",
    "secretario": "BRUNO FERNANDES DA SILVA",
    "prefeito": "VINICIUS CRUZ DE CASTRO",
-   "data_consulta": "2022-09-09"
+   "data_consulta": "2022-09-09",
+   "email": "brunofs@me.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "VINICIUS CRUZ DE CASTRO",
    "data_consulta": "2024-05-14",
    "formato": "periodo",
-   "data_registro": "2024-05-14"
+   "data_registro": "2024-05-14",
+   "email": "saudemorroagudo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -268,7 +270,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@morrroagudo.sp.gov.br"
   }
  ],
  "lidos": [
@@ -301,6 +304,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353190/edda25444518165d4b8cc53cee7e51de.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353190/f9eaea95c84e4c2205944cb6e29c6544.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -88,7 +88,8 @@
    "prefeito": "ADEMARIO DA SILVA OLIVEIRA",
    "data_consulta": "2023-06-02",
    "formato": "periodo",
-   "data_registro": "2023-06-02"
+   "data_registro": "2023-06-02",
+   "email": "saude@cubatao.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "moliveira.saude@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -366,7 +368,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351350/ef0cb2820b141acf6a8c8814588a2d47.pdf",
    "secretario": "Andréa Pinheiro Lima",
    "prefeito": "",
-   "data_consulta": "2026-07-08"
+   "data_consulta": "2026-07-08",
+   "email": "saude@cubatao.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joyciene.smscubatao@gmail.com"
   }
  ],
  "lidos": [
@@ -420,6 +424,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351350/cc3a2e74aaa61c2187dd26e5b2c81f15.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351350/ef0cb2820b141acf6a8c8814588a2d47.pdf"
  ],
- "atualizado_em": "2026-12-15T18:48",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

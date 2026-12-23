@@ -98,7 +98,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contato@contabilidadecaputo.com.br"
   }
  ],
  "lidos": [
@@ -112,6 +113,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314080/a258882198341e53f8775ae152e003f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314080/b2ff42ed4073937f2ac9b5fed0991330.pdf"
  ],
- "atualizado_em": "2026-12-15T19:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

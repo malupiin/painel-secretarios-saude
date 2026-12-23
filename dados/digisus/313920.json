@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313920/02a8ac43d8c51385fefd5a2f3955e527.pdf",
    "secretario": "GILDA LOPES CORDEIRO",
    "prefeito": "HERMES ADALTO GOMES DA CUNHA",
-   "data_consulta": "2023-10-30"
+   "data_consulta": "2023-10-30",
+   "email": "convenios@malacacheta.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -112,7 +113,8 @@
    "prefeito": "HERMES ADALTO GOMES DA CUNHA",
    "data_consulta": "2025-02-26",
    "formato": "periodo",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "prefeitura@malacacheta.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -136,7 +138,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smsmalaca@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -172,6 +175,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313920/d1f3e11641ebbccb33f94055ffac080a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313920/e39cd531eed064319fb558af6faf6928.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

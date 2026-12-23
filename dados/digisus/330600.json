@@ -14,7 +14,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330600/dd3470adab26a7da58194698469242ed.pdf",
    "secretario": "IZABEL APARECIDA MENDONCA FERREIRA",
    "prefeito": "JOACIR BARBAGLIO PEREIRA",
-   "data_consulta": "2023-03-09"
+   "data_consulta": "2023-03-09",
+   "email": "saude@tresrios.rj.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -220,7 +221,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330600/5643a82ff79b67054dee393cbaf493da.pdf",
    "secretario": "FELIPE CERQUEIRA GUIDO",
    "prefeito": "JOACIR BARBAGLIO PEREIRA",
-   "data_consulta": "2025-05-28"
+   "data_consulta": "2025-05-28",
+   "email": "felipeguido@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -234,7 +236,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "luma_baro@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -262,7 +265,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "luma_baro@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -311,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330600/f4deb42b74a5680380f848002cb97294.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330600/fee233e448693b10d0bf92ae336e7c99.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320150/26f36ded992fd2d2006b53922d6259db.pdf",
    "secretario": "MICHEL BERTOLO",
    "prefeito": "JO¿O GUERINO BALESTRASSI",
-   "data_consulta": "2022-09-09"
+   "data_consulta": "2022-09-09",
+   "email": "gabsaudecolatina@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -238,7 +239,8 @@
    "prefeito": "JO¿O GUERINO BALESTRASSI",
    "data_consulta": "2025-05-21",
    "formato": "periodo",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "michelbarth@colatina.es.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -360,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabsaudecolatina@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320150/f404f69bea48620d7f8a4eb5efd0279c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320150/fff2d757b2fadb90042539372b578fa7.pdf"
  ],
- "atualizado_em": "2026-12-15T19:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

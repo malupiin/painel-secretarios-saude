@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/50853c306b28298f376003e0c717680d.pdf",
    "secretario": "THATIANA ALVES DE OLIVEIRA",
    "prefeito": "OXIMANE PEIXOTO BOMFIM",
-   "data_consulta": "2023-09-27"
+   "data_consulta": "2023-09-27",
+   "email": "saude@saltodadivisa.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -86,7 +87,8 @@
    "prefeito": "OXIMANE PEIXOTO BOMFIM",
    "data_consulta": "2024-12-03",
    "formato": "periodo",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "gestor.hbs@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -135,6 +137,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/f0bf71cc860436ff90fb6bcf9f703f8c.pdf",
+   "secretario": "RAQUEL BONFIM PIMENTA PEIXOTO",
+   "prefeito": "RONALDO ATHAYDE DA CUNHA PEIXOTO",
+   "email": "saude@saltodadivisa.mg.gov.br",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2026-04-07",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/37b6f6d24727414573ae189fda691579.pdf",
+   "secretario": "RAQUEL BONFIM PIMENTA PEIXOTO",
+   "prefeito": "RONALDO ATHAYDE DA CUNHA PEIXOTO",
+   "email": "saude@saltodadivisa.mg.gov.br",
+   "data_consulta": "2026-12-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -147,12 +179,15 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315710/d2091da439b8defb8138455ae649fcca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315710/fa3c075b882fc21d994000ec3138286a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/379a3fb32a9d1619562a81feb26b03e5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/37b6f6d24727414573ae189fda691579.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/50853c306b28298f376003e0c717680d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/631090da1827a5316c163885de1632e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/e22b9c1011d3facb26e04928cab58612.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/f0bf71cc860436ff90fb6bcf9f703f8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/fb265a627dda7965521113e4fb7efb30.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315710/fcc5bfcc4cfa3d3df72233d83d2fa1d3.pdf"
  ],
- "atualizado_em": "2026-12-15T19:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

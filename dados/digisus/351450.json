@@ -218,7 +218,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351450/77454147a35bf730a3fc745214d63fa9.pdf",
    "secretario": "MONICA MALDONADO ROJAS",
    "prefeito": "ADERALDO PEREIRA DE SOUZA JUNIOR",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "contabilidade@duartina.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -412,7 +413,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@duartina.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -440,7 +442,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@duartina.sp.gov.br"
   }
  ],
  "lidos": [
@@ -485,6 +488,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351450/f8c534dcfd83165c76d1313d16522dd7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351450/fef694f1f23b32fe3d49a1a19c7ec26c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

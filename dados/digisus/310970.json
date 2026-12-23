@@ -80,7 +80,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/beba2acf546c22563803e8402438b74c.pdf",
    "secretario": "JORGE LEONARDO NARCY",
    "prefeito": "DIRCEU D'ANGELO DE FARIA",
-   "data_consulta": "2024-05-28"
+   "data_consulta": "2024-05-28",
+   "email": "leonardonarcy@usp.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -104,7 +105,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310970/203dc4f98ad1ec01472b9750b6c6d955.pdf",
    "secretario": "GUSTAVO ALEXANDRE DE CARVALHO PEREIRA",
    "prefeito": "DIRCEU D'ANGELO DE FARIA",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "saude@cachoeirademinas.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -253,6 +255,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/38885e35cde790d6781904f1a3e3bebb.pdf",
+   "secretario": "MARILENI PEREIRA DE OLIVEIRA",
+   "prefeito": "MARISTELA COSTA E BUSTAMANTE",
+   "email": "contabilidade@cachoeirademinas.mg.gov.br",
+   "data_consulta": "2026-08-24",
+   "formato": "periodo",
+   "data_registro": "2026-08-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -265,6 +282,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310970/f7d2ac3e9cc45f2a10a3e09c87757582.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/1c890fa3fe93571b8249af6b0ea129ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/2a94142ac706166788b14f56848404a4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/38885e35cde790d6781904f1a3e3bebb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/4330db5c4e63c61c109101ed0b734d77.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/4fc99b03634ab6ac4aacd189f93866ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/5b20ff080d7df631e70628786cc88ef7.pdf",
@@ -283,6 +301,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/f545cd3d9124b08ef029f3daed56e898.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310970/fe264f8c4404855be8cd39edafc521ed.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

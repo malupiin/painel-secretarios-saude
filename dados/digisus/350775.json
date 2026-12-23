@@ -366,7 +366,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "regulacaobrejoalegre@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -408,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@brejoalegre.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -480,6 +482,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350775/eb1d5266560a3fe416d3db072825b29f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350775/fe03b946e275f4b03606016cd90d5ab4.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353540/bcd5648a369465c01e62db772a4d9fbb.pdf",
    "secretario": "VANESSA CRISTINA DE MAGALHAES STELUTI",
    "prefeito": "CARLOS HIROCI OUTI",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saudepanorama@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "planejamento@panorama.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -379,6 +381,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353540/de48306e5d000c4fa593167b207e7a8d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353540/e1239c75165b3f02c678f1707718ad4b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

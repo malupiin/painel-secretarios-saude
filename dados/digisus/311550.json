@@ -178,7 +178,8 @@
    "prefeito": "DIOGO CURI HAUEGEN",
    "data_consulta": "2025-03-17",
    "formato": "periodo",
-   "data_registro": "2025-03-17"
+   "data_registro": "2025-03-17",
+   "email": "saude@caxambu.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@caxambu.mg.gov.br"
   }
  ],
  "lidos": [
@@ -308,6 +310,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/f54d3c416b312b6de11c3d4be45ab9e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311550/fbe8c92c48792a43cf6da58f53337d29.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:34",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

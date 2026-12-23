@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/a59a3e16b7cdd7dc1863afb870de2f76.pdf",
    "secretario": "BRUNO VILASBOAS DOS SANTOS",
    "prefeito": "PAULO SERGIO DA SILVA",
-   "data_consulta": "2023-03-22"
+   "data_consulta": "2023-03-22",
+   "email": "saude@saojosedoalegre.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -62,7 +63,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/85e054646ab2df3f7f54e66ff9989b9f.pdf",
    "secretario": "CELIANDRO DE PAULA SILVERIO",
    "prefeito": "PAULO SERGIO DA SILVA",
-   "data_consulta": "2023-12-18"
+   "data_consulta": "2023-12-18",
+   "email": "saude@saojosedoalegre.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -172,7 +174,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@saojosedoalegre.mg.gov.br"
   }
  ],
  "lidos": [
@@ -196,6 +199,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/c1c067c993cd417ed5610416034f8f40.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316320/c34a6d7c6399c24029c3456ca5149e54.pdf"
  ],
- "atualizado_em": "2026-12-15T19:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

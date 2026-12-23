@@ -350,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ipigua.sp.gov.br"
   }
  ],
  "lidos": [
@@ -392,6 +393,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/e0525b8a3028dd1bdadd16758efb256b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352115/e6f695349714c216495f82b9cae8dc4e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

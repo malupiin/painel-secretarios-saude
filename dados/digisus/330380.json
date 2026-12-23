@@ -128,7 +128,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330380/dfe752897fc5a0f8ca6bd585ba9ec07f.pdf",
    "secretario": "CARLA LACERDA DA SILVA",
    "prefeito": "LUCIANO DE OLIVEIRA VIDAL",
-   "data_consulta": "2025-05-29"
+   "data_consulta": "2025-05-29",
+   "email": "saudeparaty@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -192,7 +193,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330380/c41750acfdf90bca132213425b1f4e0e.pdf",
    "secretario": "RICARDO AUGUSTO REIS GUIMARAES",
    "prefeito": "JOSE CARLOS PORTO NETO",
-   "data_consulta": "2025-06-09"
+   "data_consulta": "2025-06-09",
+   "email": "sec.saudeparaty2025@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saudeparaty2025@gmail.com"
   }
  ],
  "lidos": [
@@ -344,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330380/f95d4b74df7837aec5b010989f69a4aa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330380/fe2fc10675f9e970f9c9b0a6cfe1caa8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -136,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/141b8f089808db870b19fe531d871be6.pdf",
    "secretario": "ALISSON LOBO NEIVA",
    "prefeito": "PAULO LADISLAU BATISTA",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saude@catasaltasdanoruega.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -220,7 +221,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@catasaltasdanoruega.mg.gov"
   }
  ],
  "lidos": [
@@ -250,6 +252,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/d7aba8444a1d50e4ffdc4715e8e0e678.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311540/e4a729648aa0b82240db98bd63e7fd09.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

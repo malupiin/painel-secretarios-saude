@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351990/dedef32f9e31b4cf416ddec3825d6c06.pdf",
    "secretario": "CLOTILDE DE FREITAS NOROES",
    "prefeito": "MURILO NOBREGA CAMPOS",
-   "data_consulta": "2023-01-11"
+   "data_consulta": "2023-01-11",
+   "email": "saude@iepe.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -118,7 +119,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351990/e430c500b2f30d74b7e58e1755adae82.pdf",
    "secretario": "LENARA PAGANOTTI DURAN FERNANDES DOS SANTOS",
    "prefeito": "MURILO NOBREGA CAMPOS",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "lenarapaganotti@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -188,7 +190,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@iepe.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -244,7 +247,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "saude@iepe.sp.gov.br"
   }
  ],
  "lidos": [
@@ -275,6 +279,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351990/ed7e624d6f8a43b1d523e1746cece9c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351990/fbf6947ecaec243defb90dda22856d3a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

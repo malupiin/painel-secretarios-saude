@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/9f75a7233d65ccb6c8964678f5b09a54.pdf",
    "secretario": "ANTONIO DORIVETI GABRIEL",
    "prefeito": "LUCIANO PERES",
-   "data_consulta": "2024-12-05"
+   "data_consulta": "2024-12-05",
+   "email": "saude@fartura.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -78,7 +79,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/b3bad4b6ff11dcc35f7650cf3da87acd.pdf",
    "secretario": "LUIS RENAN DE OLIVEIRA",
    "prefeito": "LUCIANO PERES",
-   "data_consulta": "2024-12-17"
+   "data_consulta": "2024-12-17",
+   "email": "sandrofartura@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -118,7 +120,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/ea35ef0e684934028aa859bd6958a5f5.pdf",
    "secretario": "MARCELA RIBEIRO DE SALLES",
    "prefeito": "LUCIANO PERES",
-   "data_consulta": "2024-12-18"
+   "data_consulta": "2024-12-18",
+   "email": "contabilidade@fartura.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -126,7 +129,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/5a56615665875d7961e1173815aaf80a.pdf",
    "secretario": "SAMARA AMANDA VANIELLE DA CUNHA ROSOLEN",
    "prefeito": "LUCIANO PERES",
-   "data_consulta": "2024-12-18"
+   "data_consulta": "2024-12-18",
+   "email": "contabilidade@fartura.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -202,7 +206,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351540/f57be95a4107fc249c9e6e7e3e2b543d.pdf",
    "secretario": "JOSIELE PUSSAS SILVA",
    "prefeito": "LUCIANO PERES",
-   "data_consulta": "2025-03-26"
+   "data_consulta": "2025-03-26",
+   "email": "saude@fartura.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +273,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@fartura.sp.gov.br"
   }
  ],
  "lidos": [
@@ -304,6 +310,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/f3cda6622ff1065e713a88edfef38d92.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351540/fe45213d4bc122fa2fa95ca6e452cb42.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

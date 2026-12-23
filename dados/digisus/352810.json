@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/d41318e086faa1deca2612d6d504a06f.pdf",
    "secretario": "JULIO CESAR ARAUJO DA SILVA",
    "prefeito": "ACACIO TARDOQUE FERREIRA",
-   "data_consulta": "2023-02-09"
+   "data_consulta": "2023-02-09",
+   "email": "julinhosilvamac@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudemacaubal@gmail.com"
   }
  ],
  "lidos": [
@@ -297,6 +299,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/d593bd97a5aa625c5666ec1ead6db697.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352810/e5289d75fb71dffe9e02d70642fa1d19.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

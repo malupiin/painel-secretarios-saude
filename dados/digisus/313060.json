@@ -106,7 +106,8 @@
    "prefeito": "ROS¿NGELA MARIA DANTAS",
    "data_consulta": "2024-12-27",
    "formato": "periodo",
-   "data_registro": "2024-12-27"
+   "data_registro": "2024-12-27",
+   "email": "saude@inconfidentes.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -114,7 +115,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313060/c98e7fbeb3992d4d16cdcd06866bf83f.pdf",
    "secretario": "PEDRO PAULO MOREIRA",
    "prefeito": "ROS¿NGELA MARIA DANTAS",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "saude@inconfidentes.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -184,7 +186,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@inconfidentes.mg.gov.br"
   }
  ],
  "lidos": [
@@ -209,6 +212,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/d2040b0beed3600223ccd9f435e46078.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313060/d2555a9b1de3a7f4a7fb018e3ca2ea9f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -274,7 +274,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@camposgerais.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -352,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311160/db6d52ed3e1e315d2fcee68f98dca209.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311160/f7580faac84beb52838cc8e915aca0b6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:19",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -294,7 +294,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@apiaca.es.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -344,6 +345,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320050/f13920027d5798b366562b2385bf6d72.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320050/f203601757265f6b8f506147b2852a20.pdf"
  ],
- "atualizado_em": "2026-12-15T18:42",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

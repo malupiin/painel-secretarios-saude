@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312700/78dc9acbd5a81065c83296f9abfdd80e.pdf",
    "secretario": "ESTENIO FERREIRA BASALIA",
    "prefeito": "S¿RGIO PAULO CAMPOS",
-   "data_consulta": "2023-01-05"
+   "data_consulta": "2023-01-05",
+   "email": "secsaude@fronteira.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -144,7 +145,8 @@
    "prefeito": "S¿RGIO PAULO CAMPOS",
    "data_consulta": "2024-07-03",
    "formato": "periodo",
-   "data_registro": "2024-07-03"
+   "data_registro": "2024-07-03",
+   "email": "gestorsaude@fronteira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daniel.administracao@fronteira.mg.gov.br"
   }
  ],
  "lidos": [
@@ -330,6 +333,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312700/f4b428cf820d8f2ee7a4e7b90fa5e01b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312700/fa77ec9421c920246e9eae918b6e11d9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

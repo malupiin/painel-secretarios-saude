@@ -280,7 +280,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@ribeira.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@ribeira.sp.gov.br"
   }
  ],
  "lidos": [
@@ -389,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354280/f088ee2952017318f9ccbae7b837d533.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354280/faaadcb8338f25897167942a2d5ad34a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

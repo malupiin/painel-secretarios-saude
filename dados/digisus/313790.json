@@ -142,7 +142,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313790/b877b527b76b4cfe96ebd90ba62ac8e7.pdf",
    "secretario": "HELIO WELLINGTON ORTOLAN MIRANDA",
    "prefeito": "MIRENE DAS GRACAS SILVA",
-   "data_consulta": "2025-03-04"
+   "data_consulta": "2025-03-04",
+   "email": "saude@lamim.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -160,7 +161,8 @@
    "prefeito": "JOAO ODEOM DE ARRUDA",
    "data_consulta": "2025-03-07",
    "formato": "periodo",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "faccontabilidadelamim@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@lamim.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,6 +399,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313790/f08b6e6fb89b1d86a21994928146de09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313790/ff42b7fab99f0f7c5b2a176a75bb38cf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

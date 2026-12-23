@@ -260,7 +260,8 @@
    "prefeito": "SILVANA KOMEIH DA SILVA ZANIN",
    "data_consulta": "2025-03-18",
    "formato": "periodo",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "saude@canas.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -424,7 +425,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@canas.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -479,6 +481,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/f8aab3c8c373f08566ee86240c4540ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350995/fbf2547692db0cf5126cbf3d53b79aa1.pdf"
  ],
- "atualizado_em": "2026-12-15T14:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:52",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

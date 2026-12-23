@@ -258,7 +258,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@uchoa.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -306,6 +307,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355560/e328d973b66506b8e222693bf04e934f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355560/f9798432d2def35973e89a54a9395f54.pdf"
  ],
- "atualizado_em": "2026-12-15T19:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

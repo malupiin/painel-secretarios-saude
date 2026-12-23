@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/7e7cbf0c505522d06e675f081b2d37df.pdf",
    "secretario": "DANILO BRITO DAS DORES",
    "prefeito": "DUARTE EUSTÁQUIO GONÇALVES JUNIOR",
-   "data_consulta": "2024-02-28"
+   "data_consulta": "2024-02-28",
+   "email": "danilolicitacao@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -126,7 +127,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314000/2f9e805769d988227a3a31b2b85345f8.pdf",
    "secretario": "JONATHAN CHAVES SILVA",
    "prefeito": "EDSON AGOSTINHO DE CASTRO CARNEIRO",
-   "data_consulta": "2024-04-19"
+   "data_consulta": "2024-04-19",
+   "email": "fms.saude@mariana.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -174,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/64db029a391223067bd2de999900020d.pdf",
    "secretario": "LEANDRO GUILHERME SILVA FERREIRA",
    "prefeito": "CELSO COTA NETO",
-   "data_consulta": "2025-02-11"
+   "data_consulta": "2025-02-11",
+   "email": "fms.saude@mariana.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -190,7 +193,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/02e8cd04e99b90a10d3067c00b3e60e5.pdf",
    "secretario": "GERMANO ZANFORLIM DE ARAUJO",
    "prefeito": "CELSO COTA NETO",
-   "data_consulta": "2025-02-12"
+   "data_consulta": "2025-02-12",
+   "email": "fms.saude@mariana.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -304,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mariromao13@gmail.com"
   }
  ],
  "lidos": [
@@ -342,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/f956681cd82e458e5e3f3437a912edb1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314000/ff4045ddfbed8554e037878a17421270.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

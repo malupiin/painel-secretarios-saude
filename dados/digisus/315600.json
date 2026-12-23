@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315600/d1f3eb9cf4d41ddd5b70ade0cbffbad9.pdf",
    "secretario": "ERASMO RIBEIRO DA SILVA",
    "prefeito": "ILDEMAR VICENTE DE FARIA",
-   "data_consulta": "2022-07-05"
+   "data_consulta": "2022-07-05",
+   "email": "saude@riovermelho.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@riovermelho.mg.gov.br"
   }
  ],
  "lidos": [
@@ -435,6 +437,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315600/ecbb700e1cd124584fee8a2fa3ea069e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315600/f87c38509ef0ec5924121fd2ecf3deda.pdf"
  ],
- "atualizado_em": "2026-12-15T18:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

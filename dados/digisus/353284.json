@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353284/e4c25efaa90b5eaef589d40a5fe5c66c.pdf",
    "secretario": "ELISIETE ARAUJO SALVADOR",
    "prefeito": "THAIS CRISTINA COSTA MOREIRA",
-   "data_consulta": "2023-12-09"
+   "data_consulta": "2023-12-09",
+   "email": "elisiete.araujo@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@novacanaapaulista.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@novacanaapaulista.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -368,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmnovacanaapaulista.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -425,6 +429,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353284/e4dcc3a0ed203b0e6f1b172f14a1794c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353284/f24f023061b73ec148b55199152e3904.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

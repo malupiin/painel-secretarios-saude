@@ -152,7 +152,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320380/e5e9794b2ae0b945a235630b7c265e1f.pdf",
    "secretario": "MARCIO COSTA RIBEIRO",
    "prefeito": "HELIO CARLOS RIBEIRO CANDIDO",
-   "data_consulta": "2024-09-18"
+   "data_consulta": "2024-09-18",
+   "email": "saude@muqui.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@muqui.es.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -339,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/e954bc0834d61be209ab2b2e253deaaa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320380/fa37b3123b410b197b2f314123923e2d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:08",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

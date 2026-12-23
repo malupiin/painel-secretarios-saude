@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351850/e8bc77d2c3c8c6dfb34e84533637ef41.pdf",
    "secretario": "FABIANA RODRIGUES PEREIRA SOARES",
    "prefeito": "JOSÉ AMADEU DE BARROS",
-   "data_consulta": "2025-05-19"
+   "data_consulta": "2025-05-19",
+   "email": "secretariasaude@guarei.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -114,7 +115,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351850/f51d720f1f1ed42f2d7d716a4550ccab.pdf",
    "secretario": "REIZA MARIA DE BARROS SAROBA",
    "prefeito": "JOSÉ AMADEU DE BARROS",
-   "data_consulta": "2025-05-20"
+   "data_consulta": "2025-05-20",
+   "email": "secretariasaude@guarei.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@guarei.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -346,7 +349,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@guarei.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -478,6 +482,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351850/fb36b3dce8c43ae6b2bf8a5d6a30f194.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351850/fcc7dbea3ceb291b329da245a5fd7ef1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

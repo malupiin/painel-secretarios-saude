@@ -264,7 +264,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@macatuba.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -328,6 +329,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352800/f004903b55e89ec05ffd561a8b65bf6f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352800/f665a1a6a02a30c633f253897e735904.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

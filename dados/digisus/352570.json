@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352570/808dbd9fe61c0264ae168111bcce8c98.pdf",
    "secretario": "ANDERSON GUSTAVO PENACHIOTTI",
    "prefeito": "DILMO RESENDE DE CARVALHO",
-   "data_consulta": "2025-03-10"
+   "data_consulta": "2025-03-10",
+   "email": "financas@josebonifacio.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaude@josebonifacio.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@josebonifacio.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -369,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352570/f2cd7cfa58aa35fcdc34184f0e135a10.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352570/f64d5071058fe7897db775b846c535a4.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

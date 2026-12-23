@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352220/01ab678c44991e6dabd091d3c394bd79.pdf",
    "secretario": "FLAVIO AUGUSTO BERGAMASCHI",
    "prefeito": "FRANCISCO TADAO NAKANO",
-   "data_consulta": "2023-03-21"
+   "data_consulta": "2023-03-21",
+   "email": "financas.saude@itapecerica.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -176,7 +177,8 @@
    "prefeito": "FRANCISCO TADAO NAKANO",
    "data_consulta": "2025-04-17",
    "formato": "periodo",
-   "data_registro": "2025-04-17"
+   "data_registro": "2025-04-17",
+   "email": "financas.saude@itapecerica.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financas.saude@itapecerica.sp.gov.br"
   }
  ],
  "lidos": [
@@ -338,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352220/e64adef609fe52c4579d4c71437c8d9f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352220/f010fea1dd129086d8cbf358629aef78.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

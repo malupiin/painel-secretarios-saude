@@ -140,7 +140,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/7f5d481e468228dcd5ffff24bc0060bf.pdf",
    "secretario": "SILVANA VALESI DE ARAUJO LIMA",
    "prefeito": "JOAO SOARES DOS SANTOS",
-   "data_consulta": "2025-03-17"
+   "data_consulta": "2025-03-17",
+   "email": "saude.inubia@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -266,7 +267,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@inubiapaulista.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -313,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/eff88c6bf4d64bd75ec7fcddeb108bcd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352080/f548d53346fa8a86301f861fff8a969c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

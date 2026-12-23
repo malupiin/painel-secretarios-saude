@@ -188,7 +188,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320450/c1674bc65f8025b014e8abbce0138901.pdf",
    "secretario": "SIGRID STUHR",
    "prefeito": "ROMERO LUIZ ENDRINGER",
-   "data_consulta": "2025-02-19"
+   "data_consulta": "2025-02-19",
+   "email": "sigridstuhr@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -328,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lorenaloureirol@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -384,6 +386,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/e0b29c3fb29ec7209ae7e6127a166a84.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320450/fa91d323ced21c80a15debc5cb978d76.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

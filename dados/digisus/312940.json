@@ -182,7 +182,8 @@
    "prefeito": "RICARDO MARCELO PIRES DE OLIVEIRA",
    "data_consulta": "2025-03-29",
    "formato": "periodo",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "pessoal@ibertioga.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibertioga.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -384,6 +386,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/f5dd50b09fcebda0dfec8f7da5c2ec00.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312940/fc67f013001957784b32a095a086788b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/b42018702f392f4598fccdeb722aa9fb.pdf",
    "secretario": "CLARISSA JULIA DE CASTRO DORNAS DA SILVEIRA",
    "prefeito": "JO¿O PROC¿PIO DE ALMEIDA FILHO",
-   "data_consulta": "2022-09-15"
+   "data_consulta": "2022-09-15",
+   "email": "secsaude@caetanopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@caetanopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -422,6 +424,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/d9cb3a6e882fd666bf3024e3d91abd56.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310990/ffb10eb2b6704491de4b4c77af1c9ae3.pdf"
  ],
- "atualizado_em": "2026-12-15T18:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

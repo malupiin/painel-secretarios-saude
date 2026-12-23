@@ -25,6 +25,17 @@
    "data_consulta": "2023-03-28"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/e3137852debe386daef3a18e310665ed.pdf",
+   "secretario": "RODRIGO AUGUSTO ROCHA VIEIRA",
+   "prefeito": "MOACIR MARTINS DA COSTA JUNIOR",
+   "email": "fmsrn.saude@hotmail.com",
+   "data_consulta": "2023-03-28",
+   "formato": "periodo",
+   "data_registro": "2023-03-28"
+  },
+  {
    "documento": "3º RDQA 2022",
    "emissao": "2023-10-10",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/b2d0a6c8ea831b7e19d7452d4b089109.pdf",
@@ -148,7 +159,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "fundomunicipal.semsa@ribeiraodasneves.mg"
   },
   {
    "documento": "3º RDQA 2025",
@@ -204,7 +216,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fundomunicipal.semsa@ribeiraodasneves.mg"
   }
  ],
  "lidos": [
@@ -212,6 +225,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/1422f64c39040ace0c7462f0f4e5f45b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/ac88b51160186f923473d16f33686360.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/bb857a85d6d35ea7ce935a8dd4d6cb01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/e3137852debe386daef3a18e310665ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315460/fce4d263cf94b53491be14b8bc6ff307.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/2a4bd8683285c033ad91efd19be12507.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/504bc3f50fb3a26b284d443ad81a4509.pdf",
@@ -230,6 +244,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/cd29189d70f560974a3381a5cba0223f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315460/d5536b8adc239d54ba1050f80d5f53a6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

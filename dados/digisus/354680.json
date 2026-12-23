@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354680/3375836beaf2d8078e80d1c5568b7788.pdf",
    "secretario": "ROSA MARIA RAVAZZI MORENO DELGADO",
    "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
-   "data_consulta": "2023-03-30"
+   "data_consulta": "2023-03-30",
+   "email": "saudesicompras@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -38,7 +39,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354680/0379617d30ab86a68a32a79b4d70718f.pdf",
    "secretario": "HELENA MARIA FERREIRA INACIO CHINCHILLA",
    "prefeito": "CARLOS AUGUSTO CHINCHILLA ALFONZO",
-   "data_consulta": "2025-03-14"
+   "data_consulta": "2025-03-14",
+   "email": "gestor.saudesi@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -116,7 +118,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sec.saude@santaisabel.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -162,6 +165,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/52277866476bb4d8c4082b26925f97ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354680/f18a5a849685ea15af3d3f5b8a4ce444.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

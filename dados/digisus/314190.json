@@ -112,7 +112,8 @@
    "prefeito": "EDMIR GERALDO SILVA",
    "data_consulta": "2025-03-19",
    "formato": "periodo",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "secretariaminduri@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "nadiacruzilia@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -321,6 +323,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/e2c41e2b88669a6dc04283653cc522a0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314190/f0f831edebf2c338a99d39b418970eab.pdf"
  ],
- "atualizado_em": "2026-12-15T18:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

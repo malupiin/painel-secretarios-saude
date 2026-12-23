@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313090/7d8242df83d645ac2f48dc250900cf2d.pdf",
    "secretario": "FLAVIO HENRIQUE DO NASCIMENTO MOISES",
    "prefeito": "MARCIO ELIAS DE LIMA E SANTOS",
-   "data_consulta": "2023-06-26"
+   "data_consulta": "2023-06-26",
+   "email": "jrcontass@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -190,7 +191,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313090/6c3e18b6caa6ab164d5153fb84afd5e1.pdf",
    "secretario": "ANA ELZA SILVA ARAUJO",
    "prefeito": "SANDRO ADRIANO OLIVEIRA SILVA",
-   "data_consulta": "2025-06-04"
+   "data_consulta": "2025-06-04",
+   "email": "jrcontass@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -212,7 +214,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "jrcontass@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -324,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jrcontass@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -378,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313090/f953cc68576ebdfebca5d4be66466d35.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313090/ffeb1af699eb64e426e386b9cf50c80b.pdf"
  ],
- "atualizado_em": "2026-12-15T19:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

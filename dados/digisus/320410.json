@@ -190,7 +190,8 @@
    "prefeito": "ARNOBIO PINHEIRO SILVA",
    "data_consulta": "2025-05-27",
    "formato": "exercicio",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "gabinete@pinheiros.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eduardo.saude.pinheiros@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -368,6 +370,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320410/f885e3a751865d646758e1f858e0ae41.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320410/faa780648ad510f18066767a343bfb13.pdf"
  ],
- "atualizado_em": "2026-12-15T18:43",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

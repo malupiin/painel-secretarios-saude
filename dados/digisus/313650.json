@@ -118,7 +118,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313650/bd38a715d0dcd65f0d767f8d0ffd5843.pdf",
    "secretario": "FERNANDA SOARES DOS SANTOS CARVALHO",
    "prefeito": "MARQUES UEL MEIRA DE OLIVEIRA",
-   "data_consulta": "2024-03-25"
+   "data_consulta": "2024-03-25",
+   "email": "fernadasoaressanto@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -254,7 +255,8 @@
    "prefeito": "MARQUES UEL MEIRA DE OLIVEIRA",
    "data_consulta": "2025-05-06",
    "formato": "periodo",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "wmnfjunior@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -402,7 +404,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "dfp2013@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -460,6 +463,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313650/f036b3b83bc4a9b9aab6f365dc937d78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313650/f276f9fbf3b164af8aeb9d67af859e61.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

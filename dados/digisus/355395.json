@@ -130,7 +130,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355395/9a39fa719b71c2246a57def6dcca7815.pdf",
    "secretario": "ELVIRA ALICE GOZZE DA SILVA",
    "prefeito": "OSCAR GOZZI",
-   "data_consulta": "2025-01-28"
+   "data_consulta": "2025-01-28",
+   "email": "saudepmt@taruma.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -148,7 +149,8 @@
    "prefeito": "ADRIANA BALEJO PIEDADE DA SILVA",
    "data_consulta": "2025-03-18",
    "formato": "periodo",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "karina.rosa@taruma.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -256,7 +258,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "elaine.gomez@taruma.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -302,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355395/c239d8c616e3d51356a93e33cf6153f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355395/cccd6939335a3849e5f59950e87a1546.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

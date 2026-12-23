@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314970/0789a592feb0a6ec9e2ceaf220fb1ee0.pdf",
    "secretario": "NEUSA DE SAO JOSE MESQUITA",
    "prefeito": "JULLIANO LACERDA LINO",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "coordenacaoapperdigao@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -200,7 +201,8 @@
    "prefeito": "JULLIANO LACERDA LINO",
    "data_consulta": "2025-05-28",
    "formato": "periodo",
-   "data_registro": "2025-05-28"
+   "data_registro": "2025-05-28",
+   "email": "gestaodesaudeperdigao@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@perdigao.mg.gov.br"
   }
  ],
  "lidos": [
@@ -346,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/e75b17be72612556b8ed8160d5927167.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314970/f4e150115315480c7bb5bee59959525e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

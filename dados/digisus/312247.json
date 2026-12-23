@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312247/0e83c8e7032d9de04e52e47f7c1ae202.pdf",
    "secretario": "ANTONIO MESSIAS CORREA",
    "prefeito": "NELSON PEREIRA DE BRITO",
-   "data_consulta": "2022-09-20"
+   "data_consulta": "2022-09-20",
+   "email": "prefeituradombosco@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -376,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudedombosco@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -435,6 +437,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312247/e5dfa82e7e294d20ab6464107f266c62.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312247/fa66bae3cc36c105ec42010006db8c7b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -126,7 +126,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "jferpinto@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pousoalto.mg.gov.br"
   }
  ],
  "lidos": [
@@ -356,6 +358,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/ca1a07c120c94d0716a1b55ae1e981bf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315260/cdfb343c40cc2e54d4b7a0c0368fa0f3.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -254,7 +254,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314840/39199766d02e8cce7729b271a67c0a19.pdf",
    "secretario": "JACIARA RICARDO",
    "prefeito": "EVANDRO RIBEIRO DE CARVALHO",
-   "data_consulta": "2025-05-21"
+   "data_consulta": "2025-05-21",
+   "email": "romarcal2004@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@paulistas.mg.gov.br"
   }
  ],
  "lidos": [
@@ -416,6 +418,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314840/f61182dbfd2222403562e5a04b4e0058.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314840/f86dee452768ea6b9ab509b3791d5e59.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

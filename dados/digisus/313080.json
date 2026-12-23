@@ -216,7 +216,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ingai.mg.gov.br"
   }
  ],
  "lidos": [
@@ -240,6 +241,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313080/ecf3ed578fabbe7afcd96070db4fea9e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313080/fdde16f0a691eb3c749ff6c36514f44a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

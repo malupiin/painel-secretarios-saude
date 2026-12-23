@@ -136,7 +136,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310230/af05c074b575bd55cec7d396e58c3557.pdf",
    "secretario": "MARILIA APARECIDA MARTINS COELI",
    "prefeito": "MAUROSAN GON¿ALVES MACHADO",
-   "data_consulta": "2024-12-06"
+   "data_consulta": "2024-12-06",
+   "email": "saude@alvinopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -160,7 +161,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310230/6fdc43f8520517f858519cf3a25f29e2.pdf",
    "secretario": "ROGERIO GERALDO PONTES",
    "prefeito": "MAUROSAN GON¿ALVES MACHADO",
-   "data_consulta": "2025-01-07"
+   "data_consulta": "2025-01-07",
+   "email": "saude@alvinopolis.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@alvinopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,6 +384,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310230/e958f97803d96626a81c234704ac38b2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310230/ec620eda3694bca830413b745c0e1f55.pdf"
  ],
- "atualizado_em": "2026-12-15T17:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:53",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

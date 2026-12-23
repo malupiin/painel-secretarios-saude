@@ -326,7 +326,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@pmsap.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -380,6 +381,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354820/f9e7e6c7291e94a32a77b01afb6c3f4f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354820/fe1adfdc899600f1fa5f45ddf64f6dd9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -216,7 +216,8 @@
    "prefeito": "LUCAS COELHO FERREIRA",
    "data_consulta": "2025-03-18",
    "formato": "periodo",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "saude@caete.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@caete.mg.gov.br"
   }
  ],
  "lidos": [
@@ -378,6 +380,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311000/f0ba3972266305a7a7da4fd49c73d576.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311000/f25b5cf22f24d54e13acb2e30a3e1d14.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "RICHARDSON BRANCO NUNES",
    "data_consulta": "2022-05-03",
    "formato": "periodo",
-   "data_registro": "2022-05-03"
+   "data_registro": "2022-05-03",
+   "email": "saude@herculandia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -16,7 +17,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/06798d4bd38356de9a1be013de05188c.pdf",
    "secretario": "SILMARA BAQUETTI DE OLIVEIRA SILVA",
    "prefeito": "PAULO SERGIO DE OLIVEIRA",
-   "data_consulta": "2022-09-21"
+   "data_consulta": "2022-09-21",
+   "email": "saude@herculandia.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@herculandia.sp.gov.br"
   }
  ],
  "lidos": [
@@ -335,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/dacee5bb9f589a4faac5ef3cad59ded1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351900/f87cefdc299abc8475b21627904ce3e9.pdf"
  ],
- "atualizado_em": "2026-12-15T19:30",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

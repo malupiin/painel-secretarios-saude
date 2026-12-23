@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314070/b7e0850cec6e3ed1320a66c9dd04e6a9.pdf",
    "secretario": "BRUNO DINIZ PINTO",
    "prefeito": "RENILTON RIBEIRO COELHO",
-   "data_consulta": "2024-01-11"
+   "data_consulta": "2024-01-11",
+   "email": "brunodinizsaudemg@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "wagnerbarbalho2012@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -334,6 +336,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314070/f372f98391a25fb5a62b468bec85d5f6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314070/f9e7180b67b2c9a3d184038ca3d01ebf.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

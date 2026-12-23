@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316190/2a6ce1d44cd8b54a51698508f83cb529.pdf",
    "secretario": "RENATA MARIA GUZZO FONSECA",
    "prefeito": "RAIMUNDO NONATO DE BARCELOS",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "gestor.saude@saogoncalo.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "neliamtonelli@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,6 +372,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316190/f3588777c1dcbe9a2e79a5b8dfc8ae4e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316190/f9f0d968431767c870f0c65c7e4bfda9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

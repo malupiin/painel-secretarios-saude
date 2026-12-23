@@ -150,7 +150,8 @@
    "prefeito": "VICENTE DE PAULA GERMANO",
    "data_consulta": "2025-01-16",
    "formato": "exercicio",
-   "data_registro": "2025-01-16"
+   "data_registro": "2025-01-16",
+   "email": "lorreider@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jjoseleonardo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -318,6 +320,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312580/fae4b5928a3cce1ee29b9ac5646fef6b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312580/fc9eaace82dc72ff3ae874ebe8ef1bd6.pdf"
  ],
- "atualizado_em": "2026-12-15T19:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

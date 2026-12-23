@@ -130,7 +130,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351440/00ecfa29566a908a7e6e485f96d94d42.pdf",
    "secretario": "CLAUDIA MARA MESALIRA MOREIRA GAGLIANI LUGINICK",
    "prefeito": "ANDR¿ KOZAN LEMOS",
-   "data_consulta": "2025-03-19"
+   "data_consulta": "2025-03-19",
+   "email": "saude@dracena.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -146,7 +147,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351440/e5334d1c073e1e29c76700f16fc65def.pdf",
    "secretario": "RONIZE SEEFELDER FLAVIO DE CURSI",
    "prefeito": "GENI PEREIRA LOBO PESIN",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "ronize_seefelder@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "melianegpereira@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -280,7 +283,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "nabortolatto@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -328,6 +332,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351440/f1eec51397399468227ce8268f49269c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351440/fa62bc4ccba4b7ad04cd9c20fd4ac99f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

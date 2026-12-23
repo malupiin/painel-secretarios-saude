@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/02f0cc4e9499b82f27bbac65e7c8622f.pdf",
    "secretario": "LUCIANA APARECIDA NAZAR ARANTES",
    "prefeito": "JOSE LUIS ROMAGNOLI",
-   "data_consulta": "2022-05-01"
+   "data_consulta": "2022-05-01",
+   "email": "semusa@netsite.com.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -294,7 +295,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude.financeirobatatais@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -345,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/e035b2dfbd656ce734b6345d31c9031e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350590/f40a8a17ff7069a216fa21dd19e5cd1c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -286,7 +286,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@planura.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -337,6 +338,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/f2258317be83988626d8735decc66b83.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315160/f2fafd714d227e0d948e5bfc02ab5811.pdf"
  ],
- "atualizado_em": "2026-12-15T18:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

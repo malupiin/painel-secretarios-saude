@@ -12,7 +12,8 @@
    "periodo_ref": [
     "2022-01-01",
     "2022-04-30"
-   ]
+   ],
+   "email": "saude@santosdumont.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -54,7 +55,8 @@
    "periodo_ref": [
     "2022-09-01",
     "2022-12-31"
-   ]
+   ],
+   "email": "saude@santosdumont.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -154,7 +156,8 @@
    "prefeito": "CARLOS ALBERTO DE AZEVEDO",
    "data_consulta": "2025-04-28",
    "formato": "periodo",
-   "data_registro": "2025-04-28"
+   "data_registro": "2025-04-28",
+   "email": "saude@santosdumont.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@santosdumont.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316070/d3d074066572a352cb935351f6b93745.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316070/e0d93e5f449182449b13a6ecde81b76d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

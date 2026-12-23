@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/b45a379c1ef84a94dc1f5cd389da24af.pdf",
    "secretario": "VANESSA CHIARELI MOREIRA REZENDE",
    "prefeito": "MARCO LEANDRO ALMEIDA ARANTES",
-   "data_consulta": "2022-07-12"
+   "data_consulta": "2022-07-12",
+   "email": "saude@cassia.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -182,7 +183,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311510/26585c83ba9951f8bdccb852616d4376.pdf",
    "secretario": "GABRIELA NASCIMENTO BRUSIQUESI",
    "prefeito": "R¿MULO CARVALHO PINTO",
-   "data_consulta": "2025-03-03"
+   "data_consulta": "2025-03-03",
+   "email": "gabriela.brusiquesi@cassia.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jose.fernandes@cassia.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/f83cbbd92b206c0a6d32bef5ac336721.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311510/fc63f4e943f867d54a71250e6ab31d51.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:31",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

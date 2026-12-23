@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314670/a9a46d179b3b8a2ca5d033ca9e0b24ed.pdf",
    "secretario": "PAULO ANTONIO DE OLIVEIRA CARVALHO",
    "prefeito": "HIRAM VINICIUS MENDONÇA FINAMORE",
-   "data_consulta": "2022-09-06"
+   "data_consulta": "2022-09-06",
+   "email": "saude@palma.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -328,7 +329,8 @@
    "prefeito": "HIRAM VINICIUS MENDONÇA FINAMORE",
    "data_consulta": "2025-06-23",
    "formato": "exercicio",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "contador@palma.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -492,7 +494,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contador@palma.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -607,6 +610,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314670/f8ef91d5525763e7e4fe11e043247435.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314670/fc50fcc9898ff50d86fb8ea16fa2fe40.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

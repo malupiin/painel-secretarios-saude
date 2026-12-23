@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314930/d1a9753b8236b96f82abf4a5669bf73a.pdf",
    "secretario": "HELIO RENATO NERI",
    "prefeito": "ELOISA HELENA CARVALHO DE FREITAS PEREIRA",
-   "data_consulta": "2023-03-24"
+   "data_consulta": "2023-03-24",
+   "email": "hrneri@pedroleopoldo.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -190,7 +191,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314930/4a7438b975b1e2739383ec8cb7d56dbb.pdf",
    "secretario": "MICHELLI DE MATOS MORENO",
    "prefeito": "ANA PAULA SANTOS PEREIRA",
-   "data_consulta": "2025-02-20"
+   "data_consulta": "2025-02-20",
+   "email": "sms@pedroleopoldo.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -258,7 +260,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sms@pedroleopoldo.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rachel.lage@pedroleopoldo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -342,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@pedroleopoldo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -398,6 +403,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314930/f7da1cfc9b966085a27e9c9cb515388c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314930/facdd96d966b96790319c374c2d8d072.pdf"
  ],
- "atualizado_em": "2026-12-15T19:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

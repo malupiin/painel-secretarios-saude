@@ -174,7 +174,8 @@
    "prefeito": "CLEMENTE ANTONIO DE LIMA NETO",
    "data_consulta": "2025-07-01",
    "formato": "periodo",
-   "data_registro": "2025-07-01"
+   "data_registro": "2025-07-01",
+   "email": "csa@tremembe.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariosaude@tremembe.sp.gov.br"
   }
  ],
  "lidos": [
@@ -335,6 +337,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355480/f907a831f13f3aedcdfe934272e13735.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355480/fe612012e749363166f573b1000018dc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

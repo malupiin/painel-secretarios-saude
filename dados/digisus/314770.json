@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314770/5f36b84b1e45b8205e84286311b05c0c.pdf",
    "secretario": "CLAUDIA BRASIL RODRIGUES BRAGA",
    "prefeito": "EDILSON RODRIGUES",
-   "data_consulta": "2023-03-31"
+   "data_consulta": "2023-03-31",
+   "email": "valquiriacontabil@passatempo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@passatempo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -284,6 +286,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314770/d3b32e28f759c03e177128ba23840122.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314770/febea046c84db2158c78a69bd21b6265.pdf"
  ],
- "atualizado_em": "2026-12-15T18:37",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350930/bdd6563fed4631897e28b22adb537f81.pdf",
    "secretario": "ELAINE CRISTINA CRUZ DE OLIVEIRA",
    "prefeito": "GUSTAVO SEBASTIÃO DA COSTA",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "eleineenfermeira@outlook.com"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cajobi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -359,6 +361,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350930/d51c76736168944884c79896e7c63653.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350930/f0ded16c2d91d25b189444cf1c6a6238.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

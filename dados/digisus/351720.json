@@ -284,7 +284,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351720/aa44e7528882d229b76732240c12e317.pdf",
    "secretario": "EDILAINE NIZA TEIXEIRA ECHETO",
    "prefeito": "BRUNO FLORIANO DE OLIVEIRA",
-   "data_consulta": "2025-02-18"
+   "data_consulta": "2025-02-18",
+   "email": "centrosaudeguaicara@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -434,7 +435,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "centrosaudeguaicara@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -492,6 +494,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351720/e908eee5b617cd7304ad4cd199754d19.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351720/f9f2c700aff4ab10c285e36b78ed7eea.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

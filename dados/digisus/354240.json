@@ -144,7 +144,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354240/7ca771e7f893c8bc9d0343208b2c2065.pdf",
    "secretario": "SOLANGE APARECIDA MALACRIDA BROCCA",
    "prefeito": "ANDR¿ MARCELO ZUQUERATO DOS SANTOS",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "atendimento@regentefeijo.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@regentefeijo.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -339,6 +341,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354240/e51ae486ef9b2e82eabefbc7cddb48e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354240/ef4ec2f4817b4579fc171d4afa963204.pdf"
  ],
- "atualizado_em": "2026-12-15T18:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -269,6 +269,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/537369575bb248abfa677ee039544df1.pdf",
+   "secretario": "FLAVIANNI APARECIDA LEOCADIO FERREIRA",
+   "prefeito": "RENATO TIRADO FREIRE",
+   "email": "saude@santanadojacare.mg.gov.br",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -282,6 +297,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/170bcc38d195673035726fb14561a8ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/1aff5611c6a1bc55e53d0e34dd815c75.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/41c016f7d43a2fed491894c5d5fba379.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/537369575bb248abfa677ee039544df1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/5a56642abc0f1f89df557ca432794df4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/642da15630310fd08e0b0de1623b9036.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/75c95130264a9bcf43713fa50bc30a4b.pdf",
@@ -299,6 +315,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/eb7a66c00f1b6323d3e035b821376c54.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315880/fd532dfcac03671a16dad0cb86dee2ee.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

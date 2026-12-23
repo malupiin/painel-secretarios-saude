@@ -212,7 +212,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313770/42b4eb46e9ebb08064542193ab823615.pdf",
    "secretario": "EDUARDO RANGEL ZANETTI BASTOS",
    "prefeito": "JOAO ROSENDO AMBRÓSIO DE MEDEIROS",
-   "data_consulta": "2025-03-14"
+   "data_consulta": "2025-03-14",
+   "email": "eduardorzb@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -398,7 +399,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mairaapimentel@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -456,6 +458,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313770/f0bac619e8502e71112e98b83712d3cc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313770/fdcf631fd160b89fd557f7f9cf3636fe.pdf"
  ],
- "atualizado_em": "2026-12-15T19:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

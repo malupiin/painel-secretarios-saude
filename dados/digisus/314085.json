@@ -124,7 +124,8 @@
    "prefeito": "MAURELIO SANTOS PEREIRA",
    "data_consulta": "2025-03-16",
    "formato": "periodo",
-   "data_registro": "2025-03-16"
+   "data_registro": "2025-03-16",
+   "email": "saudematias@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -144,7 +145,8 @@
    "prefeito": "MAURELIO SANTOS PEREIRA",
    "data_consulta": "2025-03-16",
    "formato": "periodo",
-   "data_registro": "2025-03-16"
+   "data_registro": "2025-03-16",
+   "email": "samueljaiba@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -220,7 +222,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@matiascardoso.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -275,6 +278,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314085/fc473070504d69832305decb0ce48ef9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314085/fe73643388906130a9a3afa0423aede2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:00",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

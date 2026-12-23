@@ -170,7 +170,8 @@
    "prefeito": "EDMILSON VALAD¿O DE OLIVEIRA",
    "data_consulta": "2024-12-31",
    "formato": "periodo",
-   "data_registro": "2024-12-31"
+   "data_registro": "2024-12-31",
+   "email": "smsmarilac@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsmarilac@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -349,6 +351,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314010/f21f2bf7d1ca0c24f79a0b761a1f8414.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314010/fdbf2080bc9be460c6b1f1c1999e9be2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:26",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

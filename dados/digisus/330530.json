@@ -112,7 +112,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330530/3f37a870a285a0f6c07b5f40411c3a65.pdf",
    "secretario": "CLAUDIANE DOS SANTOS PIETRANI RODRIGUES",
    "prefeito": "ALIF RODRIGUES DA SILVA",
-   "data_consulta": "2024-09-25"
+   "data_consulta": "2024-09-25",
+   "email": "saudealto@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudealto@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -283,6 +285,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330530/cce40f36f94b1d52ffc9f1d2b6f9356f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330530/fada6472379a0ac329fe2bcfcaabb49f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

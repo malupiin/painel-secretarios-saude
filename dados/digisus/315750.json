@@ -152,7 +152,8 @@
    "prefeito": "RONALDO MAGNO DE MOURA",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "hulle@trassessoria.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -309,6 +310,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/a133ef6ed7a91c4d82f5f1355b2fb911.pdf",
+   "secretario": "FRANCISMEIRE ROBERTO DE SOUZA NASCIMENTO",
+   "prefeito": "CLEIDINY DOS SANTOS",
+   "email": "hullealves@gmail.com",
+   "data_consulta": "2026-09-09",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -334,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/8eb280db4594d20953612648af41086c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/92594f9f42da4804f971ab942c13f4c1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/926225437988d97be4d9517c0439ebff.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/a133ef6ed7a91c4d82f5f1355b2fb911.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/a4a1a357a8a1095e7e7d4ae4a86ac18a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/a66e65f439e09658384364acd5bd136a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/b97dff57cf878fb9435d17ea9947da21.pdf",
@@ -345,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/e4ba0398a66392ad174779b1c409ea96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315750/fb28d710ac23ab1971d4b6dcd72f132d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

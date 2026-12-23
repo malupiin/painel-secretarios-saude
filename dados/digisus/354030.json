@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354030/f6cb79c01a1fd9d50833d9e8a178d3ff.pdf",
    "secretario": "SIMONE APARECIDA DE ARAUJO OLIVEIRA",
    "prefeito": "ESMERALDO CRISTIANO CAROLINO",
-   "data_consulta": "2023-03-31"
+   "data_consulta": "2023-03-31",
+   "email": "saude@pontesgestal.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -100,7 +101,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354030/701fc309ae77db9624fc8d702e9cefd9.pdf",
    "secretario": "ROBERTA DOMINGOS LONGO",
    "prefeito": "ESMERALDO CRISTIANO CAROLINO",
-   "data_consulta": "2023-09-01"
+   "data_consulta": "2023-09-01",
+   "email": "contabilidade@pontesgestal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -148,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354030/72927ba989b545398f2eacf2161f67f0.pdf",
    "secretario": "CASSIA FERNANDA MARTINS DA SILVA",
    "prefeito": "ESMERALDO CRISTIANO CAROLINO",
-   "data_consulta": "2025-02-04"
+   "data_consulta": "2025-02-04",
+   "email": "cassia@pontesgestal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -294,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ysapg@ig.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -344,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354030/f6cb79c01a1fd9d50833d9e8a178d3ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354030/f98581ad2c99e8ce682b92d302fae9f9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

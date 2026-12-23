@@ -198,7 +198,8 @@
    "prefeito": "RUBEM VIEIRA DE SOUZA",
    "data_consulta": "2024-10-08",
    "formato": "periodo",
-   "data_registro": "2024-10-08"
+   "data_registro": "2024-10-08",
+   "email": "gabinetesaude@itaguairj.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -244,7 +245,8 @@
    "prefeito": "RUBEM VIEIRA DE SOUZA",
    "data_consulta": "2025-01-30",
    "formato": "periodo",
-   "data_registro": "2025-01-30"
+   "data_registro": "2025-01-30",
+   "email": "assessoria.sms@itaguai.rj.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "gabinete.smsau@itaguai.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -292,7 +295,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "samuelmorsi.adv@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -362,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade.sms.itaguai@gmail.com"
   }
  ],
  "lidos": [
@@ -402,6 +407,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330200/f92d74df1c5967a38b205862bb27fee1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330200/fd0c4cf5aa7f5501014638812532ef64.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

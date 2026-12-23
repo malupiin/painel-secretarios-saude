@@ -106,7 +106,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312080/e58e07c541df112607c568c98fbf5eba.pdf",
    "secretario": "GILSILEA DE SOUZA ARANTES",
    "prefeito": "JOS¿ CARLOS MACIEL DE ALCKMIN",
-   "data_consulta": "2024-03-28"
+   "data_consulta": "2024-03-28",
+   "email": "secsaudecruzilia@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -144,7 +145,8 @@
    "prefeito": "JOS¿ CARLOS MACIEL DE ALCKMIN",
    "data_consulta": "2024-11-18",
    "formato": "exercicio",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "secsaudecruzilia@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -176,7 +178,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@cruzilia.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -260,7 +263,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cruzilia.mg.gov.br"
   }
  ],
  "lidos": [
@@ -291,6 +295,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312080/f3d8b0ee2a4bcdafb90b092ee0a63a47.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312080/f79a618f5ef83e7bfa4415a0b445770a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:31",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

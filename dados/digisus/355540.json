@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355540/13a7f6f4efaeffd673704805cbb5950e.pdf",
    "secretario": "DANILO BARGIERI",
    "prefeito": "FLAVIA C¿MITTE DO NASCIMENTO",
-   "data_consulta": "2023-03-24"
+   "data_consulta": "2023-03-24",
+   "email": "danilobargieri@ubatuba.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -54,7 +55,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355540/2fc03483a6af74696b311937cdb5a8c2.pdf",
    "secretario": "SHEILA DA SILVEIRA BARBOSA",
    "prefeito": "FLAVIA C¿MITTE DO NASCIMENTO",
-   "data_consulta": "2023-03-30"
+   "data_consulta": "2023-03-30",
+   "email": "sheila.sbarbosa@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -70,7 +72,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355540/be38d1de6cc8243717cb15bc95901fde.pdf",
    "secretario": "JOSUE DA SILVA GULLI",
    "prefeito": "FLAVIA C¿MITTE DO NASCIMENTO",
-   "data_consulta": "2023-09-05"
+   "data_consulta": "2023-09-05",
+   "email": "josuegulli@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -202,7 +205,8 @@
    "prefeito": "MARCIO GONCALVES MACIEL",
    "data_consulta": "2024-09-18",
    "formato": "exercicio",
-   "data_registro": "2024-09-18"
+   "data_registro": "2024-09-18",
+   "email": "tinaubt@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -356,7 +360,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ubatuba.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -384,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariodesaude@ubatuba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,6 +450,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355540/f98ca08f3f3515eb84633fd3e702c7a9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355540/fa4d1a57c3ea55f3d9ff33fcf6086855.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351925/f73b6accff2822f60aa8d1d659b85e83.pdf",
    "secretario": "FERNANDA DE FATIMA FERREIRA",
    "prefeito": "MARCOS JOS¿ ROSA",
-   "data_consulta": "2024-03-11"
+   "data_consulta": "2024-03-11",
+   "email": "saude.iaras@outlook.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -132,7 +133,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude.iaras@outlook.com"
   },
   {
    "documento": "RAG 2024",
@@ -216,7 +218,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "biacascini13@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@iaras.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351925/f73b6accff2822f60aa8d1d659b85e83.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351925/f75b8e9354043a1dfeffe3c2737911b6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

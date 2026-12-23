@@ -166,7 +166,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/23038d443c1e1c3d1ef1931166641710.pdf",
    "secretario": "SANDRA APARECIDA BARBOSA FERNANDES",
    "prefeito": "LEANDRA GUEDES FERREIRA",
-   "data_consulta": "2024-05-16"
+   "data_consulta": "2024-05-16",
+   "email": "contabilidade@ituiutaba.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -391,6 +392,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/739602403032044d34ec99ad0f918a17.pdf",
+   "secretario": "CONRADO HENRIQUE NASCIMENTO ALVES PEREIRA",
+   "prefeito": "LEANDRA GUEDES FERREIRA",
+   "email": "saude@ituiutaba.mg.gov.br",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -422,6 +438,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/6983b72c37cd3f6fb0467aa5a84d92fd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/6d75ae45481ef51a57aa055f4f46742d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/6e0bd876e49c233b2f4f5231739f4368.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/739602403032044d34ec99ad0f918a17.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/78fbafa23be5c9333463d259b2faf80e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/79ba769ce1998e1a7c033df66e04afe3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/7a61805d27cfcf3aea9484f0d7eb1292.pdf",
@@ -436,6 +453,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/e7ce4ea6273bec797738bd87024c8e8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313420/fe505993c7dfb4c0efae537c65e14cb5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

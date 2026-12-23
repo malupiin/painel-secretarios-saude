@@ -166,7 +166,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352460/abc20856dcea44d9176aa25f595153e7.pdf",
    "secretario": "MILTON DE SOUZA MENDES JUNIOR",
    "prefeito": "ROBERTO CARLOS GARCIA",
-   "data_consulta": "2025-02-27"
+   "data_consulta": "2025-02-27",
+   "email": "saude@jacupiranga.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -200,7 +201,8 @@
    "prefeito": "JOAO BATISTA DE ANDRADE",
    "data_consulta": "2025-05-14",
    "formato": "periodo",
-   "data_registro": "2025-05-14"
+   "data_registro": "2025-05-14",
+   "email": "dms@jacupiranga.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dms@jacupiranga.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -390,6 +393,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352460/e725d76ab40d00af5925c84b46e559a6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352460/ef0a25aa2728c545c6420e0bcf887878.pdf"
  ],
- "atualizado_em": "2026-12-15T19:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

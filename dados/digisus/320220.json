@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/68eee8f454d51e9386468fa14b86ddd6.pdf",
    "secretario": "EVA DO CARMO BERNABE DA SILVA",
    "prefeito": "GILMAR DE SOUZA BORGES",
-   "data_consulta": "2024-04-30"
+   "data_consulta": "2024-04-30",
+   "email": "semuscontabilpmf@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "semuscontabilpmf@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -329,6 +331,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/f98d8e6fdbf5212cff0c58f9785be1ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320220/fa2ae4a6da65a8d38eddfdb0f1a2f544.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

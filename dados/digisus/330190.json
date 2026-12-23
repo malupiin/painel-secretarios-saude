@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330190/923f9dcbff8f24d7724dfcd3014344c2.pdf",
    "secretario": "JULIO CESAR DE OLIVEIRA AMBROSIO",
    "prefeito": "SADINOEL OLIVEIRA GOMES SOUZA",
-   "data_consulta": "2022-05-02"
+   "data_consulta": "2022-05-02",
+   "email": "jcambrosioenf@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -38,7 +39,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330190/fd65b0fe4a9aa0f630146546d2610f38.pdf",
    "secretario": "SANDRO DOS SANTOS RONQUETTI",
    "prefeito": "MARCELO JANDRE DELAROLI",
-   "data_consulta": "2023-02-01"
+   "data_consulta": "2023-02-01",
+   "email": "fms@itaborai.rj.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -174,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330190/740f363459c7c0807459310e60486efe.pdf",
    "secretario": "HEDIO JACY JANDRE MATARUNA",
    "prefeito": "MARCELO JANDRE DELAROLI",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "fms@itaborai.rj.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@itaborai.rj.gov.br"
   }
  ],
  "lidos": [
@@ -365,6 +369,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330190/f47184dd021d329b02ff7aa068f1a144.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330190/fd65b0fe4a9aa0f630146546d2610f38.pdf"
  ],
- "atualizado_em": "2026-12-15T19:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

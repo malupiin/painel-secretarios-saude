@@ -352,7 +352,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@natalandia.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -407,6 +408,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314437/f058cc1c984befddc07c5fe23a9fe2a5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314437/fa82c3224656aea63140b2d82d5b617f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

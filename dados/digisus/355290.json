@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355290/2acab76eac5587b62b2a8a41dd7275eb.pdf",
    "secretario": "NARRIA NAIN CALIXTO DE OLIVEIRA",
    "prefeito": "ALAIR ANTONIO BATISTA",
-   "data_consulta": "2024-12-05"
+   "data_consulta": "2024-12-05",
+   "email": "saude@taciba.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@taciba.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -356,6 +358,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355290/ec919f00a4b377d2af5853a9ece008ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355290/fd905646eece3a20a700f53c43b68a07.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

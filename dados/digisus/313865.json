@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313865/ed4e8520819d0ce648137a43867653ea.pdf",
    "secretario": "ELANE RIBEIRO LOURENCO",
    "prefeito": "DERNIVAL MENDES DOS REIS",
-   "data_consulta": "2024-12-24"
+   "data_consulta": "2024-12-24",
+   "email": "ribeiroelane793@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -228,7 +229,8 @@
    "prefeito": "DERNIVAL MENDES DOS REIS",
    "data_consulta": "2025-01-31",
    "formato": "periodo",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "saudelontra@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gestaosaudelontra@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -412,7 +415,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaudelontra@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -472,6 +476,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313865/fad9ceb50c0435230edb7512768d9f7e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313865/fb2d05e8d67f187e351f593e6ea714b5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:42",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

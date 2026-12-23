@@ -34,7 +34,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353580/16217c5e85f815b4690246765371eac1.pdf",
    "secretario": "GERSON ANTONIO DA SILVA",
    "prefeito": "RODOLFO HESSEL FANGANIELLO",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "secsaude@paranapanema.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -50,7 +51,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353580/3ae19be940f9cdeaeae2ce34e7600fbb.pdf",
    "secretario": "LEIDIANE CORREA DE OLIVEIRA",
    "prefeito": "RODOLFO HESSEL FANGANIELLO",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "contabilidade@paranapanema.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -66,7 +68,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353580/63014eca0405dc2cd77e6f4b916924e2.pdf",
    "secretario": "MARCO LINCOLN CAMARGO JUNIOR",
    "prefeito": "RODOLFO HESSEL FANGANIELLO",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "contabilidade@paranapanema.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -146,7 +149,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353580/d8a037cdf5d0e2740fc567cee601cfce.pdf",
    "secretario": "LEONARDO HIROSHI NAMIKAWA",
    "prefeito": "RODOLFO HESSEL FANGANIELLO",
-   "data_consulta": "2025-05-26"
+   "data_consulta": "2025-05-26",
+   "email": "leonardo.namikawa@paranapanema.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -312,7 +316,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "juliana.saude@paranapanema.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -395,6 +400,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353580/ee2db821ca67d6a3e2dd4d17a642724a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353580/fe82fc7be049eabcb78c1513481753ce.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -90,7 +90,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314750/e5327d66fbc78b7f2bfd6dea39380e90.pdf",
    "secretario": "DELLYANE MARIA DRUMOND E SILVA MADUREIRA",
    "prefeito": "RONALDO AGAPITO DE SA",
-   "data_consulta": "2024-03-04"
+   "data_consulta": "2024-03-04",
+   "email": "saude@passabem.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -246,7 +247,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314750/4d4d7de9c329709e0ebc15a8986f0c08.pdf",
    "secretario": "RONALDO OLIVEIRA DOS SANTOS",
    "prefeito": "RONALDO AGAPITO DE SA",
-   "data_consulta": "2025-02-25"
+   "data_consulta": "2025-02-25",
+   "email": "ronaldoduoliveira@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -400,7 +402,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "danilo.guerra.saude@gmail.com"
   }
  ],
  "lidos": [
@@ -446,6 +449,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314750/e5327d66fbc78b7f2bfd6dea39380e90.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314750/ffd14e177b7215d50ec1b3defd5e6073.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

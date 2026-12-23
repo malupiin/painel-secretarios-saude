@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/aa4be15e1f248370f819e5c67f5bd5c5.pdf",
    "secretario": "JOALDO GONCALVES DE OLIVEIRA",
    "prefeito": "MARCOS BUZETTO",
-   "data_consulta": "2025-04-28"
+   "data_consulta": "2025-04-28",
+   "email": "joaldo@adv.oabsp.org.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -266,7 +267,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "daniel_rdp@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -299,6 +301,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/ec1795fb3785971f0ca7b5c17d59787a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354400/fb934ba23c25cee10eb8b7f05704f7fe.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

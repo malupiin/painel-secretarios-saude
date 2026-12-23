@@ -330,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itatiaiucu.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,6 +383,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313370/edb21f7d63e8920992a1adc759f13154.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313370/fc23df836bdf4692dd9e8560f18d7dae.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

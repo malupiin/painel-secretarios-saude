@@ -190,7 +190,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313230/ba1f21e3abb1d135901dd16035347398.pdf",
    "secretario": "EDSON GOMES DA SILVA",
    "prefeito": "ALEXSANDER RODRIGUES BATISTA",
-   "data_consulta": "2025-03-11"
+   "data_consulta": "2025-03-11",
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itaipe.mg.gov.br"
   }
  ],
  "lidos": [
@@ -363,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313230/ecbabec6eb6eeb17bc644bbfab7f014e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313230/f09eccaaf274f9f9d3f5deb4d1deddc4.pdf"
  ],
- "atualizado_em": "2026-12-15T19:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:27",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

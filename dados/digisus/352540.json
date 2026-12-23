@@ -144,7 +144,8 @@
    "prefeito": "EDER LUIZ CARVALHO GONÇALVES",
    "data_consulta": "2025-02-22",
    "formato": "periodo",
-   "data_registro": "2025-02-22"
+   "data_registro": "2025-02-22",
+   "email": "saude@jeriquara.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -174,7 +175,8 @@
    "prefeito": "ELAINE PINHEIRO DE PAULA MANSANO GARCIA",
    "data_consulta": "2025-06-23",
    "formato": "periodo",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "olienerecieri@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jeicy.saudejeri@gmai.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -300,6 +303,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352540/e8193e04ce63d0100a16f7511c054c05.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352540/ffecd2eb9bdc8612bf9da680478aecc9.pdf"
  ],
- "atualizado_em": "2026-12-15T19:32",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

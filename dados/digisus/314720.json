@@ -289,6 +289,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/1f4843f55dc01a2a3808ca2e94ed4050.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "email": "mazzeusecretariasaude@gmail.com",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/879ad0f2e606626d015f8dbe710a9a1c.pdf",
+   "secretario": "ANDERSON MAZZEU JUNQUEIRA",
+   "prefeito": "GABRIEL PEREIRA DE MORAES FILHO",
+   "email": "mazzeusecretariasaude@gmail.com",
+   "data_consulta": "2026-12-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -300,6 +330,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314720/9a1e46f0a4df32c6811068a283f702c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314720/f731c7cdb1d1d38fcdde37409cee3a1b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/1e6e15f1ca2bd161bebdf9431bb1006e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/1f4843f55dc01a2a3808ca2e94ed4050.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/304050208fcc13e74afe02e5f759c6fd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/33fd71cf838c5cc3930d81e8f687bbe4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/4b08adb92bad89abfb6bc9299c393706.pdf",
@@ -309,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/760148e1470fb5d2360b7a3b7455aa26.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/839b0c433e51b5d5d0cf5940f4b09e2a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/841caf053358ae4f0cbbd495e874d0ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/879ad0f2e606626d015f8dbe710a9a1c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/a7d8a83be14993c26b1be99d1b262969.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/b614386ce099e555187a5c1905aa29ce.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/bcc83303c7cbbd3ad52f1810f313c430.pdf",
@@ -324,6 +356,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/e87dfac65bf499a862a0ef3c270fc10a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314720/ef4bdc5a31650e679633e1270cf4c5ed.pdf"
  ],
- "atualizado_em": "2026-12-15T19:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

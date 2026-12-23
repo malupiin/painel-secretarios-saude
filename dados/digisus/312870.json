@@ -102,7 +102,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312870/0d61785c803d05e584b79aa7043182dd.pdf",
    "secretario": "ADILSON DE IORIO FREITAS",
    "prefeito": "HEBER HAMILTON QUINTELLA",
-   "data_consulta": "2024-06-19"
+   "data_consulta": "2024-06-19",
+   "email": "tatiana@guaxupe.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -236,7 +237,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "danielabettelli@guaxupe.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -296,6 +298,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312870/f2e8aead60436f028b9a2b22b3690746.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312870/f7c026a39132dad1cf85b9dcf44e158b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:35",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

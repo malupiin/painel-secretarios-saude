@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312170/41c0097ad3a94d03a5a6e8d4af33a7e4.pdf",
    "secretario": "MARIA JOSE DO NASCIMENTO",
    "prefeito": "DOMINGOS ANTUNES DE FREITAS",
-   "data_consulta": "2023-07-25"
+   "data_consulta": "2023-07-25",
+   "email": "saudedv@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -194,7 +195,8 @@
    "prefeito": "DOMINGOS ANTUNES DE FREITAS",
    "data_consulta": "2025-05-28",
    "formato": "periodo",
-   "data_registro": "2025-05-28"
+   "data_registro": "2025-05-28",
+   "email": "saudedv@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmdv.oficial@gmail.com"
   }
  ],
  "lidos": [
@@ -323,6 +326,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312170/d3584f3a850ee2edc050cfa4d1664534.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312170/f74b9c2c875625272fd2071ce3180410.pdf"
  ],
- "atualizado_em": "2026-12-15T18:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -190,7 +190,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354770/8e05272c19e64f279cf67aadb0d31c8d.pdf",
    "secretario": "RAQUEL APARECIDA CRALCEV VIGNOLI",
    "prefeito": "JOS¿ BONILHA SANCHES",
-   "data_consulta": "2025-03-23"
+   "data_consulta": "2025-03-23",
+   "email": "prefcontabilidade@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefcontabilidade@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354770/d92499856b3cac4c052808d4d9209633.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354770/dad7aa2274e214adbdaec631c037e1ce.pdf"
  ],
- "atualizado_em": "2026-12-15T18:53",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

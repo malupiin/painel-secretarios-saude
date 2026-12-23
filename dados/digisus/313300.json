@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313300/c9afe243e904a651fab3a34f75f74a58.pdf",
    "secretario": "FILIPE RIBEIRO CANDIDO",
    "prefeito": "ALEXANDRE AUGUSTO MOREIRA SANTOS",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "gestaoitamonte@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itamonte.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -345,6 +347,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313300/f2dab282a5766f3a30323e621d3d840f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313300/f37539063fad7fc76b9ea2ed8b79dcd9.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -18,7 +18,8 @@
    "prefeito": "DIOGO GONÇALVES BALIEIRO DINIZ",
    "data_consulta": "2022-09-29",
    "formato": "periodo",
-   "data_registro": "2022-09-29"
+   "data_registro": "2022-09-29",
+   "email": "contabilidadefms@bol.com.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -132,7 +133,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330420/c42c85e9a99598555163d806c7c3b37c.pdf",
    "secretario": "JAYME CORREA DE MATTOS NETO",
    "prefeito": "DIOGO GONÇALVES BALIEIRO DINIZ",
-   "data_consulta": "2024-09-27"
+   "data_consulta": "2024-09-27",
+   "email": "contabilidadefms@outlook.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -176,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330420/8343ca23e0d3b9c66a5bee0d8114b320.pdf",
    "secretario": "RAONE DA SILVA FERNANDES",
    "prefeito": "DIOGO GONÇALVES BALIEIRO DINIZ",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "contabilidadefms@outlook.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -232,7 +235,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidadefms@outlook.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -246,7 +250,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadefms@outlook.com.br"
   }
  ],
  "lidos": [
@@ -276,6 +281,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330420/ee211a89d630d468c48dc3aafadd5245.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330420/f1b347ffa7a873f514ec286601f0cd35.pdf"
  ],
- "atualizado_em": "2026-12-15T18:12",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

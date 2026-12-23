@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/1a5434979866f59a6ec9763fad5c8aa6.pdf",
    "secretario": "SUZANA APARECIDA GARCIA",
    "prefeito": "GILBERTO ERNANE DE LIMA",
-   "data_consulta": "2023-01-06"
+   "data_consulta": "2023-01-06",
+   "email": "smsmatutina@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "leilinhaleonel@hotmail.com"
   }
  ],
  "lidos": [
@@ -293,6 +295,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/eaf8ad62493069afa67260cd4a8383af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314120/ebe3b389cfb7fc9594b57ff4bece1541.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

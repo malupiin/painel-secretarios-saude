@@ -134,7 +134,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311120/1ec27b6bae31c66ec48ef5a2db6f3fc4.pdf",
    "secretario": "JOSE ASSUNCAO",
    "prefeito": "ALISSON DE ASSIS CARVALHO",
-   "data_consulta": "2025-02-13"
+   "data_consulta": "2025-02-13",
+   "email": "contabilidadesaude@campobelo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -164,7 +165,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "julianosaudecampobelo@outlook.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -192,7 +194,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretaria.saude@campobelo.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -276,7 +279,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadesaude@campobelo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -324,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311120/e35e16b670df6ecf1eab42685b19876d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311120/f971a4b36522cfdff91a1895582d75a1.pdf"
  ],
- "atualizado_em": "2026-12-15T17:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:15",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -122,7 +122,8 @@
    "prefeito": "JULIANO DINIZ DE OLIVEIRA",
    "data_consulta": "2024-10-26",
    "formato": "exercicio",
-   "data_registro": "2024-10-26"
+   "data_registro": "2024-10-26",
+   "email": "contabilidade@alagoa.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -156,7 +157,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310130/ae3a29c30bc308b188d3f34a0a569e7d.pdf",
    "secretario": "WANESSA CORREA DE FARIA",
    "prefeito": "JULIANO DINIZ DE OLIVEIRA",
-   "data_consulta": "2025-04-05"
+   "data_consulta": "2025-04-05",
+   "email": "saude@alagoa.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@alagoa.mg.gov.br"
   }
  ],
  "lidos": [
@@ -346,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310130/dc3334bb5dd69a7aafa9e80bdb66ea91.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310130/ffd6d6db62cbe7c48869b32347242392.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -96,7 +96,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315830/98ada959ae867ea7157398166e591d94.pdf",
    "secretario": "ELISA ALVARENGA SANTOS",
    "prefeito": "JOSE ELIAS FIGUEIREDO",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "saude@santanadavargem.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -104,7 +105,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315830/8158e66cc0751f02a96d32d097355904.pdf",
    "secretario": "PAULA FIGUEIREDO",
    "prefeito": "JOSE ELIAS FIGUEIREDO",
-   "data_consulta": "2025-03-18"
+   "data_consulta": "2025-03-18",
+   "email": "saude@santanadavargem.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -260,7 +262,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@santanadavargem.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -306,6 +309,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315830/e027370ede1058f63aef5ec5e082b6d6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315830/fea96c4454d1810b8a6386652fbde87d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:08",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

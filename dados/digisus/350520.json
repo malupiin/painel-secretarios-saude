@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350520/d0343f4b4eb5cbca90a2caa18a1f9a1c.pdf",
    "secretario": "MARINA PREARO",
    "prefeito": "ABELARDO MAURICIO MARTINS SIMOES FILHO",
-   "data_consulta": "2023-03-29"
+   "data_consulta": "2023-03-29",
+   "email": "contabil@bariri.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -140,7 +141,8 @@
    "prefeito": "ABELARDO MAURICIO MARTINS SIMOES FILHO",
    "data_consulta": "2025-03-06",
    "formato": "periodo",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "saude@bariri.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "diretoriadesaude@bariri.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -280,7 +283,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "myrellasoares2010@yahoo.com"
   }
  ],
  "lidos": [
@@ -310,6 +314,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350520/bb318ba81418cc84d0acbecb6ad1f19c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350520/d90d347765b09f9c55b438536352aae8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:14",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

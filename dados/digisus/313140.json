@@ -8,7 +8,8 @@
    "prefeito": "LEANDRO LUIZ DE OLIVEIRA",
    "data_consulta": "2022-05-12",
    "formato": "exercicio",
-   "data_registro": "2022-05-12"
+   "data_registro": "2022-05-12",
+   "email": "saude@ipiacu.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -144,7 +145,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/1983855b33f9e2e2cdecfa279fd4e034.pdf",
    "secretario": "ELAINE MUSSE",
    "prefeito": "RAFAEL EVANGELISTA CAPANEMA",
-   "data_consulta": "2025-02-04"
+   "data_consulta": "2025-02-04",
+   "email": "secsaude.pmi@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "camilacosta_mendes@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -367,6 +370,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/e0a344e6fa30d57bca10a35348dc46ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313140/eee49e9ffd76ca01f8d59c24e30cae6e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

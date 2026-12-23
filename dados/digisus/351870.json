@@ -16,7 +16,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351870/945e16b28b7e7a4cd33a86658c574985.pdf",
    "secretario": "GIULIANO ALTIERI VIDOTTO",
    "prefeito": "VALTER SUMAN",
-   "data_consulta": "2022-11-10"
+   "data_consulta": "2022-11-10",
+   "email": "giulianoaqga4@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -58,7 +59,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351870/2eeab0c15678a83b5a39c65d81025e98.pdf",
    "secretario": "LUIS CLAUDIO SARTORI",
    "prefeito": "VALTER SUMAN",
-   "data_consulta": "2023-04-04"
+   "data_consulta": "2023-04-04",
+   "email": "kausartoti@uol.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -122,7 +124,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351870/e7ad364e790c2289a9092cbc02278c4d.pdf",
    "secretario": "ALESSANDRA TAVEIRA FERNANDES",
    "prefeito": "VALTER SUMAN",
-   "data_consulta": "2024-03-12"
+   "data_consulta": "2024-03-12",
+   "email": "alessandrataveirafernandes@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -130,7 +133,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351870/dd6fb0f7e0bd83f1927e6cbc8bd319c2.pdf",
    "secretario": "MARCIO CHAVES PIRES",
    "prefeito": "VALTER SUMAN",
-   "data_consulta": "2025-03-12"
+   "data_consulta": "2025-03-12",
+   "email": "marcio@mcp.adm.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -172,7 +176,8 @@
    "prefeito": "FARID SAID MADI",
    "data_consulta": "2025-07-01",
    "formato": "periodo",
-   "data_registro": "2025-07-01"
+   "data_registro": "2025-07-01",
+   "email": "renato.fincatti@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -214,7 +219,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sesau@prefeitura.guaruja.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -298,7 +304,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ccastrosoares@gmail.com"
   }
  ],
  "lidos": [
@@ -333,6 +340,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351870/f02dd188a10be4513dd2e49bf235b133.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351870/f41cd89c65ff930c9e7b69f1810b7a9a.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

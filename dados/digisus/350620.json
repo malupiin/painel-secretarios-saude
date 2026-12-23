@@ -200,7 +200,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "financas@bentodeabreu.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bentodeabreu.sp.gov.br"
   }
  ],
  "lidos": [
@@ -318,6 +320,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350620/f90f68d0738cc095f7e213418dcd0c60.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350620/ff2d0fabc7ed1244d32ba7d36465b609.pdf"
  ],
- "atualizado_em": "2026-12-15T18:46",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

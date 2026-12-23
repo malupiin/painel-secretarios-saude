@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352730/9db18e02c1fdf27e4fa985ca3f9f4169.pdf",
    "secretario": "RICARDO BARBOSA DE SOUZA",
    "prefeito": "ESTANISLAU STECK",
-   "data_consulta": "2022-11-18"
+   "data_consulta": "2022-11-18",
+   "email": "saude@louveira.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -244,7 +245,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352730/6eacdd905b27d53aeb46c81544efb1f7.pdf",
    "secretario": "MARCIA BEVILACQUA",
    "prefeito": "ESTANISLAU STECK",
-   "data_consulta": "2025-04-01"
+   "data_consulta": "2025-04-01",
+   "email": "secretario.saude@louveira.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juridico.saude@louveira.sp.gov.br"
   }
  ],
  "lidos": [
@@ -406,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352730/efa2d12eb3f84974f5d2462ac2e63868.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352730/ff7b4be3899a5683cd92990c1c49781c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:51",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

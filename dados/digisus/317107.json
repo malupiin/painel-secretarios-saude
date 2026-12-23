@@ -138,7 +138,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317107/6f8dd6901532051a410fee8e0934eded.pdf",
    "secretario": "VILMAR CORDEIRO DA SILVA",
    "prefeito": "EDILSON NUNES DE ARAUJO",
-   "data_consulta": "2024-04-08"
+   "data_consulta": "2024-04-08",
+   "email": "saude@veredinha.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +219,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "timfernandes@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -277,6 +279,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317107/d7a00a6d3d0ed859812d232233c8a109.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/317107/ee280071d2bded37807bb1ac7c2f30ce.pdf"
  ],
- "atualizado_em": "2026-12-15T19:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:07",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

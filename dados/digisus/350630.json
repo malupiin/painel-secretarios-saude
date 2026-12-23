@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350630/5546d697e9d0f39aebf69d34af99ecc3.pdf",
    "secretario": "VANIA REGINA CUSTODIO MARANHO RODRIGUES",
    "prefeito": "WILSON JOSE GARCIA",
-   "data_consulta": "2023-09-04"
+   "data_consulta": "2023-09-04",
+   "email": "saude@bernardinodecampos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -150,7 +151,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350630/b2a3b82c0d9358b28776c600811a95e5.pdf",
    "secretario": "MARIA APARECIDA MARQUEZINI DE LIMA",
    "prefeito": "WILSON JOSE GARCIA",
-   "data_consulta": "2025-01-08"
+   "data_consulta": "2025-01-08",
+   "email": "saude@bernardinodecampos.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bernardinodecampos.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -346,6 +349,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350630/d4890f65c41d2b263742324c2fc42585.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350630/dc6957110e3b17451f2cbaaf92be0d17.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

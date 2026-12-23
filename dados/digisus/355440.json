@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/148ea6e6d3c3c08dd8770c49ed78a834.pdf",
    "secretario": "LUIS AUGUSTO MARCASSA CHIARELLI",
    "prefeito": "WALDYR M¿NACO FILHO",
-   "data_consulta": "2023-07-18"
+   "data_consulta": "2023-07-18",
+   "email": "lamchiarelli@terraroxa.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -126,7 +127,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/3091776f4e0f4039a46fc851503f6cbe.pdf",
    "secretario": "JUCELEM FRANCISCO ORLANDO",
    "prefeito": "WALDYR M¿NACO FILHO",
-   "data_consulta": "2024-01-22"
+   "data_consulta": "2024-01-22",
+   "email": "jucelenorlandotr@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -178,7 +180,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355440/c8b5c68a1d4390102de2c0a82311ac7b.pdf",
    "secretario": "HENRIQUE ANGELO CUNHA DELAGE",
    "prefeito": "WALDYR M¿NACO FILHO",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "h.delage@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -312,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@terraroxa.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,6 +384,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/f37bb71d40c44d465ded20cb06612161.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355440/fab255dbe97eaaf93d72bf39001d6d6a.pdf"
  ],
- "atualizado_em": "2026-12-15T19:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:09",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

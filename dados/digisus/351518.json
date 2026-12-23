@@ -78,7 +78,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351518/ad9a65a14eb29e45b192c41d6dd80744.pdf",
    "secretario": "GABRIEL SPINDOLA RIBEIRO",
    "prefeito": "CRISTINA DO CARMO BRAND¿O BUENO DOMINGUES",
-   "data_consulta": "2024-03-25"
+   "data_consulta": "2024-03-25",
+   "email": "saude@pinhal.sp.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351518/92aff1209db8d5bf1c9fbaed8a86376c.pdf",
    "secretario": "ALEXSANDER DE OLIVEIRA PINHEIRO",
    "prefeito": "CRISTINA DO CARMO BRAND¿O BUENO DOMINGUES",
-   "data_consulta": "2025-03-06"
+   "data_consulta": "2025-03-06",
+   "email": "saude@pinhal.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -168,7 +170,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "chefegabinete@pinhal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -294,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@pinhal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -358,6 +362,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351518/fcc7af216c467cc6c99cb5f98d66b586.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351518/fe53a214cb7b2aed9a3a015decd4dcde.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

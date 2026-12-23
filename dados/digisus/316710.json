@@ -300,7 +300,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "registro_saude@serro.mg.gov.br"
   }
  ],
  "lidos": [
@@ -335,6 +336,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316710/efcbb6b25a0b045055e1bc1b2f5c8081.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316710/f7525b26309f00efa3e72eaedbba50b7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:41",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:29",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

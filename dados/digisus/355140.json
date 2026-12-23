@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355140/bfba8e7e2e6fd7effe1043b360e306cd.pdf",
    "secretario": "ANTONIO EDUARDO ALMAGRO",
    "prefeito": "AUGUSTO FRASSETTO NETO",
-   "data_consulta": "2022-08-08"
+   "data_consulta": "2022-08-08",
+   "email": "saude@serraazul.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@serraazul.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinete@serraazul.sp.gov.br"
   }
  ],
  "lidos": [
@@ -353,6 +356,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355140/e085427f9f5545104c42c233dc8c5c31.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355140/f629e1ba124469beb35ff3bb53d9e016.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

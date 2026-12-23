@@ -226,7 +226,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saogeraldo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -268,6 +269,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316150/b5b85bc9206339a20acde8a45d325a29.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316150/c95e028f9d17357d345920facd5a08cb.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

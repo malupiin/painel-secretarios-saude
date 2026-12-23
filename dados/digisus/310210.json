@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310210/127a3e23bb7b07b7ab18fef8c53cc754.pdf",
    "secretario": "MARCELA MOTA DIAS",
    "prefeito": "VICTOR DE PAIVA LOPES",
-   "data_consulta": "2023-01-10"
+   "data_consulta": "2023-01-10",
+   "email": "mardias.mota8@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -54,7 +55,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/19fe6bf93d28cc229595eae0660081ed.pdf",
    "secretario": "GUSTAVO DE VASCONCELOS FORTUNA",
    "prefeito": "VICTOR DE PAIVA LOPES",
-   "data_consulta": "2023-09-27"
+   "data_consulta": "2023-09-27",
+   "email": "gustavofortuna89@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +180,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/310210/4290e709aa54b833c2471502130af2c7.pdf",
    "secretario": "JULIA DIAS MOREIRA",
    "prefeito": "VICTOR DE PAIVA LOPES",
-   "data_consulta": "2025-02-21"
+   "data_consulta": "2025-02-21",
+   "email": "saude@altoriodoce.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -283,6 +286,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/e17514e120f227490aaec82c75b5db6e.pdf",
+   "secretario": "JESSICA GRAZIELLY DA CONCEICAO MESSIAS GABRIEL",
+   "prefeito": "VICTOR DE PAIVA LOPES",
+   "email": "jessicagrazy1859@yahoo.com.br",
+   "data_consulta": "2026-07-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/a141020e7f5de399afbde82e832a1d2e.pdf",
+   "secretario": "JESSICA GRAZIELLY DA CONCEICAO MESSIAS GABRIEL",
+   "prefeito": "VICTOR DE PAIVA LOPES",
+   "email": "jessicagrazy1859@yahoo.com.br",
+   "data_consulta": "2026-07-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -312,10 +345,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/9249b3162674e857752aa5acc5c9c959.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/99ba9243a8bc5f535bb6cf0e748fba77.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/9c5d30304bd6c27cde0610a4b9039eb3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/a141020e7f5de399afbde82e832a1d2e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/b65b193c72dca22d3bc2a48e8356d826.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/cb4d8a5f5d60027912bf43a5cc05e781.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/e17514e120f227490aaec82c75b5db6e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310210/f872bfc62180e05c6afb668ab98eb29d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

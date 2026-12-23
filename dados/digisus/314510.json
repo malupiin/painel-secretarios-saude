@@ -110,7 +110,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314510/44fa00e5271602343ad620d579e8ac7e.pdf",
    "secretario": "PATRICIA DE CASSIA MAIA",
    "prefeito": "JOSE ROBERTO RODRIGUES",
-   "data_consulta": "2024-07-17"
+   "data_consulta": "2024-07-17",
+   "email": "saude@novaresende.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -164,7 +165,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314510/6fe8f24fa864fc5cc3ad967487e2a1e4.pdf",
    "secretario": "ANDREIA MARIA DE SAO JOSE DOS REIS",
    "prefeito": "JOSE ROBERTO RODRIGUES",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "secretariadesaudenr@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novaresende.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,6 +383,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314510/ddd4bf686a5a360f9b559077b8f07330.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314510/e4707cd9f17054d68e6ba2c3426f3d0b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

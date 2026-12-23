@@ -154,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353210/3bebe24a839622ada4d04274527913d9.pdf",
    "secretario": "JANE MARTINS DOS SANTOS",
    "prefeito": "CRISTIANO ELEUTERIO SOARES DA SILVA",
-   "data_consulta": "2024-09-18"
+   "data_consulta": "2024-09-18",
+   "email": "saude@murutingadosul.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -402,7 +403,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@murutingadosul.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -461,6 +463,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353210/f6bf24276251cd1aa47c6f575de922d2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353210/f7008f847113d56dee99f901aa84d34f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

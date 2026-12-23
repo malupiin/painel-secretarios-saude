@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316670/1ff173b30498a52e2070955e57ed6ef2.pdf",
    "secretario": "ANA CELIA ALBANI SOUZA FREITAS",
    "prefeito": "IRAN PACHECO CORDEIRO",
-   "data_consulta": "2024-02-28"
+   "data_consulta": "2024-02-28",
+   "email": "veronica-vvg@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316670/ee193bad9deff23ea24b24279bedfc5e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316670/f7aa3f56c73f66381586666bba254347.pdf"
  ],
- "atualizado_em": "2026-12-15T19:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

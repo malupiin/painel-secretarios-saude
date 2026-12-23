@@ -264,7 +264,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@torredepedra.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -312,6 +313,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355465/e586aa57b95ada720c196825f89f0e9e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355465/eba0b42fac420c8570057b9f3d04b02c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:22",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:44",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

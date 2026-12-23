@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313170/75e786f48dd335f3a6e012507d955bcb.pdf",
    "secretario": "ELIANA MARIA TORRES HORTA GUERRA LAGE",
    "prefeito": "MARCO ANTONIO LAGE",
-   "data_consulta": "2022-10-07"
+   "data_consulta": "2022-10-07",
+   "email": "eliana.lage@itabira.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -150,7 +151,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313170/0371453de8e6392d0d9f2bb254b77eb0.pdf",
    "secretario": "CLARISSA SANTOS LAGES",
    "prefeito": "MARCO ANTONIO LAGE",
-   "data_consulta": "2024-03-20"
+   "data_consulta": "2024-03-20",
+   "email": "clarissa.lages@itabira.mg.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -370,7 +372,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "andressa.muzzi@itabira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,6 +432,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313170/f40d1c7a28861a468766925c9e3a0250.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313170/f42f6f5045aa8d41e89656b58f83ce7f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

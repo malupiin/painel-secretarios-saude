@@ -170,7 +170,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311100/841679ccc750578c854203116f4f5751.pdf",
    "secretario": "CLANDER BASSOTTO DE ANDRADE",
    "prefeito": "MARCO ANTONIO MESSIAS FRANCO",
-   "data_consulta": "2024-07-23"
+   "data_consulta": "2024-07-23",
+   "email": "controleinterno@campestre.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -216,7 +217,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "planejamento@campestre.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -261,6 +263,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311100/f1ec36890159ec44a3098a421f6479e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311100/f493a6e0346af348f4a7a6f0327ed56b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

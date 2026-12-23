@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311660/43cded5b061ec3c7100db2cf51967b44.pdf",
    "secretario": "JOSE AUGUSTO SILVA COSTA",
    "prefeito": "REGINALDO DE FREITAS SANTOS",
-   "data_consulta": "2023-12-14"
+   "data_consulta": "2023-12-14",
+   "email": "secretariodesaudedeclaudiomg@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -102,7 +103,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311660/e6c14733d8d2bea15ec51034723e8a7e.pdf",
    "secretario": "REGINALDO TEIXEIRA SANTOS",
    "prefeito": "REGINALDO DE FREITAS SANTOS",
-   "data_consulta": "2024-03-06"
+   "data_consulta": "2024-03-06",
+   "email": "saude@claudio.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -118,7 +120,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311660/f7e30054a38d49b11cef3b44feb8de92.pdf",
    "secretario": "GERALDO LAZARO DOS SANTOS",
    "prefeito": "REGINALDO DE FREITAS SANTOS",
-   "data_consulta": "2024-09-16"
+   "data_consulta": "2024-09-16",
+   "email": "saude@claudio.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -142,7 +145,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311660/33d38991b4cfcf6e1ecc7a8379a683f9.pdf",
    "secretario": "LIZ MARIA ALVES DE FREITAS",
    "prefeito": "REGINALDO DE FREITAS SANTOS",
-   "data_consulta": "2025-02-13"
+   "data_consulta": "2025-02-13",
+   "email": "saude@claudio.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -312,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "annasaudeclaudio@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,6 +368,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311660/f420598bf2570be42330f2a97905f472.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311660/f7e30054a38d49b11cef3b44feb8de92.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

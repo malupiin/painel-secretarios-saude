@@ -86,7 +86,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353390/fc91733e934f85a66796d154b1c691fa.pdf",
    "secretario": "MARIA CLAUDIA VIEIRA MARCONDES LEMOS DE TOLEDO",
    "prefeito": "FERNANDO AUGUSTO CUNHA",
-   "data_consulta": "2023-07-26"
+   "data_consulta": "2023-07-26",
+   "email": "mclemos@olimpia.so.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353390/afdfa5069ac5d591f6227d22d274ce4a.pdf",
    "secretario": "FABRICIO HENRIQUE RAIMONDO",
    "prefeito": "FERNANDO AUGUSTO CUNHA",
-   "data_consulta": "2024-04-03"
+   "data_consulta": "2024-04-03",
+   "email": "gabinete@olimpia.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -174,7 +176,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353390/a0ac4e7064e5c5fcfdf4fe449972122f.pdf",
    "secretario": "MARCOS ROBERTO PAGLIUCO",
    "prefeito": "FERNANDO AUGUSTO CUNHA",
-   "data_consulta": "2024-11-10"
+   "data_consulta": "2024-11-10",
+   "email": "mrpagliuco@olimpia.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -346,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marcio.iquegami@olimpia.sp.gov.br"
   }
  ],
  "lidos": [
@@ -387,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353390/fc91733e934f85a66796d154b1c691fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353390/fedfccb7a96e712d6c063a4635349722.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

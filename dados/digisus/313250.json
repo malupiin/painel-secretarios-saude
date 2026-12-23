@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313250/f97c6b84d394c182a8840f3c780a1fe0.pdf",
    "secretario": "ANTONIO AFONSO DE ANDRADE",
    "prefeito": "LUIZ FERNANDO ALVES",
-   "data_consulta": "2023-09-25"
+   "data_consulta": "2023-09-25",
+   "email": "itasaude@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "aldapimenta@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -357,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313250/e60aa19375213a68ddb8f3525bebc4de.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313250/f97c6b84d394c182a8840f3c780a1fe0.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:59",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

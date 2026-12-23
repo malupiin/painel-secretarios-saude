@@ -154,7 +154,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316940/a6676ffa2421a27af6f17afb38b5dc0f.pdf",
    "secretario": "TERESA CRISTINA RABELO CORREA",
    "prefeito": "MARCELO CHAVES GARCIA",
-   "data_consulta": "2025-03-11"
+   "data_consulta": "2025-03-11",
+   "email": "smscontabilidade@trespontas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smscontabilidade@trespontas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -298,6 +300,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316940/d51efabbf0b782d1ec06d0c2b108ceae.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316940/e7a81e7bacde0abd07001e36c9f09a0f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:41",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -194,7 +194,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/315330/feeb9cbed3b37bd2a7e8ffc5810bb9af.pdf",
    "secretario": "MEIRE BORGES FARNEZI FERNANDES",
    "prefeito": "LAURO DE OLIVEIRA",
-   "data_consulta": "2025-01-03"
+   "data_consulta": "2025-01-03",
+   "email": "convenios@pk.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -216,7 +217,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@pk.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -262,6 +264,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/da6f47b8e1817e840caa338959671ffe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315330/fbe8412f9a15151c9c101bcc8bdc53b7.pdf"
  ],
- "atualizado_em": "2026-12-15T18:40",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

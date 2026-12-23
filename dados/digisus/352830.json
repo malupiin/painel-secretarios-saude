@@ -174,7 +174,8 @@
    "prefeito": "ALEXANDRE PAIVA BATELLO",
    "data_consulta": "2025-02-03",
    "formato": "exercicio",
-   "data_registro": "2025-02-03"
+   "data_registro": "2025-02-03",
+   "email": "ivan.peria@magda.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -208,7 +209,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "alexandre.batello@magda.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@magda.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +375,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352830/c269ff37e2baa5da4df0f914dffe7898.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352830/c54602e00803da4a70b91f1114af1b3f.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:45",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

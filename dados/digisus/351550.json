@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351550/e3f0708b4e0f37358b403ab50e9c0b34.pdf",
    "secretario": "IVAN PEDRO MARTINS VERONESI",
    "prefeito": "ANDRÉ GIOVANNI PESSUTO CANDIDO",
-   "data_consulta": "2025-02-26"
+   "data_consulta": "2025-02-26",
+   "email": "secretaria.saude@fernandopolis.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -612,7 +613,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jmpintoneto@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -688,6 +690,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351550/e1d8cf16d05040c469d18e4846b2e706.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351550/e77d3028c910d48bce76a1551c7b19b8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:19",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:14",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

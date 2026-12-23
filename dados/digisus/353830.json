@@ -190,7 +190,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353830/60089dd273d167224429df107de514c5.pdf",
    "secretario": "REGIANE GOMES BONINI ZARELLI",
    "prefeito": "ADRIANA CRIVELLI BIFFE",
-   "data_consulta": "2024-05-16"
+   "data_consulta": "2024-05-16",
+   "email": "usfpiquerobi@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "usfpiquerobi@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -387,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353830/fc88d7dd5bdc54d77e8c0b6e6461abdf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353830/fd0d294ccd2b186a49292071ac84d3ef.pdf"
  ],
- "atualizado_em": "2026-12-15T18:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

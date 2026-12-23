@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/f68f2da636dd4f20d282a142a6e4aff6.pdf",
    "secretario": "CLENIR SANI AVANZA",
    "prefeito": "JONES CAVAGLIERI",
-   "data_consulta": "2022-07-11"
+   "data_consulta": "2022-07-11",
+   "email": "cavanza@aracruz.es.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -277,6 +278,21 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/064efd88e9ded12f82c174fc8ee3b1f5.pdf",
+   "secretario": "ROSIANE SCARPATT TOFFOLI",
+   "prefeito": "LUIZ CARLOS COUTINHO",
+   "email": "rosiane.st@hotmail.com",
+   "data_consulta": "2026-09-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -289,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320060/a76a84c3c8e5d0d99bd35dada735f7ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320060/fad5477bc4ac900810b822e32427342e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/0217ea916c4edea62c555c25c9981dd1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/064efd88e9ded12f82c174fc8ee3b1f5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/1b34412563c737e2928343d298b61822.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/26d9fddb8562d09a286c4f3b724c0b8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/28f4c7a0cfc673ddcbf480da6c928ce7.pdf",
@@ -311,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/f216567e1a94b6d0b87238a3c259e2c8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320060/f68f2da636dd4f20d282a142a6e4aff6.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

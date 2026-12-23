@@ -222,7 +222,8 @@
    "prefeito": "HENRI HAJIME SATO",
    "data_consulta": "2025-05-22",
    "formato": "periodo",
-   "data_registro": "2025-05-22"
+   "data_registro": "2025-05-22",
+   "email": "financas@jandira.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -317,6 +318,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/7edf807f9f3575dd4edefb3060d7162a.pdf",
+   "secretario": "RICARDO ANTUNES RIBEIRO",
+   "prefeito": "HENRI HAJIME SATO",
+   "email": "saude@jandira.sp.gov.br",
+   "data_consulta": "2026-11-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-15",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/8433d0089a340e5644cc35a681185be1.pdf",
+   "secretario": "RICARDO ANTUNES RIBEIRO",
+   "prefeito": "HENRI HAJIME SATO",
+   "email": "saude@jandira.sp.gov.br",
+   "data_consulta": "2026-11-10",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -338,6 +369,8 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/4b16d01c410ed84c825b75224a6cdf84.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/5c619378cd13f84359a732d6cf9ec284.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/7e949e39dbc1e97145306365321b750f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/7edf807f9f3575dd4edefb3060d7162a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/8433d0089a340e5644cc35a681185be1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/85752c6136d6ad5c0763b5b421fabc1d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/a8478fb9de263929545961e3f2d8f950.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/ab235a2b3d9dd41e44f653081f85c0b2.pdf",
@@ -351,6 +384,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/f9c8d69c3d6954c3b5efc382b10b201d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352500/fb4df96d2a7caaba309612df328b693c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

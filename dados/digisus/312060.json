@@ -212,7 +212,8 @@
    "prefeito": "ILAERSON FERREIRA DE SOUZA",
    "data_consulta": "2024-11-19",
    "formato": "periodo",
-   "data_registro": "2024-11-19"
+   "data_registro": "2024-11-19",
+   "email": "jairo.ambientalconsultoria@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -236,7 +237,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "sms@prefeituradecrucilandia.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "pmcru@uai.com.br"
   }
  ],
  "lidos": [
@@ -385,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312060/f46b8008bde78a560063935d81911409.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312060/fdfbeb279a2ac1eadba14aa321ddffe8.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:36",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

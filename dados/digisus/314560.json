@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/88c82a7e9c55953194cc6c9dd3d899bd.pdf",
    "secretario": "LUCAS LASMAR DE MOURA COSTA RESENDE",
    "prefeito": "CRISTINE LASMAR DE MOURA RESENDE",
-   "data_consulta": "2022-12-27"
+   "data_consulta": "2022-12-27",
+   "email": "saude@oliveira.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -162,7 +163,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/fc11e50101d03516efe6e3865b6e58a5.pdf",
    "secretario": "NONATA ELISANGELA DAS DORES NETO",
    "prefeito": "CRISTINE LASMAR DE MOURA RESENDE",
-   "data_consulta": "2025-03-31"
+   "data_consulta": "2025-03-31",
+   "email": "saude@oliveira.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "julianateixeirasecretaria@gmail.com"
   }
  ],
  "lidos": [
@@ -317,6 +320,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/e5dd3a06bba579f550c0e68c66e1c670.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314560/fc11e50101d03516efe6e3865b6e58a5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

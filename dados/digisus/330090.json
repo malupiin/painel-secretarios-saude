@@ -152,7 +152,8 @@
    "periodo_ref": [
     "2023-05-01",
     "2023-07-31"
-   ]
+   ],
+   "email": "leidimaratie@bol.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -474,7 +475,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@prefeituradecambuci.rj.gov.br"
   }
  ],
  "lidos": [
@@ -513,6 +515,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330090/e71dc89e12bbeb28ffbdde4f273b0102.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330090/fd601ae7350acb85f56db710d1ce8c4f.pdf"
  ],
- "atualizado_em": "2026-12-15T14:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:52",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

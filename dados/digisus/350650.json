@@ -174,7 +174,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350650/5d45cf7aab463dc2a58203c3553d2d4f.pdf",
    "secretario": "CASSIA RITA SANTANA CELESTINO",
    "prefeito": "LEANDRO MAFFEIS MILANI",
-   "data_consulta": "2025-02-20"
+   "data_consulta": "2025-02-20",
+   "email": "secsaude@birigui.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secsaude@birigui.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaude@birigui.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -390,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@birigui.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -449,6 +453,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350650/eaad80b640b7388c03b703d20438c1f0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350650/f5da728ac45e83738d94d1f271e89473.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:13",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

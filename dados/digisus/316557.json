@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/bbd93f7ff00606adf398f41a79f6af37.pdf",
    "secretario": "CECILIA PEREIRA DA SILVA ARAUJO",
    "prefeito": "ADEMILSON LOPES DA SILVEIRA",
-   "data_consulta": "2025-03-17"
+   "data_consulta": "2025-03-17",
+   "email": "samaral@micropic.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -204,7 +205,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "daphinenascimento@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -274,7 +276,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@senadoramaral.mg.gov.br"
   }
  ],
  "lidos": [
@@ -309,6 +312,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/d1c0cb2c339892c2d0f0cb7bb1f4f1be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316557/fe6faf10714495d72f89121503a17a25.pdf"
  ],
- "atualizado_em": "2026-12-15T18:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

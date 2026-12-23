@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355385/4dc35dcc2476f59e3fdf02bd2eccf53b.pdf",
    "secretario": "DANIELA DA SILVA BARROS",
    "prefeito": "RUBENS CARLOS SOUTO DE BARROS",
-   "data_consulta": "2023-06-13"
+   "data_consulta": "2023-06-13",
+   "email": "saude@taquarivai.so.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -184,7 +185,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355385/8ec53a3505647a9dcf69b2559ea815ab.pdf",
    "secretario": "LUCAS DE OLIVEIRA",
    "prefeito": "RUBENS CARLOS SOUTO DE BARROS",
-   "data_consulta": "2025-03-07"
+   "data_consulta": "2025-03-07",
+   "email": "saude@taquarivai.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -322,7 +324,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabfinancas@taquarivai.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -376,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355385/e2a8366d8b107c01eb53f0da9680e082.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355385/ea46563b5d4cf63d25111309dc970bf8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:24",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:25",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

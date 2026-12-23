@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353070/4a1f3ac30a2a9723b399049fbfb57f23.pdf",
    "secretario": "GILDO MARTINHO DE ARAUJO",
    "prefeito": "RODRIGO FALSETTI",
-   "data_consulta": "2023-08-17"
+   "data_consulta": "2023-08-17",
+   "email": "ss-contato@mogiguacu.sp.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -88,7 +89,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ss-secretario@mogiguacu.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -117,6 +119,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353070/85267d37d1d1d549a5749ad7b0029bb1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353070/ffb9d16026f748ea924fb0ca1b771dd7.pdf"
  ],
- "atualizado_em": "2026-12-15T19:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -198,7 +198,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311740/0331ee2aa4247e262cbaf7afb9084cca.pdf",
    "secretario": "ALESSANDRO PAULO LEMOS SANTOS",
    "prefeito": "SAMUEL LOPES DE LIMA",
-   "data_consulta": "2025-02-28"
+   "data_consulta": "2025-02-28",
+   "email": "saudeconceicodeipanema@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alessandra.fdk@gmail.com"
   }
  ],
  "lidos": [
@@ -390,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/de4ac7c37652f0cd0ef9d93ea860208d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311740/fe0b247cfe7d233c5d0202d40c479a5d.pdf"
  ],
- "atualizado_em": "2026-12-15T19:00",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

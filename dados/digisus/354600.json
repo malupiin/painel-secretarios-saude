@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354600/b5c823875ee142ca5d98da871937cb2c.pdf",
    "secretario": "ALAN CARLOS DE OLIVEIRA",
    "prefeito": "RENATO PAIVA COSTA",
-   "data_consulta": "2022-05-25"
+   "data_consulta": "2022-05-25",
+   "email": "contabilidadesanta@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "taticlaus@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,6 +357,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354600/f718a74cad40d511604ece96fcdcc212.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354600/f9a2b518c18d673050dbaacaa9bdf424.pdf"
  ],
- "atualizado_em": "2026-12-15T18:20",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:43",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

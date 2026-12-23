@@ -80,7 +80,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330280/b666f803907958f82dbdb55181a4180a.pdf",
    "secretario": "ERNANDES DE OLIVEIRA SOUZA FILHO",
    "prefeito": "JORGE HENRIQUE COSTA DE OLIVEIRA",
-   "data_consulta": "2024-03-14"
+   "data_consulta": "2024-03-14",
+   "email": "saude.sms@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -128,7 +129,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330280/1537796bc54adec38af7f1cafc2a09e5.pdf",
    "secretario": "JUAREZ DE SOUZA PEREIRA",
    "prefeito": "JORGE HENRIQUE COSTA DE OLIVEIRA",
-   "data_consulta": "2024-06-03"
+   "data_consulta": "2024-06-03",
+   "email": "saudemendes.sms@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "fundosms@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -362,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330280/edb93618d2b3d1ace1ac16c53f40cd26.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330280/f88a9fa45a8a237fc9137ead7c1dfb59.pdf"
  ],
- "atualizado_em": "2026-12-15T18:45",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:34",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

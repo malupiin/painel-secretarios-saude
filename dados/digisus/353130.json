@@ -216,7 +216,8 @@
    "prefeito": "MARIA HELENA AGUIAR RETTONDINI",
    "data_consulta": "2025-03-06",
    "formato": "periodo",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "financas@montealto.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@montealto.sp.gov.br"
   }
  ],
  "lidos": [
@@ -377,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353130/e1ffb41ad608a391bb193b01ea911685.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353130/f60f4f3f1015225ee0703ff879fbe351.pdf"
  ],
- "atualizado_em": "2026-12-15T18:55",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:46",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

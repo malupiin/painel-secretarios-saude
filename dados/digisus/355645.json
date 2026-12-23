@@ -148,7 +148,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355645/0e55ecae211e9c76ae9ce132bb2450b0.pdf",
    "secretario": "CAIO CEZAR ROCHA DOLFINI",
    "prefeito": "JOSUÉ SILVEIRA RAMOS",
-   "data_consulta": "2024-10-21"
+   "data_consulta": "2024-10-21",
+   "email": "saudeadminist@vargemgrandepta.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -212,7 +213,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355645/380418b7c12a1784ec6c8ba891031078.pdf",
    "secretario": "MARCUS VINICIUS PRATES CAMPOS",
    "prefeito": "JOSUÉ SILVEIRA RAMOS",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saudeadminist@vargemgrandepaulista.sp.go"
   },
   {
    "documento": "2º RDQA 2025",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudeadminist@vargemgrandepta.sp.gov"
   }
  ],
  "lidos": [
@@ -287,6 +290,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355645/cd6af9016dbf6411fa4fbdda1f054143.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355645/f75f70ebf782c3cd8d74bd73f9b65edc.pdf"
  ],
- "atualizado_em": "2026-12-15T18:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

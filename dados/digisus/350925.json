@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350925/38789a4017c1ec4057571861eb35f280.pdf",
    "secretario": "ELTHON RODRIGUES DE OLIVEIRA",
    "prefeito": "LUIZ HENRIQUE KOGA",
-   "data_consulta": "2022-05-12"
+   "data_consulta": "2022-05-12",
+   "email": "contabilidade@cajati.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -14,7 +15,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350925/f9f9f2c694366a18067ff6c66c1593ce.pdf",
    "secretario": "ANDERSON AUGUSTO CARVALHO MOURA",
    "prefeito": "LUIZ HENRIQUE KOGA",
-   "data_consulta": "2023-02-28"
+   "data_consulta": "2023-02-28",
+   "email": "andersonaacm@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -152,7 +154,8 @@
    "prefeito": "LUIZ HENRIQUE KOGA",
    "data_consulta": "2025-06-24",
    "formato": "periodo",
-   "data_registro": "2025-06-24"
+   "data_registro": "2025-06-24",
+   "email": "contabilidade@cajati.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -246,7 +249,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@cajati.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -307,6 +311,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350925/f19d2e1a34633af4d3edaf286c5fb01f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350925/f9f9f2c694366a18067ff6c66c1593ce.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:16",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

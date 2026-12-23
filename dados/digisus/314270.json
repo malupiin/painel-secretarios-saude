@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314270/7d9684907accb503d263ef8c5c4634c0.pdf",
    "secretario": "WANESSA SANTOS PEREIRA",
    "prefeito": "FREDSON LOPES FRANCA",
-   "data_consulta": "2023-08-30"
+   "data_consulta": "2023-08-30",
+   "email": "pereira.wanessa@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -266,7 +267,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314270/90adcd4b2df4cfd33d68455118c5055e.pdf",
    "secretario": "DANIEL AGUIAR MONTALVAO",
    "prefeito": "FREDSON LOPES FRANCA",
-   "data_consulta": "2025-04-15"
+   "data_consulta": "2025-04-15",
+   "email": "tesouraria@montalvania.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -402,7 +404,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@montalvania.mg.gov.br"
   }
  ],
  "lidos": [
@@ -446,6 +449,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314270/eac27e3e44dc1197a0df52385b2fdd71.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314270/ee41d1968760ff0f30560d4c245e8611.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:24",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

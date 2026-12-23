@@ -132,7 +132,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330630/b32aa5a2f6883b6f2b91fe06355d67a7.pdf",
    "secretario": "MARIA DA CONCEICAO DE SOUZA ROCHA",
    "prefeito": "ANTONIO FRANCISCO NETO",
-   "data_consulta": "2025-03-28"
+   "data_consulta": "2025-03-28",
+   "email": "gs.sms@epdvr.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.smsvr@gmail.com"
   }
  ],
  "lidos": [
@@ -340,6 +342,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330630/f529251591fe10c1bb40570fae734385.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330630/f64f22f4f55a80fc43dca325f19ea683.pdf"
  ],
- "atualizado_em": "2026-12-15T19:25",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:52",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

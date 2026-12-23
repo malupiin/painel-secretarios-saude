@@ -12,7 +12,8 @@
    "periodo_ref": [
     "2022-01-01",
     "2022-04-30"
-   ]
+   ],
+   "email": "gabinete@divisaalegre.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -34,7 +35,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312235/8b160a723cea4adbb4e438e36a300c60.pdf",
    "secretario": "MISLENE TARGINO REMIGIO",
    "prefeito": "MARCELO OLEGARIO SOARES",
-   "data_consulta": "2022-05-31"
+   "data_consulta": "2022-05-31",
+   "email": "smsdivisaalegre@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -70,7 +72,8 @@
    "prefeito": "ADEMIR ALVES",
    "data_consulta": "2023-10-10",
    "formato": "periodo",
-   "data_registro": "2023-10-10"
+   "data_registro": "2023-10-10",
+   "email": "smsdivisaalegre@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -428,7 +431,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "danielysposito@gmail.com"
   }
  ],
  "lidos": [
@@ -474,6 +478,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312235/dfa89ba5bb1960d2f038e8c5f21052ca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312235/fbfb41a3537b22dc170b155376ac358c.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

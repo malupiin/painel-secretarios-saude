@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313880/0ddf3ca46b1380127c824d5731aaadaf.pdf",
    "secretario": "JUSSARA KARINA CUNHA MARQUES ALMEIDA",
    "prefeito": "AGOSTINHO CARLOS OLIVEIRA",
-   "data_consulta": "2023-06-16"
+   "data_consulta": "2023-06-16",
+   "email": "saude@luz.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -128,7 +129,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313880/7ca5b58b5ffa289e67e8a5853bcd8f94.pdf",
    "secretario": "LUANA CARVALHO MENDES",
    "prefeito": "AGOSTINHO CARLOS OLIVEIRA",
-   "data_consulta": "2024-05-28"
+   "data_consulta": "2024-05-28",
+   "email": "saude@luz.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -146,7 +148,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/313880/a21f21c0f2e4ae62ff276cdf571bbc65.pdf",
    "secretario": "TIAGO DE OLIVEIRA REGINALDO",
    "prefeito": "AGOSTINHO CARLOS OLIVEIRA",
-   "data_consulta": "2025-03-13"
+   "data_consulta": "2025-03-13",
+   "email": "saude@luz.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -238,7 +241,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@luz.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -280,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@luz.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -329,6 +334,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313880/f30d733e67f16cb0d95453633b6f83a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313880/f98a67165704b2898f13ed9d57efba6f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:04",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:58",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

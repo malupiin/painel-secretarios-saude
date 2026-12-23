@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354190/3985e85f9a3c59441ea5542627e25ed0.pdf",
    "secretario": "MARILDA UCHOAS FERREIRA",
    "prefeito": "LAURINDO JOAQUIM DA SILVA GARCEZ",
-   "data_consulta": "2025-02-21"
+   "data_consulta": "2025-02-21",
+   "email": "saude@queluz.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@queluz.sp.gov.br"
   }
  ],
  "lidos": [
@@ -414,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354190/ece9cefbd6cdd3206a90ce78a5725e42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354190/fad6e9abe02538fca90530ae89e31b82.pdf"
  ],
- "atualizado_em": "2026-12-15T18:57",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:48",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

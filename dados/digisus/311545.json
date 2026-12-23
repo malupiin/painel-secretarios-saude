@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311545/226307af7028b881121759f9723d98e3.pdf",
    "secretario": "WANDERSON CANDIDO CHAGAS",
    "prefeito": "MARIA JOSE DE OLIVEIRA",
-   "data_consulta": "2024-01-26"
+   "data_consulta": "2024-01-26",
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -357,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311545/d725403e3d319a7e0bbbfe0379faf041.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311545/de95eb50484aaabf0004d6a21b191c6a.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:56",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

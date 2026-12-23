@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312640/0b3471564deef72fdd9b44b4f4c15f8d.pdf",
    "secretario": "EDIEGE OLIVEIRA DE MORAES",
    "prefeito": "CLAUDIO GARCIA MACIEL",
-   "data_consulta": "2023-03-27"
+   "data_consulta": "2023-03-27",
+   "email": "contabilidade@fortunademinas.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -190,7 +191,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidade@fortunademinas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@fortunademinas.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312640/e6c8ab92566138ebbf98763ae7020932.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312640/e9a11c20710b3555cbf6714aacccb78d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:23",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

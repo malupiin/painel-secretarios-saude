@@ -150,7 +150,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/354530/3e9021a5fb1823fe5be8cf6b58b155fb.pdf",
    "secretario": "ROBERTSON MAGALHAES JORDAO",
    "prefeito": "MATHEUS MARUM DE CAMPOS",
-   "data_consulta": "2025-03-21"
+   "data_consulta": "2025-03-21",
+   "email": "secretariadesaude@saltodepirapora.sp.gov"
   },
   {
    "documento": "1º RDQA 2025",
@@ -220,7 +221,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariadesaude@saltodepirapora.sp.gov"
   },
   {
    "documento": "3º RDQA 2025",
@@ -294,6 +296,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/ebfe437d06e2630a17940da9c3dec459.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354530/faee39633beaff462884e6c53a954b78.pdf"
  ],
- "atualizado_em": "2026-12-15T18:54",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

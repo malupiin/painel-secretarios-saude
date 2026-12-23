@@ -8,7 +8,8 @@
    "prefeito": "ERICA MARIA LEAO COSTA",
    "data_consulta": "2022-06-07",
    "formato": "exercicio",
-   "data_registro": "2022-06-07"
+   "data_registro": "2022-06-07",
+   "email": "saudefundo@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudefundo@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311995/f3e53d8abc482f32bc7c04db9732ba2a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311995/f5a58f21b8d5ffcb07871e6d981e4b2c.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

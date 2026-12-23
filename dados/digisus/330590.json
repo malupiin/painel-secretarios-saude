@@ -164,7 +164,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/330590/f2464036e2d4ccd841a6e57d4b8176ae.pdf",
    "secretario": "ANTONIO CARLOS DE AZEVEDO",
    "prefeito": "RODRIGO FREIRE VIANA",
-   "data_consulta": "2025-03-24"
+   "data_consulta": "2025-03-24",
+   "email": "smsaude@trajanodemoraes.rj.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "abjanacunhaguzzo@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,6 +374,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330590/f2eadaa4912d1d1917b05cc7e452cfbe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330590/f518ec97da1e62e0466400eaa5ade36c.pdf"
  ],
- "atualizado_em": "2026-12-15T18:13",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:35",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

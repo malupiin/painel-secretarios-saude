@@ -168,7 +168,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355600/36421162fa4ee25aa12745f06434f879.pdf",
    "secretario": "CRISTINA CAMARGO",
    "prefeito": "ALCEMIR CÁSSIO GRÉGGIO",
-   "data_consulta": "2025-04-03"
+   "data_consulta": "2025-04-03",
+   "email": "financas@urupes.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cintia.ferrarezi@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355600/f26e29742c30055c94eff572cbb8ee4e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355600/fc91b7d894413ff7ce3b14c0076db7ba.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

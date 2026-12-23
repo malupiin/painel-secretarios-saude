@@ -16,7 +16,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316140/c9e529d2293488621b2d06b61321c9e2.pdf",
    "secretario": "MARLENE DE FATIMA PEREIRA PEDROSA",
    "prefeito": "WALACE FERREIRA PEDROSA",
-   "data_consulta": "2022-09-02"
+   "data_consulta": "2022-09-02",
+   "email": "smsaude.saofranciscodogloria@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saofranciscodogloria.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316140/e8c4107e4f19ddbebe2eb9c17f112a2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316140/ed82e4e431948a4bac0662c26daf6324.pdf"
  ],
- "atualizado_em": "2026-12-15T18:38",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:50",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

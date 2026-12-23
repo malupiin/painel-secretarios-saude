@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311260/f56f282fda81dd52220f4c7481a0f876.pdf",
    "secretario": "GIOVANI MAFIOLETI",
    "prefeito": "CLEIDIMAR ZANOTTO",
-   "data_consulta": "2023-09-16"
+   "data_consulta": "2023-09-16",
+   "email": "saude@capinopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -160,7 +161,8 @@
    "prefeito": "CLEIDIMAR ZANOTTO",
    "data_consulta": "2025-07-02",
    "formato": "periodo",
-   "data_registro": "2025-07-02"
+   "data_registro": "2025-07-02",
+   "email": "saude@capinopolis.mg.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -254,7 +256,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@capinopolis.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -282,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@capinopolis.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -331,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311260/f0942950a64771f968deb638a46072f5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311260/f56f282fda81dd52220f4c7481a0f876.pdf"
  ],
- "atualizado_em": "2026-12-15T17:58",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

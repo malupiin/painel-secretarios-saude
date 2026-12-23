@@ -30,7 +30,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353470/4cabacdd63f861a7492b91fccb2e804d.pdf",
    "secretario": "DONAY DA SILVA JACINTHO NETO",
    "prefeito": "LUCAS POCAY ALVES DA SILVA",
-   "data_consulta": "2024-11-08"
+   "data_consulta": "2024-11-08",
+   "email": "donayneto@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -46,7 +47,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353470/88ab2d1065ed43135af251cac204c7c3.pdf",
    "secretario": "CAIO CESAR DE ALMEIDA LIMA",
    "prefeito": "LUCAS POCAY ALVES DA SILVA",
-   "data_consulta": "2024-11-08"
+   "data_consulta": "2024-11-08",
+   "email": "smde.pmo@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -112,7 +114,8 @@
    "prefeito": "LUCAS POCAY ALVES DA SILVA",
    "data_consulta": "2025-03-28",
    "formato": "periodo",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "smde.pmo@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -166,7 +169,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smde.pmo@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -205,6 +209,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353470/e917ecae9806d341b56d6d6197fa5a4b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353470/fbe685c43dbc7a8cd7b53a9c794dda1e.pdf"
  ],
- "atualizado_em": "2026-12-15T18:56",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:47",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

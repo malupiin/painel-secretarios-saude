@@ -217,11 +217,41 @@
    ]
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311210/eef3821862c10575fba17eb60f59fc0c.pdf",
+   "secretario": "ELIZABETE GOMES DA SILVA",
+   "prefeito": "DI¿GENIS DA SILVA MIRANDA",
+   "email": "caparao.sms@gmail.com",
+   "data_consulta": "2026-03-25",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-11-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/83752dd45e1ba9d12a0dea300607a6f8.pdf",
    "secretario": "ELIZABETE GOMES DA SILVA",
    "prefeito": "DI¿GENIS DA SILVA MIRANDA",
+   "data_consulta": "2026-06-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/1dd29f46dd3f7b245c8fbf5d6403698d.pdf",
+   "secretario": "ELIZABETE GOMES DA SILVA",
+   "prefeito": "DI¿GENIS DA SILVA MIRANDA",
+   "email": "caparao.sms@gmail.com",
    "data_consulta": "2026-06-29",
    "formato": "periodo",
    "data_registro": "2026-04-30",
@@ -253,7 +283,9 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311210/654c5863b2dc45b5cf6744d68cc6a238.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311210/7f937c40978ece22659475345bd12ab6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311210/9f2639cebfcedc66ba91806cf687093a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/311210/eef3821862c10575fba17eb60f59fc0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/103a1449dd7ae6fb5b3910558af95e60.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/1dd29f46dd3f7b245c8fbf5d6403698d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/2dab3f3869b9e480cedd2fe9f49c6d53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/30e66cb853fbf07bbcdff62910b666b3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/48a3d97c0ac3289fbe57deaf30f8e5e0.pdf",
@@ -273,6 +305,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/eae421f238fc4eac101e3c0f84a1db82.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/311210/f7dc8f0ed744b833af3c739aaea93264.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

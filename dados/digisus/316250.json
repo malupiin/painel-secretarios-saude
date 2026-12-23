@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/316250/6deff817b2ae5c8b0ef6321c52f06c27.pdf",
    "secretario": "RENE MARCOS FERNANDES",
    "prefeito": "NIVALDO JOSE DE ANDRADE",
-   "data_consulta": "2025-04-04"
+   "data_consulta": "2025-04-04",
+   "email": "gabinete.saude@saojoaodelrei.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -150,7 +151,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "contabilomessias@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -234,7 +236,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "maradanieladeoliveira@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -321,6 +324,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316250/fa947c586afb5281ca68af9e113dd2a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316250/fc9929d0faed46682edee4e99e6bfa1b.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

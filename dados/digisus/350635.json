@@ -46,7 +46,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350635/072f689c12b8210e90300f9e81a4033a.pdf",
    "secretario": "JANICE DA SILVA SANTOS",
    "prefeito": "CAIO ARIAS MATHEUS",
-   "data_consulta": "2023-12-08"
+   "data_consulta": "2023-12-08",
+   "email": "janice_6176@bertioga.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/350635/4ef408300108c1d5db070d43875a81e0.pdf",
    "secretario": "REBECA RIBEIRO BARUFI ORECHOWSKI",
    "prefeito": "CAIO ARIAS MATHEUS",
-   "data_consulta": "2025-03-22"
+   "data_consulta": "2025-03-22",
+   "email": "financeirossbertioga@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +328,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financeirossbertioga@gmail.com"
   }
  ],
  "lidos": [
@@ -364,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350635/f76c53fde9c8980bb659e21502d694ca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350635/fd7060b9a44e278a36701aceed16f5c8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:27",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:54",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

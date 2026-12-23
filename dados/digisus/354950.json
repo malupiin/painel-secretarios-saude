@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354950/3e7f174a39ccba0c14a0654492418955.pdf",
    "secretario": "FLAVIA VELUCI RODRIGUES",
    "prefeito": "PAULO CESAR LOPES DO NASCIMENTO",
-   "data_consulta": "2022-07-07"
+   "data_consulta": "2022-07-07",
+   "email": "saudesjbv@sjbelavista.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaudesjbv@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -284,7 +286,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alinelionibrando@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -332,6 +335,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354950/e7d999366c55ceed722a3051ecbeff92.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354950/f6aee5aaa7473dcff7ce54870527018d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:26",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:20",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

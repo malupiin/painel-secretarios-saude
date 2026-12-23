@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330430/58e71da6b87a64af010b99f6129e2735.pdf",
    "secretario": "CINTIA MACHADO SOUTO",
    "prefeito": "LEANDRO PEREIRA NETTO",
-   "data_consulta": "2025-06-06"
+   "data_consulta": "2025-06-06",
+   "email": "saude@riobonito.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -14,7 +15,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330430/fd123d33a4bd9d81dabda200a20ad7d2.pdf",
    "secretario": "ROSANE MENDES DE MELLO TINOCO",
    "prefeito": "LEANDRO PEREIRA NETTO",
-   "data_consulta": "2025-06-06"
+   "data_consulta": "2025-06-06",
+   "email": "saude@riobonito.rj.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -30,7 +32,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330430/7c71cf62dac894a7cab0fedcf32db819.pdf",
    "secretario": "RODRIGO ABREU DE SOUZA SALAZAR",
    "prefeito": "LEANDRO PEREIRA NETTO",
-   "data_consulta": "2025-06-06"
+   "data_consulta": "2025-06-06",
+   "email": "smsriobonito@riobonito.rj.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -294,7 +297,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@riobonito.rj.gov.br"
   }
  ],
  "lidos": [
@@ -329,6 +333,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330430/ef923fc8536592b925df26b38af1dc64.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330430/fd123d33a4bd9d81dabda200a20ad7d2.pdf"
  ],
- "atualizado_em": "2026-12-15T18:15",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:51",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

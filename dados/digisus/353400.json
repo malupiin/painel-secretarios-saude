@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/353400/2b31cdbefd48b7b613bc0a0ecb39b867.pdf",
    "secretario": "LILIANA VOLPINI VILERA",
    "prefeito": "FABRICIO PIRES DE CARVALHO",
-   "data_consulta": "2025-03-23"
+   "data_consulta": "2025-03-23",
+   "email": "overdesaude@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ondaverde.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,6 +391,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353400/d9f793c21a4a65f74ae290385db47db7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353400/eef90174280d0b11b8aa5f0aacd2444f.pdf"
  ],
- "atualizado_em": "2026-12-15T19:34",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:04",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

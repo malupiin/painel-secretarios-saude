@@ -208,7 +208,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@raposos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@raposos.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -373,6 +375,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315390/f31b1dc83f24b3520360a93bca7a9070.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315390/fbeb222c1a091f84b93b27cdd03d8a36.pdf"
  ],
- "atualizado_em": "2026-12-15T18:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:49",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

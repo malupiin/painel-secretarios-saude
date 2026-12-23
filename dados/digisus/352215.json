@@ -62,7 +62,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352215/1c73464179450c9a240d4f97e14b4b9f.pdf",
    "secretario": "MERENILCE DIAS DE OLIVEIRA",
    "prefeito": "ANTONIO CARLOS TRANNIN",
-   "data_consulta": "2023-07-04"
+   "data_consulta": "2023-07-04",
+   "email": "meireeoliveira@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -154,7 +155,8 @@
    "prefeito": "ANTONIO CARLOS TRANNIN",
    "data_consulta": "2024-06-14",
    "formato": "exercicio",
-   "data_registro": "2024-06-14"
+   "data_registro": "2024-06-14",
+   "email": "saudeitaoca@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -170,7 +172,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352215/9faea64b5f9209850bd13fc721ab0f58.pdf",
    "secretario": "ANDREIA MACIEL DE PONTES DOS REIS",
    "prefeito": "ANTONIO CARLOS TRANNIN",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "saudeitaoca@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -388,7 +391,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude.itaoca@yahoo.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -445,6 +449,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352215/fadfe295ef02bfc66bba0711b6d0c177.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352215/ff7ed32e456a9ee34c3f4ad9ca436361.pdf"
  ],
- "atualizado_em": "2026-12-15T18:49",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

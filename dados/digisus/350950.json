@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/6d23af5178a8789493c0f2fef378d2c1.pdf",
    "secretario": "CARMINO ANTONIO DE SOUZA",
    "prefeito": "JONAS DONIZETTE FERREIRA",
-   "data_consulta": "2022-05-04"
+   "data_consulta": "2022-05-04",
+   "email": "carmino@unicamp.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -226,7 +227,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.gabinete@campinas.sp.gov.br"
   }
  ],
  "lidos": [
@@ -257,6 +259,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/dbb92530328a199e53ee92c524801eb3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/350950/f66334ffc506305e19890ccf16f6b0f5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:47",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T01:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

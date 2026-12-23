@@ -302,7 +302,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "italvasaude@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -385,6 +386,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330205/fd36c31debd92d1c263281107b1f999f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/330205/ff0518db7f7a59aa003a29beb00837f8.pdf"
  ],
- "atualizado_em": "2026-12-15T18:11",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:32",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

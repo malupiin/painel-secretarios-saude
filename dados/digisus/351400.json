@@ -222,7 +222,8 @@
    "prefeito": "ANTONIO CARLOS DE MATTOS SANTOS",
    "data_consulta": "2025-02-06",
    "formato": "exercicio",
-   "data_registro": "2025-02-06"
+   "data_registro": "2025-02-06",
+   "email": "diretoriaubs@dobrada.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "diretoriaubs@dobrada.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,6 +390,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351400/f089f52c48ec73e70c4219756c9d9705.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351400/f2d69cea13ddf064b5a36baf004d7f0d.pdf"
  ],
- "atualizado_em": "2026-12-15T18:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

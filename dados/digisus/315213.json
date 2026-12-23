@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315213/dec582baf54e71f682f2985dae471c89.pdf",
    "secretario": "FLAVIA APARECIDA RAMOS OLIVEIRA",
    "prefeito": "JOSÉ GERALDO ALVES DE ALMEIDA",
-   "data_consulta": "2023-03-31"
+   "data_consulta": "2023-03-31",
+   "email": "flaviaaro@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -184,7 +185,8 @@
    "prefeito": "JOSÉ GERALDO ALVES DE ALMEIDA",
    "data_consulta": "2025-01-31",
    "formato": "periodo",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "smspontochiquemg@yahoo.com"
   },
   {
    "documento": "RAG 2024",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "flaviaaro@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -408,6 +411,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315213/ec91d4dd3871a73da68bd448eaf183a9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/315213/ffad55be4ae2abb24de77bcc9830e7a5.pdf"
  ],
- "atualizado_em": "2026-12-15T18:07",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:02",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

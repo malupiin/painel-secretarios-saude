@@ -246,7 +246,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "teodoro_publicus@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -345,6 +346,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/995773e968521cee75e9a819387e7ab1.pdf",
+   "secretario": "HENRIQUE RAMOS DE SOUSA",
+   "prefeito": "NILO BARBUDA SOUTO",
+   "email": "teodoro_publicus@hotmail.com",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -372,6 +388,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/7ec130379d36b6c2fb721df743258703.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/831e205a021059d8ee6e5e31aae25aa1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/994af8342e51fd8a862f0e01bc2b7b40.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/995773e968521cee75e9a819387e7ab1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/a0d57969b9828454f8647e827e0deb81.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/a215791a6850e452ee0c7494c768bf35.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/a5e2bf4bb7d108b0744f0dbd3684af23.pdf",
@@ -384,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/ece37f2cfb0c4b479e39ef5a52def06e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313580/fe2021e0c03d8a80c4c8630c222baab9.pdf"
  ],
- "atualizado_em": "2026-12-15T19:05",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:28",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

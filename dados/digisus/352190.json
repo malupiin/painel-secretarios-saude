@@ -54,7 +54,8 @@
    "periodo_ref": [
     "2022-05-01",
     "2022-08-31"
-   ]
+   ],
+   "email": "contabilidade@itajobi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@itajobi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -380,7 +382,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itajobi.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -434,6 +437,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352190/ec4389865e58a7e2312e45e0ebd192bd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352190/f9ae93d399112c545e3f187e48cce266.pdf"
  ],
- "atualizado_em": "2026-12-15T18:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

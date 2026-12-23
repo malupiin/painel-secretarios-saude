@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313500/bc8d256ec839e9e1ae9a19dbb6ff45a3.pdf",
    "secretario": "ELAINE ROCHA DA SILVA",
    "prefeito": "MARCIO LIMA DE PAULA",
-   "data_consulta": "2023-10-02"
+   "data_consulta": "2023-10-02",
+   "email": "saude@jaguaracu.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -264,7 +265,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gelcimarinacio@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -312,6 +314,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313500/dd7276d845bee7d3ca0acea65f802047.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313500/f73f28487b899e43edcf5ccb2a413b26.pdf"
  ],
- "atualizado_em": "2026-12-15T18:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

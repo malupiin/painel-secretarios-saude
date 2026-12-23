@@ -70,7 +70,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310570/b45925915efbb215c39d5112494837ae.pdf",
    "secretario": "MARIA DE FATIMA NADIR",
    "prefeito": "FERNANDO JOS¿ CARNEIRO MAGALH¿ES",
-   "data_consulta": "2023-05-12"
+   "data_consulta": "2023-05-12",
+   "email": "contabilidade@barralonga.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -186,7 +187,8 @@
    "prefeito": "FERNANDO JOS¿ CARNEIRO MAGALH¿ES",
    "data_consulta": "2024-03-22",
    "formato": "exercicio",
-   "data_registro": "2024-03-22"
+   "data_registro": "2024-03-22",
+   "email": "fazenda@barralonga.mg.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -374,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "priscila198130@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -445,6 +448,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310570/f2da55220e3858f2212a4e690975e7f0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/310570/f4bc406dc908e1d7afba3d881990bb03.pdf"
  ],
- "atualizado_em": "2026-12-15T18:29",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

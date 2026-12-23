@@ -120,7 +120,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313470/1f92fc802386e2f518bba921b4016076.pdf",
    "secretario": "RONNY PATRICK ALMEIDA SANTOS",
    "prefeito": "VALDENIR PEREIRA DA SILVA JUNIOR",
-   "data_consulta": "2024-06-28"
+   "data_consulta": "2024-06-28",
+   "email": "ronnypas@live.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaudejacinto@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -341,6 +343,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313470/db38e67477612b4edecf2125fe1d8670.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313470/ff6362d2d93a3acd4cdbd6ce35df61d2.pdf"
  ],
- "atualizado_em": "2026-12-15T19:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:57",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

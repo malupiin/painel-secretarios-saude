@@ -160,7 +160,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/352590/32dcd09cf26ccdea032d6393fb4efc3f.pdf",
    "secretario": "TIAGO TEXERA",
    "prefeito": "LUIZ FERNANDO ARANTES MACHADO",
-   "data_consulta": "2025-02-20"
+   "data_consulta": "2025-02-20",
+   "email": "maviscaino@jundiai.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -222,7 +223,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smsgs@jundiai.sp.gov.br"
   }
  ],
  "lidos": [
@@ -252,6 +254,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/cc36338c5dcc7c8ed38777e4ed797497.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/352590/ff3f882c8537846189923bbf0621b197.pdf"
  ],
- "atualizado_em": "2026-12-15T18:50",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:40",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -178,7 +178,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/351910/31e13f78b97812d3f2389b55dee9156f.pdf",
    "secretario": "LARA FANTI",
    "prefeito": "ELI DONISETI CARDOSO",
-   "data_consulta": "2025-02-10"
+   "data_consulta": "2025-02-10",
+   "email": "larafanti@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@iacanga.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadde@iacanga.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,6 +385,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/ecdb80367170c367433a0647dfd5969f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351910/f7e856257105f9ddbfe83d00fcb7e3aa.pdf"
  ],
- "atualizado_em": "2026-12-15T18:16",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:39",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314090/271e173324fb03644ae2c1650c257eaf.pdf",
    "secretario": "JESSICA MONTEIRO RODRIGUES",
    "prefeito": "F¿BIO HENRIQUE GARDINGO",
-   "data_consulta": "2022-09-10"
+   "data_consulta": "2022-09-10",
+   "email": "saude@matipo.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -46,7 +47,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/314090/75211f34ef99b29ce73cbdffb56f9f7e.pdf",
    "secretario": "LUISA GALDINO GARDINGO",
    "prefeito": "F¿BIO HENRIQUE GARDINGO",
-   "data_consulta": "2023-04-14"
+   "data_consulta": "2023-04-14",
+   "email": "saude@matipo.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -228,7 +230,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "planejamento@matipo.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -256,7 +259,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaudematipo@gmail.com"
   }
  ],
  "lidos": [
@@ -288,6 +292,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314090/f7c29da1209f4251844e9aa741038940.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314090/ff0c40735c08bbf3914edad546e6df26.pdf"
  ],
- "atualizado_em": "2026-12-15T18:03",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:21",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -106,7 +106,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/4e11d9b7913f0ca9d59d0cababae7dd9.pdf",
    "secretario": "ROSANGELA APARECIDA DE OLIVEIRA",
    "prefeito": "FABIANO MAGELLA LUCAS DE CARVALHO",
-   "data_consulta": "2024-10-29"
+   "data_consulta": "2024-10-29",
+   "email": "saude@saogoncalodoabaete.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -327,6 +328,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/96f3732b053f38c6c188bb119c553723.pdf",
+   "secretario": "MIRIAN BIANCA COELHO",
+   "prefeito": "FABIANO MAGELLA LUCAS DE CARVALHO",
+   "email": "smsaudesgabaete@yahoo.com.br",
+   "data_consulta": "2026-11-12",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -355,6 +371,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/76e6e12e580563157424213bdcbe49f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/7a79527a971ec60c0098592902aac389.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/8a95b226025a4dc8490ab739ab00e2e4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/96f3732b053f38c6c188bb119c553723.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/bacdbfdc667724685bf8bc10fc87c3fa.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/be7dc309d43669876c6ef9be8b16c0e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/df4f4db7a7ee58e27224c53ad318fcf8.pdf",
@@ -363,6 +380,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/f63ba9b05cff0f05e6be29d07dd5da6f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/316170/fa2f0ecaa7741516ce6f0b781326e3d8.pdf"
  ],
- "atualizado_em": "2026-12-15T19:09",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:05",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

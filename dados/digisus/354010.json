@@ -375,6 +375,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-16",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/550b3905fa78c3a3e296ecf7a4ae9e12.pdf",
+   "secretario": "TAMIRIS TOMAZ DE CAMPOS BELISSIMO",
+   "prefeito": "GILHIARD HENRIQUE DE BORTOLI",
+   "email": "cspongai@bol.com.br",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/42d73b208aa9825b4f6cde255fe9ef2e.pdf",
+   "secretario": "TAMIRIS TOMAZ DE CAMPOS BELISSIMO",
+   "prefeito": "GILHIARD HENRIQUE DE BORTOLI",
+   "email": "cspongai@bol.com.br",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -397,8 +427,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/1d403d46018220ffa3abffe031b2d100.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/23f8572f467d02f88d48777316d00e0f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/28397e2264cb1cd12a3ca899b5e14738.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/42d73b208aa9825b4f6cde255fe9ef2e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/4a1f0b77a9cbb7059d7bf3e507eb4a34.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/4cf4c2f8358bb363a5f9c027c841dee9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/550b3905fa78c3a3e296ecf7a4ae9e12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/6030419e7005292a48334c179a77b432.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/7d2d4f81000ce9ba4ca972e90db8d7d2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/7f93eaa1b3512e1033a6c9c66c885396.pdf",
@@ -418,6 +450,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/e8f768bf2f42cd7f80f342a2b0c945b2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/354010/efff5d2765cb06e442845b7eff55cd9e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:36",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:06",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/d56b410346bc2a1f00be6e9d56f04dca.pdf",
    "secretario": "CRISTINA LEANDRO PEIXOTO TEIXEIRA",
    "prefeito": "JOAO BATISTA DA CRUZ",
-   "data_consulta": "2023-11-30"
+   "data_consulta": "2023-11-30",
+   "email": "saude@imbedeminas.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -351,11 +352,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/f0f46bf6f315ebc3bc65f74151c5fbbf.pdf",
+   "secretario": "WHELLINTON PEIXOTO RODRIGUES",
+   "prefeito": "JOAO BATISTA DA CRUZ",
+   "email": "saude@imbedeminas.mg.gov.br",
+   "data_consulta": "2026-10-01",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-07",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/c128fb0f0bb8921d104aebfae3a4df35.pdf",
    "secretario": "WHELLINTON PEIXOTO RODRIGUES",
    "prefeito": "JOAO BATISTA DA CRUZ",
+   "data_consulta": "2026-10-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-19",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/751c62f7efeb16a45801d0e1d9cd1fd9.pdf",
+   "secretario": "WHELLINTON PEIXOTO RODRIGUES",
+   "prefeito": "JOAO BATISTA DA CRUZ",
+   "email": "saude@imbedeminas.mg.gov.br",
    "data_consulta": "2026-10-04",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -384,6 +415,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/536f700453a99f4b095e5121baafe9d9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/57abc32005aa975bb15d5d5d5fad90d8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/6c1c91b2ffdec6cbcf334a14baac370d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/751c62f7efeb16a45801d0e1d9cd1fd9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/77f39b6a5432e9f0fd1f51a8e796b060.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/7a3d06e6d730d9115c2dda56b05cf2c9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/7f20ec9bd30c40ec2c9954757dc0588e.pdf",
@@ -402,8 +434,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/d4a643180614fe3947961e8a4be79cf3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/d56b410346bc2a1f00be6e9d56f04dca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/e24d80c9ef21a004d7b9020913bdc3ef.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/ed91dc679e27858bf25f357b57cd0d6f.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/ed91dc679e27858bf25f357b57cd0d6f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/313055/f0f46bf6f315ebc3bc65f74151c5fbbf.pdf"
  ],
- "atualizado_em": "2026-12-15T18:02",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:38",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

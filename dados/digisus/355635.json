@@ -182,7 +182,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/355635/0fa6638073721bc4705913bfc471db9f.pdf",
    "secretario": "JUSSARA PEREIRA DE ANDRADE",
    "prefeito": "LEODECIO ALVES DE LIMA",
-   "data_consulta": "2025-06-18"
+   "data_consulta": "2025-06-18",
+   "email": "saude@vargem.sp.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -254,7 +255,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@vargem.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -380,7 +382,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@vargem.sp.gov.br"
   }
  ],
  "lidos": [
@@ -423,6 +426,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355635/f661347fc8e61fc83537a470751e7cde.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/355635/f96394d6ee8ce84b91a16b89cd21b9f4.pdf"
  ],
- "atualizado_em": "2026-12-15T19:39",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:10",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -174,7 +174,8 @@
    "prefeito": "JOSE ANTONIO PEREIRA",
    "data_consulta": "2025-03-19",
    "formato": "periodo",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "elciogm@embuguacu.sp.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@eg.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@eg.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -364,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351510/f2f3b7258ec3a9810fcbff69ba0a9b4e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351510/fac1aa751c973ab9c0267800abf87951.pdf"
  ],
- "atualizado_em": "2026-12-15T19:18",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

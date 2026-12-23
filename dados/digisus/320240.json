@@ -184,7 +184,8 @@
    "prefeito": "EDSON FIGUEIREDO MAGALHÃES",
    "data_consulta": "2024-11-18",
    "formato": "periodo",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "alessandra.gaigher@guarapari.es.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -401,6 +402,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/8e08f619d5daea26d74b033324d4142c.pdf",
+   "secretario": "LARISSA MARIA SANTORIO PEREIRA NICOLAU",
+   "prefeito": "RODRIGO LEMOS BORGES",
+   "email": "semsa@guarapari.es.gov.br",
+   "data_consulta": "2026-09-18",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -429,6 +445,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/6dc7be31f0db907e7544a488593b60fb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/7cd38208e6afe7ddae99d3d2c45cfd49.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/8643501b5f26fd45c727d6ef064a8190.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/8e08f619d5daea26d74b033324d4142c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/93e9d7f59dafafb6aee0ae4d7bf6fe37.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/9b62f50bccd91dd7e1dbeb05981e9e96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/a45afd00930bda196ea4d18710f31a37.pdf",
@@ -443,6 +460,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/e9426d781727308a43d19097dcd71e78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320240/ec89f318a44fa01a59e42a7e2b1ea7c1.pdf"
  ],
- "atualizado_em": "2026-12-15T18:10",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:30",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

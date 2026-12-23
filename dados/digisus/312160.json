@@ -22,7 +22,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/312160/e92156f1f8291abdfa5108ffc6ebe30b.pdf",
    "secretario": "WALLISON SILVA GONCALVES",
    "prefeito": "JUSCELINO BRASILIANO ROQUE",
-   "data_consulta": "2023-03-15"
+   "data_consulta": "2023-03-15",
+   "email": "finsaude@diamantina.mg.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -48,7 +49,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/49500112994f1a682e07e987245681cc.pdf",
    "secretario": "ALEXANDRE MAGNO LEITE DIAS",
    "prefeito": "JUSCELINO BRASILIANO ROQUE",
-   "data_consulta": "2023-06-19"
+   "data_consulta": "2023-06-19",
+   "email": "finsaude@diamantina.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -178,7 +180,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/63813fb3d86fa30b041cac90076b5b9f.pdf",
    "secretario": "LILIANY MARA SILVA CARVALHO",
    "prefeito": "JUSCELINO BRASILIANO ROQUE",
-   "data_consulta": "2025-03-27"
+   "data_consulta": "2025-03-27",
+   "email": "finsaude@diamantina.mg.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "finsaude@diamantina.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -381,6 +385,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/fc8b6898ea08fe31fd356b5fcab8f3a8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312160/feb53d5c750ec0572e9a09c7ef13e102.pdf"
  ],
- "atualizado_em": "2026-12-15T19:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-22T23:55",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

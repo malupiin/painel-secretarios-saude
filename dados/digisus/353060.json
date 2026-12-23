@@ -38,7 +38,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/8768043ca1247a9019077a3bf959d9d8.pdf",
    "secretario": "ZENO MORRONE JUNIOR",
    "prefeito": "CAIO C¿SAR MACHADO DA CUNHA",
-   "data_consulta": "2023-03-17"
+   "data_consulta": "2023-03-17",
+   "email": "secsaude@mogidascruzes.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -134,7 +135,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/7ce967b97eae464b71cb043225029998.pdf",
    "secretario": "WILLIAM SERGIO MAEKAWA HARADA",
    "prefeito": "CAIO C¿SAR MACHADO DA CUNHA",
-   "data_consulta": "2024-10-14"
+   "data_consulta": "2024-10-14",
+   "email": "secsaude@mogidascruzes.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -232,7 +234,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rebecabarufi@mogidascruzes.sp.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -279,6 +282,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/f3cafa7688e3945117b0d298f26ae285.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353060/ffec22feae712696c41aaf9566810ebf.pdf"
  ],
- "atualizado_em": "2026-12-15T19:33",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:03",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

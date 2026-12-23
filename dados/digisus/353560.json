@@ -158,7 +158,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/82f793ebe4aca9c93a6f676bc5bdd70c.pdf",
    "secretario": "BENEDITO ROMULO FONSECA JUNIOR",
    "prefeito": "VICTOR DE CASSIO MIRANDA",
-   "data_consulta": "2024-12-23"
+   "data_consulta": "2024-12-23",
+   "email": "rfonsecajr@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -266,7 +267,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.dir@paraibuna.sp.gov.br"
   }
  ],
  "lidos": [
@@ -300,6 +302,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/d623253d507851240853fd6bb99f6801.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/353560/fa0a61a9c32def17f9bd5b6f65c1362e.pdf"
  ],
- "atualizado_em": "2026-12-15T19:21",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:22",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

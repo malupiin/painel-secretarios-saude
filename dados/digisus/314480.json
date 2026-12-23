@@ -54,7 +54,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/73acf96da3b7b7dddb4228ae1a2f8e11.pdf",
    "secretario": "GUILHERME GONCALVES RICCIO",
    "prefeito": "JO¿O MARCELO DIEGUEZ PEREIRA",
-   "data_consulta": "2023-04-27"
+   "data_consulta": "2023-04-27",
+   "email": "gabinete.saude@pnl.mg.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -70,7 +71,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/79fcd13072be076331cd8fca278b540c.pdf",
    "secretario": "DIEGO GARZON HENRIQUE",
    "prefeito": "JO¿O MARCELO DIEGUEZ PEREIRA",
-   "data_consulta": "2023-06-12"
+   "data_consulta": "2023-06-12",
+   "email": "secsaude@pnl.mg.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -349,6 +351,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/f21cad517064c5f5cd959c814809c67b.pdf",
+   "secretario": "ALICE NETO FERREIRA DE ALMEIDA",
+   "prefeito": "JO¿O MARCELO DIEGUEZ PEREIRA",
+   "email": "contratossaude@pnl.mg.gov.br",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/7469ba44586fb26f7947766c9979aa13.pdf",
@@ -400,9 +417,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/e26caf6f9d926711281f48bd5c8eeff9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/e4b7230432d9467b04b977bb0eb01aac.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/ee08d7a07fed9f465d83d50f70b56a62.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/f21cad517064c5f5cd959c814809c67b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/f580c6dc6539879ca42ae3fca0605a30.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/314480/f5a3f324b13d6da26305e26a221fb397.pdf"
  ],
- "atualizado_em": "2026-12-15T19:06",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:01",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

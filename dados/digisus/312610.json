@@ -94,7 +94,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312610/2633b7836f65298a8693e72433a92637.pdf",
    "secretario": "LEANDRO PIMENTEL DA SILVA DOS SANTOS",
    "prefeito": "EUGÊNIO VILELA JÚNIOR",
-   "data_consulta": "2023-03-21"
+   "data_consulta": "2023-03-21",
+   "email": "vmarciagarcia@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "cpdsaudeformiga@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -390,7 +392,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariadesaudefga@gmail.com"
   }
  ],
  "lidos": [
@@ -429,6 +432,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312610/f49477eb1d9f1736f6381c34bd2e95e2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312610/fa8da4faf27674aa53dd7a2c600f8123.pdf"
  ],
- "atualizado_em": "2026-12-15T18:01",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:37",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

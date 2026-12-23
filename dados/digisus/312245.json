@@ -6,7 +6,8 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/98b116507cc2b38885a97ce942a14909.pdf",
    "secretario": "MARIANA SILVA PORTO",
    "prefeito": "EUVALDO GOBIRA ALVES",
-   "data_consulta": "2022-07-19"
+   "data_consulta": "2022-07-19",
+   "email": "marianaporto2004@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -159,6 +160,36 @@
     "2025-08-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/6fb4332bf9178195cf42e081388ba878.pdf",
+   "secretario": "GERMANO LACERDA MAIER",
+   "prefeito": "EUDER DE LIMA ROSEMBERG MENDES",
+   "email": "smsdivisopolis@hotmail.com",
+   "data_consulta": "2026-11-14",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/4aae168d726bc89d779b9f682c55ea9b.pdf",
+   "secretario": "GERMANO LACERDA MAIER",
+   "prefeito": "EUDER DE LIMA ROSEMBERG MENDES",
+   "email": "smsdivisopolis@hotmail.com",
+   "data_consulta": "2026-04-07",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
@@ -172,14 +203,17 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/05d2be4ea658eb88fc2089fb0a51e54f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/1ce669b009b2d5161d2356f8ed4ddef0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/1fb1344cae0728d911c58ee34b24fee5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/4aae168d726bc89d779b9f682c55ea9b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/4c7e627280780ae31729707f253f5b1d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/5bedd53a1e71c9d2807f570cf0f3a76a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/62dac8a7eb2b37eafe8b142f6fff34a0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/6fb4332bf9178195cf42e081388ba878.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/98b116507cc2b38885a97ce942a14909.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/ba0233ce95059f0ba1161a7d03518c92.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/deaeb9d662816126186d1a6e2df47088.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/312245/f39e62dfd30488c73ddd771d54341a81.pdf"
  ],
- "atualizado_em": "2026-12-15T17:59",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:18",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }

@@ -118,7 +118,8 @@
    "prefeito": "LUIZ VANDERLEI MAGNUSSON",
    "data_consulta": "2024-11-22",
    "formato": "periodo",
-   "data_registro": "2024-11-22"
+   "data_registro": "2024-11-22",
+   "email": "saude10@conchal.sp.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -182,7 +183,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "dir_saude@conchal.sp.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -222,6 +224,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351220/df169f16761c0e966640624fb573cba8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/351220/f2e17696f4102cb895a75392bf993ac2.pdf"
  ],
- "atualizado_em": "2026-12-15T19:17",
- "versao_leitor": 2
+ "atualizado_em": "2026-12-23T00:17",
+ "versao_leitor": 2,
+ "ciclos_com_erro": []
 }
