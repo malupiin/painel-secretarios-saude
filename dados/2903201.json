@@ -1,0 +1,80 @@
+{
+ "municipio": "Barreiras",
+ "uf": "BA",
+ "ibge": "2903201",
+ "diarios": 844,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-06-10",
+ "periodos": [
+  {
+   "nome": "Larissa Gomes Barbosa",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-05-04",
+   "ultima_assinatura": "2026-06-09",
+   "n_publicacoes": 15,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2903201/2026-05-04/1ba5542d9d4f925be38e9118f933953de48e021e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2903201/2026-06-09/654f86e42fcc92c90f5caab247ca2c175e94c24c.pdf",
+   "data_entrada": "2026-05-04",
+   "data_saida": "2026-06-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-05-04",
+     "trecho": "da pelo e-mail: licitacaofms20@gmail.com. Barreiras-BA, 04 de maio de 2026. LARISSA GOMES BARBOSA – Secretária Municipal de Saúde. EXTRATO DO SEGUNDO TERMO",
+     "url": "https://data.queridodiario.ok.org.br/2903201/2026-05-04/1ba5542d9d4f925be38e9118f933953de48e021e.pdf"
+    },
+    {
+     "data": "2026-06-09",
+     "trecho": "letivo. Barreiras – Bahia, 09 de Junho de 2026. Larissa Gomes Barbosa Secretária Municipal de Saúde Portaria nº 34/2025 ",
+     "url": "https://data.queridodiario.ok.org.br/2903201/2026-06-09/654f86e42fcc92c90f5caab247ca2c175e94c24c.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Melchisedec Alves das Neves",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-05-29",
+   "ultima_assinatura": "2024-11-21",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 6,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2903201/2024-05-29/1ea18d25f3c5407d7b8f939ab232ee42214117e8.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2903201/2024-11-21/18da4b81fdc42eab710aa4247959a678e7148bc0.pdf",
+   "data_entrada": "2024-05-29",
+   "data_saida": "2024-11-21",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-05-29",
+     "trecho": "cia municipal/licitações. Publique-se em 29 de maio de 2024 . Melchisedec Alves das Neves Secretario Municipal de Saúde mailto:cpl@barreiras.b",
+     "url": "https://data.queridodiario.ok.org.br/2903201/2024-05-29/1ea18d25f3c5407d7b8f939ab232ee42214117e8.pdf"
+    },
+    {
+     "data": "2024-11-21",
+     "trecho": "\" Barreiras-Bahia, 21 de novembro de 2024. . , Melchisedec Alves das Neves Secretário Municipal de Saúde ",
+     "url": "https://data.queridodiario.ok.org.br/2903201/2024-11-21/18da4b81fdc42eab710aa4247959a678e7148bc0.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T06:48"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "municipio": "Apuarema",
+ "uf": "BA",
+ "ibge": "2901957",
+ "diarios": 1038,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Sandro César Silva dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-02",
+   "ultima_assinatura": "2026-11-23",
+   "n_publicacoes": 16,
+   "dias_com_assinatura": 11,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2901957/2025-01-02/5d35bdbd6783d0f6e9d64f2ce6a662331316ee37.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2901957/2026-11-23/ee3d8a9ad372dadd07229aaa52ea85b45d743f8e.pdf",
+   "data_entrada": "2025-01-02",
+   "data_saida": "2026-11-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-02",
+     "trecho": "Município em 30/01/2018. RESOLVE: Art. 1º - Designar o Sr. Sandro César Silva dos Santos, Secretário Municipal de Saúde, nomeado através do Decreto nº 007/2025",
+     "url": "https://data.queridodiario.ok.org.br/2901957/2025-01-02/5d35bdbd6783d0f6e9d64f2ce6a662331316ee37.pdf"
+    },
+    {
+     "data": "2026-11-23",
+     "trecho": "23 de novembro de 2026. ___________________________________ SANDRO CÉSAR SILVA DOS SANTOS SECRETÁRIO MUNICIPAL DE SAÚDE ",
+     "url": "https://data.queridodiario.ok.org.br/2901957/2026-11-23/ee3d8a9ad372dadd07229aaa52ea85b45d743f8e.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Ellen Maia Costa Santana",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-10-30",
+   "ultima_assinatura": "2024-12-02",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2901957/2023-10-30/76a4a25444204d0f28fb6be2e389d171158004e0.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2901957/2024-12-02/34f2081d980fe8a1ba91d095e7ec829f69f9c992.pdf",
+   "data_entrada": "2023-10-30",
+   "data_saida": "2024-12-02",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-10-30",
+     "trecho": "eira presidente Marizélia Santos Silva Conselheira vice- presidente Ellen Maia Costa Santana Secretária Municipal de Saúde de Apuarema Segunda-feira 30 de Out",
+     "url": "https://data.queridodiario.ok.org.br/2901957/2023-10-30/76a4a25444204d0f28fb6be2e389d171158004e0.pdf"
+    },
+    {
+     "data": "2024-12-02",
+     "trecho": " disposições em contrário. Apuarema-Ba, 29 de novembro de 2024 Ellen Maia Costa Santana Secretária de Saúde 2024-12-02T12:03:52+0000 INSTITUT",
+     "url": "https://data.queridodiario.ok.org.br/2901957/2024-12-02/34f2081d980fe8a1ba91d095e7ec829f69f9c992.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T08:23"
+ }
+}

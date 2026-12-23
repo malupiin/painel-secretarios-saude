@@ -1,0 +1,48 @@
+{
+ "municipio": "Brotas de Macaúbas",
+ "uf": "BA",
+ "ibge": "2904506",
+ "diarios": 2318,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Giovana Braga Castro",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-19",
+   "ultima_assinatura": "2026-10-26",
+   "n_publicacoes": 65,
+   "dias_com_assinatura": 59,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2904506/2023-01-19/26c95f9c37434fb7b0c9553e9e27c7132b308770.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2904506/2026-10-26/7c0fa50e2cd19c69e3dc72f7ae73fb85c5db3408.pdf",
+   "data_entrada": "2023-01-19",
+   "data_saida": "2026-10-26",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-19",
+     "trecho": " Aldo Arcanjo Primo Filho Secretário Municipal dos Transportes Giovana Braga Castro Secretária Municipal de Saúde Gislene Leite Santos Araújo S",
+     "url": "https://data.queridodiario.ok.org.br/2904506/2023-01-19/26c95f9c37434fb7b0c9553e9e27c7132b308770.pdf"
+    },
+    {
+     "data": "2026-10-26",
+     "trecho": " da Administração. Brotas de Macaúbas/Ba, 09 de Outubro de 2026. GIOVANA BRAGA CASTRO Secretária Municipal de Saúde Edição 3.243 | Ano 8 26 de outubro",
+     "url": "https://data.queridodiario.ok.org.br/2904506/2026-10-26/7c0fa50e2cd19c69e3dc72f7ae73fb85c5db3408.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T08:36"
+ }
+}
