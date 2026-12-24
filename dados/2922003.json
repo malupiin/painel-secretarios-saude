@@ -1,0 +1,58 @@
+{
+ "municipio": "Mucuri",
+ "uf": "BA",
+ "ibge": "2922003",
+ "diarios": 1171,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-22",
+ "periodos": [
+  {
+   "nome": "Fernando Gonçalves Jardim",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-23",
+   "ultima_assinatura": "2026-11-12",
+   "n_publicacoes": 226,
+   "dias_com_assinatura": 54,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2922003/2023-02-23/2a31bbe67310f10d3df35b734119b80fbed2ede9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2922003/2026-11-12/6fce05e28adb59a826e1838bbbea5b34f36d3894.pdf",
+   "data_entrada": "2023-02-23",
+   "data_saida": "2026-11-12",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-02-23",
+     "trecho": " Prefeito Municipal _________________________________________ Fernando Gonçalves Jardim Secretário Municipal de Saúde ________________________________",
+     "url": "https://data.queridodiario.ok.org.br/2922003/2023-02-23/2a31bbe67310f10d3df35b734119b80fbed2ede9.pdf"
+    },
+    {
+     "data": "2026-11-12",
+     "trecho": " Prefeito Municipal _________________________________________ Fernando Gonçalves Jardim Secretário Municipal de Saúde ______________________________",
+     "url": "https://data.queridodiario.ok.org.br/2922003/2026-11-12/6fce05e28adb59a826e1838bbbea5b34f36d3894.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "FERNANDO GONÇALVES JARDIM",
+   "trecho": "IV, ambos da Lei Orgânica do Municipal: RESOLVE: Artigo 1º. NOMEAR o Senhor FERNANDO GONÇALVES JARDIM, brasileiro, casado, Farmacêutico, RG.: 3.265.941 – SSP/MG, CPF.: ***.***.***-**, para exercer o Cargo de Provimento em Comissão de SECRETÁRIO MUNICIPAL DE SAÚDE – CC1, lotado na Secretaria Municipal de Saúde. Artigo 2º. O servidor ora nomea",
+   "url": "https://data.queridodiario.ok.org.br/2922003/2025-01-02/a6e6c65ebea8c1a0f04b68a818c2646da725d14b.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T01:31"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "municipio": "Cristópolis",
+ "uf": "BA",
+ "ibge": "2909703",
+ "diarios": 1008,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Jair Paiva de Miranda",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-13",
+   "ultima_assinatura": "2026-10-20",
+   "n_publicacoes": 72,
+   "dias_com_assinatura": 23,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2909703/2025-01-13/57197341eefdcda785882fcb191bcbb8c7705754.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2909703/2026-10-20/3f69c8eb663bd80d7ddaa5bdf389b179ed28d26f.pdf",
+   "data_entrada": "2025-01-02",
+   "data_saida": "2026-10-20",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (02/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "2/2021 e suas alterações posteriores, DECRETA: Art. 1º Fica nomeado o Sr. JAIR PAIVA DE MIRANDA, inscrito no CPF sob nº 490.***.***- 00, para exercer o cargo de Secretário Municipal de Saúde, a quem ficam conferidas todas as atribuições legais nos termos da Legislação p",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2909703/2025-01-02/1da304c65e1cef9194f255006c1f3cec5543e0a2.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-13",
+     "trecho": " 17h:00 de segunda a sexta feira. Cristópolis/Bahia, 13 de Janeiro de 2025 Jair Paiva de Miranda Secretário Municipal de Saúde Edição 885 | Ano 2025 13 de janeiro de",
+     "url": "https://data.queridodiario.ok.org.br/2909703/2025-01-13/57197341eefdcda785882fcb191bcbb8c7705754.pdf"
+    },
+    {
+     "data": "2026-10-20",
+     "trecho": ":00 de segunda a sexta feira. Cristópolis/Bahia, 19 de Outubro de 2026. Jair Paiva de Miranda Secretário Municipal de Saúde Edição 1.350 | Ano 2026 20 de outubro",
+     "url": "https://data.queridodiario.ok.org.br/2909703/2026-10-20/3f69c8eb663bd80d7ddaa5bdf389b179ed28d26f.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Gleycimara Oliveira dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-02-27",
+   "ultima_assinatura": "2024-12-30",
+   "n_publicacoes": 41,
+   "dias_com_assinatura": 19,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2909703/2024-02-27/314a2d9cd30f39c3b7d82f855dc86d96a2e696cd.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2909703/2024-12-30/e1ce18bd1c6b730f61c19cdd1528cc4fdb4e7038.pdf",
+   "data_entrada": "2023-11-01",
+   "data_saida": "2024-12-30",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (01/11/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "na Lei Complementar Municipal nº 22/2021, DECRETA: Art. 1º- Nomear a Servidora Pública Municipal Sra. GLEYCIMARA OLIVEIRA DOS SANTOS, portadora da cédula de identidade n° 21289446 SSP-BA, inscrita no CPF/MF sob o nº ***.***.***-**, no Cargo de Secretária Municipal de Saúde. Art. 2º- Este decreto entrará em vigor na data de sua publicação ficando revog",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2909703/2023-11-01/c7603e47de23ebd56e1a41042453e36b4bbfb9fa.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-02-27",
+     "trecho": "segunda a sexta feira. Cristópolis/Bahia, 27 de Fevereiro de 2024 Gleycimara Oliveira dos Santos Secretária Municipal de Saúde Edição 663 | Ano 2024 27 de fevereiro ",
+     "url": "https://data.queridodiario.ok.org.br/2909703/2024-02-27/314a2d9cd30f39c3b7d82f855dc86d96a2e696cd.pdf"
+    },
+    {
+     "data": "2024-12-30",
+     "trecho": "ascimento Souza Secretária Municipal de Assistência Social 0838 Gleycimara Oliveira dos Santos Secretária Municipal de Saúde 2760 Joselania Conceição Novais Secret",
+     "url": "https://data.queridodiario.ok.org.br/2909703/2024-12-30/e1ce18bd1c6b730f61c19cdd1528cc4fdb4e7038.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-11-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "RCÍLIA CAMPOS DA SILVA",
+   "trecho": "na Lei Complementar Municipal nº 22/2021, DECRETA: Art. 1º- Exonerar a pedido a Servidora Pública Municipal Sra. ERCÍLIA CAMPOS DA SILVA, inscrita no CPF/MF sob o nº ***.***.***-**, do Cargo de Secretária Municipal de Saúde. Art. 2º- Este decreto entrará em vigor na data de sua publicação ficando revog",
+   "url": "https://data.queridodiario.ok.org.br/2909703/2023-11-01/c7603e47de23ebd56e1a41042453e36b4bbfb9fa.pdf"
+  },
+  {
+   "data": "2023-11-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "GLEYCIMARA OLIVEIRA",
+   "trecho": "na Lei Complementar Municipal nº 22/2021, DECRETA: Art. 1º- Nomear a Servidora Pública Municipal Sra. GLEYCIMARA OLIVEIRA DOS SANTOS, portadora da cédula de identidade n° 21289446 SSP-BA, inscrita no CPF/MF sob o nº ***.***.***-**, no Cargo de Secretária Municipal de Saúde. Art. 2º- Este decreto entrará em vigor na data de sua publicação ficando revog",
+   "url": "https://data.queridodiario.ok.org.br/2909703/2023-11-01/c7603e47de23ebd56e1a41042453e36b4bbfb9fa.pdf"
+  },
+  {
+   "data": "2025-01-02",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "JAIR PAIVA DE MIRANDA",
+   "trecho": "2/2021 e suas alterações posteriores, DECRETA: Art. 1º Fica nomeado o Sr. JAIR PAIVA DE MIRANDA, inscrito no CPF sob nº 490.***.***- 00, para exercer o cargo de Secretário Municipal de Saúde, a quem ficam conferidas todas as atribuições legais nos termos da Legislação p",
+   "url": "https://data.queridodiario.ok.org.br/2909703/2025-01-02/1da304c65e1cef9194f255006c1f3cec5543e0a2.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T01:30"
+ }
+}

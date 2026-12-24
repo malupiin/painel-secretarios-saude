@@ -1,0 +1,99 @@
+{
+ "municipio": "Correntina",
+ "uf": "BA",
+ "ibge": "2909307",
+ "diarios": 2239,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Jacqueline Silva do Bomfim",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-01-13",
+   "ultima_assinatura": "2026-11-17",
+   "n_publicacoes": 11,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2909307/2026-01-13/779e1b706337c47e221632beff286d9ca9c72b96.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2909307/2026-11-17/0ad755d704d2df717443cd387dddc2a275a7c807.pdf",
+   "data_entrada": "2026-01-13",
+   "data_saida": "2026-11-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-01-13",
+     "trecho": "de 2021. Correntina, 18 de dezembro de 2025. FUNDO MUNICIPAL DE SAÚDE Jacqueline Silva do Bomfim SECRETÁRIA MUNICIPAL DE SAÚDE CONTRATANTE LICITEC COMERCIAL LTDA C",
+     "url": "https://data.queridodiario.ok.org.br/2909307/2026-01-13/779e1b706337c47e221632beff286d9ca9c72b96.pdf"
+    },
+    {
+     "data": "2026-11-17",
+     "trecho": " 13 de Novembro de 2026. ____________________________________________ JACQUELINE SILVA DO BOMFIM Secretária Municipal de Saúde FUNDO MUNICIPAL DE SAÚDE – FUMSAÚDE C",
+     "url": "https://data.queridodiario.ok.org.br/2909307/2026-11-17/0ad755d704d2df717443cd387dddc2a275a7c807.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Maria de Lurdes Neves Sodré",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-24",
+   "ultima_assinatura": "2024-10-17",
+   "n_publicacoes": 60,
+   "dias_com_assinatura": 30,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2909307/2023-01-24/bab7ca52f55335dabac14b0aadc1d9169c242d45.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2909307/2024-10-17/8e4eaf57432baf27e0aa5a37a6ccf908966d1c2e.pdf",
+   "data_entrada": "2023-01-24",
+   "data_saida": "2024-10-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-24",
+     "trecho": "edenciamento nº 001/2022. Correntina – Bahia, 20 de janeiro de 2023. Maria de Lurdes Neves Sodré, Secretária de Saúde – Nilson José Rodrigues, Prefeito Munic",
+     "url": "https://data.queridodiario.ok.org.br/2909307/2023-01-24/bab7ca52f55335dabac14b0aadc1d9169c242d45.pdf"
+    },
+    {
+     "data": "2024-10-17",
+     "trecho": "ÚDE DE CORRENTINA – BAHIA CNPJ nº 11.392.190/0001-56 CONTRATANTE Maria de Lurdes Neves Sodré Secretária Municipal de Saúde CPF nº ***.***.***-** VI",
+     "url": "https://data.queridodiario.ok.org.br/2909307/2024-10-17/8e4eaf57432baf27e0aa5a37a6ccf908966d1c2e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "UNICE DOS SANTOS",
+   "trecho": "entar nº 030/2013, de 11 de outubro. DECRETA: Art. 1º. Fica nomeada a Sra. EUNICE DOS SANTOS, CPF nº ***.***.***-**, RG nº 2793*** DGPC/GO, para o cargo de Secretária Municipal de Saúde, cargo de livre nomeação e exoneração do Poder Executivo Municipal, com remuner",
+   "url": "https://data.queridodiario.ok.org.br/2909307/2025-01-03/63d511dca188ca344e9ad0230028fef89ac25d21.pdf"
+  },
+  {
+   "data": "2025-01-24",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "CAROLINA DE SOUZA RAMOS OLIVEIRA",
+   "trecho": "eração do Poder Executivo Municipal; DECRETA: Art. 1º. Fica nomeada a Srª. CAROLINA DE SOUZA RAMOS OLIVEIRA, CPF nº ***.***.***-**, para o cargo de Diretora de Administração Geral da Secretária Municipal de Saúde, cargo em comissão de livre nomeação e exoneração, com remuneração nos termos d",
+   "url": "https://data.queridodiario.ok.org.br/2909307/2025-01-24/288e6fd469ef1379a17d1a84b2bd0ba02dcb5cb3.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T23:56"
+ }
+}

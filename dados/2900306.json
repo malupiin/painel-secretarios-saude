@@ -1,0 +1,67 @@
+{
+ "municipio": "Acajutiba",
+ "uf": "BA",
+ "ibge": "2900306",
+ "diarios": 1452,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Ive Farias Victorio Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-23",
+   "ultima_assinatura": "2026-11-25",
+   "n_publicacoes": 62,
+   "dias_com_assinatura": 47,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2900306/2023-01-23/bf624722debd82ad8423c5210362bb328d80ea16.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2900306/2026-11-25/98826f310ed200949d8bc8c71c92ffca9d31194e.pdf",
+   "data_entrada": "2023-01-23",
+   "data_saida": "2026-11-25",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2023-01-23",
+     "trecho": "999 do Tribunal de Contas do Distrito Federal. Assinatura: 20/01/2023. IVE FARIAS VICTÓRIO SANTOS - Secretária Municipal de Saúde e ALEXSANDRO MENEZES DE FREITAS, Prefei",
+     "url": "https://data.queridodiario.ok.org.br/2900306/2023-01-23/bf624722debd82ad8423c5210362bb328d80ea16.pdf"
+    },
+    {
+     "data": "2026-11-25",
+     "trecho": "iana Oliveira Souza SECRETÁRIA DE ADMINISTRAÇÃO E FINANÇAS Ive Farias Victorio Santos SECRETÁRIA DE SAÚDE Edição 2.719 | Ano 13 25 de novembro ",
+     "url": "https://data.queridodiario.ok.org.br/2900306/2026-11-25/98826f310ed200949d8bc8c71c92ffca9d31194e.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-04-05",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "IVE FARIAS VICTORIO SANTOS",
+   "trecho": " suas atribuições legais e constituionais; DECRETA: Art.1º- Exonerar a pedido a Senhora IVE FARIAS VICTORIO SANTOS, matrícula nº 1564, do cargo de Secretária de Saúde, CNP – Cargo de Natureza Política; Art.2º- Este Decreto entra em vigor na data ",
+   "url": "https://data.queridodiario.ok.org.br/2900306/2024-04-05/119be5892e081ebc08c3e9a8fc805145cbcbef18.pdf"
+  },
+  {
+   "data": "2025-01-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "IVE FARIAS VICTORIO SANTOS",
+   "trecho": "suas atribuições legais e constitucionais; DECRETA: Art.1º- Nomear a Senhora IVE FARIAS VICTORIO SANTOS, para exercer o cargo de Secretária Municipal de Saúde - CNP – Cargo de Natureza Politíca, lotado na Secretaria Municipal de Saúde. Ar",
+   "url": "https://data.queridodiario.ok.org.br/2900306/2025-01-03/876c5d01d033a92ab7eb85601111a384ac8b10de.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T23:29"
+ }
+}

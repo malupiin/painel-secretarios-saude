@@ -1,0 +1,58 @@
+{
+ "municipio": "Cotegipe",
+ "uf": "BA",
+ "ibge": "2909406",
+ "diarios": 933,
+ "primeiro_diario": "2023-01-05",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Gonçalo Teixeira Prado Filho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-05-05",
+   "ultima_assinatura": "2026-06-16",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2909406/2023-05-05/5adef2a5ae8c1cf6e665a28a76b1111b2e55d40c.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2909406/2026-06-16/376e13104915ec939e8e7764bae63be1ccc74dd4.pdf",
+   "data_entrada": "2023-05-05",
+   "data_saida": "2026-06-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-05",
+     "trecho": "ia de quaisquer mensagens emitidas pelo “Chat de Mensagens”. GONÇALO TEIXEIRA PRADO FILHO SECRETÁRIO DE SAÚDE ",
+     "url": "https://data.queridodiario.ok.org.br/2909406/2023-05-05/5adef2a5ae8c1cf6e665a28a76b1111b2e55d40c.pdf"
+    },
+    {
+     "data": "2026-06-16",
+     "trecho": "ita Municipal GONÇALO TEIXEIRA PRADO FILHO Vice-Prefeito GONÇALO TEIXEIRA PRADO FILHO Secretário Municipal de Saúde EDNEY DIAS Coordenador da Assist",
+     "url": "https://data.queridodiario.ok.org.br/2909406/2026-06-16/376e13104915ec939e8e7764bae63be1ccc74dd4.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-07-03",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "Francisco Gomes da Cruz",
+   "trecho": "e determina a Lei Orgânica Municipal, DECRETA: Art. 1º Fica nomeado o senhor Francisco Gomes da Cruz, para o cargo de Secretário Municipal de Saúde, desse Município. Art 2º Este Decreto entrará em vigor na data de sua publicaçã",
+   "url": "https://data.queridodiario.ok.org.br/2909406/2023-07-03/1d8f160f80cb48253226d750ca268de46ccfcf2d.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-23",
+  "gerado_em": "2026-12-23T23:38"
+ }
+}

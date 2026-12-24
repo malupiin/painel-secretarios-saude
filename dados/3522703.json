@@ -1,0 +1,48 @@
+{
+ "municipio": "Itápolis",
+ "uf": "SP",
+ "ibge": "3522703",
+ "diarios": 975,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Rafaela Amanda Revoredo",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-28",
+   "ultima_assinatura": "2026-10-02",
+   "n_publicacoes": 93,
+   "dias_com_assinatura": 62,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3522703/2023-03-28/502a1db6f2dbf697e801b86116dd7d4549d2b0ff.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3522703/2026-10-02/e8f387ac847ccbfc9bfe30f11bc82870141b9105.pdf",
+   "data_entrada": "2023-03-28",
+   "data_saida": "2026-10-02",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-28",
+     "trecho": "l CPF ***.***.***-** Railda de Lima Moro Contadora CRC SP - 309611/O-0 RAFAELA AMANDA REVOREDO SECRETÁRIA DE SAÚDE ***.***.***-** Metabit Sistemas para ",
+     "url": "https://data.queridodiario.ok.org.br/3522703/2023-03-28/502a1db6f2dbf697e801b86116dd7d4549d2b0ff.pdf"
+    },
+    {
+     "data": "2026-10-02",
+     "trecho": "deste documento. Itápolis, 02 de outubro de 2026. Rafaela Amanda Revoredo - Secretária Municipal de Saúde Publique-se e procedam-se às comunica",
+     "url": "https://data.queridodiario.ok.org.br/3522703/2026-10-02/e8f387ac847ccbfc9bfe30f11bc82870141b9105.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T02:38"
+ }
+}

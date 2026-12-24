@@ -1,0 +1,80 @@
+{
+ "municipio": "Canudos",
+ "uf": "BA",
+ "ibge": "2906824",
+ "diarios": 1601,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Rocha Maria das Graças Alves de Macedo",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2025-01-29",
+   "ultima_assinatura": "2025-03-07",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 2,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2906824/2025-01-29/eb9a3b21b14daca6d25c3cfc70b142c04edffdc5.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2906824/2025-03-07/fb3af15a847806e916fbc6f30f650b3fb1bbd8f5.pdf",
+   "data_entrada": "2025-01-29",
+   "data_saida": "2025-03-07",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Substituição temporária (férias/licença) de Washintom Luiz Ferreira Rocha",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-01-29",
+     "trecho": " Washintom Luiz Ferreira Rocha Maria das Graças Alves de Macêdo Secretário Municipal de Saúde Diretora ",
+     "url": "https://data.queridodiario.ok.org.br/2906824/2025-01-29/eb9a3b21b14daca6d25c3cfc70b142c04edffdc5.pdf"
+    },
+    {
+     "data": "2025-03-07",
+     "trecho": " Washintom Luiz Ferreira Rocha Maria das Graças Alves de Macêdo Secretário Municipal de Saúde de Canudos - Bahia Diretora Admi",
+     "url": "https://data.queridodiario.ok.org.br/2906824/2025-03-07/fb3af15a847806e916fbc6f30f650b3fb1bbd8f5.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Washintom Luiz Ferreira Rocha",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-03-07",
+   "ultima_assinatura": "2026-04-09",
+   "n_publicacoes": 24,
+   "dias_com_assinatura": 21,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2906824/2023-03-07/26b0eec8e1c097df62d7c0412f051124bbc73fa9.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2906824/2026-04-09/66426b5b358057706903b7e4b37d87c989034764.pdf",
+   "data_entrada": "2023-03-07",
+   "data_saida": "2026-04-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-03-07",
+     "trecho": "retário Municipal de Saúde de Canudos/BA, 7 de março de 2023. WASHINTOM LUIZ FERREIRA ROCHA Secretário Municipal de Saúde MARIA DAS GRAÇAS ALVES DE MACÊDO ",
+     "url": "https://data.queridodiario.ok.org.br/2906824/2023-03-07/26b0eec8e1c097df62d7c0412f051124bbc73fa9.pdf"
+    },
+    {
+     "data": "2026-04-09",
+     "trecho": "nto silva Andrade CRF - BA: 013929 Farmacêutica Washintom Luiz Ferreira Rocha Secretário de Saúde Edição 3.705 - Ano 23 - 09 d",
+     "url": "https://data.queridodiario.ok.org.br/2906824/2026-04-09/66426b5b358057706903b7e4b37d87c989034764.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T00:39"
+ }
+}
