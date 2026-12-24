@@ -238,7 +238,8 @@
    "prefeito": "PAULO CARNEIRO RIOS",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "equipesiga10@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "equipesiga10@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +431,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291710/f42aed1e0d98224a791f450697fd4e0b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:25"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

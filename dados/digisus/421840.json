@@ -78,7 +78,8 @@
    "prefeito": "JAILSO BARDINI",
    "data_consulta": "2023-06-26",
    "formato": "exercicio",
-   "data_registro": "2023-06-26"
+   "data_registro": "2023-06-26",
+   "email": "saude@trezedemaio.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -248,7 +249,8 @@
    "prefeito": "JAILSO BARDINI",
    "data_consulta": "2025-05-30",
    "formato": "exercicio",
-   "data_registro": "2025-05-30"
+   "data_registro": "2025-05-30",
+   "email": "saude@trezedemaio.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@trezedemaio.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421840/fe8ff81d15d3cae2d324215c10edc6dd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:33"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

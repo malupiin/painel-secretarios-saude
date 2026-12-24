@@ -238,7 +238,8 @@
    "prefeito": "VALDIR CARLOS FABRIS",
    "data_consulta": "2024-11-05",
    "formato": "exercicio",
-   "data_registro": "2024-11-05"
+   "data_registro": "2024-11-05",
+   "email": "claudia.contabilidade@guapore.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -308,7 +309,8 @@
    "prefeito": "VALDIR CARLOS FABRIS",
    "data_consulta": "2025-04-17",
    "formato": "exercicio",
-   "data_registro": "2025-04-17"
+   "data_registro": "2025-04-17",
+   "email": "claudia.contabilidade@guapore.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -434,7 +436,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "amanda.ribeiro@guapore.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -495,5 +498,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430940/f3f101dc19c3e1e95b44c0b332965393.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:01"
+ "atualizado_em": "2026-12-24T06:39",
+ "ciclos_com_erro": []
 }

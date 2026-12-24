@@ -8,7 +8,8 @@
    "prefeito": "DOLORES CRISTINA LEANDRO NEVES",
    "data_consulta": "2023-08-07",
    "formato": "exercicio",
-   "data_registro": "2023-08-07"
+   "data_registro": "2023-08-07",
+   "email": "gislene_leandro@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "meirilainerab@outlook.com"
   }
  ],
  "lidos": [
@@ -425,5 +427,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520735/ffd93678cb1a0d560a942a3a657f1066.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:56"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

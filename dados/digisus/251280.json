@@ -196,7 +196,8 @@
    "prefeito": "FRANCISCO EUDES VIEIRA DE ARAUJO",
    "data_consulta": "2025-06-11",
    "formato": "exercicio",
-   "data_registro": "2025-06-11"
+   "data_registro": "2025-06-11",
+   "email": "pri_fariaspb@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -342,7 +343,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@riachodoscavalos.pb.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251280/ff55f605c5b5452ea1e63a5202a11f68.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:09"
+ "atualizado_em": "2026-12-24T07:45",
+ "ciclos_com_erro": []
 }

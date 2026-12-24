@@ -108,7 +108,8 @@
    "prefeito": "SILVIO WEBER",
    "data_consulta": "2024-01-02",
    "formato": "exercicio",
-   "data_registro": "2024-01-02"
+   "data_registro": "2024-01-02",
+   "email": "secretariosaude@itaara.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "SALETE DESCONZI",
    "data_consulta": "2024-01-08",
    "formato": "exercicio",
-   "data_registro": "2024-01-08"
+   "data_registro": "2024-01-08",
+   "email": "saude@itaara.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -238,7 +240,8 @@
    "prefeito": "SALETE DESCONZI",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "secretariasaude@itaara.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -300,7 +303,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "secretariasaude@itaara.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -384,7 +388,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaude@itaara.rs.gov.br"
   }
  ],
  "lidos": [
@@ -425,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431053/f99159b4292b125219bb19b0dbbcfae1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:11"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

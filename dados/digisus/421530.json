@@ -158,7 +158,8 @@
    "prefeito": "SOLANGE APARECIDA BITENCOURT SCHLICHTING",
    "data_consulta": "2025-04-17",
    "formato": "exercicio",
-   "data_registro": "2025-04-17"
+   "data_registro": "2025-04-17",
+   "email": "saude@salete.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "expediente@salete.sc.gov.br"
   }
  ],
  "lidos": [
@@ -311,5 +313,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421530/fc7d527082ce8757d94fcaa34d387897.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:15"
+ "atualizado_em": "2026-12-24T08:09",
+ "ciclos_com_erro": []
 }

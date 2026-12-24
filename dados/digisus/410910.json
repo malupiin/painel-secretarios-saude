@@ -128,7 +128,8 @@
    "prefeito": "GILBERTO CASTIGLIONI",
    "data_consulta": "2024-03-27",
    "formato": "exercicio",
-   "data_registro": "2024-03-27"
+   "data_registro": "2024-03-27",
+   "email": "pmguaporema@uol.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -382,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@guaporema.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -439,5 +441,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410910/f40b801ce3f7dfddce088bfd23db5c29.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:04"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

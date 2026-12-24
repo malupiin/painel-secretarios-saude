@@ -88,7 +88,8 @@
    "prefeito": "FABRICIO JOSÉ SATIRO DE OLIVEIRA",
    "data_consulta": "2023-03-06",
    "formato": "exercicio",
-   "data_registro": "2023-03-06"
+   "data_registro": "2023-03-06",
+   "email": "leila.crocomo@bc.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "omar.tomalih@bc.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "aline.leal@bc.sc.gov.br"
   }
  ],
  "lidos": [
@@ -313,5 +316,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420200/f2199ee04528f1893a8d9deb29cee43c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:00"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

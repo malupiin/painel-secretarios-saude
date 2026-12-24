@@ -248,7 +248,8 @@
    "prefeito": "LUCINEI CARLOS THOMAZ",
    "data_consulta": "2024-06-20",
    "formato": "exercicio",
-   "data_registro": "2024-06-20"
+   "data_registro": "2024-06-20",
+   "email": "amaurik@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "lu_pirespedroso@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prestacaodecontas@teixeirasoares.pr.gov"
   }
  ],
  "lidos": [
@@ -425,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412700/f8a5773a531f224e79dd3509febd4d08.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:58"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

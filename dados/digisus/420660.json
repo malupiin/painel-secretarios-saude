@@ -178,7 +178,8 @@
    "prefeito": "CLAUDIO JUNIOR WESCHENFELDER",
    "data_consulta": "2025-05-12",
    "formato": "periodo",
-   "data_registro": "2025-05-12"
+   "data_registro": "2025-05-12",
+   "email": "veridianabarth@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeito@guarujadosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -338,7 +340,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "deisifranco@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420660/fc092236ae415405a9369507d0b232e1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:58"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

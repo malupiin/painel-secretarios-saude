@@ -138,7 +138,8 @@
    "prefeito": "WALDILEI JOSE DE LEMOS",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "adriaanopassos1@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adrianopassos1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -307,5 +309,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522230/ff6f18a04dbddfbb215e10c26eb646d1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:23"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

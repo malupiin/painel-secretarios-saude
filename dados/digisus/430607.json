@@ -88,7 +88,8 @@
    "prefeito": "OTELMO REIS DA SILVA",
    "data_consulta": "2024-03-20",
    "formato": "exercicio",
-   "data_registro": "2024-03-20"
+   "data_registro": "2024-03-20",
+   "email": "pmcristaldosul@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "OTELMO REIS DA SILVA",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "daniel.a.siqueira@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -228,7 +230,8 @@
    "prefeito": "OTELMO REIS DA SILVA",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "leandroluizr100@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +339,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cristaldosul@cristaldosul.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -364,7 +368,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "cristaldosul@cristaldosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -392,7 +397,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "keilakerncosta@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,5 +454,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430607/ffc4d27b11cfe5f18b99efa0fb8b778d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:30"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

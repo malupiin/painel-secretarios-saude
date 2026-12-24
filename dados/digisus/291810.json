@@ -168,7 +168,8 @@
    "prefeito": "DERISVALDO JOSE DOS SANTOS",
    "data_consulta": "2025-04-21",
    "formato": "periodo",
-   "data_registro": "2025-04-21"
+   "data_registro": "2025-04-21",
+   "email": "debiinha-paloma89@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "risvaldovoj@gmail.com"
   }
  ],
  "lidos": [
@@ -374,5 +376,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291810/fb4d81e9472dc622d2895ecac35c472f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:24"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

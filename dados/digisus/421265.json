@@ -188,7 +188,8 @@
    "prefeito": "DEYVISONN DA SILVA DE SOUZA",
    "data_consulta": "2024-12-02",
    "formato": "exercicio",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "daniel.mayer.ds@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -198,7 +199,8 @@
    "prefeito": "LOURIVAL DE OLIVEIRA IZIDORO",
    "data_consulta": "2025-02-11",
    "formato": "exercicio",
-   "data_registro": "2025-02-11"
+   "data_registro": "2025-02-11",
+   "email": "contbilidade@pescariabrava.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -382,7 +384,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adjuntosaude@pescariabrava.sc.gov.br"
   }
  ],
  "lidos": [
@@ -422,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421265/fb90c750109242591bd576cd4e0d5dce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:48"
+ "atualizado_em": "2026-12-24T08:06",
+ "ciclos_com_erro": []
 }

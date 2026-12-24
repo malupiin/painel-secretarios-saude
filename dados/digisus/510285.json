@@ -8,7 +8,8 @@
    "prefeito": "JAKSON DE OLIVEIRA RIOS JUNIOR",
    "data_consulta": "2022-12-12",
    "formato": "exercicio",
-   "data_registro": "2022-12-12"
+   "data_registro": "2022-12-12",
+   "email": "ivaniaweber@outlook.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "anap0vargens@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510285/f82a41c58a2469f8399406d0334a179b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:21"
+ "atualizado_em": "2026-12-24T06:22",
+ "ciclos_com_erro": []
 }

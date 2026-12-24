@@ -168,7 +168,8 @@
    "prefeito": "MAURO SERGIO MARTINI",
    "data_consulta": "2025-02-16",
    "formato": "periodo",
-   "data_registro": "2025-02-16"
+   "data_registro": "2025-02-16",
+   "email": "upa24hs@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "joao.marqueze@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420670/fe8bdce422634460cf0c8fe3e0cb3c23.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:37"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

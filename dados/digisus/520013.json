@@ -8,7 +8,8 @@
    "prefeito": "EDMAR OLIVEIRA ALVES NETO",
    "data_consulta": "2022-05-05",
    "formato": "exercicio",
-   "data_registro": "2022-05-05"
+   "data_registro": "2022-05-05",
+   "email": "saude@acreuna.go.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -38,7 +39,8 @@
    "prefeito": "CLAUDIOMAR CONTIN PORTUGAL",
    "data_consulta": "2022-09-06",
    "formato": "exercicio",
-   "data_registro": "2022-09-06"
+   "data_registro": "2022-09-06",
+   "email": "robertamjov@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -338,7 +340,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "robertamjov@gmail.com"
   }
  ],
  "lidos": [
@@ -376,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520013/ff0a2d47bed2b4018f7f4408ef299b2f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:38"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

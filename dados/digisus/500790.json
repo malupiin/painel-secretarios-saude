@@ -8,7 +8,8 @@
    "prefeito": "MARCELO DE ARAUJO ASCOLI",
    "data_consulta": "2022-05-17",
    "formato": "exercicio",
-   "data_registro": "2022-05-17"
+   "data_registro": "2022-05-17",
+   "email": "edilenercruz@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "VANDA CRISTINA CAMILO",
    "data_consulta": "2023-05-18",
    "formato": "exercicio",
-   "data_registro": "2023-05-18"
+   "data_registro": "2023-05-18",
+   "email": "admsaude@sidrolandia.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -268,7 +270,8 @@
    "prefeito": "VANDA CRISTINA CAMILO",
    "data_consulta": "2025-06-03",
    "formato": "periodo",
-   "data_registro": "2025-06-03"
+   "data_registro": "2025-06-03",
+   "email": "saude@sidrolandia.ms.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -340,7 +343,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@sidrolandia.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500790/f6713fb3fbf5aac7bc471e4a7aafd1bb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:02"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

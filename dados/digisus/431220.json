@@ -8,7 +8,8 @@
    "prefeito": "DIRLEI BERNARDI DOS SANTOS",
    "data_consulta": "2022-06-22",
    "formato": "periodo",
-   "data_registro": "2022-06-22"
+   "data_registro": "2022-06-22",
+   "email": "contabilidade@maximilianodealmeida.rs.go"
   },
   {
    "documento": "2º RDQA 2025",
@@ -238,7 +239,8 @@
    "prefeito": "EUCLIDES JOAO MUTERLLE",
    "data_consulta": "2024-12-02",
    "formato": "exercicio",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "saude@maximilianodealmeida.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -278,7 +280,8 @@
    "prefeito": "EUCLIDES JOAO MUTERLLE",
    "data_consulta": "2025-02-07",
    "formato": "exercicio",
-   "data_registro": "2025-02-07"
+   "data_registro": "2025-02-07",
+   "email": "saude@maximilianodealmeida.rs.gv.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -404,7 +407,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@maximilianodealmeida.rs.gov.br"
   }
  ],
  "lidos": [
@@ -447,5 +451,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431220/f8f1bff78cceb20077239ce4b10b2e95.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:06"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

@@ -108,7 +108,8 @@
    "prefeito": "ARI DOMINGOS CAOVILLA",
    "data_consulta": "2024-08-06",
    "formato": "exercicio",
-   "data_registro": "2024-08-06"
+   "data_registro": "2024-08-06",
+   "email": "suscasca@casca.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -218,7 +219,8 @@
    "prefeito": "ARI DOMINGOS CAOVILLA",
    "data_consulta": "2024-09-30",
    "formato": "exercicio",
-   "data_registro": "2024-09-30"
+   "data_registro": "2024-09-30",
+   "email": "suscasca@casca.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -396,7 +398,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@casca.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -452,5 +455,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430490/ffe8ba0e58145e8151560a1a5d6c263a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:23"
+ "atualizado_em": "2026-12-24T06:42",
+ "ciclos_com_erro": []
 }

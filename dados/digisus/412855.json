@@ -188,7 +188,8 @@
    "prefeito": "AHMAD ISSA",
    "data_consulta": "2024-12-03",
    "formato": "exercicio",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "saude@veracruz.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -232,7 +233,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@veracruz.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@veracruz.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -344,7 +347,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@veracruz.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -372,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@veracruz.pr.gov.br"
   }
  ],
  "lidos": [
@@ -411,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412855/f5fd0551aa2d0b810c0f2b2e1d4e45eb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:23"
+ "atualizado_em": "2026-12-24T06:48",
+ "ciclos_com_erro": []
 }

@@ -138,7 +138,8 @@
    "prefeito": "ERALDO DE ANDRADE SANTOS",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "sec.saudeboquim@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -168,7 +169,8 @@
    "prefeito": "ERALDO DE ANDRADE SANTOS",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "sec.saudeboquim@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -240,7 +242,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabil2@catconsultoria.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -324,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@boquim.se.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +378,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280067/ec7aa40ff9820c56eb692a04087533ef.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:51"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

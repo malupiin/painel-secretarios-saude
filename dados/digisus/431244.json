@@ -8,7 +8,8 @@
    "prefeito": "LUIZ EVALDT STEFFEN",
    "data_consulta": "2022-05-30",
    "formato": "exercicio",
-   "data_registro": "2022-05-30"
+   "data_registro": "2022-05-30",
+   "email": "pmmorrinhosdosul@bol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -228,7 +229,8 @@
    "prefeito": "MARCOS VENICIOS EVALDT DA SILVEIRA",
    "data_consulta": "2024-10-31",
    "formato": "exercicio",
-   "data_registro": "2024-10-31"
+   "data_registro": "2024-10-31",
+   "email": "contabilidade@morrinhosdosul.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -356,7 +358,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@morrinhosdosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -410,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431244/df5dde8b1c9e1625a1f653d7a251e224.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:52"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

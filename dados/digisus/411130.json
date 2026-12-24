@@ -98,7 +98,8 @@
    "prefeito": "GILSON JOS¿ DE GOIS",
    "data_consulta": "2023-09-18",
    "formato": "exercicio",
-   "data_registro": "2023-09-18"
+   "data_registro": "2023-09-18",
+   "email": "gi_dore@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -260,7 +261,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "gi_dore@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "gi_dore@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -372,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gi_dore@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -426,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411130/f57992843811b025422043de15ad7d9c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:50"
+ "atualizado_em": "2026-12-24T06:50",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "FRANCISCO MENDES CAMPOS",
    "data_consulta": "2025-06-02",
    "formato": "periodo",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "neuma_cavalcanti@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -400,7 +401,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "erisvaldogomes1@gmail.com"
   }
  ],
  "lidos": [
@@ -443,5 +445,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251450/ee00a259560a4396a4cffb9eac030ec2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:45"
+ "atualizado_em": "2026-12-24T08:33",
+ "ciclos_com_erro": []
 }

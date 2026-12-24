@@ -68,7 +68,8 @@
    "prefeito": "VALDEMAR GAMBA",
    "data_consulta": "2023-07-03",
    "formato": "exercicio",
-   "data_registro": "2023-07-03"
+   "data_registro": "2023-07-03",
+   "email": "sandracorrea.sms.af@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +169,8 @@
    "prefeito": "VALDEMAR GAMBA",
    "data_consulta": "2024-03-25",
    "formato": "exercicio",
-   "data_registro": "2024-03-25"
+   "data_registro": "2024-03-25",
+   "email": "contabilidade@altafloresta.mt.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -228,7 +230,8 @@
    "prefeito": "VALDEMAR GAMBA",
    "data_consulta": "2024-07-03",
    "formato": "exercicio",
-   "data_registro": "2024-07-03"
+   "data_registro": "2024-07-03",
+   "email": "contabilidade@altafloresta.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -346,7 +349,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "alecio382@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -360,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lumorena1256@hotmail.com"
   }
  ],
  "lidos": [
@@ -399,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510025/f73fa673598c1f12d4ba4f37f9059982.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:45"
+ "atualizado_em": "2026-12-24T06:25",
+ "ciclos_com_erro": []
 }

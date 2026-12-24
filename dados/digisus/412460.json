@@ -198,7 +198,8 @@
    "prefeito": "JOSE LUIZ SANTOS",
    "data_consulta": "2025-03-17",
    "formato": "exercicio",
-   "data_registro": "2025-03-17"
+   "data_registro": "2025-03-17",
+   "email": "dco@saocarlosdoivai.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saocarlosdoivai.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -344,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412460/ff1788407c97a72ec78733150ddd88d2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:18"
+ "atualizado_em": "2026-12-24T06:41",
+ "ciclos_com_erro": []
 }

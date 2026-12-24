@@ -158,7 +158,8 @@
    "prefeito": "S¿RGIO OV¿DIO ROSO CORADINI",
    "data_consulta": "2025-02-05",
    "formato": "exercicio",
-   "data_registro": "2025-02-05"
+   "data_registro": "2025-02-05",
+   "email": "agendamento@vilanovadosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alinegressler@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -322,5 +324,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432345/f322e4e57a6b8d95b291f1058fe3a82e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:11"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

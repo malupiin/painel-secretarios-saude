@@ -218,7 +218,8 @@
    "prefeito": "ANGELO CHAVES GUERREIRO",
    "data_consulta": "2025-01-27",
    "formato": "exercicio",
-   "data_registro": "2025-01-27"
+   "data_registro": "2025-01-27",
+   "email": "elainefurio@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -430,7 +431,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juliana.salim@treslagoas.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -504,5 +506,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500830/fc9e1e19f7189034e7b53d7fac233e17.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:52"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

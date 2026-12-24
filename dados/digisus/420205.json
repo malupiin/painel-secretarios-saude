@@ -8,7 +8,8 @@
    "prefeito": "ANTONIO RODRIGUES",
    "data_consulta": "2024-07-10",
    "formato": "exercicio",
-   "data_registro": "2024-07-10"
+   "data_registro": "2024-07-10",
+   "email": "ademirbbs@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -128,7 +129,8 @@
    "prefeito": "ANTONIO RODRIGUES",
    "data_consulta": "2025-01-27",
    "formato": "exercicio",
-   "data_registro": "2025-01-27"
+   "data_registro": "2025-01-27",
+   "email": "ademirbbs@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -138,7 +140,8 @@
    "prefeito": "VALDEMAR BARAUNA DA ROCHA",
    "data_consulta": "2025-02-17",
    "formato": "exercicio",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "saude@balneariobarradosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -220,7 +223,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@balneariobarradosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -318,7 +322,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@balneariobarradosul.sc.gov"
   }
  ],
  "lidos": [
@@ -352,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420205/f8892a510ec899c2ceaaae561dc96c77.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:10"
+ "atualizado_em": "2026-12-24T06:48",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "JUAREZ DA SILVA OLIVEIRA",
    "data_consulta": "2022-09-08",
    "formato": "exercicio",
-   "data_registro": "2022-09-08"
+   "data_registro": "2022-09-08",
+   "email": "daviandrade99@outlook.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "JUAREZ DA SILVA OLIVEIRA",
    "data_consulta": "2023-06-14",
    "formato": "exercicio",
-   "data_registro": "2023-06-14"
+   "data_registro": "2023-06-14",
+   "email": "isanbotelho@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -108,7 +110,8 @@
    "prefeito": "JUAREZ DA SILVA OLIVEIRA",
    "data_consulta": "2024-01-09",
    "formato": "exercicio",
-   "data_registro": "2024-01-09"
+   "data_registro": "2024-01-09",
+   "email": "sidisousa@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +191,8 @@
    "prefeito": "JUAREZ DA SILVA OLIVEIRA",
    "data_consulta": "2024-12-02",
    "formato": "exercicio",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "faitn@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -208,7 +212,8 @@
    "prefeito": "ISAN DO NASCIMENTO BOTELHO",
    "data_consulta": "2025-06-02",
    "formato": "periodo",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "saude@itapebi.ba.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +321,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contatoplennamunicipal@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -366,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291630/ea63efd0ed184b6baa3c7967724e8163.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:16"
+ "atualizado_em": "2026-12-24T07:43",
+ "ciclos_com_erro": []
 }

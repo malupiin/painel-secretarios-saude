@@ -188,7 +188,8 @@
    "prefeito": "ANDRÉ LUIZ SAMPAIO CARDOSO",
    "data_consulta": "2025-03-15",
    "formato": "exercicio",
-   "data_registro": "2025-03-15"
+   "data_registro": "2025-03-15",
+   "email": "vagnosousa.saude@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "selma.vigilancia@outlook.com"
   },
   {
    "documento": "RAG 2025",
@@ -370,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293080/fc66fe578ef9f600594b24d9cd4944b1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:33"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

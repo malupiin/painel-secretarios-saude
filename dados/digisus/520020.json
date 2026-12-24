@@ -178,7 +178,8 @@
    "prefeito": "JOS¿ CARLOS GUIMAR¿ES FILHO",
    "data_consulta": "2025-04-22",
    "formato": "exercicio",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "elvesgandara@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smsagualimpa@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520020/f9d0d5ea58b7072fb0029581334ad606.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:19"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

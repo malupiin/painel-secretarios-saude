@@ -8,7 +8,8 @@
    "prefeito": "NELSON MARCHEZAN JUNIOR",
    "data_consulta": "2022-05-31",
    "formato": "exercicio",
-   "data_registro": "2022-05-31"
+   "data_registro": "2022-05-31",
+   "email": "pablo.sturmer@portoalegre.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "SEBASTI¿O DE ARA¿JO MELO",
    "data_consulta": "2023-05-03",
    "formato": "exercicio",
-   "data_registro": "2023-05-03"
+   "data_registro": "2023-05-03",
+   "email": "carina.kohl@portoalegre.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -244,7 +246,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fernandasf@portoalegre.rs.gov.br"
   }
  ],
  "lidos": [
@@ -273,5 +276,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431490/e1d0a0f4679efc09268472e28f19a90b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:19"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

@@ -158,7 +158,8 @@
    "prefeito": "ELISEU MIBACH",
    "data_consulta": "2024-09-04",
    "formato": "exercicio",
-   "data_registro": "2024-09-04"
+   "data_registro": "2024-09-04",
+   "email": "contabilidade@portouniao.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "ELISEU MIBACH",
    "data_consulta": "2025-04-25",
    "formato": "periodo",
-   "data_registro": "2025-04-25"
+   "data_registro": "2025-04-25",
+   "email": "laureci@portouniao.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@portouniao.sc.gov.br"
   }
  ],
  "lidos": [
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421360/fe16ba2a9cfb0eac9f78e1b13829b8a1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:47"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

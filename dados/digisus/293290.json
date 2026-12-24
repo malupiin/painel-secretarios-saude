@@ -178,7 +178,8 @@
    "prefeito": "JAIRO DE FREITAS BAPTISTA",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "maria@afgestaopublica.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesaude@valenca.ba.gov.br"
   }
  ],
  "lidos": [
@@ -369,5 +371,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293290/ff57f8ae92c6a7f8d39c349849356803.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:31"
+ "atualizado_em": "2026-12-24T08:22",
+ "ciclos_com_erro": []
 }

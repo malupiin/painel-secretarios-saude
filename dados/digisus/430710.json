@@ -238,7 +238,8 @@
    "prefeito": "ILDO ROBERTO LEMOS SALLABERRY",
    "data_consulta": "2024-11-26",
    "formato": "exercicio",
-   "data_registro": "2024-11-26"
+   "data_registro": "2024-11-26",
+   "email": "saude@herval.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -395,6 +396,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430710/ff4aee3c0289db7f654eb6ff288fc46a.pdf",
+   "secretario": "CELSO VIEIRA SILVEIRA",
+   "prefeito": "CELSO VIEIRA SILVEIRA",
+   "email": "prefeito@herval.rs.gov.br",
+   "data_consulta": "2026-05-18",
+   "formato": "periodo",
+   "data_registro": "2026-05-18",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -433,8 +449,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430710/ed559153c6986b6a4dd2a6360d86d930.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430710/edb42ba3d3e6c8b69ab4c28962a8278d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430710/fd7cf1282f7c75ae9862bc98cee98620.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430710/ff4aee3c0289db7f654eb6ff288fc46a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430710/ffcb5811665aece74ae71590504d791d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:16"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

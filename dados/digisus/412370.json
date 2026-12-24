@@ -36,7 +36,8 @@
    "prefeito": "FREONIZIO VALENTE",
    "data_consulta": "2024-08-14",
    "formato": "exercicio",
-   "data_registro": "2024-08-14"
+   "data_registro": "2024-08-14",
+   "email": "claytonmoro@bol.com.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -146,7 +147,8 @@
    "prefeito": "FREONIZIO VALENTE",
    "data_consulta": "2025-04-01",
    "formato": "exercicio",
-   "data_registro": "2025-04-01"
+   "data_registro": "2025-04-01",
+   "email": "saudesms.sii@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadepmsii@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -353,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412370/ebf283417bd9a5049fe19125668e9c2d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:35"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

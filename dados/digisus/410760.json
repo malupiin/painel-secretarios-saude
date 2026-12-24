@@ -118,7 +118,8 @@
    "prefeito": "YLSON ALVARO CANTAGALLO",
    "data_consulta": "2024-01-03",
    "formato": "exercicio",
-   "data_registro": "2024-01-03"
+   "data_registro": "2024-01-03",
+   "email": "sms@faxinal.pr.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sma@faxinal.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410760/f43e344d2c55779349bc73023bc3f09b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:05"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

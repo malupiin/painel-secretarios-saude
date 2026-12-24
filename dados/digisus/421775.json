@@ -58,7 +58,8 @@
    "prefeito": "MAURILIO OSTROSKI",
    "data_consulta": "2023-12-05",
    "formato": "exercicio",
-   "data_registro": "2023-12-05"
+   "data_registro": "2023-12-05",
+   "email": "paulo@sulbrasil.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -118,7 +119,8 @@
    "prefeito": "MAURILIO OSTROSKI",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "saude@sulbrasil.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@sulbrasil.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -344,5 +347,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421775/fcb1ee8e294185c38f7a1c92ef12e8e0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:14"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

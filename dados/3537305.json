@@ -1,0 +1,48 @@
+{
+ "municipio": "Penápolis",
+ "uf": "SP",
+ "ibge": "3537305",
+ "diarios": 1037,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-23",
+ "periodos": [
+  {
+   "nome": "Filho Filho",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-05",
+   "ultima_assinatura": "2026-06-06",
+   "n_publicacoes": 46,
+   "dias_com_assinatura": 41,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3537305/2023-01-05/e658f6b6613d5e60d84056d5e107ffc17674990e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3537305/2026-06-06/04b845b48737dce91978d9becf541df0699ce0e6.pdf",
+   "data_entrada": "2023-01-05",
+   "data_saida": "2026-06-06",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-05",
+     "trecho": "022. CARLOS HENRIQUE ROSSI CATALANI - Prefeito Municipal LUIZ WASHINGTON BOZZO NASCIMENTO FILHO - Secretário Municipal de Saúde Registrado e publicado no Serviço de E",
+     "url": "https://data.queridodiario.ok.org.br/3537305/2023-01-05/e658f6b6613d5e60d84056d5e107ffc17674990e.pdf"
+    },
+    {
+     "data": "2026-06-06",
+     "trecho": "s atribuições legais, e CONSIDERANDO o falecimento do Dr. Luiz Washington Bozzo Nascimento Filho, Secretário Municipal de Saúde de Penápolis; CONSIDERANDO os relevant",
+     "url": "https://data.queridodiario.ok.org.br/3537305/2026-06-06/04b845b48737dce91978d9becf541df0699ce0e6.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T09:30"
+ }
+}

@@ -208,7 +208,8 @@
    "prefeito": "SANDRO RANIERI HERRMANN",
    "data_consulta": "2025-03-26",
    "formato": "exercicio",
-   "data_registro": "2025-03-26"
+   "data_registro": "2025-03-26",
+   "email": "saude@colinasrs.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -372,7 +373,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@colinasrs.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -426,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430558/ee09e2e407e6d7c48055bac2bf41345d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:15"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

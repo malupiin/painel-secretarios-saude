@@ -88,7 +88,8 @@
    "prefeito": "AIRTON ANTONIO REINEHR",
    "data_consulta": "2024-01-22",
    "formato": "exercicio",
-   "data_registro": "2024-01-22"
+   "data_registro": "2024-01-22",
+   "email": "nairomorandini1@msn.com"
   },
   {
    "documento": "RAG 2023",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "nairomorandini1@msn.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -304,7 +306,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bomjesusdooeste.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420257/f9288fd0d3211caa999d0037559cb87d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:13"
+ "atualizado_em": "2026-12-24T06:46",
+ "ciclos_com_erro": []
 }

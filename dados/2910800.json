@@ -1,0 +1,90 @@
+{
+ "municipio": "Feira de Santana",
+ "uf": "BA",
+ "ibge": "2910800",
+ "diarios": 2065,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-22",
+ "periodos": [
+  {
+   "nome": "Rodrigo Santos Matos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-01-03",
+   "ultima_assinatura": "2026-12-18",
+   "n_publicacoes": 405,
+   "dias_com_assinatura": 184,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2910800/2025-01-03/772a30babc991cf1d43fc19a3d141f26829d1b29.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2910800/2026-12-18/3425e6f9481cdb877321cad43636f170d086f8d2.pdf",
+   "data_entrada": "2025-01-01",
+   "data_saida": "2026-12-18",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (01/01/2025)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "ntana, Estado da Bahia, no uso de suas atribuições, RESOLVE nomear RODRIGO SANTOS MATOS, para o cargo de Secretário Municipal de Saúde, símbolo NE. Gabinete do Prefeito Municipal, 01 de janeiro de 2025. JOSÉ RONALD",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2910800/2025-01-01/8145b9c6d82ab9b032e9b29b373f7870e96f55cc.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2025-01-03",
+     "trecho": " Rodrigo Santos Matos. Feira de Santana, 02 de janeiro de 2025 RODRIGO DOS SANTOS MATOS SECRETÁRIO MUNICIPAL DE SAÚDE DE FEIRA DE SANTANA PRESIDENTE DO CMS",
+     "url": "https://data.queridodiario.ok.org.br/2910800/2025-01-03/772a30babc991cf1d43fc19a3d141f26829d1b29.pdf"
+    },
+    {
+     "data": "2026-12-18",
+     "trecho": " legislação vigente. Feira de Santana – BA, 16 de dezembro de 2026. RODRIGO SANTOS MATOS SECRETÁRIO MUNICIPAL DE SAÚDE ",
+     "url": "https://data.queridodiario.ok.org.br/2910800/2026-12-18/3425e6f9481cdb877321cad43636f170d086f8d2.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Cristiane de Souza Campos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-11",
+   "ultima_assinatura": "2024-12-31",
+   "n_publicacoes": 253,
+   "dias_com_assinatura": 136,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2910800/2023-01-11/192bd38c311bf99536773c20cf340d7636097a0d.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2910800/2024-12-31/e77fd15c05e9a2759d5451380c52de3abeb0b47b.pdf",
+   "data_entrada": "2023-01-11",
+   "data_saida": "2024-12-31",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-11",
+     "trecho": "ente – CRISTIANE DE SOUZA CAMPOS Feira de Santana, 10/01/2023 CRISTIANE DE SOUZA CAMPOS SECRETÁRIA MUNICIPAL DE SAÚDE DE FEIRA DE SANTANA PRESIDENTE DO CMS",
+     "url": "https://data.queridodiario.ok.org.br/2910800/2023-01-11/192bd38c311bf99536773c20cf340d7636097a0d.pdf"
+    },
+    {
+     "data": "2024-12-31",
+     "trecho": "JAMENTO ANACI BISPO PAIM SECRETÁRIA MUNICIPAL DE EDUCAÇÃO CRISTIANE DE SOUZA CAMPOS SECRETÁRIA MUNICIPAL DE SAÚDE GILBERTE LUCAS DIRETORA PRESIDENT",
+     "url": "https://data.queridodiario.ok.org.br/2910800/2024-12-31/e77fd15c05e9a2759d5451380c52de3abeb0b47b.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2025-01-01",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "RODRIGO SANTOS MATOS",
+   "trecho": "ntana, Estado da Bahia, no uso de suas atribuições, RESOLVE nomear RODRIGO SANTOS MATOS, para o cargo de Secretário Municipal de Saúde, símbolo NE. Gabinete do Prefeito Municipal, 01 de janeiro de 2025. JOSÉ RONALD",
+   "url": "https://data.queridodiario.ok.org.br/2910800/2025-01-01/8145b9c6d82ab9b032e9b29b373f7870e96f55cc.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T06:31"
+ }
+}

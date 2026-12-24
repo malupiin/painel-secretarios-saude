@@ -128,7 +128,8 @@
    "prefeito": "MARIA DAS GRAÇAS CESAR MENDONÇA",
    "data_consulta": "2024-12-11",
    "formato": "exercicio",
-   "data_registro": "2024-12-11"
+   "data_registro": "2024-12-11",
+   "email": "saudeipiau20@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude.ipiau.2023@outlook.pt"
   },
   {
    "documento": "RAG 2025",
@@ -299,5 +301,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291390/ccb0cf139164c6c83714de2133430307.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:16"
+ "atualizado_em": "2026-12-24T06:58",
+ "ciclos_com_erro": []
 }

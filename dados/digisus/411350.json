@@ -298,7 +298,8 @@
    "prefeito": "JOS¿ MARIA PEREIRA FERNANDES",
    "data_consulta": "2025-07-03",
    "formato": "periodo",
-   "data_registro": "2025-07-03"
+   "data_registro": "2025-07-03",
+   "email": "admsaudeloanda@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lusmirfernandes8@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -405,5 +407,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411350/eec9c6287db33ff9c880e0fb331f4812.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:02"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

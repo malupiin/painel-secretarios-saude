@@ -48,7 +48,8 @@
    "prefeito": "LEANDRO MONTEIRO DOS SANTOS",
    "data_consulta": "2023-06-22",
    "formato": "exercicio",
-   "data_registro": "2023-06-22"
+   "data_registro": "2023-06-22",
+   "email": "secsaude@capivaridosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "LEANDRO MONTEIRO DOS SANTOS",
    "data_consulta": "2025-01-30",
    "formato": "exercicio",
-   "data_registro": "2025-01-30"
+   "data_registro": "2025-01-30",
+   "email": "secsaude@capivaridosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contadoria@capivaridosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@capivaridosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430467/fa63646614be7b5132e72836656c186d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:47"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

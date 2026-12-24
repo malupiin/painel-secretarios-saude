@@ -38,7 +38,8 @@
    "prefeito": "CARLOS LUIZ DE OLIVEIRA",
    "data_consulta": "2022-09-07",
    "formato": "exercicio",
-   "data_registro": "2022-09-07"
+   "data_registro": "2022-09-07",
+   "email": "celioeduardo.2012@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -228,7 +229,8 @@
    "prefeito": "CARLOS LUIZ DE OLIVEIRA",
    "data_consulta": "2025-05-29",
    "formato": "exercicio",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "danilo@dcmartins.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admnovagloria@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521486/f685d799b0b15d8dbefc89a20f2651dc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:30"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

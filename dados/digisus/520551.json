@@ -238,7 +238,8 @@
    "prefeito": "ALESSANDRO OTONE BARCELOS",
    "data_consulta": "2025-01-10",
    "formato": "exercicio",
-   "data_registro": "2025-01-10"
+   "data_registro": "2025-01-10",
+   "email": "smfcocal@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -282,7 +283,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "smfcocal@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smfcocal@gmail.com"
   }
  ],
  "lidos": [
@@ -391,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520551/fb81e2be5fb2e9862653e9ed8b388658.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:00"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

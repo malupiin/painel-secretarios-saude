@@ -268,7 +268,8 @@
    "prefeito": "SERGIO FAUST",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "contabilidade@npi.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -382,7 +383,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@npi.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -439,5 +441,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411725/f33e4629fab69f1e9aeb4c1a733f6dc8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:39"
+ "atualizado_em": "2026-12-24T08:16",
+ "ciclos_com_erro": []
 }

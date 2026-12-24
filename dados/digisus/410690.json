@@ -188,7 +188,8 @@
    "prefeito": "RAFAEL VALDOMIRO GRECA DE MACEDO",
    "data_consulta": "2025-02-24",
    "formato": "exercicio",
-   "data_registro": "2025-02-24"
+   "data_registro": "2025-02-24",
+   "email": "bnadas@sms.curitiba.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dufranco@sms.curitiba.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410690/feb6c940bf712e08f8379dd683fac480.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:33"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

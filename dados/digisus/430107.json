@@ -28,7 +28,8 @@
    "prefeito": "RUI CARLOS PETER",
    "data_consulta": "2023-03-22",
    "formato": "exercicio",
-   "data_registro": "2023-03-22"
+   "data_registro": "2023-03-22",
+   "email": "danielmaximila@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -178,7 +179,8 @@
    "prefeito": "RUI CARLOS PETER",
    "data_consulta": "2025-02-23",
    "formato": "exercicio",
-   "data_registro": "2025-02-23"
+   "data_registro": "2025-02-23",
+   "email": "saude@arroiodopadre.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +328,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ismaelleitzke@gmail.com"
   }
  ],
  "lidos": [
@@ -362,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430107/ff88584d4ec9e34a95374861f1fa8b10.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:33"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "JOEL MARINS DE CARVALHO",
    "data_consulta": "2022-06-20",
    "formato": "exercicio",
-   "data_registro": "2022-06-20"
+   "data_registro": "2022-06-20",
+   "email": "padovam_contador@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@araputanga.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -421,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510125/fad72a655591bcb437e20812a5b22626.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:50"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

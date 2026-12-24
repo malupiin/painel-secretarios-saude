@@ -248,7 +248,8 @@
    "prefeito": "LAIRTON ANDRE KOECHE",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "tarigonatan@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -356,7 +357,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "natantarigovg@prefvictorgraeff.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -410,5 +412,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432320/fec578bf83051dc7389797cb6d59aba9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:24"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

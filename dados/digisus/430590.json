@@ -58,7 +58,8 @@
    "prefeito": "JURANDIR DA SILVA",
    "data_consulta": "2023-06-28",
    "formato": "exercicio",
-   "data_registro": "2023-06-28"
+   "data_registro": "2023-06-28",
+   "email": "sec.saude@coronelbicaco.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -128,7 +129,8 @@
    "prefeito": "JURANDIR DA SILVA",
    "data_consulta": "2024-06-21",
    "formato": "exercicio",
-   "data_registro": "2024-06-21"
+   "data_registro": "2024-06-21",
+   "email": "sec.saude@coronelbicaco.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -188,7 +190,8 @@
    "prefeito": "JURANDIR DA SILVA",
    "data_consulta": "2024-09-27",
    "formato": "exercicio",
-   "data_registro": "2024-09-27"
+   "data_registro": "2024-09-27",
+   "email": "sec.saude@coronelbicaco.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -344,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@coronelbicaco.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430590/f7fe3b8243ad069096223ee0556b8eda.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:59"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

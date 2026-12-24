@@ -118,7 +118,8 @@
    "prefeito": "EDNA DE LOURDES CARPINE CONTIN",
    "data_consulta": "2023-11-21",
    "formato": "exercicio",
-   "data_registro": "2023-11-21"
+   "data_registro": "2023-11-21",
+   "email": "saude@florai.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -308,7 +309,8 @@
    "prefeito": "EDNA DE LOURDES CARPINE CONTIN",
    "data_consulta": "2025-07-02",
    "formato": "periodo",
-   "data_registro": "2025-07-02"
+   "data_registro": "2025-07-02",
+   "email": "hugototti32@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joao.antonio88@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -405,5 +408,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410780/f99c872186f507402f57ac82aef598b9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:58"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

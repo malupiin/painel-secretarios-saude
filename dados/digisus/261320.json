@@ -8,7 +8,8 @@
    "prefeito": "JOSÉ GENALDI FERREIRA ZUMBA",
    "data_consulta": "2022-06-30",
    "formato": "exercicio",
-   "data_registro": "2022-06-30"
+   "data_registro": "2022-06-30",
+   "email": "eddervieira@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sesausaojoao11@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -353,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261320/e1d54ea07207e522fd3b26a608c0658c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:59"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

@@ -126,7 +126,8 @@
    "periodo_ref": [
     "2024-05-01",
     "2024-08-31"
-   ]
+   ],
+   "email": "contador@cacador.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -140,7 +141,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "contador@cacador.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@cacador.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -339,5 +342,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420300/e75b9784425e62a8547b57f5ee6e1369.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:13"
+ "atualizado_em": "2026-12-24T08:09",
+ "ciclos_com_erro": []
 }

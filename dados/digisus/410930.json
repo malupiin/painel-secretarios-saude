@@ -258,7 +258,8 @@
    "prefeito": "OSMARIO DE LIMA PORTELA",
    "data_consulta": "2025-06-16",
    "formato": "exercicio",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "saudeguaraniacu@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "volneiant@hotmail.com"
   }
  ],
  "lidos": [
@@ -394,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410930/e324802685a228e4e503cf71279a55f7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:51"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

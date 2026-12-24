@@ -8,7 +8,8 @@
    "prefeito": "FLAVIO TRAVASSOS REGIS DE ALBUQUERQUE",
    "data_consulta": "2022-07-05",
    "formato": "exercicio",
-   "data_registro": "2022-07-05"
+   "data_registro": "2022-07-05",
+   "email": "contato@mwf.primeassessoria.net.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cabrallucianom@hotmail.com"
   }
  ],
  "lidos": [
@@ -352,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261380/f702dde572936896010dab0f6fd6d81b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:04"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

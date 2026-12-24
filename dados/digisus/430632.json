@@ -68,7 +68,8 @@
    "prefeito": "ALAIR CEMIN",
    "data_consulta": "2023-09-19",
    "formato": "exercicio",
-   "data_registro": "2023-09-19"
+   "data_registro": "2023-09-19",
+   "email": "contadora@derrubadas-rs.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "ALAIR CEMIN",
    "data_consulta": "2024-09-17",
    "formato": "exercicio",
-   "data_registro": "2024-09-17"
+   "data_registro": "2024-09-17",
+   "email": "cristianocarvalho@derrubadas-rs.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@derrubadas-rs.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430632/e8836acf8d3a36c029f99f375809006e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:18"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

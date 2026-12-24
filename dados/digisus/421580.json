@@ -28,7 +28,8 @@
    "prefeito": "ANTONIO JOAQUIM TOMAZINI FILHO",
    "data_consulta": "2022-09-16",
    "formato": "exercicio",
-   "data_registro": "2022-09-16"
+   "data_registro": "2022-09-16",
+   "email": "carmen.binotto@saobentodosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "semus@saobentodosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421580/fe80d7e952da15308e28402729253c63.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T07:24",
+ "ciclos_com_erro": []
 }

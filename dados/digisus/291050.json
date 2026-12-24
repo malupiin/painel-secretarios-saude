@@ -118,7 +118,8 @@
    "prefeito": "MANOELITO ARGOLO DOS SANTOS JUNIOR",
    "data_consulta": "2023-12-12",
    "formato": "exercicio",
-   "data_registro": "2023-12-12"
+   "data_registro": "2023-12-12",
+   "email": "mara_aracaju@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -148,7 +149,8 @@
    "prefeito": "MANOELITO ARGOLO DOS SANTOS JUNIOR",
    "data_consulta": "2024-06-22",
    "formato": "exercicio",
-   "data_registro": "2024-06-22"
+   "data_registro": "2024-06-22",
+   "email": "sesauentrerios@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "entreriossaude@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -358,5 +361,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291050/f664af84a7f88d1cd466fc1ee72c8d4e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:08"
+ "atualizado_em": "2026-12-24T08:27",
+ "ciclos_com_erro": []
 }

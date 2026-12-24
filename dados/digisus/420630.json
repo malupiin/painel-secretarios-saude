@@ -288,7 +288,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contab@guabiruba.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@gabiruba.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420630/fa1365abed2f124b1255516eafef3ced.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:07"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

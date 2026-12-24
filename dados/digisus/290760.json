@@ -78,7 +78,8 @@
    "prefeito": "JOSE WILKER ALENCAR MACIEL",
    "data_consulta": "2025-01-20",
    "formato": "exercicio",
-   "data_registro": "2025-01-20"
+   "data_registro": "2025-01-20",
+   "email": "cheise@alconta.com.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "cheise@alconta.com.br"
   }
  ],
  "lidos": [
@@ -266,5 +268,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290760/e880ccd90a7cb6a28774602c134bd546.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:03"
+ "atualizado_em": "2026-12-24T06:56",
+ "ciclos_com_erro": []
 }

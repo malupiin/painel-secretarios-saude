@@ -98,7 +98,8 @@
    "prefeito": "MAURÍCIO APARECIDO DA SILVA",
    "data_consulta": "2023-07-04",
    "formato": "exercicio",
-   "data_registro": "2023-07-04"
+   "data_registro": "2023-07-04",
+   "email": "admsaudemdg@outlook.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "MAURÍCIO APARECIDO DA SILVA",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "isabela.sms@mandaguacu.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "sms@mandaguacu.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -379,6 +382,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/87a459825f7091fccc7c94e3d2a149a7.pdf",
+   "secretario": "NATALIA DILLIO FERIN",
+   "prefeito": "JOSE ROBERTO MENDES",
+   "email": "sms@mandaguacu.pr.gov.br",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -406,6 +424,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/7742310342fafa336ce6adbb4aca6b50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/77ceef406267e20bfd77a936d9753a49.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/826bce98d0b491ae70636594539abdd8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/87a459825f7091fccc7c94e3d2a149a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/8a788848a7de5a8ca662fd186d51d080.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/98fde21e9ed7a6618c593032fd5a689b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/9e7fcf0117f33f5fabcc19561ff5297e.pdf",
@@ -418,5 +437,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411410/f68d4e227830892098b8227a36562d2a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:48"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

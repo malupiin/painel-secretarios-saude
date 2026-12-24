@@ -138,7 +138,8 @@
    "prefeito": "MARCOS ANDRE AGUZZOLLI",
    "data_consulta": "2024-03-11",
    "formato": "exercicio",
-   "data_registro": "2024-03-11"
+   "data_registro": "2024-03-11",
+   "email": "secretariasaude.sfp@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "agendajulianopaz@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431820/fa58bd0c0d2bd527ed152f29ada0185b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:47"
+ "atualizado_em": "2026-12-24T08:01",
+ "ciclos_com_erro": []
 }

@@ -178,7 +178,8 @@
    "prefeito": "RICARDO FRANCISCO GOULART",
    "data_consulta": "2024-10-14",
    "formato": "exercicio",
-   "data_registro": "2024-10-14"
+   "data_registro": "2024-10-14",
+   "email": "vania.r.dias@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -198,7 +199,8 @@
    "prefeito": "RICARDO FRANCISCO GOULART",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "maramachado33@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@itaruma.go.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -378,7 +381,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudee@itaruma.go.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -433,5 +437,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521130/fa9302ca43187f441fe78288528d3e24.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:02"
+ "atualizado_em": "2026-12-24T07:08",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "ELIEL DOS SANTOS CORREA",
    "data_consulta": "2024-06-28",
    "formato": "exercicio",
-   "data_registro": "2024-06-28"
+   "data_registro": "2024-06-28",
+   "email": "carol_araujo_45@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade.diamante@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410710/f769036f85eb3628232b96dfffd78529.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:06"
+ "atualizado_em": "2026-12-24T08:19",
+ "ciclos_com_erro": []
 }

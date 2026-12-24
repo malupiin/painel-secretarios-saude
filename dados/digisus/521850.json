@@ -8,7 +8,8 @@
    "prefeito": "GILMAR ALVES DA SILVA",
    "data_consulta": "2022-05-30",
    "formato": "exercicio",
-   "data_registro": "2022-05-30"
+   "data_registro": "2022-05-30",
+   "email": "barretocontabilidade@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juliana@agileassessoria.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521850/ff0c01503beb08a41b47c29145b0a98e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:49"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "MOACIR ALFREDO SZINVELSKI",
    "data_consulta": "2024-11-10",
    "formato": "exercicio",
-   "data_registro": "2024-11-10"
+   "data_registro": "2024-11-10",
+   "email": "fabiano@mallet.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +219,8 @@
    "prefeito": "MOACIR ALFREDO SZINVELSKI",
    "data_consulta": "2024-11-12",
    "formato": "exercicio",
-   "data_registro": "2024-11-12"
+   "data_registro": "2024-11-12",
+   "email": "saudemallet@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "brunamarkevicz10@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411390/ec32d9294acfd684dd0f8c0117cd442a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:47"
+ "atualizado_em": "2026-12-24T06:44",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "¿TILA R¿BIA DE DEUS",
    "data_consulta": "2022-08-18",
    "formato": "exercicio",
-   "data_registro": "2022-08-18"
+   "data_registro": "2022-08-18",
+   "email": "clientes@dcmartins.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "robiconbueno2021@hotmail.com"
   }
  ],
  "lidos": [
@@ -325,5 +327,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520393/f9c868e230f3e686c458c2094cdc25d8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:59"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

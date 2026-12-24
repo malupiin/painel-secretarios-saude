@@ -8,7 +8,8 @@
    "prefeito": "ANTONIO LUCIANO BATISTA DE LUCENA",
    "data_consulta": "2022-05-30",
    "formato": "exercicio",
-   "data_registro": "2022-05-30"
+   "data_registro": "2022-05-30",
+   "email": "secretariadesaudebarroalto@outlook.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -148,7 +149,8 @@
    "prefeito": "¿LVARO MACHADO DE FREITAS",
    "data_consulta": "2024-11-06",
    "formato": "exercicio",
-   "data_registro": "2024-11-06"
+   "data_registro": "2024-11-06",
+   "email": "vilemhenrique@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "dennercont@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -286,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dennercont@gmail.com"
   }
  ],
  "lidos": [
@@ -318,5 +322,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520320/fe6c9858159e701c3bdab344ef7f961e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:00"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

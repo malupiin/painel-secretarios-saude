@@ -168,7 +168,8 @@
    "prefeito": "ANDRE LUIZ ANDRADE",
    "data_consulta": "2025-04-01",
    "formato": "exercicio",
-   "data_registro": "2025-04-01"
+   "data_registro": "2025-04-01",
+   "email": "contabil_pmqueimadas@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alanperazzo21@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292580/eda8431c2a406aa6d8c731b5b14b442b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:39"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

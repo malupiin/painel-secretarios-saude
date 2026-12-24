@@ -426,7 +426,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "vilemhenrique@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -552,7 +553,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@altohorizonte.go.gov.br"
   }
  ],
  "lidos": [
@@ -607,5 +609,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520055/f462f68ff6b47a19dc0b9affbe7314f1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:04"
+ "atualizado_em": "2026-12-24T07:09",
+ "ciclos_com_erro": []
 }

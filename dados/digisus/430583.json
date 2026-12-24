@@ -208,7 +208,8 @@
    "prefeito": "JOCIMAR VALER",
    "data_consulta": "2024-05-20",
    "formato": "exercicio",
-   "data_registro": "2024-05-20"
+   "data_registro": "2024-05-20",
+   "email": "saude@coqueirobaixo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -308,7 +309,8 @@
    "prefeito": "JOCIMAR VALER",
    "data_consulta": "2025-02-24",
    "formato": "exercicio",
-   "data_registro": "2025-02-24"
+   "data_registro": "2025-02-24",
+   "email": "saude@coqueirobaixo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -488,7 +490,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@coqueirobaixo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -569,5 +572,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430583/fa6d22e585e17c8a89d7e7e44e8f9003.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:26"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

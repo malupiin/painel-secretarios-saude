@@ -8,7 +8,8 @@
    "prefeito": "JESSE DA ROCHA ZOELLNER",
    "data_consulta": "2024-08-07",
    "formato": "exercicio",
-   "data_registro": "2024-08-07"
+   "data_registro": "2024-08-07",
+   "email": "irani_frg@homail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -278,7 +279,8 @@
    "prefeito": "JESSE DA ROCHA ZOELLNER",
    "data_consulta": "2024-12-13",
    "formato": "exercicio",
-   "data_registro": "2024-12-13"
+   "data_registro": "2024-12-13",
+   "email": "lu_fisio@yahoo.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -438,7 +440,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@agudosdosul.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -499,5 +502,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410030/ee0b8b5c94f4bd3b0643f1857b6825bc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:19"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

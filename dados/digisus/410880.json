@@ -18,7 +18,8 @@
    "prefeito": "HERALDO TRENTO",
    "data_consulta": "2023-03-20",
    "formato": "exercicio",
-   "data_registro": "2023-03-20"
+   "data_registro": "2023-03-20",
+   "email": "marcos.rigolon@guaira.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -298,7 +299,8 @@
    "prefeito": "HERALDO TRENTO",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "franciscofontes@guaira.pr.gov.pr"
   },
   {
    "documento": "RAG 2024",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admsaude@guaira.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -435,5 +438,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410880/ee33dcfed4594a65b4d3d22ccbecd1b0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:54"
+ "atualizado_em": "2026-12-24T08:17",
+ "ciclos_com_erro": []
 }

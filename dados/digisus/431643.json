@@ -128,7 +128,8 @@
    "prefeito": "ADAO JULCEMAR ALTMEYER",
    "data_consulta": "2023-12-12",
    "formato": "exercicio",
-   "data_registro": "2023-12-12"
+   "data_registro": "2023-12-12",
+   "email": "saude@saldanhamarinho.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -168,7 +169,8 @@
    "prefeito": "ADAO JULCEMAR ALTMEYER",
    "data_consulta": "2024-05-14",
    "formato": "exercicio",
-   "data_registro": "2024-05-14"
+   "data_registro": "2024-05-14",
+   "email": "saude@saldanhamarinho.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -228,7 +230,8 @@
    "prefeito": "ADAO JULCEMAR ALTMEYER",
    "data_consulta": "2025-01-27",
    "formato": "exercicio",
-   "data_registro": "2025-01-27"
+   "data_registro": "2025-01-27",
+   "email": "contabilidade2@saldanhamarinho.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -366,7 +369,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saldanhamarinho.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -421,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431643/fa9c5cd1b23860647f813bc5b1a9b5ea.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:24"
+ "atualizado_em": "2026-12-24T06:29",
+ "ciclos_com_erro": []
 }

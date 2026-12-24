@@ -248,7 +248,8 @@
    "prefeito": "MARCO ANTONIO VASQUES RODRIGUES BARBOSA",
    "data_consulta": "2025-01-08",
    "formato": "periodo",
-   "data_registro": "2025-01-08"
+   "data_registro": "2025-01-08",
+   "email": "informatica@chui.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@chui.rs.gov.br"
   }
  ],
  "lidos": [
@@ -354,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430543/f373f3d5db753385531e92c7a9a076da.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:58"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

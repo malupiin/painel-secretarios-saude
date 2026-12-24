@@ -148,7 +148,8 @@
    "prefeito": "HILARIO REFFATTI",
    "data_consulta": "2024-04-30",
    "formato": "exercicio",
-   "data_registro": "2024-04-30"
+   "data_registro": "2024-04-30",
+   "email": "saude@ipumirim.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -208,7 +209,8 @@
    "prefeito": "HILARIO REFFATTI",
    "data_consulta": "2025-03-13",
    "formato": "exercicio",
-   "data_registro": "2025-03-13"
+   "data_registro": "2025-03-13",
+   "email": "saude@ipumirim.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ipumirim.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420770/fc211b338e041d71ed9b3469b6192641.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:13"
+ "atualizado_em": "2026-12-24T07:27",
+ "ciclos_com_erro": []
 }

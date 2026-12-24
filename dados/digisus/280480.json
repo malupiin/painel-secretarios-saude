@@ -238,7 +238,8 @@
    "prefeito": "INALDO LUIS DA SILVA",
    "data_consulta": "2025-03-31",
    "formato": "periodo",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "contabil1@catconsultoria.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -422,7 +423,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "adriana.menezes@socorro.se.gov.br"
   }
  ],
  "lidos": [
@@ -466,5 +468,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280480/f32b209b99644c5a149ebdd5f1afc7c6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T08:31"
+ "atualizado_em": "2026-12-24T08:38",
+ "ciclos_com_erro": []
 }

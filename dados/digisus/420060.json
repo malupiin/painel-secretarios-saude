@@ -208,7 +208,8 @@
    "prefeito": "OMERO PRIM",
    "data_consulta": "2024-12-05",
    "formato": "periodo",
-   "data_registro": "2024-12-05"
+   "data_registro": "2024-12-05",
+   "email": "adm@aguasmornas.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -248,7 +249,8 @@
    "prefeito": "OMERO PRIM",
    "data_consulta": "2024-12-12",
    "formato": "periodo",
-   "data_registro": "2024-12-12"
+   "data_registro": "2024-12-12",
+   "email": "zebecker@yahoo.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@aguasnornas.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contailidade@aguasmoras.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -412,7 +416,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juliana@aguasmornas.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -468,5 +473,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420060/f088b0dcddb850f1aa021dfae45db07b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:29"
+ "atualizado_em": "2026-12-24T08:12",
+ "ciclos_com_erro": []
 }

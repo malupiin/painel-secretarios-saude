@@ -158,7 +158,8 @@
    "prefeito": "CLEBER GERALDO DA SILVA",
    "data_consulta": "2024-11-18",
    "formato": "exercicio",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "laisa_catarine@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adolfovrocco@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -336,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411030/eb768851b07c6fb54dba7ddd1869150c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:19"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

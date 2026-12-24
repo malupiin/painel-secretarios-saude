@@ -264,7 +264,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contato@contagemconsultoria.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -288,7 +289,8 @@
    "prefeito": "GUILHERME DE ALBUQUERQUE MELO NUNES",
    "data_consulta": "2025-06-11",
    "formato": "periodo",
-   "data_registro": "2025-06-11"
+   "data_registro": "2025-06-11",
+   "email": "rochana975@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "depcompras.21@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -420,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261630/fafbf4de89cbbd36b9d85c3a73eaf67f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:05"
+ "atualizado_em": "2026-12-24T08:27",
+ "ciclos_com_erro": []
 }

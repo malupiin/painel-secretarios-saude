@@ -198,7 +198,8 @@
    "prefeito": "CESAR AUGUSTO PERIGO",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "jairhabowski@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +219,8 @@
    "prefeito": "JOAO ROGERIO DE SOUZA",
    "data_consulta": "2025-06-03",
    "formato": "periodo",
-   "data_registro": "2025-06-03"
+   "data_registro": "2025-06-03",
+   "email": "contabilidade@novabandeirantes.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@novabandeirantes.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,5 +410,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510615/fd3eafed52b344bcd55d16f7789c289e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:43"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

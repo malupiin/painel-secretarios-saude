@@ -8,7 +8,8 @@
    "prefeito": "JORGE ANTONIO COMUNELLO",
    "data_consulta": "2023-01-12",
    "formato": "exercicio",
-   "data_registro": "2023-01-12"
+   "data_registro": "2023-01-12",
+   "email": "secsaude@formosa.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "JORGE ANTONIO COMUNELLO",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "secsaude@formosa.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secsaude@formosa.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -336,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@formosa.sc.gov.br"
   }
  ],
  "lidos": [
@@ -373,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420543/fe36d72e64ee2490b408e7c3931af725.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:58"
+ "atualizado_em": "2026-12-24T08:13",
+ "ciclos_com_erro": []
 }

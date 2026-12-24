@@ -198,7 +198,8 @@
    "prefeito": "MARLON ROBERTO NEUBER",
    "data_consulta": "2024-01-18",
    "formato": "exercicio",
-   "data_registro": "2024-01-18"
+   "data_registro": "2024-01-18",
+   "email": "saude@itapoa.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -248,7 +249,8 @@
    "prefeito": "JONECIR SOARES",
    "data_consulta": "2025-04-04",
    "formato": "exercicio",
-   "data_registro": "2025-04-04"
+   "data_registro": "2025-04-04",
+   "email": "contador@itapoa.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -404,7 +406,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "grassicristian@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -462,5 +465,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420845/fc250bdccb9e005aa2cf75e08c5304b4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:31"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

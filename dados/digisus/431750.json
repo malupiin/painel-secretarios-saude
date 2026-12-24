@@ -168,7 +168,8 @@
    "prefeito": "JACQUES GONÇALVES BARBOSA",
    "data_consulta": "2024-11-06",
    "formato": "exercicio",
-   "data_registro": "2024-11-06"
+   "data_registro": "2024-11-06",
+   "email": "saude@santoangelo.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -178,7 +179,8 @@
    "prefeito": "JACQUES GONÇALVES BARBOSA",
    "data_consulta": "2024-11-21",
    "formato": "exercicio",
-   "data_registro": "2024-11-21"
+   "data_registro": "2024-11-21",
+   "email": "saude@santoangelo.r.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -325,6 +327,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-20",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/4822837b6608951df0ef8664195b4b8a.pdf",
+   "secretario": "FLAVIO CHRISTENSEN",
+   "prefeito": "NIVIO BOELTER BRAZ",
+   "email": "saude@santoangelo.rs.gov.br",
+   "data_consulta": "2026-08-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-28",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -342,6 +359,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/2c4b0ef35134f141c93018a5f9c6fd87.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/347fd5e2e8fd5cc657dbf3387258d353.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/3790b0760dbe00e19666a36b82642861.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/4822837b6608951df0ef8664195b4b8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/48255cb518987f403cb1350fe4eb1025.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/4d8696573efb07af0d127e6d7803dbf4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/4fe2d42d35ad95d1f060c286b15b8484.pdf",
@@ -359,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431750/f80303549f0598968d8714fd3e302ae4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:11"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

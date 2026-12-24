@@ -8,7 +8,8 @@
    "prefeito": "VILMAR SCHMAEDECKE",
    "data_consulta": "2022-05-16",
    "formato": "exercicio",
-   "data_registro": "2022-05-16"
+   "data_registro": "2022-05-16",
+   "email": "saude@saomigueldaboavista.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "VANDERLEI BONALDO",
    "data_consulta": "2023-08-01",
    "formato": "exercicio",
-   "data_registro": "2023-08-01"
+   "data_registro": "2023-08-01",
+   "email": "empenho@saomigueldaboavista.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "empenho@saomigueldaboavista.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -336,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admfazenda@saomigueldaboavista.sc.gov.br"
   }
  ],
  "lidos": [
@@ -373,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421715/dd87c6c8d2a5454966a0d6bcfadaee53.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:47"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

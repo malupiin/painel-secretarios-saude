@@ -248,7 +248,8 @@
    "prefeito": "LUIS HENRIQUE KITTEL",
    "data_consulta": "2024-09-18",
    "formato": "exercicio",
-   "data_registro": "2024-09-18"
+   "data_registro": "2024-09-18",
+   "email": "saude@agudo.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -390,7 +391,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "kirinuscarvalho5@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -449,5 +451,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430010/fcdcf0b8c88d113720cdd1784120365a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:29"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

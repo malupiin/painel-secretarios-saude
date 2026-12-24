@@ -8,7 +8,8 @@
    "prefeito": "FERNANDO ZAFONATO",
    "data_consulta": "2023-10-03",
    "formato": "exercicio",
-   "data_registro": "2023-10-03"
+   "data_registro": "2023-10-03",
+   "email": "convenios@matupa.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -108,7 +109,8 @@
    "prefeito": "BRUNO SANTOS MENA",
    "data_consulta": "2023-11-28",
    "formato": "exercicio",
-   "data_registro": "2023-11-28"
+   "data_registro": "2023-11-28",
+   "email": "leticiafonseca_mendes@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -212,7 +214,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "tathy.aranda1980@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -226,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secsaude@matupa.mt.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -269,5 +273,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510560/b1f9a41884c54a23f004eb1bcd2a5af0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:18"
+ "atualizado_em": "2026-12-24T06:23",
+ "ciclos_com_erro": []
 }

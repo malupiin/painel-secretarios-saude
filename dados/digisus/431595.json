@@ -8,7 +8,8 @@
    "prefeito": "JO¿O ALBERTO AQUINO GOMES",
    "data_consulta": "2023-02-01",
    "formato": "exercicio",
-   "data_registro": "2023-02-01"
+   "data_registro": "2023-02-01",
+   "email": "rosantina2015@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fabiorambo@bol.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -332,5 +334,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431595/f6f0033389bbf268cbb397cbba18b248.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:52"
+ "atualizado_em": "2026-12-24T06:30",
+ "ciclos_com_erro": []
 }

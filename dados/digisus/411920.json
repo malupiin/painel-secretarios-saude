@@ -128,7 +128,8 @@
    "prefeito": "DIONISIO ARRAIS DE ALENCAR",
    "data_consulta": "2024-11-27",
    "formato": "exercicio",
-   "data_registro": "2024-11-27"
+   "data_registro": "2024-11-27",
+   "email": "mcastilho2005@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -302,7 +303,8 @@
    "prefeito": "DIONISIO ARRAIS DE ALENCAR",
    "data_consulta": "2025-05-27",
    "formato": "exercicio",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "feroliveiraphl@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -438,7 +440,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@pinhalao.pr.gov.br"
   }
  ],
  "lidos": [
@@ -484,5 +487,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411920/f8e99def2236bf5b55dca7b3f4445773.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:43"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

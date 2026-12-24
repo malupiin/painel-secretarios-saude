@@ -162,7 +162,8 @@
    "prefeito": "KELTON PINHEIRO",
    "data_consulta": "2025-05-20",
    "formato": "exercicio",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "administracaobnf@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -190,7 +191,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "adriano_freitas.silva@hotmail.com"
   }
  ],
  "lidos": [
@@ -214,5 +216,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520355/e7786719cb7f69e5d98af317b567b66b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:21"
+ "atualizado_em": "2026-12-24T07:59",
+ "ciclos_com_erro": []
 }

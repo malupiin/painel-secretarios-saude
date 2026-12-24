@@ -8,7 +8,8 @@
    "prefeito": "JOSÉ MOACIR FABRICIO DUTRA",
    "data_consulta": "2022-10-21",
    "formato": "exercicio",
-   "data_registro": "2022-10-21"
+   "data_registro": "2022-10-21",
+   "email": "saudebossoroca@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "JOSÉ MOACIR FABRICIO DUTRA",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "saude@bossoroca.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bossoroca.rs.gov.br"
   }
  ],
  "lidos": [
@@ -351,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430250/f86f3f0b5521d1b950637fc6db217589.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:29"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

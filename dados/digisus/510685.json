@@ -108,7 +108,8 @@
    "prefeito": "EUGÊNIO PELACHIM",
    "data_consulta": "2024-04-11",
    "formato": "exercicio",
-   "data_registro": "2024-04-11"
+   "data_registro": "2024-04-11",
+   "email": "contablidade@portoestrela.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -148,7 +149,8 @@
    "prefeito": "EUGÊNIO PELACHIM",
    "data_consulta": "2025-02-17",
    "formato": "periodo",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "reginaldo.jose.pires@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -228,7 +230,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@portoestrela.mt.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -300,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510685/f161ac670291768df3fec73252364ad5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:22"
+ "atualizado_em": "2026-12-24T06:23",
+ "ciclos_com_erro": []
 }

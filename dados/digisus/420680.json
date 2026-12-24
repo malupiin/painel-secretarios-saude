@@ -168,7 +168,8 @@
    "prefeito": "GIANFRANCO VOLPATO",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "contabilidade@ibicare.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -294,7 +295,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibicare.sc.gov.br"
   }
  ],
  "lidos": [
@@ -326,5 +328,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420680/f9a6990298546bdadad75c364ecb74f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:13"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

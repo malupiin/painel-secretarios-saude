@@ -28,7 +28,8 @@
    "prefeito": "OSMAR TOZZO",
    "data_consulta": "2023-02-27",
    "formato": "exercicio",
-   "data_registro": "2023-02-27"
+   "data_registro": "2023-02-27",
+   "email": "saude@passosmaia.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -88,7 +89,8 @@
    "prefeito": "OSMAR TOZZO",
    "data_consulta": "2023-09-13",
    "formato": "exercicio",
-   "data_registro": "2023-09-13"
+   "data_registro": "2023-09-13",
+   "email": "saude@passosmaia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -128,7 +130,8 @@
    "prefeito": "OSMAR TOZZO",
    "data_consulta": "2024-03-05",
    "formato": "exercicio",
-   "data_registro": "2024-03-05"
+   "data_registro": "2024-03-05",
+   "email": "saude@passosmaia.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -178,7 +181,8 @@
    "prefeito": "OSMAR TOZZO",
    "data_consulta": "2025-02-24",
    "formato": "exercicio",
-   "data_registro": "2025-02-24"
+   "data_registro": "2025-02-24",
+   "email": "saude@passosmaia.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +320,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@passosmaia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +371,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421227/f8dd458e563d797955cadba35bd18061.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:54"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

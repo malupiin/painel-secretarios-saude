@@ -78,7 +78,8 @@
    "prefeito": "VITORIO ANTUNES DE PAULA",
    "data_consulta": "2023-09-05",
    "formato": "exercicio",
-   "data_registro": "2023-09-05"
+   "data_registro": "2023-09-05",
+   "email": "pmricontabilidade@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -315,11 +316,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/269360236e0462253795b3ab7c8d389a.pdf",
+   "secretario": "JEFFERSON BEVERVANZO VARNIER",
+   "prefeito": "VITORIO ANTUNES DE PAULA",
+   "email": "jefferson.pmri@gmail.com",
+   "data_consulta": "2026-04-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-26",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-09",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/0fdbb086076c863fc19a18ca2221444d.pdf",
    "secretario": "JEFFERSON BEVERVANZO VARNIER",
    "prefeito": "VITORIO ANTUNES DE PAULA",
+   "data_consulta": "2026-09-28",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/b8eb9aa9d97d7f59c0db6f9bafec0c4c.pdf",
+   "secretario": "JEFFERSON BEVERVANZO VARNIER",
+   "prefeito": "VITORIO ANTUNES DE PAULA",
+   "email": "jefferson.pmri@gmail.com",
    "data_consulta": "2026-09-28",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -345,6 +376,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/17e606bae83943113f090b2c154ec786.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/1b5ce065d035c7363b990b0b61177a0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/231030e349aeb512e1455ef79eb00c2d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/269360236e0462253795b3ab7c8d389a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/4404e4d4a23a100d870ab45a0ee63d8c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/49e0998d2ee3511948b38ef21a9a5983.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/52c27c48ec4e78f3c66d69849beb51e5.pdf",
@@ -356,11 +388,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/93bad82be93b075920be5c00180b2272.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/a1a8c87ce2439281416dff6d6b3a81d7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/a35fd6fdcb46e6a7537fadd54180d6a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/b8eb9aa9d97d7f59c0db6f9bafec0c4c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/bd82f0a77eccdb46649919fb136c724b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/e380eafacf6ded8aa21a09a9aa1005ba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/ea5d92e444b5485df9e07dfc299edfb6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412175/f6c23671b71156b214952869fd1b31e0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:41"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

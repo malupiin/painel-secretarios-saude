@@ -88,7 +88,8 @@
    "prefeito": "ROGERIO LUIZ MONTEIRO",
    "data_consulta": "2023-07-04",
    "formato": "exercicio",
-   "data_registro": "2023-07-04"
+   "data_registro": "2023-07-04",
+   "email": "saude@riopardo.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "ROGERIO LUIZ MONTEIRO",
    "data_consulta": "2024-07-04",
    "formato": "exercicio",
-   "data_registro": "2024-07-04"
+   "data_registro": "2024-07-04",
+   "email": "contabilidade@riopardo.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +190,8 @@
    "prefeito": "ROGERIO LUIZ MONTEIRO",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "contabilidade@riopardo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "vevemlima@hotmail.com"
   }
  ],
  "lidos": [
@@ -354,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431570/ef39253534fe614b90a7429a2e4b987b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:40"
+ "atualizado_em": "2026-12-24T08:08",
+ "ciclos_com_erro": []
 }

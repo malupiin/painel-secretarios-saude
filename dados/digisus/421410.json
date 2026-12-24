@@ -48,7 +48,8 @@
    "prefeito": "CELSO AUGUSTO VIEIRA",
    "data_consulta": "2024-04-05",
    "formato": "exercicio",
-   "data_registro": "2024-04-05"
+   "data_registro": "2024-04-05",
+   "email": "prefeitura@presidentenereu.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -108,7 +109,8 @@
    "prefeito": "CELSO AUGUSTO VIEIRA",
    "data_consulta": "2024-12-02",
    "formato": "exercicio",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "contabilidade@presidentenereu.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -192,7 +194,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@presidentenereu.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -248,7 +251,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@presidentenereu.sc.gov.br"
   }
  ],
  "lidos": [
@@ -277,5 +281,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421410/fdcff8b3fe27ec860b68d17db42bf927.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:56"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

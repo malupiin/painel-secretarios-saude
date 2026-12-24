@@ -288,7 +288,8 @@
    "prefeito": "AGNALDO TREVISAN",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "saude@saomanoeldoparana.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeito@saomanoeldoparana.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -421,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412555/f34f39b427d11e18966b38657dc31edd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:16"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

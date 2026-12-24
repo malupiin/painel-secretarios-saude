@@ -208,7 +208,8 @@
    "prefeito": "ELIVAN RIBEIRO DOS SANTOS",
    "data_consulta": "2025-02-04",
    "formato": "exercicio",
-   "data_registro": "2025-02-04"
+   "data_registro": "2025-02-04",
+   "email": "contabilidadeuirapuru@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "hellen.karoliny2009@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,5 +415,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522157/d3ebbba91c1ade441e8ebb616b10cacf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:25"
+ "atualizado_em": "2026-12-24T06:18",
+ "ciclos_com_erro": []
 }

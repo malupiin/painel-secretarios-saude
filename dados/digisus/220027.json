@@ -245,6 +245,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/f2bd72ea7b5f65cd32832cb7372c7202.pdf",
+   "secretario": "WALTER FILHO LEAL RAMOS",
+   "prefeito": "MARCIO WILLIAN MAIA ALENCAR",
+   "email": "jean.dsantos@hotmail.com",
+   "data_consulta": "2026-12-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -270,8 +285,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/c5f59e59c7ae50fe06ceb0e73917ca4a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/cbabe0f3f6022545c0682a985a15ff16.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/ccce85f67aa68c36a2197631a70031db.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/e3ded1ef8b7dbf298c8c91fa5acd3971.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/e3ded1ef8b7dbf298c8c91fa5acd3971.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220027/f2bd72ea7b5f65cd32832cb7372c7202.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:54"
+ "atualizado_em": "2026-12-24T08:42",
+ "ciclos_com_erro": []
 }

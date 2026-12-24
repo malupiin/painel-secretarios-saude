@@ -108,7 +108,8 @@
    "prefeito": "RAFAEL MACHADO",
    "data_consulta": "2024-05-20",
    "formato": "exercicio",
-   "data_registro": "2024-05-20"
+   "data_registro": "2024-05-20",
+   "email": "debora.saude@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -138,7 +139,8 @@
    "prefeito": "RAFAEL MACHADO",
    "data_consulta": "2025-01-07",
    "formato": "exercicio",
-   "data_registro": "2025-01-07"
+   "data_registro": "2025-01-07",
+   "email": "secsaude@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -168,7 +170,8 @@
    "prefeito": "RAFAEL MACHADO",
    "data_consulta": "2025-03-17",
    "formato": "exercicio",
-   "data_registro": "2025-03-17"
+   "data_registro": "2025-03-17",
+   "email": "secsaude@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -222,7 +225,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "secsaudecnp@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -306,7 +310,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@camponovodoparecis.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,5 +360,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510263/fc2019587ff14efca0c06f95076f2fb5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:47"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

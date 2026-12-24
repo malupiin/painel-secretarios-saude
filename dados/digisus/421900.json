@@ -178,7 +178,8 @@
    "prefeito": "LUIS GUSTAVO CANCELLIER",
    "data_consulta": "2024-12-17",
    "formato": "exercicio",
-   "data_registro": "2024-12-17"
+   "data_registro": "2024-12-17",
+   "email": "ingridsaude@urussanga.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -228,7 +229,8 @@
    "prefeito": "JAIR NANDI",
    "data_consulta": "2025-01-10",
    "formato": "exercicio",
-   "data_registro": "2025-01-10"
+   "data_registro": "2025-01-10",
+   "email": "saude@urussanga.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@urussanga.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@urussanga.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +444,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421900/f650a4966dd7bbb694edd38afa00a9b2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:21"
+ "atualizado_em": "2026-12-24T06:42",
+ "ciclos_com_erro": []
 }

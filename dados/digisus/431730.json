@@ -300,7 +300,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeitobacelo@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -356,7 +357,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "prefeito@santavitoria.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "norisgonzales@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431730/ff0b60706137d16d05a170fc8fc69a66.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:23"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

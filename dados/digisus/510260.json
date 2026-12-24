@@ -208,7 +208,8 @@
    "prefeito": "JOS¿ BUENO VILELA",
    "data_consulta": "2025-01-31",
    "formato": "exercicio",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "rodrigo.atf@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smscampinapolis@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -433,5 +435,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510260/fe362be73f075753eee263457bdb3f29.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:54"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

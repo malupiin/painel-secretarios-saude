@@ -188,7 +188,8 @@
    "prefeito": "MARIA REGINA DELLA ROSA MAGRI",
    "data_consulta": "2025-05-05",
    "formato": "exercicio",
-   "data_registro": "2025-05-05"
+   "data_registro": "2025-05-05",
+   "email": "saude@saopedrodoivai.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saopedrodoivai.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412580/fb1569eb6f7e5f8fdf7704cdd2d3e61d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:04"
+ "atualizado_em": "2026-12-24T06:54",
+ "ciclos_com_erro": []
 }

@@ -28,7 +28,8 @@
    "prefeito": "VOLMIR RODRIGUES",
    "data_consulta": "2023-03-30",
    "formato": "exercicio",
-   "data_registro": "2023-03-30"
+   "data_registro": "2023-03-30",
+   "email": "daniela.heuser@sapucaiadosul.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "flaviapereiradamotta@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -366,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@sapucaiadosul.rs.gov.br"
   }
  ],
  "lidos": [
@@ -404,5 +407,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432000/f0e1be11c5e1e4a5104ac9b15c2abf0f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:17"
+ "atualizado_em": "2026-12-24T06:34",
+ "ciclos_com_erro": []
 }

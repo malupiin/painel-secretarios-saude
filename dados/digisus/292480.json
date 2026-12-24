@@ -68,7 +68,8 @@
    "prefeito": "SAMUEL OLIVEIRA SANTANA",
    "data_consulta": "2023-11-28",
    "formato": "exercicio",
-   "data_registro": "2023-11-28"
+   "data_registro": "2023-11-28",
+   "email": "tommarcelino10@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "SAMUEL OLIVEIRA SANTANA",
    "data_consulta": "2025-05-25",
    "formato": "exercicio",
-   "data_registro": "2025-05-25"
+   "data_registro": "2025-05-25",
+   "email": "rrcorreia20@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rafaela.sampaio.17@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292480/f49c2c68598411cb59aa2cf4a82b0141.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:39"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

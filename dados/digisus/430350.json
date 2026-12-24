@@ -18,7 +18,8 @@
    "prefeito": "IVO DE LIMA FERREIRA",
    "data_consulta": "2022-10-31",
    "formato": "exercicio",
-   "data_registro": "2022-10-31"
+   "data_registro": "2022-10-31",
+   "email": "contabilidade@camaqua.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -208,7 +209,8 @@
    "prefeito": "IVO DE LIMA FERREIRA",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "luciano.dias@camaqua.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +220,8 @@
    "prefeito": "IVO DE LIMA FERREIRA",
    "data_consulta": "2025-02-25",
    "formato": "exercicio",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "smscamaquagabinete@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -304,7 +307,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "fabiano@mrlindemeyer.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -360,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "danielmarianojunior@gmail.com"
   }
  ],
  "lidos": [
@@ -399,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430350/f25da8454caf4c4132709cf87c8228d4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

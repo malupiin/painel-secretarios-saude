@@ -58,7 +58,8 @@
    "prefeito": "DELIR CASSARO",
    "data_consulta": "2024-07-22",
    "formato": "exercicio",
-   "data_registro": "2024-07-22"
+   "data_registro": "2024-07-22",
+   "email": "kikaenf@yahoo.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "DELIR CASSARO",
    "data_consulta": "2024-11-03",
    "formato": "exercicio",
-   "data_registro": "2024-11-03"
+   "data_registro": "2024-11-03",
+   "email": "saude@coronelfreitas.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabedson@coronelfreitas.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -328,7 +331,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabedson@coronelfreitas.sc.gov.br"
   }
  ],
  "lidos": [
@@ -365,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420440/fd9edfdc7523114ed5ddfe98111c7f99.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:14"
+ "atualizado_em": "2026-12-24T07:27",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "MARCELL MOADE RIBEIRO SOUZA",
    "data_consulta": "2025-03-15",
    "formato": "exercicio",
-   "data_registro": "2025-03-15"
+   "data_registro": "2025-03-15",
+   "email": "andressa@erpac.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -220,7 +221,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@campodobrito.se.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -377,6 +379,51 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/0c34a8a35babd72820d9beb648cee41e.pdf",
+   "secretario": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "prefeito": "MANOEL MEDICI DE SOUSA",
+   "email": "saude@campodobrito.se.gov.br",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/216a7aff0a556cc67275e1842598ef96.pdf",
+   "secretario": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "prefeito": "MANOEL MEDICI DE SOUSA",
+   "email": "saude@campodobrito.se.gov.br",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/164dd1aa4047492778d7d8048ab5de1a.pdf",
+   "secretario": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "prefeito": "MANOEL MEDICI DE SOUSA",
+   "email": "saude@campodobrito.se.gov.br",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-03",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/63f92abee06bc8be438a6ad86b897faf.pdf",
@@ -473,6 +520,51 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/c17318d0596ab8f108941790746f4ba8.pdf",
+   "secretario": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "prefeito": "MANOEL MEDICI DE SOUSA",
+   "email": "saude@campodobrito.se.gov.br",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/6f3f3625cf3124dd6dd63d4c196164a5.pdf",
+   "secretario": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "prefeito": "MANOEL MEDICI DE SOUSA",
+   "email": "saude@campodobrito.se.gov.br",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/f83b0a74b282054f05545c4ed036f2bb.pdf",
+   "secretario": "IRIS ALVES DE OLIVEIRA SOUZA",
+   "prefeito": "MANOEL MEDICI DE SOUSA",
+   "email": "saude@campodobrito.se.gov.br",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -486,7 +578,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/087f939bce382291a25858a7916ad07f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/09191ecb010f6c1a64298dcc0621a03c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/0c1a255b55a8a717f06a801ada612bd0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/0c34a8a35babd72820d9beb648cee41e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/11086fca8107cd93847d2ca9154ed3b2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/164dd1aa4047492778d7d8048ab5de1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/216a7aff0a556cc67275e1842598ef96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/2256695301da3d4c65d065d004f92d5f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/2b51e488b47ac52fbf6cf828b26b2002.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/2d4f353666875fc6dfecd3dade35ff5a.pdf",
@@ -498,6 +593,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/5dfd5cc4dfe6bb6097df3bbe606d7ba6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/608a188039328d4f421dfeb7ef314e12.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/63f92abee06bc8be438a6ad86b897faf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/6f3f3625cf3124dd6dd63d4c196164a5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/72c073cab48e26bb0de10893bdc2f086.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/754863cfa8340add6b7779d5b191192c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/847d22a319778407413270f9e0a2a205.pdf",
@@ -507,6 +603,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/a0c0dfc17ab2201861e7a18393a5385d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/a1cb54c2991c08e4d991b6d9dae0058d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/ae7f7da96e6f300355615387b7a6b49a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/c17318d0596ab8f108941790746f4ba8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/c77ab2f58f30c2cdea3b415e96683aa8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/d638033a6d3337eafa0fbcf42811852d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/dc80ab6acfb0771b1119e6363a3921a3.pdf",
@@ -514,8 +611,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/e532d4b3025e3eb093da0d2c74af01a9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/ea5a2015b81abf9a2ea67f3d63275cdc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/ed56dee8e24b7dfaa47cb180fc0d6f9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/f83b0a74b282054f05545c4ed036f2bb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280100/ff34f2d13e35f5d80935e8c087532058.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:03"
+ "atualizado_em": "2026-12-24T06:57",
+ "ciclos_com_erro": []
 }

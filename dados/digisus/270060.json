@@ -8,7 +8,8 @@
    "prefeito": "JOSÉ MEDEIROS NICOLAU",
    "data_consulta": "2022-07-28",
    "formato": "exercicio",
-   "data_registro": "2022-07-28"
+   "data_registro": "2022-07-28",
+   "email": "robertaborges19@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -28,7 +29,8 @@
    "prefeito": "BENEDITO DE LIRA",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "aracheleloureiro@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +170,8 @@
    "prefeito": "BENEDITO DE LIRA",
    "data_consulta": "2025-04-14",
    "formato": "exercicio",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "biudelira50@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admsms.barra@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +389,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270060/f065fb6140dfbe39d7cc6372b87daf7d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:17"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

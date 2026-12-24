@@ -148,7 +148,8 @@
    "prefeito": "EDILSON MAGRO",
    "data_consulta": "2024-01-08",
    "formato": "exercicio",
-   "data_registro": "2024-01-08"
+   "data_registro": "2024-01-08",
+   "email": "contabilidade.pmc.116@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "EDILSON MAGRO",
    "data_consulta": "2024-10-16",
    "formato": "periodo",
-   "data_registro": "2024-10-16"
+   "data_registro": "2024-10-16",
+   "email": "planejamentocoxim@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -245,6 +247,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/8a6a20c2b4689964b7ea6e95c21262c9.pdf",
+   "secretario": "FERNANDA BERIGO",
+   "prefeito": "ALUIZIO COMETKI SÃO JOSÉ",
+   "email": "fernandaberigofesp@gmail.com",
+   "data_consulta": "2025-08-22",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "RAG 2025",
    "emissao": "2026-06-08",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/ebe44945b89e66612bf36bddd0afb4e3.pdf",
@@ -257,11 +274,27 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/86e6700f50c87b4e25b26c51df222eff.pdf",
+   "secretario": "FERNANDA BERIGO",
+   "prefeito": "EDILSON MAGRO",
+   "email": "fernandaberigofesp@gmail.com",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
   }
  ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/2a5bde40b1f8f1db4f10f9915ca44c65.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/5f2ccd02baf68f1e902b55c66de833db.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/86e6700f50c87b4e25b26c51df222eff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/96283a4aa623568578fd0b0a1c6885e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/9cca91b00e72a99affefad0c86a72e3d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/500330/acba7295cb173eab1297339a2bf675b1.pdf",
@@ -278,6 +311,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/475fdaea6f4031e76f194c6a357bf536.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/502726c7c2fe88f78cc3b510142a0e9d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/51d0d6a1852721a7cb4f7b781b813037.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/8a6a20c2b4689964b7ea6e95c21262c9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/994bb4d309666584c5cb8d19f7d83190.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/9ff637d6bd49e20727b1b7ba6f7d921a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/ddf671773c6c997751d239ecb7c82d05.pdf",
@@ -287,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500330/ff77d576bb9a0e0fc7ce2816b55ed964.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:08"
+ "atualizado_em": "2026-12-24T06:32",
+ "ciclos_com_erro": []
 }

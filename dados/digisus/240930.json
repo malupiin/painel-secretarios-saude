@@ -308,7 +308,8 @@
    "prefeito": "RIVELINO CAMARA",
    "data_consulta": "2025-02-25",
    "formato": "exercicio",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "cdayannyod@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -448,7 +449,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "soraia.cortez@hotmail.com"
   }
  ],
  "lidos": [
@@ -495,5 +497,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240930/fb8662676f120058b44f9b17c78d5272.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:50"
+ "atualizado_em": "2026-12-24T08:41",
+ "ciclos_com_erro": []
 }

@@ -404,7 +404,8 @@
    "prefeito": "MARCOS BENEDETTI HERMENEGILDO",
    "data_consulta": "2025-06-09",
    "formato": "exercicio",
-   "data_registro": "2025-06-09"
+   "data_registro": "2025-06-09",
+   "email": "josianeoficial83@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -456,7 +457,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "controladoria@vicentina.ms.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -546,5 +548,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500840/ffa777569b5779ccdcb8b5368b1510bf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:53"
+ "atualizado_em": "2026-12-24T07:14",
+ "ciclos_com_erro": []
 }

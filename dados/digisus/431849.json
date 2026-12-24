@@ -128,7 +128,8 @@
    "prefeito": "GILBERTO PEDRO HAMMES",
    "data_consulta": "2024-09-29",
    "formato": "exercicio",
-   "data_registro": "2024-09-29"
+   "data_registro": "2024-09-29",
+   "email": "smf@sjinhacora.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "planejamento@saojosedoinhacora.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431849/f64927b15b4841509099e7b381d7ddfb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:23"
+ "atualizado_em": "2026-12-24T08:03",
+ "ciclos_com_erro": []
 }

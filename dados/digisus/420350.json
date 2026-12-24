@@ -8,7 +8,8 @@
    "prefeito": "ODILSON VICENTE DE LIMA",
    "data_consulta": "2022-06-27",
    "formato": "exercicio",
-   "data_registro": "2022-06-27"
+   "data_registro": "2022-06-27",
+   "email": "saude@campoere.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -98,7 +99,8 @@
    "prefeito": "ROZANE BORTONCELLO MOREIRA",
    "data_consulta": "2024-01-17",
    "formato": "exercicio",
-   "data_registro": "2024-01-17"
+   "data_registro": "2024-01-17",
+   "email": "saude@campoere.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -230,7 +232,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@campoere.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -258,7 +261,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@campoere.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -333,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420350/f4b129c2a6ea3886b687d6cc82082be7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:20"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

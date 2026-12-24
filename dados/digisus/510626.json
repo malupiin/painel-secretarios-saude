@@ -508,7 +508,8 @@
    "prefeito": "ANTONIO MAFINI",
    "data_consulta": "2024-07-04",
    "formato": "exercicio",
-   "data_registro": "2024-07-04"
+   "data_registro": "2024-07-04",
+   "email": "prefeitura_novomundo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -688,7 +689,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@novomundo.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -776,5 +778,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510626/feb1c3b875194b0d3e035492a787210f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:30"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

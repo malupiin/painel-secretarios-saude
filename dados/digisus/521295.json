@@ -8,7 +8,8 @@
    "prefeito": "CLAUDIA VALERIA ALVES DE MORAES ARAUJO",
    "data_consulta": "2022-07-08",
    "formato": "exercicio",
-   "data_registro": "2022-07-08"
+   "data_registro": "2022-07-08",
+   "email": "jeancarlosinacio@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "IV¿NIA ALVES FERNANDES PESSOA",
    "data_consulta": "2025-05-08",
    "formato": "exercicio",
-   "data_registro": "2025-05-08"
+   "data_registro": "2025-05-08",
+   "email": "geraldodouglas@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jessesilva10@hotmail.com"
   }
  ],
  "lidos": [
@@ -403,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521295/fef3ae98d727a879f150cbf5a951d5c5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:07"
+ "atualizado_em": "2026-12-24T07:52",
+ "ciclos_com_erro": []
 }

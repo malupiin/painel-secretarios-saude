@@ -128,7 +128,8 @@
    "prefeito": "SIRLEY NOVAES BARRETO",
    "data_consulta": "2024-11-29",
    "formato": "exercicio",
-   "data_registro": "2024-11-29"
+   "data_registro": "2024-11-29",
+   "email": "pmmorpara@acimacontabilidade.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -178,7 +179,8 @@
    "prefeito": "SIRLEY NOVAES BARRETO",
    "data_consulta": "2025-03-28",
    "formato": "periodo",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "sesau.morpara@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete.morpara@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -378,5 +381,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292160/ef3fa53a3a1b1e4058218c7195327a85.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:03"
+ "atualizado_em": "2026-12-24T08:26",
+ "ciclos_com_erro": []
 }

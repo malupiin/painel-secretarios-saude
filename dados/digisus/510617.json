@@ -208,7 +208,8 @@
    "prefeito": "JOAO TEODORO FILHO",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "contabil@antonielson.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "reginaldocolle@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -402,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510617/e3431f8a37c3dad93991eaf139d6c034.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:24"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

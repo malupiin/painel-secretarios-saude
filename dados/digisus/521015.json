@@ -168,7 +168,8 @@
    "prefeito": "ALEX DE QUEIROZ",
    "data_consulta": "2025-01-17",
    "formato": "exercicio",
-   "data_registro": "2025-01-17"
+   "data_registro": "2025-01-17",
+   "email": "dea-estela@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edicarlos@dcmartins.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521015/eaae87c1707be8537589a3cd0d51334c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:24"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

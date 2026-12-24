@@ -216,7 +216,8 @@
    "prefeito": "EVANDRO LUIS MASSING",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "izaiasmc1@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sidioliveira.vereador@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431370/cf128ac84b4dbd330ab88b3f0a08c0dc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:01"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

@@ -48,7 +48,8 @@
    "prefeito": "MARCELO LEITE",
    "data_consulta": "2024-07-29",
    "formato": "exercicio",
-   "data_registro": "2024-07-29"
+   "data_registro": "2024-07-29",
+   "email": "controleinterno@guamiranga.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "controleinterno@guamiranga.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410895/fafa1c0590873872ba430607d51da885.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:28"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

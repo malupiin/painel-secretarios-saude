@@ -188,7 +188,8 @@
    "prefeito": "ALEANDRO OLIVIO CALDATO",
    "data_consulta": "2024-11-26",
    "formato": "exercicio",
-   "data_registro": "2024-11-26"
+   "data_registro": "2024-11-26",
+   "email": "qualiticonsultoriamunicipios@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "macbenamarques@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -426,7 +428,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edicarlos@dcmartins.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -485,5 +488,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521975/f5f15c1b645b027c20a42b823b554813.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:35"
+ "atualizado_em": "2026-12-24T06:18",
+ "ciclos_com_erro": []
 }

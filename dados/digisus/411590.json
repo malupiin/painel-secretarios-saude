@@ -28,7 +28,8 @@
    "prefeito": "FABIANO MARCOS DA SILVA TRAVAIN",
    "data_consulta": "2023-03-29",
    "formato": "exercicio",
-   "data_registro": "2023-03-29"
+   "data_registro": "2023-03-29",
+   "email": "saude@mirador.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "FABIANO MARCOS DA SILVA TRAVAIN",
    "data_consulta": "2024-09-03",
    "formato": "exercicio",
-   "data_registro": "2024-09-03"
+   "data_registro": "2024-09-03",
+   "email": "rodolfo_tdb@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -374,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@mirador.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +432,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411590/fe6d446ac7d7a118c67ecddfbe52d28a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:46"
+ "atualizado_em": "2026-12-24T07:35",
+ "ciclos_com_erro": []
 }

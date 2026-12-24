@@ -168,7 +168,8 @@
    "prefeito": "FRANCISCO DE ASSIS PEIXOTO",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "leandro@leandroconsultoria.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -208,7 +209,8 @@
    "prefeito": "FRANCISCO DE ASSIS PEIXOTO",
    "data_consulta": "2025-06-14",
    "formato": "periodo",
-   "data_registro": "2025-06-14"
+   "data_registro": "2025-06-14",
+   "email": "jhumb_oliveira@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@saosimao.go.gov.br"
   }
  ],
  "lidos": [
@@ -295,5 +298,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522040/fbfdbd31b86fa23260f691b2b1521ecf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:39"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

@@ -18,7 +18,8 @@
    "prefeito": "AGNALDO FILIPPI",
    "data_consulta": "2023-01-11",
    "formato": "exercicio",
-   "data_registro": "2023-01-11"
+   "data_registro": "2023-01-11",
+   "email": "saudepedrasgrandes@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaudepg@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421240/fa65c3edcd5a914a98ac360aeca7300d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:46"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

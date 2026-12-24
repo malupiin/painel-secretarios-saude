@@ -88,7 +88,8 @@
    "prefeito": "M¿RCIO LUIZ BIGOLIN GROSBELLI",
    "data_consulta": "2024-03-04",
    "formato": "exercicio",
-   "data_registro": "2024-03-04"
+   "data_registro": "2024-03-04",
+   "email": "saude@saodomingos.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -224,7 +225,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@saodomingos.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@saodomingos.sc.gov.br"
   }
  ],
  "lidos": [
@@ -414,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421610/fce68defd118203b5a4755d631dcd36d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:46"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

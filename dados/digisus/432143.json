@@ -138,7 +138,8 @@
    "prefeito": "ALUISIO CURTINOVE TEIXEIRA",
    "data_consulta": "2024-10-16",
    "formato": "exercicio",
-   "data_registro": "2024-10-16"
+   "data_registro": "2024-10-16",
+   "email": "gabinetepmta@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -206,7 +207,8 @@
    "prefeito": "ALUISIO CURTINOVE TEIXEIRA",
    "data_consulta": "2025-03-19",
    "formato": "exercicio",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "contabilidade@terradeareia.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@terradeareia.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432143/f6e30eca3c2488892179fd13c98d8b64.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:22"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

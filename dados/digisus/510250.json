@@ -68,7 +68,8 @@
    "prefeito": "ANTONIA ELIENE LIBERATO DIAS",
    "data_consulta": "2023-04-20",
    "formato": "exercicio",
-   "data_registro": "2023-04-20"
+   "data_registro": "2023-04-20",
+   "email": "elisfermelo@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "ANTONIA ELIENE LIBERATO DIAS",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "gab.smscac@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -253,6 +255,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/9ca32d5876668f6376ee56c0bd3823a9.pdf",
+   "secretario": "CLAUDIO HENRIQUE DONATONI",
+   "prefeito": "ANTONIA ELIENE LIBERATO DIAS",
+   "email": "saude@caceres.mt.gov.br",
+   "data_consulta": "2026-06-02",
+   "formato": "periodo",
+   "data_registro": "2026-06-02",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -274,6 +291,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/78f8f438f9167e710c8d07107ba2f42e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/8fb9cd0cca59efb60f335dff4cbbed25.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/8fffe01afc6af5ac4ca655cf2cc3d8ef.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/9ca32d5876668f6376ee56c0bd3823a9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/a2e1a17674534cf2cf9fdebede017fd4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/ab00beac979e102941f96c4122752732.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/af773e978daf7f410e36dfecf1af3722.pdf",
@@ -283,5 +301,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510250/fb33d1a65aac0e03778dfba293a0081c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:53"
+ "atualizado_em": "2026-12-24T06:30",
+ "ciclos_com_erro": []
 }

@@ -158,7 +158,8 @@
    "prefeito": "IDIR TREVISO",
    "data_consulta": "2024-10-21",
    "formato": "exercicio",
-   "data_registro": "2024-10-21"
+   "data_registro": "2024-10-21",
+   "email": "saudeivai@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -168,7 +169,8 @@
    "prefeito": "ORLI ANTONIO CAMARGO DE CRISTO",
    "data_consulta": "2024-10-21",
    "formato": "exercicio",
-   "data_registro": "2024-10-21"
+   "data_registro": "2024-10-21",
+   "email": "saude@ivai.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alan_greg@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -430,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411140/f74b00a29f39c12ad0ed82920e4bc816.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:25"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

@@ -58,7 +58,8 @@
    "prefeito": "ADRIANE PERIN DE OLIVEIRA",
    "data_consulta": "2023-05-10",
    "formato": "exercicio",
-   "data_registro": "2023-05-10"
+   "data_registro": "2023-05-10",
+   "email": "saude@nonoai.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -208,7 +209,8 @@
    "prefeito": "ADRIANE PERIN DE OLIVEIRA",
    "data_consulta": "2024-12-26",
    "formato": "exercicio",
-   "data_registro": "2024-12-26"
+   "data_registro": "2024-12-26",
+   "email": "contabilidade@nonoai.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@nonoai.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaude@nonoai.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431270/ff9347bcbb09ec7c5b7bfccca3be3226.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:00"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

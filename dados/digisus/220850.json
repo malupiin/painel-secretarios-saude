@@ -158,7 +158,8 @@
    "prefeito": "DOMINGOS BACELAR DE CARVALHO",
    "data_consulta": "2024-12-19",
    "formato": "exercicio",
-   "data_registro": "2024-12-19"
+   "data_registro": "2024-12-19",
+   "email": "santidiomacedo@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "contabilidade@planaconpi.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -234,7 +236,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "orlandomouraporto@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -292,5 +295,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220850/f49b66c4119da23fa6549a75de6d5726.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:55"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

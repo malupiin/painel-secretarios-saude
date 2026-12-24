@@ -158,7 +158,8 @@
    "prefeito": "SALESIO WIEMES",
    "data_consulta": "2024-08-14",
    "formato": "exercicio",
-   "data_registro": "2024-08-14"
+   "data_registro": "2024-08-14",
+   "email": "contabilidade@santarosadelima.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -218,7 +219,8 @@
    "prefeito": "SALESIO WIEMES",
    "data_consulta": "2025-03-11",
    "formato": "exercicio",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "saude@santarosadelima.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -298,7 +300,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "eng.camiladutra@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -382,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "claudiatenfen@hotmail.com"
   }
  ],
  "lidos": [
@@ -422,5 +426,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421560/fecca80ed1e21ab08a93318c296c33fd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:50"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

@@ -168,7 +168,8 @@
    "prefeito": "THIAGO CASTELLAN RIBEIRO",
    "data_consulta": "2024-10-23",
    "formato": "exercicio",
-   "data_registro": "2024-10-23"
+   "data_registro": "2024-10-23",
+   "email": "smsstz@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "sms@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "janiosandes@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -388,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510777/f72e57a602d4f9a27966deeddd2cbcb1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:23"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

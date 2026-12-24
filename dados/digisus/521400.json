@@ -8,7 +8,8 @@
    "prefeito": "ADALBERTO JOSE FERREIRA",
    "data_consulta": "2022-05-27",
    "formato": "exercicio",
-   "data_registro": "2022-05-27"
+   "data_registro": "2022-05-27",
+   "email": "cleziamenezes@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -18,7 +19,8 @@
    "prefeito": "VALTER ALEIXO",
    "data_consulta": "2022-09-05",
    "formato": "exercicio",
-   "data_registro": "2022-09-05"
+   "data_registro": "2022-09-05",
+   "email": "janelidiamacedo@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -208,7 +210,8 @@
    "prefeito": "VALTER ALEIXO",
    "data_consulta": "2025-05-07",
    "formato": "exercicio",
-   "data_registro": "2025-05-07"
+   "data_registro": "2025-05-07",
+   "email": "sms_mozarlandia@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -319,11 +322,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/f3420798bde556e0df1d5e1c466cff64.pdf",
+   "secretario": "RENATA DE ANDRADE LIMA",
+   "prefeito": "LUCIJANE FREIRES ALENCAR CARLOS DA SILVA",
+   "email": "sms_mozarlandia@yahoo.com.br",
+   "data_consulta": "2026-05-12",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-29",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/dc2cb8354de6efd97e93aaa7bdd1ac80.pdf",
    "secretario": "RENATA DE ANDRADE LIMA",
    "prefeito": "LUCIJANE FREIRES ALENCAR CARLOS DA SILVA",
+   "data_consulta": "2026-08-31",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/dd1f0e264d08c268ee953be4faa27b21.pdf",
+   "secretario": "RENATA DE ANDRADE LIMA",
+   "prefeito": "LUCIJANE FREIRES ALENCAR CARLOS DA SILVA",
+   "email": "sms_mozarlandia@yahoo.com.br",
    "data_consulta": "2026-08-31",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -361,10 +394,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/d8e7a139b2b945455d0bd3038c546d40.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/d92143e36c631297647cca771735e7c2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/dc2cb8354de6efd97e93aaa7bdd1ac80.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/dd1f0e264d08c268ee953be4faa27b21.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/de07109eeb3483ed0e31619d0619a59e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/f0119c4897ed56e77b6c62cefd35ec4a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/f3420798bde556e0df1d5e1c466cff64.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521400/f4e85bccb50f6a7f44a131b303be0c48.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:48"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

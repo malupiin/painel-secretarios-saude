@@ -118,7 +118,8 @@
    "prefeito": "MARCIO AUGUSTO ARAUJO LIMA",
    "data_consulta": "2024-05-06",
    "formato": "exercicio",
-   "data_registro": "2024-05-06"
+   "data_registro": "2024-05-06",
+   "email": "laudemir.bs@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -166,7 +167,8 @@
    "prefeito": "MARCIO AUGUSTO ARAUJO LIMA",
    "data_consulta": "2025-06-30",
    "formato": "periodo",
-   "data_registro": "2025-06-30"
+   "data_registro": "2025-06-30",
+   "email": "rosangelagomescc@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -206,7 +208,8 @@
    "prefeito": "MARCIO AUGUSTO ARAUJO LIMA",
    "data_consulta": "2025-06-30",
    "formato": "periodo",
-   "data_registro": "2025-06-30"
+   "data_registro": "2025-06-30",
+   "email": "claudiagom22@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -278,7 +281,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sylvanclementesilvan@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -355,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270790/f0fb617b0e60b113bdd78dbc42210b53.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:52"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

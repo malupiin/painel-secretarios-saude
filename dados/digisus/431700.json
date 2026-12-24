@@ -106,7 +106,8 @@
    "prefeito": "GARLENO ALVES DA SILVA",
    "data_consulta": "2024-03-26",
    "formato": "exercicio",
-   "data_registro": "2024-03-26"
+   "data_registro": "2024-03-26",
+   "email": "sboavista.saude@farrapo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -272,7 +273,8 @@
    "prefeito": "GARLENO ALVES DA SILVA",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "saude@santanadaboavista.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -282,7 +284,8 @@
    "prefeito": "GARLENO ALVES DA SILVA",
    "data_consulta": "2025-03-25",
    "formato": "periodo",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "sboavista.saude@farrapo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -372,7 +375,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@santanadaboavista.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -456,5 +460,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431700/f5c37e5076d4e7822a54c1462af147f7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:22"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

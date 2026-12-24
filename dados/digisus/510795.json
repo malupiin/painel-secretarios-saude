@@ -48,7 +48,8 @@
    "prefeito": "VANDER ALBERTO MASSON",
    "data_consulta": "2023-06-06",
    "formato": "exercicio",
-   "data_registro": "2023-06-06"
+   "data_registro": "2023-06-06",
+   "email": "gicelly@tangaradaserra.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "VANDER ALBERTO MASSON",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "elayne@tangaradaserra.mt.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "angelaxavier@tangaradaserra.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,5 +410,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510795/e5dde7c9737967583123fab5d17d6062.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:26"
+ "atualizado_em": "2026-12-24T08:00",
+ "ciclos_com_erro": []
 }

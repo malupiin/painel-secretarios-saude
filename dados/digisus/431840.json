@@ -268,7 +268,8 @@
    "prefeito": "EVANDRO AGIZ HEBERLE",
    "data_consulta": "2025-02-18",
    "formato": "exercicio",
-   "data_registro": "2025-02-18"
+   "data_registro": "2025-02-18",
+   "email": "pizziolopes@bol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -428,7 +429,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "kenia.guima@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -488,5 +490,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431840/dd4fb966844e6405760933745cfcf961.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:32"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

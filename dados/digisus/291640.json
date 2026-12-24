@@ -18,7 +18,8 @@
    "prefeito": "RODRIGO HAGGE COSTA",
    "data_consulta": "2023-01-10",
    "formato": "exercicio",
-   "data_registro": "2023-01-10"
+   "data_registro": "2023-01-10",
+   "email": "sms.itapetinga2017@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +169,8 @@
    "prefeito": "RODRIGO HAGGE COSTA",
    "data_consulta": "2025-01-09",
    "formato": "exercicio",
-   "data_registro": "2025-01-09"
+   "data_registro": "2025-01-09",
+   "email": "sms.itapetinga2017@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -338,7 +340,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "myllorrico@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291640/fe88d171e476d9c7dad7ef441638aa6f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:00"
+ "atualizado_em": "2026-12-24T07:43",
+ "ciclos_com_erro": []
 }

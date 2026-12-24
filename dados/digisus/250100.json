@@ -138,7 +138,8 @@
    "prefeito": "VITAL DA COSTA ARAÚJO",
    "data_consulta": "2024-03-21",
    "formato": "exercicio",
-   "data_registro": "2024-03-21"
+   "data_registro": "2024-03-21",
+   "email": "arthurgadelh@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lidiaelvirabioq@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250100/fed7250e238e795a5cf04b31fdd59ca1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:20"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

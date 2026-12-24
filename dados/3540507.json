@@ -1,0 +1,48 @@
+{
+ "municipio": "Porangaba",
+ "uf": "SP",
+ "ibge": "3540507",
+ "diarios": 727,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-23",
+ "periodos": [
+  {
+   "nome": "João Luís da Silveira Wagner",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-02-26",
+   "ultima_assinatura": "2025-09-17",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3540507/2024-02-26/f23edb1c5f566d17d70666a89184d0f7d290149f.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3540507/2025-09-17/7bef7fa6a0fdd53a437de129657c046b4b886d3d.pdf",
+   "data_entrada": "2024-02-26",
+   "data_saida": "2025-09-17",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-02-26",
+     "trecho": "rangaba, 22 de fevereiros de 2024 __________________________________ João Luís da Silveira Wagner Secretário Municipal de Saúde 2024-02-26T19:40:35+0000 ",
+     "url": "https://data.queridodiario.ok.org.br/3540507/2024-02-26/f23edb1c5f566d17d70666a89184d0f7d290149f.pdf"
+    },
+    {
+     "data": "2025-09-17",
+     "trecho": "Porangaba 15 de setembro de 2025 ___________________________________ João Luís da Silveira Wagner Secretário Municipal de Saúde CONVITE À POPULAÇÃO P",
+     "url": "https://data.queridodiario.ok.org.br/3540507/2025-09-17/7bef7fa6a0fdd53a437de129657c046b4b886d3d.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T09:29"
+ }
+}

@@ -38,7 +38,8 @@
    "prefeito": "ANTONIO MAURÍCIO PINHEIRO JUCÁ",
    "data_consulta": "2023-05-11",
    "formato": "exercicio",
-   "data_registro": "2023-05-11"
+   "data_registro": "2023-05-11",
+   "email": "itesltda@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -188,7 +189,8 @@
    "prefeito": "ANTONIO MAURÍCIO PINHEIRO JUCÁ",
    "data_consulta": "2024-11-11",
    "formato": "exercicio",
-   "data_registro": "2024-11-11"
+   "data_registro": "2024-11-11",
+   "email": "contabilidade@conasp.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "ANTONIO MAURÍCIO PINHEIRO JUCÁ",
    "data_consulta": "2025-04-08",
    "formato": "periodo",
-   "data_registro": "2025-04-08"
+   "data_registro": "2025-04-08",
+   "email": "contabilidade@conasp.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@senadorpompeu.ce.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +389,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231270/e4801602754135fd269c6cdc57533d24.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:53"
+ "atualizado_em": "2026-12-24T08:41",
+ "ciclos_com_erro": []
 }

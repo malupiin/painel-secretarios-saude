@@ -228,7 +228,8 @@
    "prefeito": "JOCEMAR BARBON",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "contador@boqueiraodoleao.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaudeboqueiraodoleao@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contador@boqueiraodoleao.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,5 +427,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430245/ffcb579f6362fdc1bdd1ad1c77c8f940.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:05"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

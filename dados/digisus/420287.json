@@ -118,7 +118,8 @@
    "prefeito": "VOLCIR CANUTO",
    "data_consulta": "2025-04-04",
    "formato": "periodo",
-   "data_registro": "2025-04-04"
+   "data_registro": "2025-04-04",
+   "email": "saude@brunopolis.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -148,7 +149,8 @@
    "prefeito": "VOLCIR CANUTO",
    "data_consulta": "2025-04-10",
    "formato": "periodo",
-   "data_registro": "2025-04-10"
+   "data_registro": "2025-04-10",
+   "email": "contabilidade@brunopolis.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -172,7 +174,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@brunopolis.sc.gov.br"
   }
  ],
  "lidos": [
@@ -195,5 +198,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420287/f41840d2cea059c8e3c59836acf9fc3e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:16"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

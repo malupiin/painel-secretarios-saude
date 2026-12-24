@@ -128,7 +128,8 @@
    "prefeito": "FABIANO FELTRIN",
    "data_consulta": "2024-01-17",
    "formato": "exercicio",
-   "data_registro": "2024-01-17"
+   "data_registro": "2024-01-17",
+   "email": "saude@farroupilha.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@farroupilha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +405,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430790/f9d9bbd417ee427b1fee85e26691555d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:17"
+ "atualizado_em": "2026-12-24T06:34",
+ "ciclos_com_erro": []
 }

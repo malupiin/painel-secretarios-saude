@@ -38,7 +38,8 @@
    "prefeito": "MAURICIO FERREIRA DE SOUZA",
    "data_consulta": "2025-05-06",
    "formato": "periodo",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "prefeito@peixotodeazevedo.mt.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -100,7 +101,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "aciomar@gmail.com"
   }
  ],
  "lidos": [
@@ -115,5 +117,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510642/f0f7574037856825256245301b932355.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:43"
+ "atualizado_em": "2026-12-24T07:54",
+ "ciclos_com_erro": []
 }

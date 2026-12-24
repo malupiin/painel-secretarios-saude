@@ -178,7 +178,8 @@
    "prefeito": "FERNANDA NOLASCO VANDERLEY",
    "data_consulta": "2025-03-29",
    "formato": "exercicio",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "smsbaliza2017@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsbaliza2017@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520310/ebc8871bd7c3b54fe99c4009c3522023.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:07"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

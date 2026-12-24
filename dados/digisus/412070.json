@@ -248,7 +248,8 @@
    "prefeito": "ADELITA PARMEZAN DE MORAES",
    "data_consulta": "2025-07-02",
    "formato": "periodo",
-   "data_registro": "2025-07-02"
+   "data_registro": "2025-07-02",
+   "email": "igcarro@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -370,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@quatigua.pr.gov.br"
   }
  ],
  "lidos": [
@@ -410,5 +412,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412070/fda41a73ca685ef9fb4212aa0e6aaf43.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:19"
+ "atualizado_em": "2026-12-24T08:15",
+ "ciclos_com_erro": []
 }

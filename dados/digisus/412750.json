@@ -378,7 +378,8 @@
    "prefeito": "ARTUR RICARDO NOLTE",
    "data_consulta": "2025-05-06",
    "formato": "exercicio",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "financeiro@tibagi.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -514,7 +515,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tibagi.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -583,5 +585,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412750/fb548670ead06357727107dd52550a8e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:35"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

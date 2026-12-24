@@ -288,7 +288,8 @@
    "prefeito": "JOSÉ BEZERRA TENÓRIO FILHO",
    "data_consulta": "2024-11-01",
    "formato": "periodo",
-   "data_registro": "2024-11-01"
+   "data_registro": "2024-11-01",
+   "email": "dilmamaria1232009@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -425,6 +426,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260775/0026e3bef28024ab9f4b56c8c4166571.pdf",
+   "secretario": "DILMA MARIA DOS SANTOS",
+   "prefeito": "VALDEMIR LOURENCO DOS SANTOS JUNIOR",
+   "email": "dilmamaria1232009@hotmail.com",
+   "data_consulta": "2026-06-17",
+   "formato": "periodo",
+   "data_registro": "2026-06-17",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -440,6 +456,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260775/bdd8755f361e0d17fb7f6a6955de4191.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260775/c132aef5e347f11c4db2c99f429ab204.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260775/e02bec3a3275a205dadd118b21d57492.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260775/0026e3bef28024ab9f4b56c8c4166571.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260775/0648a00dec7bba253099ea4d1a80809c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260775/0c6a1507b03373b3ffce9bb5041ea8b5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260775/21c96f41ed6a2dc943085f50d35fc857.pdf",
@@ -469,5 +486,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260775/f83d4d4f5aa4cebf3237bf5e4d0da1fc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:23"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

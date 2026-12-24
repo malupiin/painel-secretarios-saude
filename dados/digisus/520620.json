@@ -118,7 +118,8 @@
    "prefeito": "DANIEL SABINO VAZ",
    "data_consulta": "2023-06-12",
    "formato": "exercicio",
-   "data_registro": "2023-06-12"
+   "data_registro": "2023-06-12",
+   "email": "clientes@dcmartins.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "administracao@cristalina.go.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -558,7 +560,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesecretariadesaude@cristalina.go"
   }
  ],
  "lidos": [
@@ -614,5 +617,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520620/fe555e9e3f57c287ac6a7e2000b9eace.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:07"
+ "atualizado_em": "2026-12-24T06:26",
+ "ciclos_com_erro": []
 }

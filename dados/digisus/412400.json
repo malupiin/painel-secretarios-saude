@@ -8,7 +8,8 @@
    "prefeito": "JOÁS FERRAZ MICHETTI",
    "data_consulta": "2022-05-26",
    "formato": "exercicio",
-   "data_registro": "2022-05-26"
+   "data_registro": "2022-05-26",
+   "email": "paivacc@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "JOSE DE JESUZ IZAC",
    "data_consulta": "2025-02-25",
    "formato": "exercicio",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "fpatrimoniocontabil@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fpatrimoniocontabil@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -310,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fpatrimoniocontabil@gmail.com"
   }
  ],
  "lidos": [
@@ -344,5 +348,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412400/e55f9d856e9c3a233158be9c5e8b3098.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:07"
+ "atualizado_em": "2026-12-24T06:55",
+ "ciclos_com_erro": []
 }

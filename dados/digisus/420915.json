@@ -8,7 +8,8 @@
    "prefeito": "JONAS PUDEWELL",
    "data_consulta": "2022-07-06",
    "formato": "exercicio",
-   "data_registro": "2022-07-06"
+   "data_registro": "2022-07-06",
+   "email": "contabilidade@pmjb.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "ADAIR ANTONIO STOLLMEIER",
    "data_consulta": "2024-09-10",
    "formato": "exercicio",
-   "data_registro": "2024-09-10"
+   "data_registro": "2024-09-10",
+   "email": "gabinete@pmjb.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +200,8 @@
    "prefeito": "ADAIR ANTONIO STOLLMEIER",
    "data_consulta": "2025-05-06",
    "formato": "exercicio",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "saude@pmjb.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -306,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmjb.sc.gov.br"
   }
  ],
  "lidos": [
@@ -340,5 +344,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420915/faec386ab89174583e9d46f3c8d690f2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:03"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

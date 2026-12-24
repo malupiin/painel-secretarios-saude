@@ -8,7 +8,8 @@
    "prefeito": "ALFREDO CEZAR DREHER",
    "data_consulta": "2024-12-03",
    "formato": "exercicio",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "saudebvt@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabil@pmbvt.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -300,7 +302,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@pmbvt.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -348,5 +351,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420213/f13bf0b09956a2e3dfbbae544c488205.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:45"
+ "atualizado_em": "2026-12-24T08:12",
+ "ciclos_com_erro": []
 }

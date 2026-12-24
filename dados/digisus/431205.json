@@ -238,7 +238,8 @@
    "prefeito": "FABIO ALEX MERTZ",
    "data_consulta": "2024-12-13",
    "formato": "exercicio",
-   "data_registro": "2024-12-13"
+   "data_registro": "2024-12-13",
+   "email": "secsaude@marquesdesouza.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -430,7 +431,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@marquesdesouza.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -538,5 +540,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431205/f71c8e6ebee4db8cf8c0c190b846b955.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:46"
+ "atualizado_em": "2026-12-24T07:14",
+ "ciclos_com_erro": []
 }

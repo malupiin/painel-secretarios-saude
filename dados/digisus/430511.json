@@ -252,7 +252,8 @@
    "prefeito": "GENOIR MARCOS FLOREK",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "rufattocontabilidade@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudecentenario.rs@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -401,5 +403,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430511/fc4814f3e8f431cc65123c00ce28a5b2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T08:06",
+ "ciclos_com_erro": []
 }

@@ -98,7 +98,8 @@
    "prefeito": "EDILSON FERLA",
    "data_consulta": "2024-03-06",
    "formato": "exercicio",
-   "data_registro": "2024-03-06"
+   "data_registro": "2024-03-06",
+   "email": "contabilidade@novaerechim.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "EDILSON FERLA",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "contabilidade@novaerechim.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -212,7 +214,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabil@novaerechim.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -324,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@novaerechim.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +378,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421140/e94ae36af0b4983f5c801203c6a4915a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:54"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

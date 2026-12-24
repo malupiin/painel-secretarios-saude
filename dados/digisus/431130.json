@@ -168,7 +168,8 @@
    "prefeito": "GUSTAVO JOSE BONOTTO",
    "data_consulta": "2024-05-25",
    "formato": "exercicio",
-   "data_registro": "2024-05-25"
+   "data_registro": "2024-05-25",
+   "email": "saude@lagoavermelha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@lagoavemelha.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lagoavermelha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431130/ffabd468f253c7591663510791b4c545.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:01"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

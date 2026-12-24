@@ -250,7 +250,8 @@
    "periodo_ref": [
     "2023-09-01",
     "2023-12-31"
-   ]
+   ],
+   "email": "contabil4@catconsultoria.com.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "fms@simaodias.se.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -432,7 +434,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "fms@simaodias.se.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -484,5 +487,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280710/fc4c0cdcd5aa59e9135d15110d4d44da.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:01"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

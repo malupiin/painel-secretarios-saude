@@ -318,7 +318,8 @@
    "prefeito": "MARCOS CARVALHO PALMEIRA",
    "data_consulta": "2025-04-08",
    "formato": "periodo",
-   "data_registro": "2025-04-08"
+   "data_registro": "2025-04-08",
+   "email": "diegocvidal@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -520,7 +521,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@remanso.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -588,5 +590,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292600/fd1c36430cd31f3eb378eb0610fe22e8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:55"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

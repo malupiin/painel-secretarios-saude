@@ -88,7 +88,8 @@
    "prefeito": "LAURINO PETERS",
    "data_consulta": "2024-02-27",
    "formato": "exercicio",
-   "data_registro": "2024-02-27"
+   "data_registro": "2024-02-27",
+   "email": "saudebonifacio@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saudebonifacio@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "financeirosaobonifacio@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tuanhonorato@gmail.com"
   }
  ],
  "lidos": [
@@ -403,5 +407,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421590/ffa3642ec7c882e14513c01c21675a85.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:00"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

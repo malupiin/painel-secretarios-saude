@@ -228,7 +228,8 @@
    "prefeito": "LUIZANGELO GRASSI",
    "data_consulta": "2024-07-18",
    "formato": "exercicio",
-   "data_registro": "2024-07-18"
+   "data_registro": "2024-07-18",
+   "email": "saude@celsoramos.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@celsoramos.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -317,5 +319,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420415/e7f7b9a256c4bf0d8ee4cb6dece93ada.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:08"
+ "atualizado_em": "2026-12-24T08:16",
+ "ciclos_com_erro": []
 }

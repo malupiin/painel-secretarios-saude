@@ -168,7 +168,8 @@
    "prefeito": "ADIL¿ ANGELO DIDOMENICO",
    "data_consulta": "2025-03-10",
    "formato": "exercicio",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "gabinetesaude@caxias.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "gabinetesaude@caxias.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -304,7 +306,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fconceicao@caxias.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430510/f171463cd6ef3016baf7435632cd441a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:00"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

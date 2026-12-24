@@ -38,7 +38,8 @@
    "prefeito": "CLAUDINEI XAVIER NOVATO",
    "data_consulta": "2023-07-10",
    "formato": "exercicio",
-   "data_registro": "2023-07-10"
+   "data_registro": "2023-07-10",
+   "email": "junior_capela@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "CLAUDINEI XAVIER NOVATO",
    "data_consulta": "2025-04-16",
    "formato": "exercicio",
-   "data_registro": "2025-04-16"
+   "data_registro": "2025-04-16",
+   "email": "ery.van@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -276,7 +278,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@capeladoaltoalegre.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -322,5 +325,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290685/f5083dc015b4b11f75a1e4f65754ba48.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:54"
+ "atualizado_em": "2026-12-24T08:19",
+ "ciclos_com_erro": []
 }

@@ -18,7 +18,8 @@
    "prefeito": "MAHER JABER MAHMUD",
    "data_consulta": "2023-04-17",
    "formato": "exercicio",
-   "data_registro": "2023-04-17"
+   "data_registro": "2023-04-17",
+   "email": "contabilidade@barradoquarai.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "MAHER JABER MAHMUD",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "saudebarradoquarai@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@barradoquarai.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -370,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430187/fc68401745507a025a10cae3e2ebf02b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:34"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

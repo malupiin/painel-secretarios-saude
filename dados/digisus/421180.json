@@ -512,7 +512,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ouro.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -623,5 +624,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421180/f8b4cac12b95457c5db136514d41a414.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:22"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

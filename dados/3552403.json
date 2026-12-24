@@ -1,0 +1,80 @@
+{
+ "municipio": "Sumaré",
+ "uf": "SP",
+ "ibge": "3552403",
+ "diarios": 592,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2025-01-18",
+ "periodos": [
+  {
+   "nome": "Bruno Reina da Silva",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-06-05",
+   "ultima_assinatura": "2024-12-20",
+   "n_publicacoes": 50,
+   "dias_com_assinatura": 30,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3552403/2024-06-05/da48bc71d85faa788c37c35d0fa5874243be2d48.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3552403/2024-12-20/35e068addf29a43642471411f020df8945c642c2.pdf",
+   "data_entrada": "2024-06-05",
+   "data_saida": "2024-12-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-06-05",
+     "trecho": "o os itens, as quantidades e local de entrega. Sumaré, 05 de junho de 2024. Bruno Reina da Silva Secretário Municipal de Saúde - Interino ----------------------------",
+     "url": "https://data.queridodiario.ok.org.br/3552403/2024-06-05/da48bc71d85faa788c37c35d0fa5874243be2d48.pdf"
+    },
+    {
+     "data": "2024-12-20",
+     "trecho": " determine a publicação desta Dispensa de Licitação. Sumaré, 20 / 12 / 2024. BRUNO REINA DA SILVA Secretário Municipal de Saúde Base legal Art. 15. Compete aos Secr",
+     "url": "https://data.queridodiario.ok.org.br/3552403/2024-12-20/35e068addf29a43642471411f020df8945c642c2.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Rafael Virginelli",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-15",
+   "ultima_assinatura": "2024-05-20",
+   "n_publicacoes": 41,
+   "dias_com_assinatura": 30,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3552403/2023-02-15/e65ac9fb0c72c0909b48f506b3adb538ad9bec59.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3552403/2024-05-20/1c7e4caa047ab97ce15873692c82ca66ebade6cf.pdf",
+   "data_entrada": "2023-02-15",
+   "data_saida": "2024-05-20",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-15",
+     "trecho": "a no âmbito do serviço público municipal de Sumaré e dá outras providên- cias. RAFAEL VIRGINELLI, Secretário Municipal de Saúde, usando das atribuições que lhe são co",
+     "url": "https://data.queridodiario.ok.org.br/3552403/2023-02-15/e65ac9fb0c72c0909b48f506b3adb538ad9bec59.pdf"
+    },
+    {
+     "data": "2024-05-20",
+     "trecho": "o nº 32 – Centro em Sumaré, no dia 29/05/2024 (quarta-feira) a partir das 14h00. Rafael Virginelli Secretário Municipal de Saúde ---------------------------------------",
+     "url": "https://data.queridodiario.ok.org.br/3552403/2024-05-20/1c7e4caa047ab97ce15873692c82ca66ebade6cf.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T11:18"
+ }
+}

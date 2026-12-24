@@ -142,7 +142,8 @@
    "prefeito": "WEBER REIS LACERDA",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "zaqueucs2013@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -213,6 +214,21 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/8341f2a2607691ef0a385d7e8e0298ee.pdf",
+   "secretario": "SEBASTIAO AUGUSTO ANTERO DE MOURA",
+   "prefeito": "ORLANDO JOSE DA SILVA NETO",
+   "email": "zaqueucs2013@gmail.com",
+   "data_consulta": "2026-09-25",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -228,6 +244,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/6556f7400165d220160c5213a3a00286.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/75567fa6566661adb2247fb34bed9a7f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/795af060c8e38ae69c77b7e960ed086a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/8341f2a2607691ef0a385d7e8e0298ee.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/83ec34b5f6d12447a4f26094a70107f3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/8674377a2fc32a246b513af12a1f11bf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/b2352704887560774fd133135d903399.pdf",
@@ -235,5 +252,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522070/d23f1a02eaf63512ce57eb41d8436554.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:26"
+ "atualizado_em": "2026-12-24T07:50",
+ "ciclos_com_erro": []
 }

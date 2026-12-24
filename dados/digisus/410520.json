@@ -246,7 +246,8 @@
    "prefeito": "PATRIK MAGARI",
    "data_consulta": "2025-03-07",
    "formato": "exercicio",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "fabi_mcosta@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "fabifisio2015@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -326,7 +328,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@cerroazul.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -368,7 +371,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "alcijaquetti@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -407,5 +411,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410520/fdba955868b0d2f2174023cc9ed5a635.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:29"
+ "atualizado_em": "2026-12-24T06:48",
+ "ciclos_com_erro": []
 }

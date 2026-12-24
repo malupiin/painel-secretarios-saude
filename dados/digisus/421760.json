@@ -258,7 +258,8 @@
    "prefeito": "ANGELO FRANQUI SALVARO",
    "data_consulta": "2025-04-08",
    "formato": "exercicio",
-   "data_registro": "2025-04-08"
+   "data_registro": "2025-04-08",
+   "email": "financas@sideropolis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "financas@sideropolis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -408,7 +410,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "financas@sideropolis.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -436,7 +439,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@sideropolis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -496,5 +500,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421760/e96ec9c05841d80f056218418284a083.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:35"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

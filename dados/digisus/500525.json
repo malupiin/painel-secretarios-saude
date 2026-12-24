@@ -8,7 +8,8 @@
    "prefeito": "ITAMAR BILIBIO",
    "data_consulta": "2022-06-28",
    "formato": "exercicio",
-   "data_registro": "2022-06-28"
+   "data_registro": "2022-06-28",
+   "email": "deidetamanho@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -148,7 +149,8 @@
    "prefeito": "ADEMAR DALBOSCO",
    "data_consulta": "2024-05-03",
    "formato": "exercicio",
-   "data_registro": "2024-05-03"
+   "data_registro": "2024-05-03",
+   "email": "saude@lagunacarapa.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "ZENAIDE ESPINDOLA FLORES",
    "data_consulta": "2025-01-20",
    "formato": "exercicio",
-   "data_registro": "2025-01-20"
+   "data_registro": "2025-01-20",
+   "email": "saude@lagunacarapa.ms.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +255,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@lagunacarapa.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -364,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lagunacarapa.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500525/ff3a79ee75ba6539d123f498c4c5588c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:07"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

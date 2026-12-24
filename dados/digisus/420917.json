@@ -88,7 +88,8 @@
    "prefeito": "VALDELIRIO LOCATELLI DA CRUZ",
    "data_consulta": "2024-02-06",
    "formato": "exercicio",
-   "data_registro": "2024-02-06"
+   "data_registro": "2024-02-06",
+   "email": "dluza1@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "VALDELIRIO LOCATELLI DA CRUZ",
    "data_consulta": "2024-09-16",
    "formato": "exercicio",
-   "data_registro": "2024-09-16"
+   "data_registro": "2024-09-16",
+   "email": "seco_987@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudejupi@jupia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420917/f9f900e9dfeeba6f9862170ddcf07230.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:51"
+ "atualizado_em": "2026-12-24T06:44",
+ "ciclos_com_erro": []
 }

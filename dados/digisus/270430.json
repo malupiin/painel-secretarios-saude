@@ -108,7 +108,8 @@
    "prefeito": "JO¿O HENRIQUE HOLANDA CALDAS",
    "data_consulta": "2023-06-19",
    "formato": "exercicio",
-   "data_registro": "2023-06-19"
+   "data_registro": "2023-06-19",
+   "email": "apoioaogabinete01@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "JO¿O HENRIQUE HOLANDA CALDAS",
    "data_consulta": "2024-07-04",
    "formato": "exercicio",
-   "data_registro": "2024-07-04"
+   "data_registro": "2024-07-04",
+   "email": "drluizromerofarias@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -428,7 +430,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "claydsonmoura@sms.maceio.al.gov.br"
   }
  ],
  "lidos": [
@@ -473,5 +476,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270430/fb324a9e8902cd530d7f1181824c586f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:02"
+ "atualizado_em": "2026-12-24T06:56",
+ "ciclos_com_erro": []
 }

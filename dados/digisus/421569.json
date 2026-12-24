@@ -88,7 +88,8 @@
    "prefeito": "JULCIMAR ANTONIO LORENZETTI",
    "data_consulta": "2024-02-27",
    "formato": "exercicio",
-   "data_registro": "2024-02-27"
+   "data_registro": "2024-02-27",
+   "email": "planejamento@santiagodosul.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -238,7 +239,8 @@
    "prefeito": "JULCIMAR ANTONIO LORENZETTI",
    "data_consulta": "2025-05-06",
    "formato": "exercicio",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "planejamento@santiagodosul.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "planejamento@santiagodosul.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -346,7 +349,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fundosaude@santiagodosul.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -374,7 +378,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fundosaude@santiagodosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +434,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421569/e6082d21c12945f7bbeafc5ba70b82eb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:33"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

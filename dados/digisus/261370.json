@@ -188,7 +188,8 @@
    "prefeito": "VIN¿CIUS LABANCA",
    "data_consulta": "2024-12-22",
    "formato": "exercicio",
-   "data_registro": "2024-12-22"
+   "data_registro": "2024-12-22",
+   "email": "cjfalcao@terra.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contato@mwf.primeassessoria.net.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261370/fffcce05cdd8cbaba67e972042a0601f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:58"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

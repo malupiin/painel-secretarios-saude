@@ -68,7 +68,8 @@
    "prefeito": "ANDERSON MANIQUE BARRETO",
    "data_consulta": "2023-12-29",
    "formato": "exercicio",
-   "data_registro": "2023-12-29"
+   "data_registro": "2023-12-29",
+   "email": "vinicius@coronelvivida.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jaianagubert@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -309,5 +311,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410650/dc16e56edf1e75fee497d78a57a003d1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:12"
+ "atualizado_em": "2026-12-24T08:16",
+ "ciclos_com_erro": []
 }

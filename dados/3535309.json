@@ -1,0 +1,48 @@
+{
+ "municipio": "Palmital",
+ "uf": "SP",
+ "ibge": "3535309",
+ "diarios": 325,
+ "primeiro_diario": "2023-01-06",
+ "ultimo_diario": "2026-12-18",
+ "periodos": [
+  {
+   "nome": "Nádia Patrícia Cascales Ortiz Gonçalez",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-07-25",
+   "ultima_assinatura": "2026-09-23",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3535309/2025-07-25/1a810e3771320785e9485247f6157793801efce3.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3535309/2026-09-23/2255f2e3c8eeb72d234d8b2c4d7c270e086bfa54.pdf",
+   "data_entrada": "2025-07-25",
+   "data_saida": "2026-09-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-07-25",
+     "trecho": " o to ta l d a d e s p e s a e m p e n h a d a . ados. NÁDIA PATRÍCIA CASCALES ORTIZ GONÇALEZ Secretária de Saúde TOTAL DAS DESPESAS COM SAÚDE (XLVII) =",
+     "url": "https://data.queridodiario.ok.org.br/3535309/2025-07-25/1a810e3771320785e9485247f6157793801efce3.pdf"
+    },
+    {
+     "data": "2026-09-23",
+     "trecho": " que se fizerem necessários. Palmital, 23 de setembro de 2.026. NÁDIA PATRICIA C. ORTIZ GONÇALEZ Secretária Municipal de Saúde EDITAL - CONVITE LUÍS GUSTAVO MENDES ",
+     "url": "https://data.queridodiario.ok.org.br/3535309/2026-09-23/2255f2e3c8eeb72d234d8b2c4d7c270e086bfa54.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T10:32"
+ }
+}

@@ -158,7 +158,8 @@
    "prefeito": "JOAO LUCAS DA SILVA CAVALCANTE",
    "data_consulta": "2025-03-11",
    "formato": "exercicio",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "jociederj@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "ananeryrabelo@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jordalinoneto@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260210/f6368bcef89e64d39222a54bba2788a9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:32"
+ "atualizado_em": "2026-12-24T08:39",
+ "ciclos_com_erro": []
 }

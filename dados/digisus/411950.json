@@ -48,7 +48,8 @@
    "prefeito": "JOSIMAR APARECIDO KNUPP FROES",
    "data_consulta": "2023-03-16",
    "formato": "exercicio",
-   "data_registro": "2023-03-16"
+   "data_registro": "2023-03-16",
+   "email": "marcia.rosa@piraquara.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -88,7 +89,8 @@
    "prefeito": "JOSIMAR APARECIDO KNUPP FROES",
    "data_consulta": "2023-09-18",
    "formato": "exercicio",
-   "data_registro": "2023-09-18"
+   "data_registro": "2023-09-18",
+   "email": "eliseu.meira@piraquara.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -208,7 +210,8 @@
    "prefeito": "JOSIMAR APARECIDO KNUPP FROES",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "raniere.simoes@piraquara.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -350,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fernanda.machado@piraquara.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +407,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411950/fcf1b68e6b3d9eb91d787e8719ec11c5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:05"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

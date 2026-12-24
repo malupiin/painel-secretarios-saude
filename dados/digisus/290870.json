@@ -248,7 +248,8 @@
    "prefeito": "SILVAN BALEEIRO DE SOUSA",
    "data_consulta": "2025-07-03",
    "formato": "periodo",
-   "data_registro": "2025-07-03"
+   "data_registro": "2025-07-03",
+   "email": "vagneysilveira@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -422,7 +423,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "equipesiga10@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -481,5 +483,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290870/f94d2000d3d677ab85de9c19a3af984a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:30"
+ "atualizado_em": "2026-12-24T07:41",
+ "ciclos_com_erro": []
 }

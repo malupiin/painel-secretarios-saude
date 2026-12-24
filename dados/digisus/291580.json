@@ -385,6 +385,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/47109a903e868f8ebe64e099344dd729.pdf",
+   "secretario": "VALDECI OLIVEIRA PORTO",
+   "prefeito": "JOS¿ CANDIDO ROCHA ARA¿JO",
+   "email": "valbt@hotmail.com",
+   "data_consulta": "2026-09-20",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -402,6 +417,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/32235935ac7c123362b9653bc2d3ae26.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/33a8de1b7ead0ff70e0a5767cb5d9659.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/45443222a6c9409b766f4873e7ec14a3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/47109a903e868f8ebe64e099344dd729.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/530850f24f02e6755b5ee43f23e56a8a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/549f4fbe179cee7925cdf183ef808879.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/593c72c5b9ea888f6a3a3bdcae22b29e.pdf",
@@ -421,5 +437,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291580/fb163f215e4741f373c1ce454c0bd7f3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T08:18"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

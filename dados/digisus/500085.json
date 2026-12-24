@@ -228,7 +228,8 @@
    "prefeito": "EDISON CASSUCI FERREIRA",
    "data_consulta": "2025-05-22",
    "formato": "periodo",
-   "data_registro": "2025-05-22"
+   "data_registro": "2025-05-22",
+   "email": "cisalvioni@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@angelicams.com.br"
   }
  ],
  "lidos": [
@@ -403,5 +405,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500085/f4b42f6d892eb2c7cbaf321e5f58ff54.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:10"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

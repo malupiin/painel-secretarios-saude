@@ -248,7 +248,8 @@
    "prefeito": "V¿NIA BRACKMANN",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "saude@pocodasantas.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -258,7 +259,8 @@
    "prefeito": "GLICERIO IVO JUNGES",
    "data_consulta": "2025-05-16",
    "formato": "exercicio",
-   "data_registro": "2025-05-16"
+   "data_registro": "2025-05-16",
+   "email": "saude@pocodasantas.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -408,7 +410,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pocodasantas.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -496,5 +499,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431475/f9c1063d63ae9ad75a5077e7afd56159.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:30"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

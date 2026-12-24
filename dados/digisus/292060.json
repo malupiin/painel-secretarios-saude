@@ -168,7 +168,8 @@
    "prefeito": "VALN¿CIO ARMEDE RIBEIRO",
    "data_consulta": "2025-06-18",
    "formato": "exercicio",
-   "data_registro": "2025-06-18"
+   "data_registro": "2025-06-18",
+   "email": "filypekaique@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "milenamarcelasc@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +376,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292060/ed77763e9c4572fbad5da6a0dc559d8e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:04"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

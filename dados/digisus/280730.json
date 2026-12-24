@@ -98,7 +98,8 @@
    "prefeito": "FLAVIO FREIRE DIAS",
    "data_consulta": "2023-07-09",
    "formato": "periodo",
-   "data_registro": "2023-07-09"
+   "data_registro": "2023-07-09",
+   "email": "fabianysiqueira@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -358,7 +359,8 @@
    "prefeito": "FLAVIO FREIRE DIAS",
    "data_consulta": "2024-06-15",
    "formato": "exercicio",
-   "data_registro": "2024-06-15"
+   "data_registro": "2024-06-15",
+   "email": "diajunior@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -438,7 +440,8 @@
    "prefeito": "FLAVIO FREIRE DIAS",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "secretariasaudetelha21@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -486,7 +489,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "governomunicipaldetelha@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -615,5 +619,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280730/f135fc54ddc170a49bfbbb9cf0edbc43.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:09"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

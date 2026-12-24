@@ -8,7 +8,8 @@
    "prefeito": "RAMON WOLLINGER",
    "data_consulta": "2022-07-07",
    "formato": "exercicio",
-   "data_registro": "2022-07-07"
+   "data_registro": "2022-07-07",
+   "email": "saude@bigua.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -18,7 +19,8 @@
    "prefeito": "SALMIR DA SILVA",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "saude@bigua.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +200,8 @@
    "prefeito": "SALMIR DA SILVA",
    "data_consulta": "2024-11-14",
    "formato": "exercicio",
-   "data_registro": "2024-11-14"
+   "data_registro": "2024-11-14",
+   "email": "saude@bigua.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -389,6 +392,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420230/045f19e5b0d85c21986a68465ef9bfaf.pdf",
+   "secretario": "ANA FLAVIA DE ALMEIDA E SILVA",
+   "prefeito": "SALMIR DA SILVA",
+   "email": "contabilidade@bigua.sc.gov.br",
+   "data_consulta": "2026-08-27",
+   "formato": "periodo",
+   "data_registro": "2026-08-27",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -400,6 +418,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420230/d7baab32edc2a570dfed6545cfdc3269.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420230/ea2aa90e15a91cb8053b2c87a600646d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/420230/ed95c2e1d6e72875010595696ed2501a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420230/045f19e5b0d85c21986a68465ef9bfaf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420230/13b8d29b92d598701e15ed91a10165ef.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420230/22aa05f39bdd98aadb88025e08346626.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420230/26464d0acb4f84c927ab7e90bfc2c7b1.pdf",
@@ -429,5 +448,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420230/ec95c387a25a4b7ed3b268c306c6dae7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:44"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

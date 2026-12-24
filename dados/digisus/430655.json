@@ -188,7 +188,8 @@
    "prefeito": "ALEXANDRE MODEL EVALDT",
    "data_consulta": "2025-01-16",
    "formato": "periodo",
-   "data_registro": "2025-01-16"
+   "data_registro": "2025-01-16",
+   "email": "saude@dompedrodealcantara.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -258,7 +259,8 @@
    "prefeito": "ALEXANDRE MODEL EVALDT",
    "data_consulta": "2025-03-22",
    "formato": "exercicio",
-   "data_registro": "2025-03-22"
+   "data_registro": "2025-03-22",
+   "email": "saude@dompedrodealcantara.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@dompedrodealcantara.rs.gov"
   }
  ],
  "lidos": [
@@ -327,5 +330,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430655/fae3abade78cbd404c55fb29737f1bf9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:28"
+ "atualizado_em": "2026-12-24T07:24",
+ "ciclos_com_erro": []
 }

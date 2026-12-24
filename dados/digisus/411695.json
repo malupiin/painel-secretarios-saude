@@ -302,7 +302,8 @@
    "prefeito": "JAIME DA SILVA STANG",
    "data_consulta": "2023-02-23",
    "formato": "exercicio",
-   "data_registro": "2023-02-23"
+   "data_registro": "2023-02-23",
+   "email": "contabilidadenes@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -732,7 +733,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "neivagiordani@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -883,5 +885,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411695/ff3bd8f9ff9aa85648647dc458310bf3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:40"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

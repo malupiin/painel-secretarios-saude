@@ -282,7 +282,8 @@
    "prefeito": "PAULO WILSON MENDES",
    "data_consulta": "2025-02-23",
    "formato": "periodo",
-   "data_registro": "2025-02-23"
+   "data_registro": "2025-02-23",
+   "email": "p.firmo.silva@uol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "anapaula_1885@hotmail.com"
   }
  ],
  "lidos": [
@@ -346,5 +348,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410350/ec9f03f0abaeb217988ce90b124f130c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:59"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

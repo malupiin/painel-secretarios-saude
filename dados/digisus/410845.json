@@ -188,7 +188,8 @@
    "prefeito": "FRANCISCO CLEI DA SILVA",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "fozdojordao-saude@pref.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mariane.loirinhaa@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410845/f84cdbba471a446194fafca5ff65be43.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:52"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

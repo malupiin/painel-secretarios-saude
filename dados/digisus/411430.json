@@ -168,7 +168,8 @@
    "prefeito": "LUIS ANTONIO BISCAIA",
    "data_consulta": "2024-12-10",
    "formato": "periodo",
-   "data_registro": "2024-12-10"
+   "data_registro": "2024-12-10",
+   "email": "saude@mandirituba.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "anaelisa978@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -344,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411430/f4a12a5bd21466b14cfa4c6edf90ebbe.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:17"
+ "atualizado_em": "2026-12-24T08:22",
+ "ciclos_com_erro": []
 }

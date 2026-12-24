@@ -196,7 +196,8 @@
    "prefeito": "MANUEL LUCAS KUMMER FREITAS DOS SANTOS",
    "data_consulta": "2024-10-21",
    "formato": "exercicio",
-   "data_registro": "2024-10-21"
+   "data_registro": "2024-10-21",
+   "email": "erlan_t@live.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -378,7 +379,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "hjbcanuto@hotmail.com"
   }
  ],
  "lidos": [
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270920/f478d0884e0b72216a2aed5f95a46726.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:36"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

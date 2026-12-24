@@ -38,7 +38,8 @@
    "prefeito": "TIAGO JAPIASSU BATISTA DO NASCIMENTO ANDRADE",
    "data_consulta": "2023-03-31",
    "formato": "exercicio",
-   "data_registro": "2023-03-31"
+   "data_registro": "2023-03-31",
+   "email": "supremaconsultoriacontabil@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -188,7 +189,8 @@
    "prefeito": "TIAGO JAPIASSU BATISTA DO NASCIMENTO ANDRADE",
    "data_consulta": "2024-12-05",
    "formato": "exercicio",
-   "data_registro": "2024-12-05"
+   "data_registro": "2024-12-05",
+   "email": "supremaconsultoriacontabil@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "TIAGO JAPIASSU BATISTA DO NASCIMENTO ANDRADE",
    "data_consulta": "2025-02-28",
    "formato": "exercicio",
-   "data_registro": "2025-02-28"
+   "data_registro": "2025-02-28",
+   "email": "supremaconsultoriacontabil@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -368,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "supremaconsultoriacontabil@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -422,5 +426,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521690/fb9b856655b485ce53a70bd3c816129f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:51"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

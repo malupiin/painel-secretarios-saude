@@ -28,7 +28,8 @@
    "prefeito": "ANA LUIZA MOURA TAROUCO",
    "data_consulta": "2022-12-16",
    "formato": "exercicio",
-   "data_registro": "2022-12-16"
+   "data_registro": "2022-12-16",
+   "email": "secresaude.livramento@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -88,7 +89,8 @@
    "prefeito": "ANA LUIZA MOURA TAROUCO",
    "data_consulta": "2023-12-07",
    "formato": "exercicio",
-   "data_registro": "2023-12-07"
+   "data_registro": "2023-12-07",
+   "email": "saudecontab@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -258,7 +260,8 @@
    "prefeito": "ANA LUIZA MOURA TAROUCO",
    "data_consulta": "2025-06-23",
    "formato": "periodo",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "secresaude.livramento@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secresaude.livramento@gmail.com"
   }
  ],
  "lidos": [
@@ -425,5 +429,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431710/fe5740fc7ae2adce3fd00da76af3782f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:37"
+ "atualizado_em": "2026-12-24T08:08",
+ "ciclos_com_erro": []
 }

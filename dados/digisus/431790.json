@@ -228,7 +228,8 @@
    "prefeito": "ADAIR PHILIPPSEN",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "saude@santocristo.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "backeseliane@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431790/ebb8fb83915821e2cc10600b0b02670f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:20"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

@@ -260,7 +260,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "mjosemedeiros86@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -333,11 +334,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/1b1dafea41483d2300f7cabe54b723c9.pdf",
+   "secretario": "JOYCE ANDRADE DANTAS",
+   "prefeito": "ADEMIR JOSE DE MEDEIROS",
+   "email": "joyceandradedantas@gmail.com",
+   "data_consulta": "2026-09-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-11-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/3097137645187bee65ddce930cdfbf2d.pdf",
    "secretario": "JOYCE ANDRADE DANTAS",
    "prefeito": "ADEMIR JOSE DE MEDEIROS",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/fe00b669b41e4fd592d980813aabe68a.pdf",
+   "secretario": "JOYCE ANDRADE DANTAS",
+   "prefeito": "ADEMIR JOSE DE MEDEIROS",
+   "email": "joyceandradedantas@gmail.com",
    "data_consulta": "2026-11-03",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -361,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/106954f871117a76dd78805626fc8c94.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/13853687411c564f4aa73081bb9ace16.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/146eb2157e445db5799ec404ecd89b3a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/1b1dafea41483d2300f7cabe54b723c9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/3097137645187bee65ddce930cdfbf2d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/33d7e93cb7d727db1d7507f84f089fe4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/3565b0b54cb6270766b3694d605c8fbf.pdf",
@@ -378,8 +410,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/d8b080f411e0ec53bcd2be3f33caf808.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/e1743ab9596fd0917aa806a2a867f14e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/e77309af09b9760642a54179956dd0db.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/f172438bb58e0b46f12bcf33c4f64584.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/f172438bb58e0b46f12bcf33c4f64584.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240480/fe00b669b41e4fd592d980813aabe68a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:51"
+ "atualizado_em": "2026-12-24T08:41",
+ "ciclos_com_erro": []
 }

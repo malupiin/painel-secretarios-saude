@@ -168,7 +168,8 @@
    "prefeito": "GIL TAVARES",
    "data_consulta": "2025-01-24",
    "formato": "exercicio",
-   "data_registro": "2025-01-24"
+   "data_registro": "2025-01-24",
+   "email": "rosageyciane@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -230,7 +231,8 @@
    "periodo_ref": [
     "2025-10-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gracyelle2609@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jrsantana0705@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +366,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521450/f8293e631c66f26ed2d4e34f946d0606.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:10"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

@@ -128,7 +128,8 @@
    "prefeito": "FERNANDO MATTES MACHRY",
    "data_consulta": "2024-07-05",
    "formato": "exercicio",
-   "data_registro": "2024-07-05"
+   "data_registro": "2024-07-05",
+   "email": "saude@roquegonzales-rs.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@roquegonzales-rs.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431630/f8b0ad3b6b508ecbe19eef48de7f887e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:01"
+ "atualizado_em": "2026-12-24T07:58",
+ "ciclos_com_erro": []
 }

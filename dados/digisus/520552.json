@@ -231,6 +231,17 @@
    "data_registro": "2025-02-11"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/e86ab5831104f3e6150a7b9d8f6f2b48.pdf",
+   "secretario": "DORINEZ BATISTA VIEIRA",
+   "prefeito": "PAULINO BATISTA VIEIRA",
+   "email": "fgacontabil@gmail.com",
+   "data_consulta": "2025-02-11",
+   "formato": "periodo",
+   "data_registro": "2025-02-11"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-06-22",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/e93c267df8e35665d8a0b704a0c4171f.pdf",
@@ -321,6 +332,21 @@
    ]
   },
   {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/93b8abe2eea50f916832add74eaab33d.pdf",
+   "secretario": "LETICIA PAULINO DA SILVA",
+   "prefeito": "ONOFRE APARECIDO PAULISTA",
+   "email": "contabilidade@colinasdosul.go.gov.br",
+   "data_consulta": "2026-08-04",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-08-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/0b761bc57f99eae0b91b3e62ef995c7c.pdf",
@@ -333,6 +359,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/30d2b8cb48e04b64e62f43aefc0ce493.pdf",
+   "secretario": "LETICIA PAULINO DA SILVA",
+   "prefeito": "ONOFRE APARECIDO PAULISTA",
+   "email": "contabilidade@colinasdosul.go.gov.br",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/4eab9ab65e26f31e78ee14172b353dd2.pdf",
+   "secretario": "LETICIA PAULINO DA SILVA",
+   "prefeito": "ONOFRE APARECIDO PAULISTA",
+   "email": "contabilidade@colinasdosul.go.gov.br",
+   "data_consulta": "2026-12-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -342,17 +398,21 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/2e5a06c6c6bff4dfaeb96eb7614d58d0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/433bc70da4e5bdb9659c854f800e2907.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/7fe9c4bcac2bcd1a58aa19a6b634f11b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/93b8abe2eea50f916832add74eaab33d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/c4f7effd9da21ff39d0f87ebba023516.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/d8d38526a79cd75a038107a123173f14.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520552/e86ab5831104f3e6150a7b9d8f6f2b48.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/0081726b49048646f129c58a9c6be3ef.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/0743f3b18587260b1e43093718da5450.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/0779ca0683bb72fff97336b4ad1cd7e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/0b761bc57f99eae0b91b3e62ef995c7c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/2e47ca54ed0f413e2039eff6ab7e9182.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/30d2b8cb48e04b64e62f43aefc0ce493.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/363a4d3ae458030e1ff7c7b210e87080.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/3c912672211db4907de02ffa3902285c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/4037d9447af98450086e88dcb6104619.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/4b2e1bc2e0ed992e903151b3442eb4d4.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/4eab9ab65e26f31e78ee14172b353dd2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/624f0642ee3a771932e8271997d9f407.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/6b03623dc9b52f7029d180371e43af6b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/9e44acb00856fee0bcf6ca5233a586c5.pdf",
@@ -369,5 +429,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520552/fc5fb6383f5c1596b278d1dded307751.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:57"
+ "atualizado_em": "2026-12-24T07:52",
+ "ciclos_com_erro": []
 }

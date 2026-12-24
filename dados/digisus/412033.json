@@ -8,7 +8,8 @@
    "prefeito": "SILVIO ANTONIO DAMACENO",
    "data_consulta": "2022-06-06",
    "formato": "exercicio",
-   "data_registro": "2022-06-06"
+   "data_registro": "2022-06-06",
+   "email": "contabilidade@pradoferreira.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "MARIA EDNA DE ANDRADE",
    "data_consulta": "2024-04-15",
    "formato": "exercicio",
-   "data_registro": "2024-04-15"
+   "data_registro": "2024-04-15",
+   "email": "manoelsabinodelemosneto@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -280,7 +282,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@pradoferreira.pr.gov.br"
   }
  ],
  "lidos": [
@@ -311,5 +314,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412033/af424489d6680c562b063fd544b7e927.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:44"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

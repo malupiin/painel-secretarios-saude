@@ -118,7 +118,8 @@
    "prefeito": "EDIMAR NORONHA DE FREITAS",
    "data_consulta": "2024-02-18",
    "formato": "exercicio",
-   "data_registro": "2024-02-18"
+   "data_registro": "2024-02-18",
+   "email": "ci@saltinho.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -148,7 +149,8 @@
    "prefeito": "EDIMAR NORONHA DE FREITAS",
    "data_consulta": "2025-02-19",
    "formato": "exercicio",
-   "data_registro": "2025-02-19"
+   "data_registro": "2025-02-19",
+   "email": "nereufachin@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ci@saltinho.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -333,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421535/f8440107570a64734253cb7222ca7bc8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:41"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

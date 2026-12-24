@@ -118,7 +118,8 @@
    "prefeito": "CLÉZIO JOSÉ FORTUNATO",
    "data_consulta": "2023-10-03",
    "formato": "exercicio",
-   "data_registro": "2023-10-03"
+   "data_registro": "2023-10-03",
+   "email": "saude@pmsji.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -238,7 +239,8 @@
    "prefeito": "CLÉZIO JOSÉ FORTUNATO",
    "data_consulta": "2024-11-26",
    "formato": "exercicio",
-   "data_registro": "2024-11-26"
+   "data_registro": "2024-11-26",
+   "email": "saude@pmsji.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -400,7 +402,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@pmsji.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -428,7 +431,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmsji.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -488,5 +492,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421635/fa8e0ae317f11aa4240fc52734f0929e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:48"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

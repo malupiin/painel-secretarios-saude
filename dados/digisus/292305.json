@@ -158,7 +158,8 @@
    "prefeito": "MATHEUS BARROS DE SANTANA",
    "data_consulta": "2024-11-05",
    "formato": "exercicio",
-   "data_registro": "2024-11-05"
+   "data_registro": "2024-11-05",
+   "email": "feeh.santana_12@outlook.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -260,7 +261,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude.nt@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -306,5 +308,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292305/eac19635bd0041a9bae7ede7c3b7f3d5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:38"
+ "atualizado_em": "2026-12-24T07:45",
+ "ciclos_com_erro": []
 }

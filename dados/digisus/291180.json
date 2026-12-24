@@ -78,7 +78,8 @@
    "prefeito": "MARLENE DANTAS MARTINS",
    "data_consulta": "2023-10-23",
    "formato": "exercicio",
-   "data_registro": "2023-10-23"
+   "data_registro": "2023-10-23",
+   "email": "semeadorgospelconhecereis@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "MARLENE DANTAS MARTINS",
    "data_consulta": "2024-11-11",
    "formato": "exercicio",
-   "data_registro": "2024-11-11"
+   "data_registro": "2024-11-11",
+   "email": "valeriadecarvalho@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@guaritinga.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291180/fb62eccb8b1cda56999646dde9ad6e51.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:51"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

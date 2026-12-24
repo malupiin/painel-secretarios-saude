@@ -188,7 +188,8 @@
    "prefeito": "JORGE LUIZ SANTIN",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "saude@barracao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretariasaude@barracao.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contador@barracao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +366,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410260/fa6e853cbb4bb2269125d3e8e5b63eb3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:31"
+ "atualizado_em": "2026-12-24T08:30",
+ "ciclos_com_erro": []
 }

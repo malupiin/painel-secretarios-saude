@@ -8,7 +8,8 @@
    "prefeito": "JOSE MARCELO LAUFER",
    "data_consulta": "2023-04-24",
    "formato": "exercicio",
-   "data_registro": "2023-04-24"
+   "data_registro": "2023-04-24",
+   "email": "daniela.sec.saudegx@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -238,7 +239,8 @@
    "prefeito": "JOSE MARCELO LAUFER",
    "data_consulta": "2025-03-25",
    "formato": "periodo",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "vaniacarvalhopinhal@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -398,7 +400,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariosaudegx@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -455,5 +458,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430915/fa8861e6c790b63878c3f0aa8121d23d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:40"
+ "atualizado_em": "2026-12-24T08:01",
+ "ciclos_com_erro": []
 }

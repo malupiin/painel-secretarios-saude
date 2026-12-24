@@ -118,7 +118,8 @@
    "prefeito": "MARCOS PEDRO VEBER",
    "data_consulta": "2024-05-24",
    "formato": "exercicio",
-   "data_registro": "2024-05-24"
+   "data_registro": "2024-05-24",
+   "email": "saude@luizalves.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -158,7 +159,8 @@
    "prefeito": "MARCOS PEDRO VEBER",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "adilsonbalsanelli@luizalves.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -210,7 +212,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "adilsonbalsanelli@luizalves.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -311,5 +314,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421000/f267c9eef9cc244e394bea59c6ed2850.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:02"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

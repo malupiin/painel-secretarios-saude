@@ -204,7 +204,8 @@
    "prefeito": "EDGARD FARINON",
    "data_consulta": "2025-05-01",
    "formato": "periodo",
-   "data_registro": "2025-05-01"
+   "data_registro": "2025-05-01",
+   "email": "contabil2@macieira.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabil@macieira.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@macieira.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -435,5 +438,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421005/fb0ff817b85d3040480272f9349ca9ec.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:58"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

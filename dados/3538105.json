@@ -1,0 +1,48 @@
+{
+ "municipio": "Pindorama",
+ "uf": "SP",
+ "ibge": "3538105",
+ "diarios": 1025,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-23",
+ "periodos": [
+  {
+   "nome": "Elaine Ruggeri",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-02-17",
+   "ultima_assinatura": "2026-02-23",
+   "n_publicacoes": 7,
+   "dias_com_assinatura": 7,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3538105/2023-02-17/0dbc405dda591be25058788df97e155dbe40151e.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3538105/2026-02-23/a2436580947af35f43e541908ae813e0668c2f4f.pdf",
+   "data_entrada": "2023-02-17",
+   "data_saida": "2026-02-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-02-17",
+     "trecho": "orama nos meses de setembro, outubro, novembro e dezembro de 2022. ELAINE RUGGERI Secretária Municipal de Saude Sexta-feira, 17 de Fevereiro de 2023 ",
+     "url": "https://data.queridodiario.ok.org.br/3538105/2023-02-17/0dbc405dda591be25058788df97e155dbe40151e.pdf"
+    },
+    {
+     "data": "2026-02-23",
+     "trecho": "icípio de Pindorama nos meses de setembro, outubro, novembro e dezembro de 2025. ELAINE RUGGERI Secretária Municipal de Saúde Paço Municipal “Antônio Corsatto” | Ru",
+     "url": "https://data.queridodiario.ok.org.br/3538105/2026-02-23/a2436580947af35f43e541908ae813e0668c2f4f.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T11:19"
+ }
+}

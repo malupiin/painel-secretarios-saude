@@ -8,7 +8,8 @@
    "prefeito": "VALBERTO DE OLIVEIRA LIMA",
    "data_consulta": "2024-04-17",
    "formato": "exercicio",
-   "data_registro": "2024-04-17"
+   "data_registro": "2024-04-17",
+   "email": "carlosfernandespropria@outlook.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -58,7 +59,8 @@
    "prefeito": "VALBERTO DE OLIVEIRA LIMA",
    "data_consulta": "2024-09-23",
    "formato": "exercicio",
-   "data_registro": "2024-09-23"
+   "data_registro": "2024-09-23",
+   "email": "saude@propria.se.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -150,7 +152,8 @@
    "prefeito": "VALBERTO DE OLIVEIRA LIMA",
    "data_consulta": "2025-06-25",
    "formato": "periodo",
-   "data_registro": "2025-06-25"
+   "data_registro": "2025-06-25",
+   "email": "jacksondaestacao@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -234,7 +237,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jeane.lima@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -275,5 +279,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280570/f21cfb362d0547c88d45e7951afaa88d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:43"
+ "atualizado_em": "2026-12-24T08:30",
+ "ciclos_com_erro": []
 }

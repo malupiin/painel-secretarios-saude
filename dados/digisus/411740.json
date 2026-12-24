@@ -198,7 +198,8 @@
    "prefeito": "MANOEL RODRIGO AMADO",
    "data_consulta": "2024-10-23",
    "formato": "exercicio",
-   "data_registro": "2024-10-23"
+   "data_registro": "2024-10-23",
+   "email": "saude@ourizona.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.ourizona@gmail.com"
   }
  ],
  "lidos": [
@@ -396,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411740/ee511266f62ba82bbfd591cf5ef472de.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:47"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

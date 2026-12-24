@@ -58,7 +58,8 @@
    "prefeito": "ROBERTO JO¿O DE OLIVEIRA",
    "data_consulta": "2024-08-01",
    "formato": "exercicio",
-   "data_registro": "2024-08-01"
+   "data_registro": "2024-08-01",
+   "email": "adrianopassos1@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -220,7 +221,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "adrianopassos1@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -262,5 +264,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521945/f64b41992f029d639083f635fae483e0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:39"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

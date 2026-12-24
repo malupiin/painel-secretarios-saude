@@ -88,7 +88,8 @@
    "prefeito": "CARLOS ROBERTO SANTOS DA SILVA",
    "data_consulta": "2024-05-15",
    "formato": "exercicio",
-   "data_registro": "2024-05-15"
+   "data_registro": "2024-05-15",
+   "email": "secsaudempedras@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "kmcontabilidade.assessoria@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -363,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292030/fe6649027cecdeaefc9f06b0a9cbc9aa.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:45"
+ "atualizado_em": "2026-12-24T08:25",
+ "ciclos_com_erro": []
 }

@@ -128,7 +128,8 @@
    "prefeito": "ANTONIO CERON",
    "data_consulta": "2024-10-14",
    "formato": "exercicio",
-   "data_registro": "2024-10-14"
+   "data_registro": "2024-10-14",
+   "email": "contabilidade@lages.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -148,7 +149,8 @@
    "prefeito": "ANTONIO CERON",
    "data_consulta": "2025-03-26",
    "formato": "exercicio",
-   "data_registro": "2025-03-26"
+   "data_registro": "2025-03-26",
+   "email": "contabilidade@lages.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -206,7 +208,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@lages.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@lages.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,5 +386,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420930/e04713369e6b5710577dbba6d395ff0c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:27"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

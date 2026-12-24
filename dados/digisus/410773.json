@@ -338,7 +338,8 @@
    "prefeito": "CLEONICE APARECIDA KUFENER SCHUCK",
    "data_consulta": "2025-02-14",
    "formato": "periodo",
-   "data_registro": "2025-02-14"
+   "data_registro": "2025-02-14",
+   "email": "emanuelle.anila@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -450,7 +451,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestaosaude@fernandespinheiro.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -513,5 +515,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410773/fff9a91ead0709e231496534224ce38e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:10"
+ "atualizado_em": "2026-12-24T08:16",
+ "ciclos_com_erro": []
 }

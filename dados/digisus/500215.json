@@ -158,7 +158,8 @@
    "prefeito": "KAZUTO HORII",
    "data_consulta": "2024-08-26",
    "formato": "exercicio",
-   "data_registro": "2024-08-26"
+   "data_registro": "2024-08-26",
+   "email": "gleyzianeparente@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -226,7 +227,8 @@
    "prefeito": "KAZUTO HORII",
    "data_consulta": "2025-05-20",
    "formato": "periodo",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "adm.saudebdq@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "juslei.paes@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500215/feecd483faf2a96f928f288785661cfc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:45"
+ "atualizado_em": "2026-12-24T07:11",
+ "ciclos_com_erro": []
 }

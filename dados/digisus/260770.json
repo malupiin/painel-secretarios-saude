@@ -158,7 +158,8 @@
    "prefeito": "ADELMO ALVES DE MOURA",
    "data_consulta": "2024-12-16",
    "formato": "exercicio",
-   "data_registro": "2024-12-16"
+   "data_registro": "2024-12-16",
+   "email": "saude@itapetim.pe.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alda-gil@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260770/f5654abc2385913f7a1a0ede9131e014.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:10"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

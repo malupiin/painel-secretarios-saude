@@ -258,7 +258,8 @@
    "prefeito": "ILTON SHIGUEMI KURODA",
    "data_consulta": "2025-05-28",
    "formato": "periodo",
-   "data_registro": "2025-05-28"
+   "data_registro": "2025-05-28",
+   "email": "aniziocesarl@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -394,7 +395,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@rosariodoivai.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -451,5 +453,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412265/fca858117b071b897201e081d7130500.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:40"
+ "atualizado_em": "2026-12-24T06:50",
+ "ciclos_com_erro": []
 }

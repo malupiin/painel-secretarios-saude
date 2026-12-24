@@ -168,7 +168,8 @@
    "prefeito": "ANTONIO ELINALDO ARAUJO DA SILVA",
    "data_consulta": "2024-11-14",
    "formato": "periodo",
-   "data_registro": "2024-11-14"
+   "data_registro": "2024-11-14",
+   "email": "lu.bahia.lu@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinetesesau@camacari.ba.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -347,5 +349,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290570/fc611d5972c0f3bf6fa16d23a54a773e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:33"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

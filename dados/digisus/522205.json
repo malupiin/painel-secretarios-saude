@@ -188,7 +188,8 @@
    "prefeito": "NEILTON FERREIRA DE OZEDA",
    "data_consulta": "2025-07-03",
    "formato": "periodo",
-   "data_registro": "2025-07-03"
+   "data_registro": "2025-07-03",
+   "email": "jainesferreiraamorin@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -282,7 +283,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "marlyfono66@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -329,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522205/f21cfbb46690df015811eaa8747c0e8f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:37"
+ "atualizado_em": "2026-12-24T07:50",
+ "ciclos_com_erro": []
 }

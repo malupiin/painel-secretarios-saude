@@ -218,7 +218,8 @@
    "prefeito": "IRONE DUARTE",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "acdoso@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -238,7 +239,8 @@
    "prefeito": "IRONE DUARTE",
    "data_consulta": "2025-04-11",
    "formato": "exercicio",
-   "data_registro": "2025-04-11"
+   "data_registro": "2025-04-11",
+   "email": "saude@petrolandia.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -360,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudepetrolandia@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -414,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421270/f21862a1e4e977f908eaa30a4556e26a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:51"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

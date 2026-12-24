@@ -178,7 +178,8 @@
    "prefeito": "JORGE LADIR STEFFLER",
    "data_consulta": "2024-11-19",
    "formato": "exercicio",
-   "data_registro": "2024-11-19"
+   "data_registro": "2024-11-19",
+   "email": "saude@pmnovacandelaria.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novacandelaria.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431301/ed616374449a2a824306d6ce69c93db0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

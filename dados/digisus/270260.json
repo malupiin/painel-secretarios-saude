@@ -118,7 +118,8 @@
    "prefeito": "FLÁVIO RANGEL APÓSTOLO LIRA",
    "data_consulta": "2025-01-24",
    "formato": "exercicio",
-   "data_registro": "2025-01-24"
+   "data_registro": "2025-01-24",
+   "email": "financas.pmfg@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@feiragrande.al.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -416,7 +418,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@feiragrande.al.gov.br"
   }
  ],
  "lidos": [
@@ -459,5 +462,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270260/f81ff621c4d7bff25b4ea8fe267bd498.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T08:39"
+ "atualizado_em": "2026-12-24T08:39",
+ "ciclos_com_erro": []
 }

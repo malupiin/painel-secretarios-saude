@@ -138,7 +138,8 @@
    "prefeito": "JOSE DA SILVA COELHO NETO",
    "data_consulta": "2024-12-11",
    "formato": "exercicio",
-   "data_registro": "2024-12-11"
+   "data_registro": "2024-12-11",
+   "email": "gisgalv@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -267,6 +268,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/fcf40aa0acb6875531e7c8117af64704.pdf",
+   "secretario": "ADRIANA CRISTINA MENDES DE ALMEIDA",
+   "prefeito": "GILSON DE JESUS ESTEVES",
+   "email": "smssap2025@gmail.com",
+   "data_consulta": "2026-12-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -293,8 +309,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/db03ebd161f187fa8f439aea3b61c96c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/eca09696abdbfdf2b098ca1eeaac9f64.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/ee1df05cd43dc80e14777a2d2aa133cb.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/ef5e726830b881ce74ed18ee71eaee9f.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/ef5e726830b881ce74ed18ee71eaee9f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412410/fcf40aa0acb6875531e7c8117af64704.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:42"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

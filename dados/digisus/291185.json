@@ -168,7 +168,8 @@
    "prefeito": "JOS¿ MENDON¿A DANTAS",
    "data_consulta": "2025-02-22",
    "formato": "periodo",
-   "data_registro": "2025-02-22"
+   "data_registro": "2025-02-22",
+   "email": "heliopolis.sms@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "claudivan.secretario@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -374,5 +376,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291185/efb0afe3952f536797eff6deb420ce95.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:30"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

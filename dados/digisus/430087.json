@@ -128,7 +128,8 @@
    "prefeito": "FLAVIO LUIZ FOSS",
    "data_consulta": "2024-08-16",
    "formato": "exercicio",
-   "data_registro": "2024-08-16"
+   "data_registro": "2024-08-16",
+   "email": "cesarfrantz@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -138,7 +139,8 @@
    "prefeito": "FLAVIO LUIZ FOSS",
    "data_consulta": "2025-01-03",
    "formato": "exercicio",
-   "data_registro": "2025-01-03"
+   "data_registro": "2025-01-03",
+   "email": "contabil@ararica.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -236,7 +238,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ararica.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -278,5 +281,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430087/f4b436c3b5bcf92dea4241caa8d60b69.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:36"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

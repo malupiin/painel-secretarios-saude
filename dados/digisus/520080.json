@@ -126,7 +126,8 @@
    "prefeito": "IOLANDA HOLICENI MOREIRA DOS SANTOS",
    "data_consulta": "2025-03-03",
    "formato": "periodo",
-   "data_registro": "2025-03-03"
+   "data_registro": "2025-03-03",
+   "email": "adm@alvoradadonorte.go.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -188,7 +189,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "edicarlos@dcmartins.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -226,5 +228,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520080/dca6c6189fcd9324f73550f4c1c299f9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:07"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

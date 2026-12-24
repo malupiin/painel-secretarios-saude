@@ -218,7 +218,8 @@
    "prefeito": "BRAULINA LIMA SILVA",
    "data_consulta": "2025-06-17",
    "formato": "periodo",
-   "data_registro": "2025-06-17"
+   "data_registro": "2025-06-17",
+   "email": "prefeitura@aracatu.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fms@aracatu.ba.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -411,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290200/fefeaff8d34a38f6051fe39e3a7f6bf8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:57"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

@@ -218,7 +218,8 @@
    "prefeito": "RUDILBERTO SOARES LANDESFELDT",
    "data_consulta": "2024-12-30",
    "formato": "exercicio",
-   "data_registro": "2024-12-30"
+   "data_registro": "2024-12-30",
+   "email": "aih.bvdm@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "aih.bvdm@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -421,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430215/ed75c6fb54289bb2fa05f8b14f98bd2d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:35"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

@@ -68,7 +68,8 @@
    "prefeito": "LUCAS CENTENARO FORONI",
    "data_consulta": "2023-07-11",
    "formato": "exercicio",
-   "data_registro": "2023-07-11"
+   "data_registro": "2023-07-11",
+   "email": "auditoria_riobrilhante@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -278,7 +279,8 @@
    "prefeito": "LUCAS CENTENARO FORONI",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "contabilidade@riobrilhante.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -414,7 +416,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "livia_cabelo@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -473,5 +476,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500720/cf0653cf6115da21c8680de2fe3ff730.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:01"
+ "atualizado_em": "2026-12-24T08:00",
+ "ciclos_com_erro": []
 }

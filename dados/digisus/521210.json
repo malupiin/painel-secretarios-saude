@@ -48,7 +48,8 @@
    "prefeito": "RENIS EUSTAQUIO GON¿ALVES",
    "data_consulta": "2023-06-07",
    "formato": "exercicio",
-   "data_registro": "2023-06-07"
+   "data_registro": "2023-06-07",
+   "email": "contabilidade.prefjoviania@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -208,7 +209,8 @@
    "prefeito": "RENIS EUSTAQUIO GON¿ALVES",
    "data_consulta": "2025-06-16",
    "formato": "periodo",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "contabilidade.prefjoviania@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "robertamjov@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -330,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "robertamjov@gmail.com"
   }
  ],
  "lidos": [
@@ -366,5 +370,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521210/dcaff820470de4cb0cd3c91b539be200.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:46"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

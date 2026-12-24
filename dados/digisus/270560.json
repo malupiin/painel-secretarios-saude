@@ -208,7 +208,8 @@
    "prefeito": "MARCELA SILVA GOMES DE BARROS",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "droswaldogbf@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -372,7 +373,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "carolgbarros6@gmail.com"
   }
  ],
  "lidos": [
@@ -411,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270560/f98b1e6138ea3a457e380ede25a4719f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:35"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

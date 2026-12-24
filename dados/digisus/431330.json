@@ -178,7 +178,8 @@
    "prefeito": "ALCIONE GRAZZIOTIN",
    "data_consulta": "2025-03-19",
    "formato": "exercicio",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "sms@novaprata.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@novaprata.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431330/fb762003bd49bd8605c9b34d3887535e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:59"
+ "atualizado_em": "2026-12-24T08:00",
+ "ciclos_com_erro": []
 }

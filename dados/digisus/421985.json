@@ -8,7 +8,8 @@
    "prefeito": "ROSANE ANTUNES PIRES INFELD",
    "data_consulta": "2023-04-28",
    "formato": "exercicio",
-   "data_registro": "2023-04-28"
+   "data_registro": "2023-04-28",
+   "email": "saude@zortea.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -258,7 +259,8 @@
    "prefeito": "ROSANE ANTUNES PIRES INFELD",
    "data_consulta": "2024-06-27",
    "formato": "exercicio",
-   "data_registro": "2024-06-27"
+   "data_registro": "2024-06-27",
+   "email": "saude@zortea.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -356,7 +358,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@zortea.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -412,7 +415,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@zortea.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -472,5 +476,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421985/f20a823ffbe967fe335e7dddda4e908e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:39"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

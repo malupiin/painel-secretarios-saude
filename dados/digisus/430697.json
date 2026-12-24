@@ -8,7 +8,8 @@
    "prefeito": "VALMOR TOMAZINI",
    "data_consulta": "2022-07-14",
    "formato": "exercicio",
-   "data_registro": "2022-07-14"
+   "data_registro": "2022-07-14",
+   "email": "marluza.romanoski@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -231,6 +232,17 @@
    "data_registro": "2025-02-25"
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430697/df9052775fb875312ad6f20664237230.pdf",
+   "secretario": "CLAURA ARALDI",
+   "prefeito": "VALMOR JOS¿ TOMELERO",
+   "email": "erebangosaude@gmail.com",
+   "data_consulta": "2025-02-25",
+   "formato": "periodo",
+   "data_registro": "2025-02-25"
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2025-05-21",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430697/1838759ff6104bdaefa12894ac340864.pdf",
@@ -314,6 +326,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430697/560b167dce8f360182be9cb21d5c980c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430697/a1db017139c1328ec37f5f1add035865.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430697/a66b4872a706ac90b07d6c6c70528dc0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430697/df9052775fb875312ad6f20664237230.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430697/0f7b7acdc22afc6c0d008904776401e9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430697/1838759ff6104bdaefa12894ac340864.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430697/2ca868dcbb827d4231cb98904ff2af37.pdf",
@@ -339,5 +352,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430697/fe3672f9925a10e846e4598f4f7b8b03.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:10"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

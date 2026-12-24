@@ -8,7 +8,8 @@
    "prefeito": "ANA PAULA LIMA DE OLIVEIRA",
    "data_consulta": "2022-08-30",
    "formato": "exercicio",
-   "data_registro": "2022-08-30"
+   "data_registro": "2022-08-30",
+   "email": "weder.santos@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -458,7 +459,8 @@
    "prefeito": "ANA PAULA LIMA DE OLIVEIRA",
    "data_consulta": "2025-03-02",
    "formato": "exercicio",
-   "data_registro": "2025-03-02"
+   "data_registro": "2025-03-02",
+   "email": "saude@rioquente.go.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -686,7 +688,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marciorioquente@gmail.com"
   }
  ],
  "lidos": [
@@ -756,5 +759,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521878/fc8b0035a75359ce762cd3db006f45ea.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:41"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

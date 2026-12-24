@@ -58,7 +58,8 @@
    "prefeito": "JAIME EDSSON MARTINI",
    "data_consulta": "2023-03-28",
    "formato": "exercicio",
-   "data_registro": "2023-03-28"
+   "data_registro": "2023-03-28",
+   "email": "saude@novoxingu.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novoxingu.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431346/e937dd1adf1fd33ee2d65c710ccf5f31.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:23"
+ "atualizado_em": "2026-12-24T08:03",
+ "ciclos_com_erro": []
 }

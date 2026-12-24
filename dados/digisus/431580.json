@@ -188,7 +188,8 @@
    "prefeito": "AMILTON FONTANA",
    "data_consulta": "2025-01-08",
    "formato": "exercicio",
-   "data_registro": "2025-01-08"
+   "data_registro": "2025-01-08",
+   "email": "saude@rocasales-rs.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@rocasales.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -474,5 +476,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431580/fa7d52513888a2388c96d93b1a2b5a4a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

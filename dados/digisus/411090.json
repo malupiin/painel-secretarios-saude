@@ -228,7 +228,8 @@
    "prefeito": "CRISOGONO NOLETO E SILVA JUNIOR",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "adriana_gdantas@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@itaguaje.pr.gov.br"
   }
  ],
  "lidos": [
@@ -357,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411090/f5e6263c8c4ee363533bd85d9716934c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:15"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

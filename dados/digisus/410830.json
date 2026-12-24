@@ -28,7 +28,8 @@
    "prefeito": "FRANCISCO LACERDA BRASILEIRO",
    "data_consulta": "2022-09-28",
    "formato": "exercicio",
-   "data_registro": "2022-09-28"
+   "data_registro": "2022-09-28",
+   "email": "jeffe.bueno1612@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -58,7 +59,8 @@
    "prefeito": "FRANCISCO LACERDA BRASILEIRO",
    "data_consulta": "2023-01-03",
    "formato": "exercicio",
-   "data_registro": "2023-01-03"
+   "data_registro": "2023-01-03",
+   "email": "jeffe.bueno1612@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -208,7 +210,8 @@
    "prefeito": "FRANCISCO LACERDA BRASILEIRO",
    "data_consulta": "2024-11-25",
    "formato": "periodo",
-   "data_registro": "2024-11-25"
+   "data_registro": "2024-11-25",
+   "email": "jeffe.bueno1612@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -242,7 +245,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "saude@pmfi.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -326,7 +330,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smsagabinete2025@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -407,5 +412,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410830/f1a60e1a0d8f693f187d25c9a5aea18e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:24"
+ "atualizado_em": "2026-12-24T08:24",
+ "ciclos_com_erro": []
 }

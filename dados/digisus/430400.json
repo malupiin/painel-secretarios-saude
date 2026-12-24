@@ -178,7 +178,8 @@
    "prefeito": "PEDRO DOS SANTOS",
    "data_consulta": "2024-09-09",
    "formato": "exercicio",
-   "data_registro": "2024-09-09"
+   "data_registro": "2024-09-09",
+   "email": "vaneo@bol.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@camponovo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430400/ff9109c24f1d598edeb4100a5e3c103f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:31"
+ "atualizado_em": "2026-12-24T08:06",
+ "ciclos_com_erro": []
 }

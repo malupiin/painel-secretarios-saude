@@ -98,7 +98,8 @@
    "prefeito": "BENEDITO BRAZ DA SILVA",
    "data_consulta": "2024-04-04",
    "formato": "exercicio",
-   "data_registro": "2024-04-04"
+   "data_registro": "2024-04-04",
+   "email": "afbcontabil@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "afbcontabil@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -455,5 +457,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250933/e59b63cb763019317bcb0f687096abbb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:21"
+ "atualizado_em": "2026-12-24T08:29",
+ "ciclos_com_erro": []
 }

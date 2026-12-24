@@ -8,7 +8,8 @@
    "prefeito": "FERNANDA DE SOUZA CORDOVA",
    "data_consulta": "2023-12-14",
    "formato": "exercicio",
-   "data_registro": "2023-12-14"
+   "data_registro": "2023-12-14",
+   "email": "sec.saude@palmeira.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -98,7 +99,8 @@
    "prefeito": "FERNANDA DE SOUZA CORDOVA",
    "data_consulta": "2023-12-26",
    "formato": "exercicio",
-   "data_registro": "2023-12-26"
+   "data_registro": "2023-12-26",
+   "email": "contratos.convenios@palmeira.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sec.saude@palmeira.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -342,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@palmeira.sc.gov.br"
   }
  ],
  "lidos": [
@@ -380,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421205/ff01bfe0155d5511f8c2b9356dd2cb8b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:55"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

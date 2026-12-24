@@ -8,7 +8,8 @@
    "prefeito": "FERNANDO DE FAVERI MARCELINO",
    "data_consulta": "2022-10-11",
    "formato": "exercicio",
-   "data_registro": "2022-10-11"
+   "data_registro": "2022-10-11",
+   "email": "sidicocal@uol.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -208,7 +209,8 @@
    "prefeito": "FERNANDO DE FAVERI MARCELINO",
    "data_consulta": "2024-10-21",
    "formato": "exercicio",
-   "data_registro": "2024-10-21"
+   "data_registro": "2024-10-21",
+   "email": "giane@cocaldosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -228,7 +230,8 @@
    "prefeito": "FERNANDO DE FAVERI MARCELINO",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "contabilidade@cocaldosul.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -368,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cocaldosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420425/ff605a79070e9f9864b2c84c657562a3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:19"
+ "atualizado_em": "2026-12-24T06:41",
+ "ciclos_com_erro": []
 }

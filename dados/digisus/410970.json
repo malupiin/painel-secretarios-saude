@@ -158,7 +158,8 @@
    "prefeito": "ANTONELY DE CÁSSIO ALVES DE CARVALHO",
    "data_consulta": "2024-10-11",
    "formato": "exercicio",
-   "data_registro": "2024-10-11"
+   "data_registro": "2024-10-11",
+   "email": "semu@ibaiti.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -299,11 +300,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/7e025c844b4b9b9daf0b1151a74b1642.pdf",
+   "secretario": "AMABILY DA SILVA LAVERDE",
+   "prefeito": "ROBERTO REGAZZO",
+   "email": "amabilylaverde@gmail.com",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-15",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/f0d63ad35547c27fac7ed8bb8f1b7406.pdf",
    "secretario": "AMABILY DA SILVA LAVERDE",
    "prefeito": "ROBERTO REGAZZO",
+   "data_consulta": "2026-12-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/0adb6d9b4ca9e81f8fa44867386ad067.pdf",
+   "secretario": "AMABILY DA SILVA LAVERDE",
+   "prefeito": "ROBERTO REGAZZO",
+   "email": "semusa@ibaiti.pr.gov.br",
    "data_consulta": "2026-12-15",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -322,6 +353,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410970/a2ac75d8797c959d51497d865f5c7495.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/410970/b74fc647cf0f0b1a5c91fbbc42075cd4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/02309c61a422e76bdb7c2762054b9b62.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/0adb6d9b4ca9e81f8fa44867386ad067.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/1d94aea9322ffff72b99d36e82f0862f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/25078c006a5917b86cf1e66edbcf2ab4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/2f79876465a8b8f7b487c3fe8d9fe163.pdf",
@@ -334,6 +366,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/699761fcc6e4f0e1a827d5f1c866623d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/6d191166a5b8e675648b4757983091cb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/78232eae4e633ba3149870c64e416bed.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/7e025c844b4b9b9daf0b1151a74b1642.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/7eeaf9771dac061983f95314e0c0712e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/923b1417aca1c7d689c88064a2c7a596.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/acc9867a4c4cccb1b4dbdd709c09516a.pdf",
@@ -344,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410970/f0d63ad35547c27fac7ed8bb8f1b7406.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:35"
+ "atualizado_em": "2026-12-24T06:59",
+ "ciclos_com_erro": []
 }

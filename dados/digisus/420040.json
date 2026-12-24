@@ -88,7 +88,8 @@
    "prefeito": "NELCI F¿TIMA TRENTO BORTOLINI",
    "data_consulta": "2023-03-30",
    "formato": "exercicio",
-   "data_registro": "2023-03-30"
+   "data_registro": "2023-03-30",
+   "email": "saude@aguadoce.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -238,7 +239,8 @@
    "prefeito": "NELCI F¿TIMA TRENTO BORTOLINI",
    "data_consulta": "2025-01-15",
    "formato": "exercicio",
-   "data_registro": "2025-01-15"
+   "data_registro": "2025-01-15",
+   "email": "fundos@aguadoce.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -278,7 +280,8 @@
    "prefeito": "NELCI F¿TIMA TRENTO BORTOLINI",
    "data_consulta": "2025-02-21",
    "formato": "exercicio",
-   "data_registro": "2025-02-21"
+   "data_registro": "2025-02-21",
+   "email": "contabilidade.fms@aguadoce.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -372,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "direcao.saude@aguadoce.sc.gov.br"
   }
  ],
  "lidos": [
@@ -413,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420040/fc8921189c36e01cfc5ab1b32c475e00.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:05"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "ILDSSER ALENCAR LOPES",
    "data_consulta": "2022-06-05",
    "formato": "exercicio",
-   "data_registro": "2022-06-05"
+   "data_registro": "2022-06-05",
+   "email": "municipiosconsultoria@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "RONALDO PEDROSA LIMA",
    "data_consulta": "2025-01-25",
    "formato": "exercicio",
-   "data_registro": "2025-01-25"
+   "data_registro": "2025-01-25",
+   "email": "giancarlaqueiroz@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "andreeza.pessoa@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230750/ff21b8bb594b6ec455007bdd35313e5e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:24"
+ "atualizado_em": "2026-12-24T08:38",
+ "ciclos_com_erro": []
 }

@@ -228,7 +228,8 @@
    "prefeito": "HELTON HOLZ BARRETO",
    "data_consulta": "2025-05-29",
    "formato": "exercicio",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "contabilidade@generalcamara.com"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "michelemaciel02@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -453,5 +455,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430880/f0845cf2d667dc44e3afadf11a24bea0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:50"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

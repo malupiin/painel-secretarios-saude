@@ -28,7 +28,8 @@
    "prefeito": "HORST ALEXANDRE PURNHAGEN",
    "data_consulta": "2024-04-16",
    "formato": "exercicio",
-   "data_registro": "2024-04-16"
+   "data_registro": "2024-04-16",
+   "email": "kaila@taio.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -118,7 +119,8 @@
    "prefeito": "HORST ALEXANDRE PURNHAGEN",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "admsaude@taio.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@taio.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -308,5 +311,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421780/f2917005499481297de8cfa69cdd560b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

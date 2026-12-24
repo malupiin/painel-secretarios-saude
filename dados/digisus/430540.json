@@ -228,7 +228,8 @@
    "prefeito": "EDER LUIS BOTH",
    "data_consulta": "2025-02-19",
    "formato": "exercicio",
-   "data_registro": "2025-02-19"
+   "data_registro": "2025-02-19",
+   "email": "contabilidade@chiapetta.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -356,7 +357,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@chiapetta.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -425,5 +427,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430540/ffa3f29fa11764ec9f01b3ff86fa0061.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:00"
+ "atualizado_em": "2026-12-24T08:08",
+ "ciclos_com_erro": []
 }

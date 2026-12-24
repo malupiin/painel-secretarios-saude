@@ -228,7 +228,8 @@
    "prefeito": "MARCOS ANTONIO ZANETTI",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "juliano@balsanova.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sec.saude@balsanova.pr.gov.br"
   }
  ],
  "lidos": [
@@ -392,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410230/fa96e7cce3aabca7f4899df8f54c9dcd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:56"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

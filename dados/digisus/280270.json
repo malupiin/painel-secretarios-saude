@@ -88,7 +88,8 @@
    "prefeito": "ROBSON MARTINS DE LIMA",
    "data_consulta": "2023-10-09",
    "formato": "exercicio",
-   "data_registro": "2023-10-09"
+   "data_registro": "2023-10-09",
+   "email": "rogeriofnicolau@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "sms_ilha@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -392,7 +394,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ilhadasflores.se.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -406,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "samara.fm.enf@hotmail.com"
   }
  ],
  "lidos": [
@@ -444,5 +448,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280270/f2a6b16333a728f1992557fd075ec8b2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:54"
+ "atualizado_em": "2026-12-24T07:05",
+ "ciclos_com_erro": []
 }

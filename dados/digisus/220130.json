@@ -8,7 +8,8 @@
    "prefeito": "MANOEL AROLDO BARREIRA FILHO",
    "data_consulta": "2023-11-23",
    "formato": "exercicio",
-   "data_registro": "2023-11-23"
+   "data_registro": "2023-11-23",
+   "email": "sec.saude.ubs.55@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -108,7 +109,8 @@
    "prefeito": "MANOEL AROLDO BARREIRA FILHO",
    "data_consulta": "2024-11-07",
    "formato": "exercicio",
-   "data_registro": "2024-11-07"
+   "data_registro": "2024-11-07",
+   "email": "sec.saude.ubs.55@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "elanebarreiracarvalho@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -366,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220130/fcd037bbe4baabb62b68fe0effa591cd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:55"
+ "atualizado_em": "2026-12-24T08:42",
+ "ciclos_com_erro": []
 }

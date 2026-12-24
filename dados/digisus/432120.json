@@ -8,7 +8,8 @@
    "prefeito": "SIRLEI TERESINHA BERNARDES DA SILVEIRA",
    "data_consulta": "2023-01-31",
    "formato": "exercicio",
-   "data_registro": "2023-01-31"
+   "data_registro": "2023-01-31",
+   "email": "paredaoaltors@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -118,7 +119,8 @@
    "prefeito": "SIRLEI TERESINHA BERNARDES DA SILVEIRA",
    "data_consulta": "2024-07-23",
    "formato": "exercicio",
-   "data_registro": "2024-07-23"
+   "data_registro": "2024-07-23",
+   "email": "saude03@taquara.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude03@taquara.rs.gov.br"
   }
  ],
  "lidos": [
@@ -370,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432120/fff466693aaf9d9e117d996b8013d343.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:18"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

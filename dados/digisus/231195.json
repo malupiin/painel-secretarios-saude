@@ -212,7 +212,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "escritoriovalor@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@salitre.ce.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231195/eb56cf7d297fa7db41f0fc453c084db1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:48"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

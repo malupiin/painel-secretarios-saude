@@ -188,7 +188,8 @@
    "prefeito": "IRINEU FANTIN",
    "data_consulta": "2025-01-22",
    "formato": "exercicio",
-   "data_registro": "2025-01-22"
+   "data_registro": "2025-01-22",
+   "email": "saude@marianomoro.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -198,7 +199,8 @@
    "prefeito": "VALDECIR MARIANO PINTO",
    "data_consulta": "2025-05-22",
    "formato": "exercicio",
-   "data_registro": "2025-05-22"
+   "data_registro": "2025-05-22",
+   "email": "saude@marianomoro.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@marianomoro.rs.gov.br"
   }
  ],
  "lidos": [
@@ -344,5 +347,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431200/e2b9df585829fc4d7bbdffbb30be65b0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:06"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

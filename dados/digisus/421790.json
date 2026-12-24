@@ -68,7 +68,8 @@
    "prefeito": "ALDAIR BIASIOLO",
    "data_consulta": "2024-02-21",
    "formato": "exercicio",
-   "data_registro": "2024-02-21"
+   "data_registro": "2024-02-21",
+   "email": "saude@tangara.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -118,7 +119,8 @@
    "prefeito": "ALDAIR BIASIOLO",
    "data_consulta": "2024-09-13",
    "formato": "exercicio",
-   "data_registro": "2024-09-13"
+   "data_registro": "2024-09-13",
+   "email": "saudeadm@tangara.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -270,7 +272,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@tangara.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -315,5 +318,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421790/fc13461cea3e1754cf3da57f36fb8267.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:43"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

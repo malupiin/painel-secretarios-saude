@@ -28,7 +28,8 @@
    "prefeito": "ODAIR SIVIRINO LEONEL",
    "data_consulta": "2022-09-02",
    "formato": "exercicio",
-   "data_registro": "2022-09-02"
+   "data_registro": "2022-09-02",
+   "email": "bomjardimars20172020@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -98,7 +99,8 @@
    "prefeito": "ODAIR SIVIRINO LEONEL",
    "data_consulta": "2023-09-28",
    "formato": "exercicio",
-   "data_registro": "2023-09-28"
+   "data_registro": "2023-09-28",
+   "email": "ozairslm@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -198,7 +200,8 @@
    "prefeito": "WILLAN GREGORIO NETO",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "prneves55@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -264,7 +267,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "poderexecutivo@bomjardimgo.go.gov.br"
   }
  ],
  "lidos": [
@@ -295,5 +299,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520340/ee5be7c0729665e5f577d0aa9a61b0b7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:21"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

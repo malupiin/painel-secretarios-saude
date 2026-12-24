@@ -208,7 +208,8 @@
    "prefeito": "OSCAR DALL AGNOL",
    "data_consulta": "2025-04-23",
    "formato": "periodo",
-   "data_registro": "2025-04-23"
+   "data_registro": "2025-04-23",
+   "email": "saude@parai.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@parai.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431400/fe15077007f1a8ce35b3dea887929798.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:34"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

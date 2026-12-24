@@ -118,7 +118,8 @@
    "prefeito": "ANDRÉ LUIZ MOSER",
    "data_consulta": "2024-02-26",
    "formato": "exercicio",
-   "data_registro": "2024-02-26"
+   "data_registro": "2024-02-26",
+   "email": "sec@saudeindaial.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -198,7 +199,8 @@
    "prefeito": "ANDRÉ LUIZ MOSER",
    "data_consulta": "2025-02-06",
    "formato": "exercicio",
-   "data_registro": "2025-02-06"
+   "data_registro": "2025-02-06",
+   "email": "jonmizaro@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +220,8 @@
    "prefeito": "SILVIO CESAR DA SILVA",
    "data_consulta": "2025-05-29",
    "formato": "exercicio",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "controle2@indaial.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -298,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jaquelinemocelin@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -332,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420750/f4c587bde0023dd9ebad5d951b9b94d4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:08"
+ "atualizado_em": "2026-12-24T06:46",
+ "ciclos_com_erro": []
 }

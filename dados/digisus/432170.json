@@ -68,7 +68,8 @@
    "prefeito": "ALCINDO DE AZEVEDO",
    "data_consulta": "2023-09-12",
    "formato": "exercicio",
-   "data_registro": "2023-09-12"
+   "data_registro": "2023-09-12",
+   "email": "letierilessa@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -248,7 +249,8 @@
    "prefeito": "ALCINDO DE AZEVEDO",
    "data_consulta": "2024-12-26",
    "formato": "exercicio",
-   "data_registro": "2024-12-26"
+   "data_registro": "2024-12-26",
+   "email": "epidemio@trescoroas.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@trescoroas.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432170/fe39041a5ea164192e1d0d4ab3005b30.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:26"
+ "atualizado_em": "2026-12-24T08:00",
+ "ciclos_com_erro": []
 }

@@ -202,7 +202,8 @@
    "prefeito": "DIOGO CARLOS DE LIMA SILVA",
    "data_consulta": "2025-06-16",
    "formato": "periodo",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "mariaaunilia@outlook.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sergiodetran@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -329,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260130/e64bf2defa7c563b508aaf20fa93731e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:14"
+ "atualizado_em": "2026-12-24T08:28",
+ "ciclos_com_erro": []
 }

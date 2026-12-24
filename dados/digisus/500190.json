@@ -110,7 +110,8 @@
    "periodo_ref": [
     "2023-08-01",
     "2023-12-31"
-   ]
+   ],
+   "email": "saudebataguassu@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "ariele_rod@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -406,7 +408,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bataguassu.ms.gov.br"
   }
  ],
  "lidos": [
@@ -446,5 +449,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500190/f8146d638161f56304ccb22d683ebbf1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:38"
+ "atualizado_em": "2026-12-24T06:24",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "ANDRE LUIS NEZZI DE CARVALHO",
    "data_consulta": "2025-04-22",
    "formato": "exercicio",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "prefeitura@caarapo.ms.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "biatrix_12@hotmail.com"
   }
  ],
  "lidos": [
@@ -358,5 +360,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500240/ffc518bf1cc2bfe7a1f34611b91f7662.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:09"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

@@ -308,7 +308,8 @@
    "prefeito": "SUZINEI SCHINEIDER",
    "data_consulta": "2024-01-09",
    "formato": "exercicio",
-   "data_registro": "2024-01-09"
+   "data_registro": "2024-01-09",
+   "email": "imlaudaniel@gamail.com"
   },
   {
    "documento": "RAG 2023",
@@ -432,7 +433,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "fazendaerval@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -446,7 +448,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "imlaudaniel@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -511,5 +514,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430720/f9bfe078a7adfff7035f88c483deab68.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:19"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

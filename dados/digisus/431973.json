@@ -188,7 +188,8 @@
    "prefeito": "IDILIO JOS¿ SPERONI",
    "data_consulta": "2024-03-15",
    "formato": "exercicio",
-   "data_registro": "2024-03-15"
+   "data_registro": "2024-03-15",
+   "email": "saude@saovaleriodosul.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -238,7 +239,8 @@
    "prefeito": "IDILIO JOS¿ SPERONI",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "administracao@saovaleriodosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saovaleriodosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431973/fa10cc560b0d2869cb13cff6b7072c63.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:07"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

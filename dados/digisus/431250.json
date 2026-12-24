@@ -8,7 +8,8 @@
    "prefeito": "MOISÉS BATISTA PEDONE DE SOUZA",
    "data_consulta": "2022-09-01",
    "formato": "exercicio",
-   "data_registro": "2022-09-01"
+   "data_registro": "2022-09-01",
+   "email": "saude@mostardas.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "MOISÉS BATISTA PEDONE DE SOUZA",
    "data_consulta": "2024-11-18",
    "formato": "exercicio",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "otaviano.mostardas@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +334,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mostardascontabilidade@gmail.com"
   }
  ],
  "lidos": [
@@ -369,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431250/eeda37fc058a58c45310330bcee1a602.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:41"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

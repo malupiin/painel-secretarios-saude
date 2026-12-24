@@ -48,7 +48,8 @@
    "prefeito": "NILDO ALVES DE ALBRES",
    "data_consulta": "2023-11-01",
    "formato": "exercicio",
-   "data_registro": "2023-11-01"
+   "data_registro": "2023-11-01",
+   "email": "secsaude@anastacio.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "NILDO ALVES DE ALBRES",
    "data_consulta": "2024-09-30",
    "formato": "exercicio",
-   "data_registro": "2024-09-30"
+   "data_registro": "2024-09-30",
+   "email": "secsaude@anastacio.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -288,7 +290,8 @@
    "prefeito": "NILDO ALVES DE ALBRES",
    "data_consulta": "2025-04-23",
    "formato": "periodo",
-   "data_registro": "2025-04-23"
+   "data_registro": "2025-04-23",
+   "email": "danielaademir@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaude@anastacio.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -442,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500070/f2c745a045b3459b23cfaec42dcf5882.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:12"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

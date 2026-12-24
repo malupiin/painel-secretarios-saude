@@ -178,7 +178,8 @@
    "prefeito": "LUIZ FRANCISCO FAGUNDES",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "controlesaude@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marciaregina.redin5@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431123/fd257c32e521b5ae79e419618b2aee05.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:46"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

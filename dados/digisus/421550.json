@@ -18,7 +18,8 @@
    "prefeito": "ALESSANDRA APARECIDA GARCIA",
    "data_consulta": "2023-02-27",
    "formato": "exercicio",
-   "data_registro": "2023-02-27"
+   "data_registro": "2023-02-27",
+   "email": "contabilidade@santacecilia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -232,7 +233,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidade2@santacecilia.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -260,7 +262,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "financas@santacecilia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -344,7 +347,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@santacecilia.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -394,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421550/fd43f89a6803cccf8bece43c5f34e022.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:44"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

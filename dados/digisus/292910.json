@@ -8,7 +8,8 @@
    "prefeito": "ANTONIO JORGE MACEDO DA SILVA",
    "data_consulta": "2022-08-19",
    "formato": "exercicio",
-   "data_registro": "2022-08-19"
+   "data_registro": "2022-08-19",
+   "email": "adm.saofelipe2019@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -118,7 +119,8 @@
    "prefeito": "ANTONIO JORGE MACEDO DA SILVA",
    "data_consulta": "2024-11-07",
    "formato": "exercicio",
-   "data_registro": "2024-11-07"
+   "data_registro": "2024-11-07",
+   "email": "pmsf.adm@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -304,7 +306,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsaudesaofelipe@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292910/fe44ad566f4df80b75f34231bc59e632.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T08:11"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

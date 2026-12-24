@@ -284,7 +284,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@soledade.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fazenda@soledade.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432080/fb529264b1bac36678aeb1f3764fa266.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:42"
+ "atualizado_em": "2026-12-24T06:24",
+ "ciclos_com_erro": []
 }

@@ -198,7 +198,8 @@
    "prefeito": "RONIVON PARREIRA DAS NEVES",
    "data_consulta": "2025-05-08",
    "formato": "exercicio",
-   "data_registro": "2025-05-08"
+   "data_registro": "2025-05-08",
+   "email": "smsestrela@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ribeiraozinho.mt.gov.br"
   }
  ],
  "lidos": [
@@ -403,5 +405,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510719/fe7226ebd11ae9ecf3d5f437e051bd43.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:34"
+ "atualizado_em": "2026-12-24T07:58",
+ "ciclos_com_erro": []
 }

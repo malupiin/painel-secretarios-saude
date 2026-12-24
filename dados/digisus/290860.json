@@ -68,7 +68,8 @@
    "prefeito": "ANTONIO EDUARDO LINS DE CASTRO",
    "data_consulta": "2025-01-05",
    "formato": "exercicio",
-   "data_registro": "2025-01-05"
+   "data_registro": "2025-01-05",
+   "email": "itanamendes@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saudeconde@gmail.com"
   }
  ],
  "lidos": [
@@ -311,5 +313,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290860/feee3691aef7bdcb80531df554451cc4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:05"
+ "atualizado_em": "2026-12-24T07:50",
+ "ciclos_com_erro": []
 }

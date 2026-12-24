@@ -198,7 +198,8 @@
    "prefeito": "MARLY QUENTAL DA CRUZ",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "secsaudecedro@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cleiarufino1@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260430/fec0702ada4915c026a7b98e0905c51b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:56"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

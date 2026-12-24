@@ -166,7 +166,8 @@
    "prefeito": "JOSÉ RAIMUNDO PIMENTEL DO ESPIRITO SANTO",
    "data_consulta": "2025-06-21",
    "formato": "exercicio",
-   "data_registro": "2025-06-21"
+   "data_registro": "2025-06-21",
+   "email": "sandro@cespam.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -313,6 +314,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/70c0c3477eea2f3cbfb0be0fed67e642.pdf",
+   "secretario": "PATRICIA CADEIRA NOVAIS",
+   "prefeito": "EVILASIO MATEUS DA SILVA CARDOZO",
+   "email": "patricia.novais@araripina.pe.gov.br",
+   "data_consulta": "2026-08-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-19",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -334,6 +350,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/30b0cede3e1a2f4756288074d678923e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/3ebf262e13d3952b2ee4415c97381eb4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/5d4ff2323d463f36af8ca9f8227e9b7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/70c0c3477eea2f3cbfb0be0fed67e642.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/8ff8e26ee3795c22c33acf9af6a534df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/9b51aa9a0561506e36063f2389fab825.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/a75e85afbcc6d2833d0638e1ed12f64f.pdf",
@@ -345,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260110/e194b90d998ebf5bd3ca3d616c57fe34.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:14"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

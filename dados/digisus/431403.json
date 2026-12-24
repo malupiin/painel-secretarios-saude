@@ -8,7 +8,8 @@
    "prefeito": "PAULO ALEXANDRE BARTH",
    "data_consulta": "2022-09-02",
    "formato": "exercicio",
-   "data_registro": "2022-09-02"
+   "data_registro": "2022-09-02",
+   "email": "saude@pmparecinovo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -222,7 +223,8 @@
    "prefeito": "PAULO ALEXANDRE BARTH",
    "data_consulta": "2025-03-25",
    "formato": "periodo",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "saude@parecinovo.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@parecinovo.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -278,7 +281,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@parecinovo.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -404,7 +408,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@parecinovo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -460,5 +465,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431403/fa272475709648d0fa4337cc0275378c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:00"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

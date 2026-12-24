@@ -148,7 +148,8 @@
    "prefeito": "KALIL SARAT BARACAT DE ARRUDA",
    "data_consulta": "2024-08-05",
    "formato": "exercicio",
-   "data_registro": "2024-08-05"
+   "data_registro": "2024-08-05",
+   "email": "goncalo.barros@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -208,7 +209,8 @@
    "prefeito": "KALIL SARAT BARACAT DE ARRUDA",
    "data_consulta": "2025-02-13",
    "formato": "exercicio",
-   "data_registro": "2025-02-13"
+   "data_registro": "2025-02-13",
+   "email": "mariametelo.saude@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -274,7 +276,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "deisimaia@ses.mt.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -316,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "valeria.nogueira@varzeagrande2.mt.gov.br"
   }
  ],
  "lidos": [
@@ -351,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510840/f79de7daa6547093fad8ff4580b6d89c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:59"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

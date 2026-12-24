@@ -68,7 +68,8 @@
    "prefeito": "ARTUR SILVA FILHO",
    "data_consulta": "2025-04-07",
    "formato": "exercicio",
-   "data_registro": "2025-04-07"
+   "data_registro": "2025-04-07",
+   "email": "eugeniacamandaroba@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "suelio.nascimento15@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -334,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290270/fc69e2ab9e3af51c2a4da9c6d5e305c7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:37"
+ "atualizado_em": "2026-12-24T07:41",
+ "ciclos_com_erro": []
 }

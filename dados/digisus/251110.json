@@ -68,7 +68,8 @@
    "prefeito": "JOSE ANTONIO VASCONCELOS DA COSTA",
    "data_consulta": "2023-05-14",
    "formato": "exercicio",
-   "data_registro": "2023-05-14"
+   "data_registro": "2023-05-14",
+   "email": "joselia_ramos@uol.com.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "JOSE ANTONIO VASCONCELOS DA COSTA",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "angela.lucinha@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "lara.sousa@live.com"
   }
  ],
  "lidos": [
@@ -388,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251110/f2cede1967d77f7685296832b5937081.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:10"
+ "atualizado_em": "2026-12-24T07:45",
+ "ciclos_com_erro": []
 }

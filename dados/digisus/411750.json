@@ -425,6 +425,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/3264e5eb75ce5eca919cb25975367430.pdf",
+   "secretario": "THIAGO ALVES CEFALO",
+   "prefeito": "ISMAEL BATISTA",
+   "email": "contabilidade@paicandu.pr.gov.br",
+   "data_consulta": "2026-12-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -441,6 +456,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/12f27422877905a86d1d33aae34354a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/2d5043c74e0f0c2f3fe0f2e1cd1b6e36.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/302ea1bfc5a536af654436373908f992.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/3264e5eb75ce5eca919cb25975367430.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/326e9a1da3ec6c949d5b5879988f6bab.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/38c579c0177322b76620ab207325062b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/48d2ea78d80807845425faf4f566d694.pdf",
@@ -469,5 +485,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411750/f9f2bff8a930a600e3a94bece989b3eb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:09"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

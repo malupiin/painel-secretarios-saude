@@ -48,7 +48,8 @@
    "prefeito": "JEFFERSON NOGUEIRA SOUTO",
    "data_consulta": "2023-07-04",
    "formato": "exercicio",
-   "data_registro": "2023-07-04"
+   "data_registro": "2023-07-04",
+   "email": "gestorsaude@novamarilandia.mt.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -232,7 +233,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "rayany_rinaldi@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tatidalfior@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510885/fe699cf798cc3c4994b871faaa67c137.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:05"
+ "atualizado_em": "2026-12-24T06:22",
+ "ciclos_com_erro": []
 }

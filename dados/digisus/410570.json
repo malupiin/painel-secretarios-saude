@@ -208,7 +208,8 @@
    "prefeito": "RAFAELA MARTINS LOSI",
    "data_consulta": "2024-10-25",
    "formato": "exercicio",
-   "data_registro": "2024-10-25"
+   "data_registro": "2024-10-25",
+   "email": "thomazloyola@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -248,7 +249,8 @@
    "prefeito": "RAFAELA MARTINS LOSI",
    "data_consulta": "2025-06-17",
    "formato": "exercicio",
-   "data_registro": "2025-06-17"
+   "data_registro": "2025-06-17",
+   "email": "jackson.pereira@clevelandia.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -360,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade.clev@clevelandia.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -414,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410570/fce563f6b5af213da4d0a3da7d1944b2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:31"
+ "atualizado_em": "2026-12-24T07:43",
+ "ciclos_com_erro": []
 }

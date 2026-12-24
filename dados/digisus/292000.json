@@ -198,7 +198,8 @@
    "prefeito": "JESULINO DE SOUZA PORTO",
    "data_consulta": "2024-08-08",
    "formato": "exercicio",
-   "data_registro": "2024-08-08"
+   "data_registro": "2024-08-08",
+   "email": "crystinafiuza@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -368,7 +369,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pim_2002@msn.com"
   }
  ],
  "lidos": [
@@ -407,5 +409,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292000/de26d9490f4d82b718813d56011d85cb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:03"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

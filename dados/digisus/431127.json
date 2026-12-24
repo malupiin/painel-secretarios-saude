@@ -8,7 +8,8 @@
    "prefeito": "DIONISIO PEDRO WAGNER",
    "data_consulta": "2022-05-12",
    "formato": "exercicio",
-   "data_registro": "2022-05-12"
+   "data_registro": "2022-05-12",
+   "email": "saudeltc@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -18,7 +19,8 @@
    "prefeito": "SERGIO ANTONIO LASCH",
    "data_consulta": "2022-09-01",
    "formato": "periodo",
-   "data_registro": "2022-09-01"
+   "data_registro": "2022-09-01",
+   "email": "saudeltc@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "regissimon.ltc@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431127/dd71be81ca790533cd8214031291fb23.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

@@ -188,7 +188,8 @@
    "prefeito": "EMERSON CORDEIRO VASCONCELOS",
    "data_consulta": "2024-09-02",
    "formato": "exercicio",
-   "data_registro": "2024-09-02"
+   "data_registro": "2024-09-02",
+   "email": "samira_patriota@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "samirapatriota04@hotmail.com"
   }
  ],
  "lidos": [
@@ -392,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261120/efcb5f2e369ba63429a3f68669c7cf53.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:00"
+ "atualizado_em": "2026-12-24T08:33",
+ "ciclos_com_erro": []
 }

@@ -278,7 +278,8 @@
    "prefeito": "AMADEU DE ALMEIDA BOEIRA",
    "data_consulta": "2025-02-21",
    "formato": "exercicio",
-   "data_registro": "2025-02-21"
+   "data_registro": "2025-02-21",
+   "email": "saude@vacaria.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretaria.saude@vacaria.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -420,7 +422,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@vacaria.rs.gov"
   },
   {
    "documento": "2º RDQA 2026",
@@ -480,5 +483,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432250/fe7c11b9794358b94e2be5368a04c30c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:25"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

@@ -58,7 +58,8 @@
    "prefeito": "RUDI OHLWEILER",
    "data_consulta": "2023-09-13",
    "formato": "exercicio",
-   "data_registro": "2023-09-13"
+   "data_registro": "2023-09-13",
+   "email": "saude@trezetilias.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -188,7 +189,8 @@
    "prefeito": "RUDI OHLWEILER",
    "data_consulta": "2025-06-03",
    "formato": "exercicio",
-   "data_registro": "2025-06-03"
+   "data_registro": "2025-06-03",
+   "email": "saude@trezetilias.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@trezetilias.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +403,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421850/f49291943bece7534e359f71614b0a63.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:54"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "ST¿NIO FERNANDES DE ALBUQUERQUE",
    "data_consulta": "2022-10-19",
    "formato": "exercicio",
-   "data_registro": "2022-10-19"
+   "data_registro": "2022-10-19",
+   "email": "lucimar_enf@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -108,7 +109,8 @@
    "prefeito": "ST¿NIO FERNANDES DE ALBUQUERQUE",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "torresricardo221991@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -186,7 +188,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "brennaassuncao@hotmail.com"
   }
  ],
  "lidos": [
@@ -210,5 +213,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260870/df47e8d08c712025cc06568e6d5cb099.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:19"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

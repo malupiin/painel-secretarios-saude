@@ -343,6 +343,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/7f6ac715cebb974630f10d6411dba895.pdf",
+   "secretario": "ALINE FERST",
+   "prefeito": "MARIO EDUARDO LOPES PAULEK",
+   "email": "secretariasaudemariopolis@gmail.com",
+   "data_consulta": "2026-12-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -370,6 +385,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/712a0a992283a0b3126a99042cba8f5f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/7673134d7bc3baab8b613be3383f7604.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/7f6a108b4f943f8ffe534d0a718cb32f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/7f6ac715cebb974630f10d6411dba895.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/8d9032ca7766689920468a5a9a97c690.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/ce3f8e0e5cc39612813a6f95c5292ae8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/cf947332fe4e9e259b1b9f1a080ff89c.pdf",
@@ -380,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411530/f142a15b3b465804b13997dfd6d6d0ed.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:15"
+ "atualizado_em": "2026-12-24T07:02",
+ "ciclos_com_erro": []
 }

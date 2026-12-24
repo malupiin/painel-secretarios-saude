@@ -28,7 +28,8 @@
    "prefeito": "LEONIR KOCHE",
    "data_consulta": "2023-02-06",
    "formato": "exercicio",
-   "data_registro": "2023-02-06"
+   "data_registro": "2023-02-06",
+   "email": "fazenda@ervalseco.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -294,7 +295,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ervalseco.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -341,5 +343,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430730/ea8a3c218def970aef28a7da832f390f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:00"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

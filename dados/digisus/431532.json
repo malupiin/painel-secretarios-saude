@@ -98,7 +98,8 @@
    "prefeito": "NEUSA DOS SANTOS NICKEL",
    "data_consulta": "2024-03-13",
    "formato": "exercicio",
-   "data_registro": "2024-03-13"
+   "data_registro": "2024-03-13",
+   "email": "contabil@quevedos.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +189,8 @@
    "prefeito": "NEUSA DOS SANTOS NICKEL",
    "data_consulta": "2025-02-05",
    "formato": "exercicio",
-   "data_registro": "2025-02-05"
+   "data_registro": "2025-02-05",
+   "email": "contabil@quevedos.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@quevedos.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431532/e86a5e164ff6e8def3758a2772f7475c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:15"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

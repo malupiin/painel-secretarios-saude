@@ -48,7 +48,8 @@
    "prefeito": "GILSON CERQUEIRA ALMEIDA",
    "data_consulta": "2023-06-05",
    "formato": "exercicio",
-   "data_registro": "2023-06-05"
+   "data_registro": "2023-06-05",
+   "email": "alexandra.araujo.mv@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -158,7 +159,8 @@
    "prefeito": "GILSON CERQUEIRA ALMEIDA",
    "data_consulta": "2024-03-04",
    "formato": "exercicio",
-   "data_registro": "2024-03-04"
+   "data_registro": "2024-03-04",
+   "email": "dayanneassad.saudesantanopolis@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -232,7 +234,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "niviasena2@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -358,7 +361,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dominiquealmeida.enf@gmail.com"
   }
  ],
  "lidos": [
@@ -396,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292830/fe37eb06341f2272e43de0ed8d9b89f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:53"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

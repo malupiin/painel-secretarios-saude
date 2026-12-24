@@ -88,7 +88,8 @@
    "prefeito": "JOAO ELINTON DUTRA",
    "data_consulta": "2024-01-18",
    "formato": "exercicio",
-   "data_registro": "2024-01-18"
+   "data_registro": "2024-01-18",
+   "email": "contabilidade_laranjal@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -198,7 +199,8 @@
    "prefeito": "JOAO ELINTON DUTRA",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "contabilidade_laranjal@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lediane.secsaudelaranjal@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +403,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411325/e53c80c0c949d697299c77dc071340ef.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:05"
+ "atualizado_em": "2026-12-24T08:14",
+ "ciclos_com_erro": []
 }

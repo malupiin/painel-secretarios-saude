@@ -18,7 +18,8 @@
    "prefeito": "THIANCLE DA SILVA ARAÚJO",
    "data_consulta": "2024-06-20",
    "formato": "exercicio",
-   "data_registro": "2024-06-20"
+   "data_registro": "2024-06-20",
+   "email": "nea.santos@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -106,7 +107,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "lilian.nery@castroalves.ba.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -137,5 +139,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290730/bef9687b7c6d6cc172e153c7fae02e7d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:59"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

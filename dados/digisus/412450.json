@@ -8,7 +8,8 @@
    "prefeito": "JUNIOR MARCELINO DOS SANTOS",
    "data_consulta": "2022-05-16",
    "formato": "exercicio",
-   "data_registro": "2022-05-16"
+   "data_registro": "2022-05-16",
+   "email": "saude@santoinacio.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -378,7 +379,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@santoinacio.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -435,5 +437,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412450/eb342b833e285fd8e6241662444493b1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:38"
+ "atualizado_em": "2026-12-24T06:50",
+ "ciclos_com_erro": []
 }

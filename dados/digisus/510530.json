@@ -88,7 +88,8 @@
    "prefeito": "PARASSU DE SOUZA FREITAS",
    "data_consulta": "2024-07-25",
    "formato": "exercicio",
-   "data_registro": "2024-07-25"
+   "data_registro": "2024-07-25",
+   "email": "contabilidade.luciara@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudeluciara@gmail.com"
   }
  ],
  "lidos": [
@@ -341,5 +343,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510530/fd09fc7c19c7933e880375e59879c8ab.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:17"
+ "atualizado_em": "2026-12-24T07:54",
+ "ciclos_com_erro": []
 }

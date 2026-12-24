@@ -218,7 +218,8 @@
    "prefeito": "MARCELO CAUMO",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "claudio.klein@lajeado.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sesa@lajeado.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431140/f711a4c170a4aef125352bb87f142b22.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:00"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

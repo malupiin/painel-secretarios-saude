@@ -222,7 +222,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@pinhal.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@pinhal.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431445/fe465410a82805851d179ad8be1674d4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:58"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

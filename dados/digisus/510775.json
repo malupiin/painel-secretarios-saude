@@ -341,6 +341,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/c72a06b24741ac1c6227a9eb4b6461b4.pdf",
+   "secretario": "AURIANE ALVES PRATA",
+   "prefeito": "MAUTO TEIXEIRA ESPINDOLA",
+   "email": "aurianeprata04@gmail.com",
+   "data_consulta": "2026-10-07",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -371,11 +386,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/b2722bf8184970533e9477aceef4557a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/beb32af5b18c9a72d60de311d306c909.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/c3ee4afa69bff2cc636970e41165f70f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/c72a06b24741ac1c6227a9eb4b6461b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/da6860bebad47a26bffba688b27b5862.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/de796f4371ae683bfc85c6b6b138e5bc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/eb34de2303ca062ddc4d5e6b6e58d8c9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510775/fdb51658253115280ecd8521a4baa6fc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:32"
+ "atualizado_em": "2026-12-24T07:09",
+ "ciclos_com_erro": []
 }

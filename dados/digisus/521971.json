@@ -88,7 +88,8 @@
    "prefeito": "JOSE CANDIDO DO NASCIMENTO",
    "data_consulta": "2023-03-02",
    "formato": "exercicio",
-   "data_registro": "2023-03-02"
+   "data_registro": "2023-03-02",
+   "email": "clientes@dcmartins.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "clientes@dcmartins.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521971/ee19ea3bd33ff975164cd4dcc16f68f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:40"
+ "atualizado_em": "2026-12-24T07:51",
+ "ciclos_com_erro": []
 }

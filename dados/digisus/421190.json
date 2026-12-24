@@ -218,7 +218,8 @@
    "prefeito": "EDUARDO FRECCIA",
    "data_consulta": "2025-05-26",
    "formato": "periodo",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "diretoriasmsp@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudepalhoca@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jean.nilso@gmail.com"
   }
  ],
  "lidos": [
@@ -324,5 +327,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421190/fe81d91e14840784c520493ac04200d5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:49"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

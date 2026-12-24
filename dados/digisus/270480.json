@@ -198,7 +198,8 @@
    "prefeito": "LEOPOLDINA MARIA DE OLIVEIRA AMORIM",
    "data_consulta": "2025-04-26",
    "formato": "exercicio",
-   "data_registro": "2025-04-26"
+   "data_registro": "2025-04-26",
+   "email": "exame.contabilidade@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -208,7 +209,8 @@
    "prefeito": "BRUNO ZEFERINO DO CARMO TEIXEIRA",
    "data_consulta": "2025-06-02",
    "formato": "periodo",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "contabilidaderesulte@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -250,7 +252,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidaderesulte@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -295,5 +298,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270480/cc889930986e396f7df05da9ebdb36df.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:35"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

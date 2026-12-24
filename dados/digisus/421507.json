@@ -158,7 +158,8 @@
    "prefeito": "RENALDO MUELLER",
    "data_consulta": "2024-03-26",
    "formato": "exercicio",
-   "data_registro": "2024-03-26"
+   "data_registro": "2024-03-26",
+   "email": "contabilidade@riqueza.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -226,7 +227,8 @@
    "prefeito": "RENALDO MUELLER",
    "data_consulta": "2025-05-20",
    "formato": "exercicio",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "saude@riqueza.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -266,7 +268,8 @@
    "prefeito": "RENALDO MUELLER",
    "data_consulta": "2025-05-20",
    "formato": "exercicio",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "contabilidade@riqueza.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -422,7 +425,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@riqueza.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -481,5 +485,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421507/f997f092ad4dbc09b97f9080c265d3f1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:55"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

@@ -178,7 +178,8 @@
    "prefeito": "ARI ALVES WOLINGER",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "saude@pmpan.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +189,8 @@
    "prefeito": "RUBENS BERNARDO SCHMIDT",
    "data_consulta": "2025-04-01",
    "formato": "exercicio",
-   "data_registro": "2025-04-01"
+   "data_registro": "2025-04-01",
+   "email": "gestaosms@pmpan.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmpan.sc.gov.br"
   }
  ],
  "lidos": [
@@ -314,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421335/f07c85745a86589e724ecf6694c47eca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:44"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

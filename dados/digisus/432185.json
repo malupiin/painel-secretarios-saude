@@ -178,7 +178,8 @@
    "prefeito": "CLAUMIR CESAR DE OLIVEIRA",
    "data_consulta": "2024-09-09",
    "formato": "exercicio",
-   "data_registro": "2024-09-09"
+   "data_registro": "2024-09-09",
+   "email": "andrielifederici@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -188,7 +189,8 @@
    "prefeito": "CLAUMIR CESAR DE OLIVEIRA",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "pmtpcontador@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmtpcontador@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432185/ffe4871838a956b48312952ff87ea52f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:30"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

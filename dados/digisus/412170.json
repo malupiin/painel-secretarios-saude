@@ -28,7 +28,8 @@
    "prefeito": "LUCAS MACHADO RIBEIRO",
    "data_consulta": "2023-11-21",
    "formato": "exercicio",
-   "data_registro": "2023-11-21"
+   "data_registro": "2023-11-21",
+   "email": "josenildasilvamartins@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudereservapr@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412170/eec2035c366c739e549554d1e22b09a5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:40"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

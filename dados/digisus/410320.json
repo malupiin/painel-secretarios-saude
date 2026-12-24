@@ -168,7 +168,8 @@
    "prefeito": "RAIMUNDO SEVERIANO DE ALMEIDA JUNIOR",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "secsaudebsu@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "valmiroantonio.1975@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -374,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bomsucesso.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +432,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410320/ffc123cd7360db116901cbc1f0bfe949.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:45"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

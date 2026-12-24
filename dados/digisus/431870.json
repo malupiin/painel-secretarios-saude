@@ -18,7 +18,8 @@
    "prefeito": "ARY JOSE VANAZZI",
    "data_consulta": "2022-09-14",
    "formato": "exercicio",
-   "data_registro": "2022-09-14"
+   "data_registro": "2022-09-14",
+   "email": "diegopitirini@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -188,7 +189,8 @@
    "prefeito": "ARY JOSE VANAZZI",
    "data_consulta": "2024-08-26",
    "formato": "exercicio",
-   "data_registro": "2024-08-26"
+   "data_registro": "2024-08-26",
+   "email": "secretariadesaude@saoleopoldo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "ARY JOSE VANAZZI",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "secretariadesaude@saoleopoldo.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -278,7 +281,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "joao.stefanello@saoleopoldo.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -306,7 +310,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "marcio.rigol@saoleopoldo.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -348,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaude@saoleopoldo.rs.gov.br"
   }
  ],
  "lidos": [
@@ -385,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431870/eb53eb54f0ca3f800c917f65e65d0178.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:28"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

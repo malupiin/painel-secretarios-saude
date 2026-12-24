@@ -128,7 +128,8 @@
    "prefeito": "DJALMA RAMOS DE OLIVEIRA",
    "data_consulta": "2024-05-16",
    "formato": "exercicio",
-   "data_registro": "2024-05-16"
+   "data_registro": "2024-05-16",
+   "email": "luisclaudiogomes21@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -208,7 +209,8 @@
    "prefeito": "DJALMA RAMOS DE OLIVEIRA",
    "data_consulta": "2025-05-16",
    "formato": "exercicio",
-   "data_registro": "2025-05-16"
+   "data_registro": "2025-05-16",
+   "email": "luisclaudiogomes21@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admacima@acimacontabilidade.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292045/f2d3ca007293a67433752a5fe74e264e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:50"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

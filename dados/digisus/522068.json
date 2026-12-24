@@ -18,7 +18,8 @@
    "prefeito": "ILDETE GOMES FERREIRA",
    "data_consulta": "2023-05-02",
    "formato": "periodo",
-   "data_registro": "2023-05-02"
+   "data_registro": "2023-05-02",
+   "email": "lorofs1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -100,7 +101,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "lorofs1@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -130,5 +132,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522068/a51c9ec9fff31ab30752390a5007e39d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:26"
+ "atualizado_em": "2026-12-24T07:50",
+ "ciclos_com_erro": []
 }

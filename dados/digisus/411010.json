@@ -78,7 +78,8 @@
    "prefeito": "CELSO KUBASKI",
    "data_consulta": "2023-11-27",
    "formato": "exercicio",
-   "data_registro": "2023-11-27"
+   "data_registro": "2023-11-27",
+   "email": "secsaude@visaonet.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -342,7 +343,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@imbituva.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411010/fe1e0de165c75c58ee731ec481702df4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:51"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

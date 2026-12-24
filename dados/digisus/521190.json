@@ -8,7 +8,8 @@
    "prefeito": "VINÍCIUS DE CECÍLIO LUZ",
    "data_consulta": "2022-05-11",
    "formato": "exercicio",
-   "data_registro": "2022-05-11"
+   "data_registro": "2022-05-11",
+   "email": "bigbandeira@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -158,7 +159,8 @@
    "prefeito": "HUMBERTO DE FREITAS MACHADO",
    "data_consulta": "2025-01-31",
    "formato": "exercicio",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "glenda.saude@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eliocaetano.saude@jatai.go.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521190/f9a66bb3c47774d871b1adca4135a8c2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:09"
+ "atualizado_em": "2026-12-24T07:02",
+ "ciclos_com_erro": []
 }

@@ -198,7 +198,8 @@
    "prefeito": "HAROLDO SILVA TAVARES",
    "data_consulta": "2024-09-03",
    "formato": "exercicio",
-   "data_registro": "2024-09-03"
+   "data_registro": "2024-09-03",
+   "email": "osnyoscar_@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "HAROLDO SILVA TAVARES",
    "data_consulta": "2025-01-14",
    "formato": "exercicio",
-   "data_registro": "2025-01-14"
+   "data_registro": "2025-01-14",
+   "email": "marcialisandra25@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabrielaleite245@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -413,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261610/fec4c0a5ff5fbf9bf5f465161f62db70.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:57"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

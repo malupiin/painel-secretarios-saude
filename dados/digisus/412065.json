@@ -8,7 +8,8 @@
    "prefeito": "REINALDO KRACHINSKI",
    "data_consulta": "2022-05-25",
    "formato": "exercicio",
-   "data_registro": "2022-05-25"
+   "data_registro": "2022-05-25",
+   "email": "orlandoscholz@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -28,7 +29,8 @@
    "prefeito": "WILSON AKIO ABE",
    "data_consulta": "2023-01-10",
    "formato": "exercicio",
-   "data_registro": "2023-01-10"
+   "data_registro": "2023-01-10",
+   "email": "marcosaureliomarcom@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -108,7 +110,8 @@
    "prefeito": "WILSON AKIO ABE",
    "data_consulta": "2024-03-05",
    "formato": "exercicio",
-   "data_registro": "2024-03-05"
+   "data_registro": "2024-03-05",
+   "email": "larissa_gomesrodrigues@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +191,8 @@
    "prefeito": "WILSON AKIO ABE",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "thebrito@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -314,7 +318,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade.pmqc@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -410,5 +415,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412065/fafccf5ec77a6fcae8ab31751185765d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:58"
+ "atualizado_em": "2026-12-24T08:14",
+ "ciclos_com_erro": []
 }

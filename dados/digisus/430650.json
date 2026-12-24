@@ -38,7 +38,8 @@
    "prefeito": "CLENIO BOEIRA DA SILVA",
    "data_consulta": "2023-01-04",
    "formato": "exercicio",
-   "data_registro": "2023-01-04"
+   "data_registro": "2023-01-04",
+   "email": "raul.gestambi@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "CLENIO BOEIRA DA SILVA",
    "data_consulta": "2025-01-06",
    "formato": "exercicio",
-   "data_registro": "2025-01-06"
+   "data_registro": "2025-01-06",
+   "email": "marcotyska@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "CLENIO BOEIRA DA SILVA",
    "data_consulta": "2025-01-06",
    "formato": "exercicio",
-   "data_registro": "2025-01-06"
+   "data_registro": "2025-01-06",
+   "email": "secretario_@domfeliciano.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -346,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tamiresstachlewski@gmail.com"
   }
  ],
  "lidos": [
@@ -384,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430650/f267525e60b65d7aa35dde13a0aff47e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:12"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

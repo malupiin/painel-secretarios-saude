@@ -8,7 +8,8 @@
    "prefeito": "JONAS OSCAR PAEGLE",
    "data_consulta": "2022-05-11",
    "formato": "exercicio",
-   "data_registro": "2022-05-11"
+   "data_registro": "2022-05-11",
+   "email": "humberto.fornari@smsbrusque.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -98,7 +99,8 @@
    "prefeito": "JOSE ARI VEQUI",
    "data_consulta": "2023-09-13",
    "formato": "exercicio",
-   "data_registro": "2023-09-13"
+   "data_registro": "2023-09-13",
+   "email": "wagner.dantas@smsbrusque.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -238,7 +240,8 @@
    "prefeito": "ANDRE VECHI",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "contato@smsbrusque.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ricardo.freitas@smsbrusque.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -440,5 +444,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420290/f6bc1e872fd6746140c2f5f08095a2b1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:41"
+ "atualizado_em": "2026-12-24T08:08",
+ "ciclos_com_erro": []
 }

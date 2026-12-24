@@ -18,7 +18,8 @@
    "prefeito": "CELSO FERNANDO G¿ES",
    "data_consulta": "2022-09-05",
    "formato": "exercicio",
-   "data_registro": "2022-09-05"
+   "data_registro": "2022-09-05",
+   "email": "smsguarapuava@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -218,7 +219,8 @@
    "prefeito": "CELSO FERNANDO G¿ES",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "ribaspat@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "marcio.brunsfeld@guarapuava.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -260,6 +263,21 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/351eb7586d3ec53c4ef9593c3f41d2bf.pdf",
    "secretario": "LUIZ AUGUSTO KLOSOWSKI",
    "prefeito": "DENILSON BAITALA",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/6a199095c44afd6c67b8fecbe2cb5c68.pdf",
+   "secretario": "LUIZ AUGUSTO KLOSOWSKI",
+   "prefeito": "DENILSON BAITALA",
+   "email": "guto_lak@hotmail.com",
    "data_consulta": "2026-06-16",
    "formato": "periodo",
    "data_registro": "2026-04-30",
@@ -285,6 +303,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/45c42ccdbfeee3678e49bddbd6ede73b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/4ba5f59afa60d18055e62286bdb00f42.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/525c5aa92213ccbc8f33510d3f184f9d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/6a199095c44afd6c67b8fecbe2cb5c68.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/6f789f813d1e6455d88c829bfdbf087f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/95f0abb9f9b1f0c72426e4a908a72480.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/96d6e4466af4163a886e1d30ef10b95a.pdf",
@@ -298,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410940/fb811c7adfadd747a0e29ea7494b76b0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:09"
+ "atualizado_em": "2026-12-24T08:16",
+ "ciclos_com_erro": []
 }

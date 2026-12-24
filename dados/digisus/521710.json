@@ -158,7 +158,8 @@
    "prefeito": "CLAUDINEY ANTONIO MACHADO",
    "data_consulta": "2024-07-04",
    "formato": "exercicio",
-   "data_registro": "2024-07-04"
+   "data_registro": "2024-07-04",
+   "email": "edinhoborges@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -228,7 +229,8 @@
    "prefeito": "CLAUDINEY ANTONIO MACHADO",
    "data_consulta": "2025-03-29",
    "formato": "exercicio",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "silviabarbosa33@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "audcon.contabil@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "enedino83@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +444,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521710/f74d9fbbf1504c8489fc0a0fdfa193a8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:42"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

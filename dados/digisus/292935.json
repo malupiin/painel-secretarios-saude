@@ -198,7 +198,8 @@
    "prefeito": "JEOVA NUNES DE SOUZA",
    "data_consulta": "2025-01-17",
    "formato": "periodo",
-   "data_registro": "2025-01-17"
+   "data_registro": "2025-01-17",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sergiossjunior@gmail.com"
   }
  ],
  "lidos": [
@@ -396,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292935/fc52beb0e7f070826f0f30c51e30d0db.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:36"
+ "atualizado_em": "2026-12-24T06:50",
+ "ciclos_com_erro": []
 }

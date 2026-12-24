@@ -8,7 +8,8 @@
    "prefeito": "ODILSON ARRUDA SOARES",
    "data_consulta": "2022-07-28",
    "formato": "exercicio",
-   "data_registro": "2022-07-28"
+   "data_registro": "2022-07-28",
+   "email": "adm.contabil@bonito.ms.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -58,7 +59,8 @@
    "prefeito": "JOSMAIL RODRIGUES",
    "data_consulta": "2023-03-27",
    "formato": "exercicio",
-   "data_registro": "2023-03-27"
+   "data_registro": "2023-03-27",
+   "email": "saude@bonito.ms.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -408,7 +410,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bonito.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -466,5 +469,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500220/fbe7b494845aa39a67c58173f4d73f72.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:10"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

@@ -188,7 +188,8 @@
    "prefeito": "JOSÉ ADRIANO SANTOS PEREIRA",
    "data_consulta": "2024-12-02",
    "formato": "periodo",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "very.pereira@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2025-10-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "jucirios03@yahoo.com"
   },
   {
    "documento": "RAG 2025",
@@ -336,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292273/ffcddfe8cc0d3e2ef9fbe9c6c4e6d64d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:44"
+ "atualizado_em": "2026-12-24T08:18",
+ "ciclos_com_erro": []
 }

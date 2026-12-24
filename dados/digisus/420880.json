@@ -58,7 +58,8 @@
    "prefeito": "LAERTE SILVA DOS SANTOS",
    "data_consulta": "2023-09-04",
    "formato": "exercicio",
-   "data_registro": "2023-09-04"
+   "data_registro": "2023-09-04",
+   "email": "saude@jaguaruna.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@jaguaruna.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -358,5 +360,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420880/ddb493dd34301e0e1435650e76255587.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:56"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

@@ -206,7 +206,8 @@
    "prefeito": "SERGIO LUIZ BORGES",
    "data_consulta": "2025-05-09",
    "formato": "exercicio",
-   "data_registro": "2025-05-09"
+   "data_registro": "2025-05-09",
+   "email": "hailtonjoaquim@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -342,7 +343,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "aristidescampos49@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411060/ff22d204de7b055ac2e8fef8bb09aac3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:30"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

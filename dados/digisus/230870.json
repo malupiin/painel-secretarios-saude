@@ -98,7 +98,8 @@
    "prefeito": "JOSÉ VANDERLEY NOGUEIRA",
    "data_consulta": "2024-06-19",
    "formato": "exercicio",
-   "data_registro": "2024-06-19"
+   "data_registro": "2024-06-19",
+   "email": "municicontas.contabilidade@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -208,7 +209,8 @@
    "prefeito": "JOSÉ VANDERLEY NOGUEIRA",
    "data_consulta": "2024-12-11",
    "formato": "exercicio",
-   "data_registro": "2024-12-11"
+   "data_registro": "2024-12-11",
+   "email": "jerdsonneribessa@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -268,7 +270,8 @@
    "prefeito": "JOSÉ VANDERLEY NOGUEIRA",
    "data_consulta": "2024-12-18",
    "formato": "periodo",
-   "data_registro": "2024-12-18"
+   "data_registro": "2024-12-18",
+   "email": "luizcarlos144@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -386,7 +389,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudegestao2025@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -443,5 +447,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230870/fcc80e1a41a745458a436879631600e0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:54"
+ "atualizado_em": "2026-12-24T08:42",
+ "ciclos_com_erro": []
 }

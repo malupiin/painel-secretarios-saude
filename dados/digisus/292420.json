@@ -124,7 +124,8 @@
    "prefeito": "YURI CESAR DE ANDRADE MENEZES",
    "data_consulta": "2025-01-08",
    "formato": "exercicio",
-   "data_registro": "2025-01-08"
+   "data_registro": "2025-01-08",
+   "email": "lidia.alves@pedroalexandre.ba.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -271,6 +272,36 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/a404b6f8b89faaefb008e6a0d43e0fd6.pdf",
+   "secretario": "JESSICA OLIVEIRA SOUZA",
+   "prefeito": "YURI CESAR DE ANDRADE MENEZES",
+   "email": "atencaobasicapa@outlook.com",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/feeb8279eb3416bc91cc1b2734ad10ce.pdf",
+   "secretario": "JESSICA OLIVEIRA SOUZA",
+   "prefeito": "YURI CESAR DE ANDRADE MENEZES",
+   "email": "atencaobasicapa@outlook.com",
+   "data_consulta": "2026-11-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -291,12 +322,15 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/7bb98c9abfb07d3a1d499b7fa930194b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/8192492df1ab7c7ef69328cd54c14e6d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/822e505ce3a274b6f18710b35d5969d6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/a404b6f8b89faaefb008e6a0d43e0fd6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/c7d760a59f1d34db9eb7bb8a32537314.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/c9612f2b108c7c6c45677d2bd0451b00.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/dd7c122e752a77f03e92f457cb590104.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/ea11fabc94a9106f6b236f6f2595ea19.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/ef18c44671b925d5f524055592ebdb28.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/ef18c44671b925d5f524055592ebdb28.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292420/feeb8279eb3416bc91cc1b2734ad10ce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:59"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

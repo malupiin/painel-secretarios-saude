@@ -198,7 +198,8 @@
    "prefeito": "JOS¿ ROBISON RODRIGUES DUARTE",
    "data_consulta": "2025-02-06",
    "formato": "periodo",
-   "data_registro": "2025-02-06"
+   "data_registro": "2025-02-06",
+   "email": "saude@pinhaldaserra.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "informatica@pinhaldaserra.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -339,5 +341,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431446/f6c9f82d3ad04965e9dc100a5c438e69.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:20"
+ "atualizado_em": "2026-12-24T08:03",
+ "ciclos_com_erro": []
 }

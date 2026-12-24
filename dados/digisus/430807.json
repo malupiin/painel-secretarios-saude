@@ -48,7 +48,8 @@
    "prefeito": "AMARILDO LUIS DA SILVA",
    "data_consulta": "2023-03-21",
    "formato": "exercicio",
-   "data_registro": "2023-03-21"
+   "data_registro": "2023-03-21",
+   "email": "secsaude@fazendavilanova.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@fazendavilanov.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430807/fb20cc1380004aa716650e6493576e8d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:52"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

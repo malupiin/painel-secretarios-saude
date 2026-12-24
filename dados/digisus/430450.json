@@ -176,7 +176,8 @@
    "prefeito": "MARCUS VINICIUS MULLER PEGORARO",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "alineshepp@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -196,7 +197,8 @@
    "prefeito": "MARCUS VINICIUS MULLER PEGORARO",
    "data_consulta": "2025-05-27",
    "formato": "exercicio",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "alineshepp@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -291,6 +293,21 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/a6d654f9dd7e576f61ffab915e404feb.pdf",
+   "secretario": "VANISE SILVA NUNES",
+   "prefeito": "ARION LUIZ BORGES BRAGA",
+   "email": "vanisesn@gmail.com",
+   "data_consulta": "2026-10-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -311,6 +328,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/899f5bfc1340b9d71ebd6fdd786427fb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/8bafd7a1fd368a07533d01d0758c8b90.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/8fa61c283ca3dda3983a430c3fde6d8d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/a6d654f9dd7e576f61ffab915e404feb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/ac48104d0678f241ed960c83fc005d51.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/b7413ddfdfc8d09642fa8b95dcbec9b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/c100e7e03efffedcec582bd75e5c0b43.pdf",
@@ -322,5 +340,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430450/fa90f605826015c67d8fda8434f780a0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:30"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

@@ -168,7 +168,8 @@
    "prefeito": "JOSÉ ALFREDO MACHADO",
    "data_consulta": "2024-10-10",
    "formato": "exercicio",
-   "data_registro": "2024-10-10"
+   "data_registro": "2024-10-10",
+   "email": "saude@capeladesantana.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "atencaobasicacapeladesantana@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +376,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430468/fc69a734d89ed1fe0a5312f156682938.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:17"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

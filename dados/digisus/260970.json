@@ -48,7 +48,8 @@
    "prefeito": "SEVERINO LUIZ PEREIRA DE ABREU",
    "data_consulta": "2023-11-28",
    "formato": "exercicio",
-   "data_registro": "2023-11-28"
+   "data_registro": "2023-11-28",
+   "email": "gabi27_oliveira@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -108,7 +109,8 @@
    "prefeito": "SEVERINO LUIZ PEREIRA DE ABREU",
    "data_consulta": "2024-11-27",
    "formato": "exercicio",
-   "data_registro": "2024-11-27"
+   "data_registro": "2024-11-27",
+   "email": "joaogenariobreno@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -228,7 +230,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "afbcontabil@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -300,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260970/fac511794f1b96d3f00bdf6963058677.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:58"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

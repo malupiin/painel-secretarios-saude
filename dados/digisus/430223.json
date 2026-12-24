@@ -258,7 +258,8 @@
    "prefeito": "CLEBER TRENHAGO",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "secsaude@boavistadoincra.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -394,7 +395,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saionarabellinisaude@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -451,5 +453,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430223/f99ae8daa57df4b052a460018ca518fc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:28"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

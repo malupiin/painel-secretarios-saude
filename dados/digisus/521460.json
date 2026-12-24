@@ -8,7 +8,8 @@
    "prefeito": "FERNANDO CARNEIRO DA SILVA",
    "data_consulta": "2022-08-02",
    "formato": "exercicio",
-   "data_registro": "2022-08-02"
+   "data_registro": "2022-08-02",
+   "email": "dlimaservicos@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -28,7 +29,8 @@
    "prefeito": "FERNANDO CARNEIRO DA SILVA",
    "data_consulta": "2022-09-05",
    "formato": "periodo",
-   "data_registro": "2022-09-05"
+   "data_registro": "2022-09-05",
+   "email": "jutairfsa@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -218,7 +220,8 @@
    "prefeito": "FERNANDO CARNEIRO DA SILVA",
    "data_consulta": "2025-02-11",
    "formato": "exercicio",
-   "data_registro": "2025-02-11"
+   "data_registro": "2025-02-11",
+   "email": "jutairfsa@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -338,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "bruna.aarfa@gmail.com"
   }
  ],
  "lidos": [
@@ -376,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521460/f81d583c5856cd0238ba2170d572cc57.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:53"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

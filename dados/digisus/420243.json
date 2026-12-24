@@ -516,7 +516,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "contabilidade@bocaina.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -642,7 +643,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@bocaina.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -709,5 +711,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420243/fbab7c97ae621b38002f3462e36549d2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:23"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

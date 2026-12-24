@@ -328,7 +328,8 @@
    "prefeito": "JAIME TALIETTI BORSATTO",
    "data_consulta": "2024-12-11",
    "formato": "exercicio",
-   "data_registro": "2024-12-11"
+   "data_registro": "2024-12-11",
+   "email": "adm.saude@arvorezinhars.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -504,7 +505,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@arvorezinha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -572,5 +574,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430140/f470ad81c4013047bfecc434750eca60.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:26"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

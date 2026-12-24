@@ -148,7 +148,8 @@
    "prefeito": "MOISÉS ALFREDO LEDUR",
    "data_consulta": "2024-09-17",
    "formato": "exercicio",
-   "data_registro": "2024-09-17"
+   "data_registro": "2024-09-17",
+   "email": "s-saude-sul@outlook.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -178,7 +179,8 @@
    "prefeito": "MOISÉS ALFREDO LEDUR",
    "data_consulta": "2025-02-21",
    "formato": "exercicio",
-   "data_registro": "2025-02-21"
+   "data_registro": "2025-02-21",
+   "email": "bugremarsaro446@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "s-saude-sul@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430745/ffba1bd02a73491c4c68554c98799b33.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:53"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

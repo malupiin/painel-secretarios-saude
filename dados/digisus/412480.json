@@ -138,7 +138,8 @@
    "prefeito": "CLOVIS MATEUS CUCCOLOTTO",
    "data_consulta": "2024-07-15",
    "formato": "exercicio",
-   "data_registro": "2024-07-15"
+   "data_registro": "2024-07-15",
+   "email": "odairengenhar@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -232,7 +233,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@saojoao.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saojoao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412480/e70ee85e43e260bb56860e0dc0131c43.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:42"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

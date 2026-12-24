@@ -8,7 +8,8 @@
    "prefeito": "ROBERTO DORNER",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "valeriogobbato@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "ROBERTO DORNER",
    "data_consulta": "2024-10-15",
    "formato": "exercicio",
-   "data_registro": "2024-10-15"
+   "data_registro": "2024-10-15",
+   "email": "robinsonduminelli1@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +190,8 @@
    "prefeito": "ROBERTO DORNER",
    "data_consulta": "2024-11-05",
    "formato": "exercicio",
-   "data_registro": "2024-11-05"
+   "data_registro": "2024-11-05",
+   "email": "daniely.galhardo@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -198,7 +201,8 @@
    "prefeito": "ROBERTO DORNER",
    "data_consulta": "2025-04-22",
    "formato": "exercicio",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "contabilidade@sinop.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -309,6 +313,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/be7fad4fe326c6bc6d0c5a50a46c87a3.pdf",
+   "secretario": "ERICO STEVAN GONCALVES",
+   "prefeito": "ROBERTO DORNER",
+   "email": "ericostevan@hotmail.com",
+   "data_consulta": "2026-05-04",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-09-17",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/caa5fc5f4e163057912e27048be47704.pdf",
@@ -348,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/a5fee7b850288d7b874ba0d062cf0794.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/ab35e70c892476185df86f45a3f7ff19.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/badfcdbbce3e3849a8565b5b0ab3a86b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/be7fad4fe326c6bc6d0c5a50a46c87a3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/c0b36605c3d3654c8cc793f31b86fb13.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/c94689ed82ba90a9df46a46b308c4940.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/caa5fc5f4e163057912e27048be47704.pdf",
@@ -355,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510790/db4a526a2554714f10db96d91000ff95.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:39"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "DANILO JOSE ANDRADE DE OLIVEIRA",
    "data_consulta": "2022-07-13",
    "formato": "exercicio",
-   "data_registro": "2022-07-13"
+   "data_registro": "2022-07-13",
+   "email": "afbcontabil@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "afbcontabil@hotmail.com"
   }
  ],
  "lidos": [
@@ -266,5 +268,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251580/efd0ff8ef74a0e8dc5f3fe741c95087f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:27"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

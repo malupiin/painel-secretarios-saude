@@ -148,7 +148,8 @@
    "prefeito": "EDSON DOS SANTOS",
    "data_consulta": "2024-11-04",
    "formato": "exercicio",
-   "data_registro": "2024-11-04"
+   "data_registro": "2024-11-04",
+   "email": "financas@ramilandia.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smsramilandia2021@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ramilandia.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -422,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412125/ed1ae41b2b0b99dff1543142e8a70a75.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:09"
+ "atualizado_em": "2026-12-24T08:22",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "THIAGO TIMO OLIVEIRA",
    "data_consulta": "2022-09-06",
    "formato": "exercicio",
-   "data_registro": "2022-09-06"
+   "data_registro": "2022-09-06",
+   "email": "evandro28santos@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -380,7 +381,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "magnotxu@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -436,5 +438,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510820/fa3de53eb96e76b8f6c626e3fcc7de80.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:39"
+ "atualizado_em": "2026-12-24T06:24",
+ "ciclos_com_erro": []
 }

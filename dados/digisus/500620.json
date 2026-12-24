@@ -178,7 +178,8 @@
    "prefeito": "JOSÉ GILBERTO GARCIA",
    "data_consulta": "2024-08-08",
    "formato": "exercicio",
-   "data_registro": "2024-08-08"
+   "data_registro": "2024-08-08",
+   "email": "contabilidade@pmna.ms.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +219,8 @@
    "prefeito": "JOSÉ GILBERTO GARCIA",
    "data_consulta": "2025-01-14",
    "formato": "periodo",
-   "data_registro": "2025-01-14"
+   "data_registro": "2025-01-14",
+   "email": "cip.saude@pmna.ms.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@pmna.ms.gov"
   },
   {
    "documento": "2º RDQA 2025",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@pmna.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500620/fa95317ef1ada81dda0279354981d026.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:01"
+ "atualizado_em": "2026-12-24T07:58",
+ "ciclos_com_erro": []
 }

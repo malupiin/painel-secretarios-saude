@@ -208,7 +208,8 @@
    "prefeito": "MAICO SERAFINI BETTO",
    "data_consulta": "2024-09-03",
    "formato": "exercicio",
-   "data_registro": "2024-09-03"
+   "data_registro": "2024-09-03",
+   "email": "kelinregina@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmvilamaria.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432340/fd3a0aaccff7d721230af0a85d6ad7f2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:12"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

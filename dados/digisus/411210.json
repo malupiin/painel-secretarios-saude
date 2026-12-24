@@ -18,7 +18,8 @@
    "prefeito": "LAURO DE SOUZA SILVA JUNIOR",
    "data_consulta": "2023-03-27",
    "formato": "exercicio",
-   "data_registro": "2023-03-27"
+   "data_registro": "2023-03-27",
+   "email": "saude@jandaiadosul.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -78,7 +79,8 @@
    "prefeito": "LAURO DE SOUZA SILVA JUNIOR",
    "data_consulta": "2024-03-06",
    "formato": "exercicio",
-   "data_registro": "2024-03-06"
+   "data_registro": "2024-03-06",
+   "email": "saude@jandaiadosul.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -168,7 +170,8 @@
    "prefeito": "LAURO DE SOUZA SILVA JUNIOR",
    "data_consulta": "2025-03-07",
    "formato": "exercicio",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "saude@jandaiadosul.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -276,7 +279,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@jandaiadosul.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -322,5 +326,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411210/fbc41be214a7856e81812aa318f76d15.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:47"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

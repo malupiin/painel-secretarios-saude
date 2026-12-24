@@ -78,7 +78,8 @@
    "prefeito": "MANASS¿S SANTOS SOUZA",
    "data_consulta": "2024-12-03",
    "formato": "exercicio",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "MANASS¿S SANTOS SOUZA",
    "data_consulta": "2024-12-19",
    "formato": "exercicio",
-   "data_registro": "2024-12-19"
+   "data_registro": "2024-12-19",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -234,7 +236,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cauc@simcon.cnt.br"
   }
  ],
  "lidos": [
@@ -262,5 +265,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292070/f90ce53527d2c94224f892b2f8ac5322.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:02"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

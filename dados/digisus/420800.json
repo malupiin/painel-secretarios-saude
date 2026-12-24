@@ -8,7 +8,8 @@
    "prefeito": "JAIRO LUIZ SARTORETTO",
    "data_consulta": "2022-05-24",
    "formato": "exercicio",
-   "data_registro": "2022-05-24"
+   "data_registro": "2022-05-24",
+   "email": "saude@ita.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -258,7 +259,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@ita.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "volneicarlosp@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -378,5 +381,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420800/f949041b1f57bb05b7fc4996f381060f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:05"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

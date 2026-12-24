@@ -78,7 +78,8 @@
    "prefeito": "PAULO HENRIQUE REUTER",
    "data_consulta": "2023-02-27",
    "formato": "exercicio",
-   "data_registro": "2023-02-27"
+   "data_registro": "2023-02-27",
+   "email": "arnotunas@viavale.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -398,7 +399,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "jovanesr77@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -502,5 +504,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432215/ebf13aa232a2e9d6c272e1033244b9e7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:18"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

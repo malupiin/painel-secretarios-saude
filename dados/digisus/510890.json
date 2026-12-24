@@ -8,7 +8,8 @@
    "prefeito": "ANA MARIA URQUIZA CASAGRANDE",
    "data_consulta": "2022-09-20",
    "formato": "exercicio",
-   "data_registro": "2022-09-20"
+   "data_registro": "2022-09-20",
+   "email": "nil.ono@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mbirkahn@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -415,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510890/f623422732abfe5e4b5bd4988c801106.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:25"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

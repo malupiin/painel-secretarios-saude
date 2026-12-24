@@ -228,7 +228,8 @@
    "prefeito": "FLORIVALDO JOS¿ VIEIRA",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "anny.atec@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "lidianelima04@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -380,5 +382,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280190/ff92292c06c0045f5e3d369932caca14.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:13"
+ "atualizado_em": "2026-12-24T06:58",
+ "ciclos_com_erro": []
 }

@@ -168,7 +168,8 @@
    "prefeito": "ELIANA GONZAGA DE JESUS",
    "data_consulta": "2024-03-11",
    "formato": "exercicio",
-   "data_registro": "2024-03-11"
+   "data_registro": "2024-03-11",
+   "email": "secsaude020@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "netalyra@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290490/f97af64fd0384e7c6184f0b57b51604c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:06"
+ "atualizado_em": "2026-12-24T07:06",
+ "ciclos_com_erro": []
 }

@@ -316,7 +316,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "atendimento@cetecpublica.com.br"
   }
  ],
  "lidos": [
@@ -351,5 +352,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260930/fd004c2b0d9fabdb32665195436cc56d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:04"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

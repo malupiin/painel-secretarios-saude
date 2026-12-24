@@ -168,7 +168,8 @@
    "prefeito": "MANOEL LOUREIRO NETO",
    "data_consulta": "2024-01-16",
    "formato": "exercicio",
-   "data_registro": "2024-01-16"
+   "data_registro": "2024-01-16",
+   "email": "gabineteprefeito@diamantino.mt.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -248,7 +249,8 @@
    "prefeito": "MANOEL LOUREIRO NETO",
    "data_consulta": "2024-11-27",
    "formato": "exercicio",
-   "data_registro": "2024-11-27"
+   "data_registro": "2024-11-27",
+   "email": "itabonfim1964@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "sec.saude@diamantino.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -410,7 +413,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dalvabarros9@gmail.com"
   }
  ],
  "lidos": [
@@ -454,5 +458,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510350/f8030ae33cb44af6e74b36e3d756bd7a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:55"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

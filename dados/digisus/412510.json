@@ -298,7 +298,8 @@
    "prefeito": "ABIMAEL DO VALLE",
    "data_consulta": "2025-04-22",
    "formato": "exercicio",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "contabilidade@sjtriunfo.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -440,7 +441,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ediane@sjtriunfo.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -468,7 +470,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "comprassaude@sjtriunfo.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -549,5 +552,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412510/f6654833f180b24bce59d84e477e23a6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:12"
+ "atualizado_em": "2026-12-24T08:14",
+ "ciclos_com_erro": []
 }

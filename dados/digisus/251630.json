@@ -254,7 +254,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "tanniery@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "afbcontabil@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -357,5 +359,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251630/f67bb8047621b641f3b73f6ce98dfed6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:15"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

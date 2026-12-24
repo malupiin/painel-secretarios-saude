@@ -88,7 +88,8 @@
    "prefeito": "RICARDO MACHADO VARGAS",
    "data_consulta": "2023-06-07",
    "formato": "exercicio",
-   "data_registro": "2023-06-07"
+   "data_registro": "2023-06-07",
+   "email": "naraborda@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -108,7 +109,8 @@
    "prefeito": "RICARDO MACHADO VARGAS",
    "data_consulta": "2023-09-12",
    "formato": "exercicio",
-   "data_registro": "2023-09-12"
+   "data_registro": "2023-09-12",
+   "email": "lpferraz9@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -128,7 +130,8 @@
    "prefeito": "RICARDO MACHADO VARGAS",
    "data_consulta": "2024-02-15",
    "formato": "exercicio",
-   "data_registro": "2024-02-15"
+   "data_registro": "2024-02-15",
+   "email": "saude@charqueadas.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -218,7 +221,8 @@
    "prefeito": "RICARDO MACHADO VARGAS",
    "data_consulta": "2025-02-28",
    "formato": "exercicio",
-   "data_registro": "2025-02-28"
+   "data_registro": "2025-02-28",
+   "email": "saude@charqueadas.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -388,7 +392,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@charqueadas.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,5 +449,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430535/fe2fc36be4446317350cc67ce19bda3a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:08"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

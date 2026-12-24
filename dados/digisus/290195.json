@@ -98,7 +98,8 @@
    "prefeito": "JORGE ROGERIO COSTA SOUZA",
    "data_consulta": "2023-12-14",
    "formato": "periodo",
-   "data_registro": "2023-12-14"
+   "data_registro": "2023-12-14",
+   "email": "saude.apuarema@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -248,7 +249,8 @@
    "prefeito": "JORGE ROGERIO COSTA SOUZA",
    "data_consulta": "2025-04-14",
    "formato": "periodo",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "saude.apuarema@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -262,7 +264,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sandrodide@hotmail.com"
   }
  ],
  "lidos": [
@@ -294,5 +297,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290195/f07917e3092497d33c32d764ca69dd13.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:35"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

@@ -46,7 +46,8 @@
    "prefeito": "VALMOR PEDRO KAMMERS",
    "data_consulta": "2024-11-28",
    "formato": "exercicio",
-   "data_registro": "2024-11-28"
+   "data_registro": "2024-11-28",
+   "email": "prefeitura@majorgercino.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "administracao@majorgercino.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "danilogambeta@gmail.com"
   }
  ],
  "lidos": [
@@ -378,5 +381,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421020/f4ba372d8612df3dc89efd853a7a5229.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:51"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

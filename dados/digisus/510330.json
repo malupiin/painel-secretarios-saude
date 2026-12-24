@@ -8,7 +8,8 @@
    "prefeito": "JEFERSON FERREIRA GOMES",
    "data_consulta": "2022-07-21",
    "formato": "exercicio",
-   "data_registro": "2022-07-21"
+   "data_registro": "2022-07-21",
+   "email": "contabil@comodoro.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@comodoro.mt.gov.br"
   }
  ],
  "lidos": [
@@ -400,5 +402,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510330/fc329ad34453565aa87b3d104e8878ea.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:44"
+ "atualizado_em": "2026-12-24T06:30",
+ "ciclos_com_erro": []
 }

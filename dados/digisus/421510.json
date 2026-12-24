@@ -88,7 +88,8 @@
    "prefeito": "VALCIR FERRARI",
    "data_consulta": "2024-02-08",
    "formato": "exercicio",
-   "data_registro": "2024-02-08"
+   "data_registro": "2024-02-08",
+   "email": "secretariasauderodeio@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -268,7 +269,8 @@
    "prefeito": "VALCIR FERRARI",
    "data_consulta": "2025-01-30",
    "formato": "exercicio",
-   "data_registro": "2025-01-30"
+   "data_registro": "2025-01-30",
+   "email": "secretariasauderodeio@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@rodeio.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -390,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@rodeio.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -447,5 +451,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421510/fb9d860d6094bc28b83091bec78a54d3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:36"
+ "atualizado_em": "2026-12-24T07:24",
+ "ciclos_com_erro": []
 }

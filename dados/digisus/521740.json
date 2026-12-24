@@ -280,7 +280,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "gabinete@piresdorio.go.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fauze.junior@piresdorio.go.gov.br"
   }
  ],
  "lidos": [
@@ -429,5 +431,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521740/f8f40ed486e0b5695508becd12b3012f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:39"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

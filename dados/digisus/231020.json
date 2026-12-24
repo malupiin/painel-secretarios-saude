@@ -8,7 +8,8 @@
    "prefeito": "ELIABE ALBUQUERQUE DE OLIVEIRA",
    "data_consulta": "2022-05-10",
    "formato": "exercicio",
-   "data_registro": "2022-05-10"
+   "data_registro": "2022-05-10",
+   "email": "sandrinha238@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -18,7 +19,8 @@
    "prefeito": "WEMBLEY GOMES COSTA",
    "data_consulta": "2022-09-08",
    "formato": "exercicio",
-   "data_registro": "2022-09-08"
+   "data_registro": "2022-09-08",
+   "email": "angelo_nobrega@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -270,7 +272,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "kleber@grupog2gestao.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -382,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@paracuru.ce.gov.br"
   }
  ],
  "lidos": [
@@ -422,5 +426,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/231020/ff002910bf4be663918cf3088cc779a2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:50"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

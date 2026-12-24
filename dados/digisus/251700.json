@@ -238,7 +238,8 @@
    "prefeito": "JOSÉ NIVALDO DE ARAÚJO",
    "data_consulta": "2024-06-03",
    "formato": "periodo",
-   "data_registro": "2024-06-03"
+   "data_registro": "2024-06-03",
+   "email": "conplan@conplanpb.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -408,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "umbuzeiro.saude@gmail.com"
   }
  ],
  "lidos": [
@@ -451,5 +453,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251700/fb48aac5c504bdf84079bbb932525c04.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:28"
+ "atualizado_em": "2026-12-24T07:41",
+ "ciclos_com_erro": []
 }

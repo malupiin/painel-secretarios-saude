@@ -8,7 +8,8 @@
    "prefeito": "HELIO KUERTEN BRUNING",
    "data_consulta": "2022-07-11",
    "formato": "exercicio",
-   "data_registro": "2022-07-11"
+   "data_registro": "2022-07-11",
+   "email": "sms@tresbarras.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@tresbarras.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412785/fb9d3e3ea5b59c05f46ca64464757d1a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:27"
+ "atualizado_em": "2026-12-24T07:34",
+ "ciclos_com_erro": []
 }

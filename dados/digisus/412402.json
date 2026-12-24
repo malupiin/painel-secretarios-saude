@@ -108,7 +108,8 @@
    "prefeito": "ELIO MARCINIAK",
    "data_consulta": "2023-11-09",
    "formato": "exercicio",
-   "data_registro": "2023-11-09"
+   "data_registro": "2023-11-09",
+   "email": "contabilidadesto@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "secretariasaudesto@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -398,7 +400,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financas@santatereza.pr.gov.br"
   }
  ],
  "lidos": [
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412402/ee4594c5b63c158085f1df19298be0ef.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:13"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

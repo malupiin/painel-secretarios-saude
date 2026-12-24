@@ -8,7 +8,8 @@
    "prefeito": "LUCIANO TORRES MARTINS",
    "data_consulta": "2022-12-13",
    "formato": "exercicio",
-   "data_registro": "2022-12-13"
+   "data_registro": "2022-12-13",
+   "email": "mmorais54@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "torres.fabiana2021@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,5 +361,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260710/f239c9701fe624d3cd6f2d4f9c7b9c57.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:59"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

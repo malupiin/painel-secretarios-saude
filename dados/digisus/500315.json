@@ -178,7 +178,8 @@
    "prefeito": "RUDI PAETZOLD",
    "data_consulta": "2024-11-07",
    "formato": "exercicio",
-   "data_registro": "2024-11-07"
+   "data_registro": "2024-11-07",
+   "email": "gislenemfarias@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -188,7 +189,8 @@
    "prefeito": "RUDI PAETZOLD",
    "data_consulta": "2024-11-07",
    "formato": "exercicio",
-   "data_registro": "2024-11-07"
+   "data_registro": "2024-11-07",
+   "email": "contabilsapucaia@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -308,7 +310,8 @@
    "prefeito": "NIAGARA PATRICIA GAUTO KRAIEVSKI",
    "data_consulta": "2025-06-02",
    "formato": "exercicio",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "saude@coronelsapucaia.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -374,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "bjoardany@gmail.com"
   }
  ],
  "lidos": [
@@ -416,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500315/ffc2ea62d19aafd8455fc2c81eaf1c0c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:11"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

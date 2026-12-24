@@ -8,7 +8,8 @@
    "prefeito": "JOELTON BERNARDO DA COSTA",
    "data_consulta": "2022-08-01",
    "formato": "exercicio",
-   "data_registro": "2022-08-01"
+   "data_registro": "2022-08-01",
+   "email": "arielle.costa@bmcontabilidade.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -188,7 +189,8 @@
    "prefeito": "MILTON LEMES DE PAULA",
    "data_consulta": "2024-01-16",
    "formato": "exercicio",
-   "data_registro": "2024-01-16"
+   "data_registro": "2024-01-16",
+   "email": "smsaracu@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -308,7 +310,8 @@
    "prefeito": "MILTON LEMES DE PAULA",
    "data_consulta": "2024-06-05",
    "formato": "exercicio",
-   "data_registro": "2024-06-05"
+   "data_registro": "2024-06-05",
+   "email": "clientes@dcmartins.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -472,7 +475,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@aracu.go.gov.br"
   }
  ],
  "lidos": [
@@ -523,5 +527,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520160/faf44dc1b672bd44c0572b4a8a1f0211.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:02"
+ "atualizado_em": "2026-12-24T06:22",
+ "ciclos_com_erro": []
 }

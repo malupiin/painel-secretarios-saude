@@ -238,7 +238,8 @@
    "prefeito": "ADAUTO DANTAS DO AMOR CARDOSO",
    "data_consulta": "2024-05-28",
    "formato": "exercicio",
-   "data_registro": "2024-05-28"
+   "data_registro": "2024-05-28",
+   "email": "contabil4@catconsultoria.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -298,7 +299,8 @@
    "prefeito": "ADAUTO DANTAS DO AMOR CARDOSO",
    "data_consulta": "2025-01-16",
    "formato": "periodo",
-   "data_registro": "2025-01-16"
+   "data_registro": "2025-01-16",
+   "email": "andreacarlapsi@outlook.com"
   },
   {
    "documento": "RAG 2025",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil4@catconsultoria.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -435,5 +438,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280630/f2bf154bc2a39d4a491a3184ad041428.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:39"
+ "atualizado_em": "2026-12-24T07:35",
+ "ciclos_com_erro": []
 }

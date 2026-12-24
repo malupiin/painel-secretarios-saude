@@ -128,7 +128,8 @@
    "prefeito": "FLÁVIO XAVIER DE LIMA ZANROSSO",
    "data_consulta": "2024-04-22",
    "formato": "exercicio",
-   "data_registro": "2024-04-22"
+   "data_registro": "2024-04-22",
+   "email": "saudetmz2017@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudetmz2017@gmail.com"
   }
  ],
  "lidos": [
@@ -373,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412780/f560ec13eddf95612e52a1be7bb548cf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:09"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

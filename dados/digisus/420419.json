@@ -8,7 +8,8 @@
    "prefeito": "MARLI GORETTI KAMMERS",
    "data_consulta": "2022-07-21",
    "formato": "exercicio",
-   "data_registro": "2022-07-21"
+   "data_registro": "2022-07-21",
+   "email": "fazenda@chapadaodolageado.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -178,7 +179,8 @@
    "prefeito": "ABEL DA SILVA",
    "data_consulta": "2024-11-13",
    "formato": "exercicio",
-   "data_registro": "2024-11-13"
+   "data_registro": "2024-11-13",
+   "email": "fazenda@chapadaodolageado.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -218,7 +220,8 @@
    "prefeito": "ABEL DA SILVA",
    "data_consulta": "2025-06-11",
    "formato": "exercicio",
-   "data_registro": "2025-06-11"
+   "data_registro": "2025-06-11",
+   "email": "fazenda@chapadaodolageado.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -316,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fazenda@chapadaodolageado.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +370,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420419/f8d3195d6073f3502cb4ba8ce75cddc9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:12"
+ "atualizado_em": "2026-12-24T06:46",
+ "ciclos_com_erro": []
 }

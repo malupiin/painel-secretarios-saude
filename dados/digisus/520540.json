@@ -188,7 +188,8 @@
    "prefeito": "EDMARIO DE CASTRO BARBOSA",
    "data_consulta": "2024-12-16",
    "formato": "periodo",
-   "data_registro": "2024-12-16"
+   "data_registro": "2024-12-16",
+   "email": "saude@ceres.go.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ceres.go.gov.br"
   }
  ],
  "lidos": [
@@ -336,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520540/f99b8c774c26d7fb437ee78acd0495bf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:00"
+ "atualizado_em": "2026-12-24T06:27",
+ "ciclos_com_erro": []
 }

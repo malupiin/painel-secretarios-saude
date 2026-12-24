@@ -8,7 +8,8 @@
    "prefeito": "JUSENE CONSOLADORA PERUZZO",
    "data_consulta": "2022-06-15",
    "formato": "exercicio",
-   "data_registro": "2022-06-15"
+   "data_registro": "2022-06-15",
+   "email": "gabinetestacecilia@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -198,7 +199,8 @@
    "prefeito": "JO¿O SIRINEU PELISSARO",
    "data_consulta": "2024-08-23",
    "formato": "exercicio",
-   "data_registro": "2024-08-23"
+   "data_registro": "2024-08-23",
+   "email": "melapegorarosilvestri@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -262,7 +264,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gestor.saude@santaceciliadosul.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "prefeitura@santaceciliadosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -384,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431673/e73dc1ed212d141e7a2a7dae0ba4373c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:12"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

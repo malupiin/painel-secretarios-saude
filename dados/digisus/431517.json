@@ -168,7 +168,8 @@
    "prefeito": "ITAMAR ANTONIO GIRARDI",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "contabilidade@protasioalves.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@protasioalves.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431517/fa6f43e3f59f1a1889e33f5261fb13e2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

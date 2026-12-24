@@ -88,7 +88,8 @@
    "prefeito": "ERNESTO VALIM BOEIRA",
    "data_consulta": "2024-02-06",
    "formato": "exercicio",
-   "data_registro": "2024-02-06"
+   "data_registro": "2024-02-06",
+   "email": "fazenda@saojosedosausentes.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete@saojosedosausentes.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@saojosedosausentes.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431862/f850dcbb437fc339c5e6de5e312381ca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:08"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

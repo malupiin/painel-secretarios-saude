@@ -248,7 +248,8 @@
    "prefeito": "JOAO PAULO TRAVASSOS RADDI",
    "data_consulta": "2025-05-26",
    "formato": "periodo",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "minsao_1@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "minsao_1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -369,5 +371,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412610/e31855b1afa31420de9df88222e0140e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:41"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

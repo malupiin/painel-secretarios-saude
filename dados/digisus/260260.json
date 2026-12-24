@@ -8,7 +8,8 @@
    "prefeito": "HILARIO PAULO DA SILVA",
    "data_consulta": "2022-07-04",
    "formato": "exercicio",
-   "data_registro": "2022-07-04"
+   "data_registro": "2022-07-04",
+   "email": "jose_edson@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -468,7 +469,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "atendimento@cetecpublica.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -530,5 +532,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260260/fa4ec73fafca97332e8c80bd76fbabb2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:21"
+ "atualizado_em": "2026-12-24T07:48",
+ "ciclos_com_erro": []
 }

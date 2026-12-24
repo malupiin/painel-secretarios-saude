@@ -232,7 +232,8 @@
    "prefeito": "FRANCIEUDO DO NASCIMENTO CARVALHO",
    "data_consulta": "2025-04-04",
    "formato": "periodo",
-   "data_registro": "2025-04-04"
+   "data_registro": "2025-04-04",
+   "email": "raymundo_sousa@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "aricontabilidade@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220177/fa49da3254cc3d2b55f9fb7c0c1122d5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:55"
+ "atualizado_em": "2026-12-24T08:42",
+ "ciclos_com_erro": []
 }

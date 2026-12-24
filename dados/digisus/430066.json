@@ -148,7 +148,8 @@
    "prefeito": "SERGIO CARLOS MORETTI",
    "data_consulta": "2024-12-06",
    "formato": "exercicio",
-   "data_registro": "2024-12-06"
+   "data_registro": "2024-12-06",
+   "email": "saude@andredarocha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@andredarocha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430066/f4a30a0f81dc551fc88a73186dd5439c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:27"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

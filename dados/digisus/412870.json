@@ -66,7 +66,8 @@
    "prefeito": "MARCIANO VOTTRI",
    "data_consulta": "2024-07-03",
    "formato": "exercicio",
-   "data_registro": "2024-07-03"
+   "data_registro": "2024-07-03",
+   "email": "jo_martarello@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -86,7 +87,8 @@
    "prefeito": "MARCIANO VOTTRI",
    "data_consulta": "2024-07-04",
    "formato": "exercicio",
-   "data_registro": "2024-07-04"
+   "data_registro": "2024-07-04",
+   "email": "vilsonforgiarini@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -110,7 +112,8 @@
    "periodo_ref": [
     "2024-05-01",
     "2024-07-31"
-   ]
+   ],
+   "email": "contabilidade@vitorino.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -194,7 +197,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "ronaldosilveirafilho@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -334,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "administracaosaude@vitorino.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,5 +386,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412870/ea7be705b87106fdb413335e42e34728.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:18"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

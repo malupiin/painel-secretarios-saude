@@ -228,7 +228,8 @@
    "prefeito": "RENATO BECKER",
    "data_consulta": "2024-10-03",
    "formato": "exercicio",
-   "data_registro": "2024-10-03"
+   "data_registro": "2024-10-03",
+   "email": "saude.ernestina@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -248,7 +249,8 @@
    "prefeito": "RENATO BECKER",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "gabinete@pmernestina.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -258,7 +260,8 @@
    "prefeito": "ODIR JOAO BOEHM",
    "data_consulta": "2025-04-29",
    "formato": "periodo",
-   "data_registro": "2025-04-29"
+   "data_registro": "2025-04-29",
+   "email": "contabilidade@pmernestina.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -342,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ernestina.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430705/ed5112408b20ae9c0ee006c460723e22.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:50"
+ "atualizado_em": "2026-12-24T06:30",
+ "ciclos_com_erro": []
 }

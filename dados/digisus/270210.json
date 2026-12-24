@@ -18,7 +18,8 @@
    "prefeito": "MANUILSON ANDRADE SANTOS",
    "data_consulta": "2024-03-27",
    "formato": "exercicio",
-   "data_registro": "2024-03-27"
+   "data_registro": "2024-03-27",
+   "email": "caio_melo1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -92,7 +93,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "elisprazinho@hotmail.com"
   }
  ],
  "lidos": [
@@ -107,5 +109,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270210/a6575402d1257e3a5a9c2c51e92fd684.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:04"
+ "atualizado_em": "2026-12-24T08:26",
+ "ciclos_com_erro": []
 }

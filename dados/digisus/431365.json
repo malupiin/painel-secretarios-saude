@@ -158,7 +158,8 @@
    "prefeito": "MAURICIO DA SILVA MUNIZ",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "saudepalamres@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -188,7 +189,8 @@
    "prefeito": "MAURICIO DA SILVA MUNIZ",
    "data_consulta": "2025-02-25",
    "formato": "exercicio",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "saudepalmares@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -330,7 +332,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gaby-avila_@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -381,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431365/eb5b091cf59473c378de9d27e91fb49b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:57"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

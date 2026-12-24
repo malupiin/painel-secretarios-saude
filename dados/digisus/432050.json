@@ -88,7 +88,8 @@
    "prefeito": "EDSON LUIZ ROSSATTO",
    "data_consulta": "2023-10-19",
    "formato": "exercicio",
-   "data_registro": "2023-10-19"
+   "data_registro": "2023-10-19",
+   "email": "milton@dgnet.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "EDSON LUIZ ROSSATTO",
    "data_consulta": "2024-07-19",
    "formato": "exercicio",
-   "data_registro": "2024-07-19"
+   "data_registro": "2024-07-19",
+   "email": "daniel.zimmermann@sertao.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "cibeli.casanova@sertao.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -370,7 +373,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeito@sertao.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -425,5 +429,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432050/f5e1efa414784b5ab647533d6056553b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:20"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

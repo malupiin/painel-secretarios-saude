@@ -178,7 +178,8 @@
    "prefeito": "GUSTAVO PEUKERT STOLTE",
    "data_consulta": "2025-02-04",
    "formato": "exercicio",
-   "data_registro": "2025-02-04"
+   "data_registro": "2025-02-04",
+   "email": "adilson@pm15nov.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude15nov@hotmail.com"
   }
  ],
  "lidos": [
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431535/faa8cd2f1783740cb93bfa4b090a0ca4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:43"
+ "atualizado_em": "2026-12-24T06:29",
+ "ciclos_com_erro": []
 }

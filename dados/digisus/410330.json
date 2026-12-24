@@ -8,7 +8,8 @@
    "prefeito": "ADILSON LUCCHETTI",
    "data_consulta": "2022-06-14",
    "formato": "exercicio",
-   "data_registro": "2022-06-14"
+   "data_registro": "2022-06-14",
+   "email": "psborraz@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -198,7 +199,8 @@
    "prefeito": "DALTON FERNANDES MOREIRA",
    "data_consulta": "2025-03-25",
    "formato": "periodo",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "marcosmartelim@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "psborraz@hotmail.com"
   }
  ],
  "lidos": [
@@ -385,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410330/fea328cc96d7e9a004de8431ee1b05fb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:27"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

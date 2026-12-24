@@ -208,7 +208,8 @@
    "prefeito": "MARCIO JOSE BRANCO DE ANDRADE",
    "data_consulta": "2025-05-26",
    "formato": "periodo",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "contabilidade@painel.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@painel.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421189/fc776e509be9235500be36add4aa450b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:25"
+ "atualizado_em": "2026-12-24T06:34",
+ "ciclos_com_erro": []
 }

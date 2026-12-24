@@ -216,7 +216,8 @@
    "prefeito": "MARCO ANTONIO SANA",
    "data_consulta": "2025-05-09",
    "formato": "periodo",
-   "data_registro": "2025-05-09"
+   "data_registro": "2025-05-09",
+   "email": "saude@ipirangadosul.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ipirangadosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -348,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431046/e3bfa46c6d691341cf5512b391078c59.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:33"
+ "atualizado_em": "2026-12-24T08:00",
+ "ciclos_com_erro": []
 }

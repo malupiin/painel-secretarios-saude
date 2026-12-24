@@ -116,7 +116,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "livianascimento79@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -131,6 +132,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/e61e9fa15d88370219512544588086cb.pdf",
+   "secretario": "LUANA BRITO CARDOSO",
+   "prefeito": "MARIA BAITINGA DE SANTANA",
+   "email": "luanasmsteolandia@gmail.com",
+   "data_consulta": "2026-11-05",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -143,8 +159,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/4ca0de7eb2cad2b8657cd4c1a18d5a82.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/6483a95439ac6f5feb77830bd9d6ed2f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/bee888efadbeb371fd1f62bbcf07c03b.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/e3fc8010e981d2d89e6e44f13cbda4d5.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/e3fc8010e981d2d89e6e44f13cbda4d5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293160/e61e9fa15d88370219512544588086cb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:24"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

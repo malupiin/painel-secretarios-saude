@@ -108,7 +108,8 @@
    "prefeito": "MELQUIADES TAVIAN JUNIOR",
    "data_consulta": "2023-12-18",
    "formato": "exercicio",
-   "data_registro": "2023-12-18"
+   "data_registro": "2023-12-18",
+   "email": "saudecentenario@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -382,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudecentenariodosul@gmail.com"
   }
  ],
  "lidos": [
@@ -424,5 +426,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410510/fc590c4f96e9ad235c7a6c2745ce4005.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:11"
+ "atualizado_em": "2026-12-24T08:20",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "MAURO RUI HEISLER",
    "data_consulta": "2022-05-19",
    "formato": "exercicio",
-   "data_registro": "2022-05-19"
+   "data_registro": "2022-05-19",
+   "email": "saudebrasnorte-mt@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -118,7 +119,8 @@
    "prefeito": "EDELO MARCELO FERRARI",
    "data_consulta": "2023-09-20",
    "formato": "exercicio",
-   "data_registro": "2023-09-20"
+   "data_registro": "2023-09-20",
+   "email": "jandilene-@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "jandilene-@hotmail.com"
   }
  ],
  "lidos": [
@@ -388,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510190/f4c9f203d70eb03c03c2cd95bf760f73.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:28"
+ "atualizado_em": "2026-12-24T06:23",
+ "ciclos_com_erro": []
 }

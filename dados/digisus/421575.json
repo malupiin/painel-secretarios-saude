@@ -88,7 +88,8 @@
    "prefeito": "DALVIR LUIZ LUDWIG",
    "data_consulta": "2023-11-16",
    "formato": "exercicio",
-   "data_registro": "2023-11-16"
+   "data_registro": "2023-11-16",
+   "email": "saude@saobernardino.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "DALVIR LUIZ LUDWIG",
    "data_consulta": "2024-08-13",
    "formato": "exercicio",
-   "data_registro": "2024-08-13"
+   "data_registro": "2024-08-13",
+   "email": "saude@saobernardino.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -250,7 +252,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@saobernardino.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -306,7 +309,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@saobernardino.sc.gov.br"
   }
  ],
  "lidos": [
@@ -340,5 +344,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421575/fcb6d3e5ad1574d1efe611b0272d5537.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:11"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

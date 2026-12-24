@@ -208,7 +208,8 @@
    "prefeito": "LEANDRO DANTAS DE JESUS COSTA",
    "data_consulta": "2025-03-30",
    "formato": "periodo",
-   "data_registro": "2025-03-30"
+   "data_registro": "2025-03-30",
+   "email": "islaine.berla20@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "secretariadesaude@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -502,7 +504,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secretariadesaude.crisopolis@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -569,5 +572,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290960/fd32ac9d134fc0f87a94277b95d43d02.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:59"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

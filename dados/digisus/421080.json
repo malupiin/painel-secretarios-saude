@@ -148,7 +148,8 @@
    "prefeito": "EDER MATTOS",
    "data_consulta": "2025-03-28",
    "formato": "periodo",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "prefeitura@meleiro.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -188,7 +189,8 @@
    "prefeito": "EDER MATTOS",
    "data_consulta": "2025-03-31",
    "formato": "periodo",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "secretariadesaude@meleiro.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@meleiro.sc.gov.br"
   }
  ],
  "lidos": [
@@ -359,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421080/ef7eeb9780e6b9c67899343fb6c33248.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:42"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

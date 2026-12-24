@@ -228,7 +228,8 @@
    "prefeito": "ROGERIO APARECIDO BERNARDO",
    "data_consulta": "2025-06-09",
    "formato": "exercicio",
-   "data_registro": "2025-06-09"
+   "data_registro": "2025-06-09",
+   "email": "nisaude@angulo.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -432,7 +433,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "nisaude@angulo.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -494,5 +496,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410115/fb4d888b35508c2307da5eba4d4585cd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:00"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

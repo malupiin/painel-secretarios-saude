@@ -8,7 +8,8 @@
    "prefeito": "ANTONIO MARIO DAMASCENO",
    "data_consulta": "2023-01-30",
    "formato": "exercicio",
-   "data_registro": "2023-01-30"
+   "data_registro": "2023-01-30",
+   "email": "consolassessoria@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "andreia_7@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,5 +450,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291490/f03c14c727353562976a529fb707045d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:26"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

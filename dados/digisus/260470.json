@@ -8,7 +8,8 @@
    "prefeito": "EDIMILSON DA BAHIA DE LIMA GOMES",
    "data_consulta": "2022-06-06",
    "formato": "exercicio",
-   "data_registro": "2022-06-06"
+   "data_registro": "2022-06-06",
+   "email": "jordalinoneto@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -180,7 +181,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "jordalinoneto@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "acrettyadm@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -338,5 +341,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260470/f34dfe88d13028ed9f57b3e9746df98c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:20"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

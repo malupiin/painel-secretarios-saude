@@ -28,7 +28,8 @@
    "prefeito": "ELIZABETH SILVEIRA SCHMIDT",
    "data_consulta": "2023-04-17",
    "formato": "exercicio",
-   "data_registro": "2023-04-17"
+   "data_registro": "2023-04-17",
+   "email": "smspmpg@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "smspmpg@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smspmpg@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -341,5 +344,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411990/e4fab6cb413737c270b982d64891b697.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:00"
+ "atualizado_em": "2026-12-24T06:46",
+ "ciclos_com_erro": []
 }

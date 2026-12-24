@@ -116,7 +116,8 @@
    "prefeito": "JOACY ALVES DOS SANTOS JUNIOR",
    "data_consulta": "2025-05-01",
    "formato": "exercicio",
-   "data_registro": "2025-05-01"
+   "data_registro": "2025-05-01",
+   "email": "saude@jaguaribara.ce.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -186,7 +187,8 @@
    "prefeito": "JOACY ALVES DOS SANTOS JUNIOR",
    "data_consulta": "2025-05-31",
    "formato": "exercicio",
-   "data_registro": "2025-05-31"
+   "data_registro": "2025-05-31",
+   "email": "iteseltda@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "anaoliveiraneta@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -407,5 +410,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230680/e9d5bf147e881a37b383cb64da2913d6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:55"
+ "atualizado_em": "2026-12-24T08:42",
+ "ciclos_com_erro": []
 }

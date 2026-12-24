@@ -88,7 +88,8 @@
    "prefeito": "WILSON PAES CARDOSO",
    "data_consulta": "2023-10-27",
    "formato": "exercicio",
-   "data_registro": "2023-10-27"
+   "data_registro": "2023-10-27",
+   "email": "smsandarai@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "WILSON PAES CARDOSO",
    "data_consulta": "2025-01-22",
    "formato": "exercicio",
-   "data_registro": "2025-01-22"
+   "data_registro": "2025-01-22",
+   "email": "smsandarai@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -357,6 +359,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/616e644c605d86093cbacf3fc0cd3c80.pdf",
+   "secretario": "GLEICA PEREIRA CHAVES DOS ANJOS",
+   "prefeito": "WILSON PAES CARDOSO",
+   "email": "smsandarai@gmail.com",
+   "data_consulta": "2026-05-08",
+   "formato": "periodo",
+   "data_registro": "2026-05-08",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -378,6 +395,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/336809dabbf5b261cbc9d884c777e1a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/50982a50ad04f0d369cb25d511e6ece3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/519a39892b0ad5556f861913afe462b9.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/616e644c605d86093cbacf3fc0cd3c80.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/65c08e250dfc62c356b4553bea09a711.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/67d7828dad50616e9c7098cd0ec5e942.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/7663e29804d7c1d7428b1266990eac23.pdf",
@@ -395,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290130/fdb586daa93972a85d83d7596970ae8d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:00"
+ "atualizado_em": "2026-12-24T06:54",
+ "ciclos_com_erro": []
 }

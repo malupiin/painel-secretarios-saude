@@ -8,7 +8,8 @@
    "prefeito": "TEREZINHA GUEDES CARRARA",
    "data_consulta": "2022-07-29",
    "formato": "exercicio",
-   "data_registro": "2022-07-29"
+   "data_registro": "2022-07-29",
+   "email": "luiz.nsh@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -118,7 +119,8 @@
    "prefeito": "PAULINHO BORTOLINI",
    "data_consulta": "2023-10-19",
    "formato": "exercicio",
-   "data_registro": "2023-10-19"
+   "data_registro": "2023-10-19",
+   "email": "julianalorca85@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -371,6 +373,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/30a91217cd34d5ab8027254bb5cffbc2.pdf",
+   "secretario": "DIEME BARBOSA ARAUJO ANDRE FOGO",
+   "prefeito": "PAULINHO BORTOLINI",
+   "email": "diemefogo@gmail.com",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -392,6 +409,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/22212493a45b212e9bb4a35bd19dcae9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/25d96d0aa52c18997611bfd08cac423a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/264d9249eed8230226a24e2cc16a85f8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/30a91217cd34d5ab8027254bb5cffbc2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/3524f8de5afe330c16cb4859314f8b6c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/3d8635f4c14f0b1ada4f4467acba3796.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/4541682afaea61fe966653ee27e5c2f8.pdf",
@@ -412,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510619/ffd9cd37e4dcd2d86523505ecb4e4a01.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:09"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

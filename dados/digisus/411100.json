@@ -108,7 +108,8 @@
    "prefeito": "M¿NICA CRISTINA ZAMBON HOLZMANN",
    "data_consulta": "2023-11-23",
    "formato": "exercicio",
-   "data_registro": "2023-11-23"
+   "data_registro": "2023-11-23",
+   "email": "gabinete@itambaraca.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "M¿NICA CRISTINA ZAMBON HOLZMANN",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "saude@itambaraca.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -288,7 +290,8 @@
    "prefeito": "AMARILDO TOSTES",
    "data_consulta": "2025-07-04",
    "formato": "periodo",
-   "data_registro": "2025-07-04"
+   "data_registro": "2025-07-04",
+   "email": "saude@itambaraca.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -368,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@itambaraca.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411100/ef59b3ae6a89d9173dab94b132d682bd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:16"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

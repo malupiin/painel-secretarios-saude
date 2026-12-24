@@ -18,7 +18,8 @@
    "prefeito": "PAULO RICARDO SALERNO",
    "data_consulta": "2022-09-15",
    "formato": "periodo",
-   "data_registro": "2022-09-15"
+   "data_registro": "2022-09-15",
+   "email": "saude@restingaseca.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "PAULO RICARDO SALERNO",
    "data_consulta": "2024-09-24",
    "formato": "exercicio",
-   "data_registro": "2024-09-24"
+   "data_registro": "2024-09-24",
+   "email": "nortonsoares15@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -198,7 +200,8 @@
    "prefeito": "VILMAR JOAO FOLETTO",
    "data_consulta": "2025-02-25",
    "formato": "exercicio",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "saude@restingaseca.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -250,7 +253,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@restingaseca.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -334,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.adm2@restingaseca.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431550/cfd74e949f4fddc6eb393d564c3cb1f6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:51"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

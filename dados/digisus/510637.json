@@ -8,7 +8,8 @@
    "prefeito": "NELSON ANTONIO ORLATO",
    "data_consulta": "2023-03-28",
    "formato": "exercicio",
-   "data_registro": "2023-03-28"
+   "data_registro": "2023-03-28",
+   "email": "biovivimed@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -38,7 +39,8 @@
    "prefeito": "IRACI FERREIRA DE SOUZA",
    "data_consulta": "2023-03-29",
    "formato": "exercicio",
-   "data_registro": "2023-03-29"
+   "data_registro": "2023-03-29",
+   "email": "karinegga@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jedamacena@hotmail.com"
   }
  ],
  "lidos": [
@@ -314,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510637/ee37c22037142e7952d863a8392f2f10.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:13"
+ "atualizado_em": "2026-12-24T07:54",
+ "ciclos_com_erro": []
 }

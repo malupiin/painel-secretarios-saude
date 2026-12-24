@@ -128,7 +128,8 @@
    "prefeito": "NELSON CINTRA RIBEIRO",
    "data_consulta": "2024-08-19",
    "formato": "exercicio",
-   "data_registro": "2024-08-19"
+   "data_registro": "2024-08-19",
+   "email": "moacirgomidez@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "andrearacastro@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -362,7 +364,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ritapadilha123@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500690/f611df1a2c33df08601317dc599ac414.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:37"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

@@ -158,7 +158,8 @@
    "prefeito": "LUIZ CARLOS BENEDETTE",
    "data_consulta": "2024-07-09",
    "formato": "periodo",
-   "data_registro": "2024-07-09"
+   "data_registro": "2024-07-09",
+   "email": "marilia.dp@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cleitonrael.saude@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -347,5 +349,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431344/eed397d678f902d7bfd615135530ccf8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:01"
+ "atualizado_em": "2026-12-24T08:03",
+ "ciclos_com_erro": []
 }

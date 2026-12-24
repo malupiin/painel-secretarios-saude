@@ -128,7 +128,8 @@
    "prefeito": "LUZIA ILIANE VACARIN",
    "data_consulta": "2024-09-09",
    "formato": "exercicio",
-   "data_registro": "2024-09-09"
+   "data_registro": "2024-09-09",
+   "email": "contabilidade@cunhapora.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@cunhapora.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -358,5 +360,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420470/fe70099387254d921affccc314159e05.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:08"
+ "atualizado_em": "2026-12-24T06:48",
+ "ciclos_com_erro": []
 }

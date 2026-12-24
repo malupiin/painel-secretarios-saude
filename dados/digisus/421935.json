@@ -88,7 +88,8 @@
    "prefeito": "BENTO FRANCISCO SILVY",
    "data_consulta": "2024-03-21",
    "formato": "exercicio",
-   "data_registro": "2024-03-21"
+   "data_registro": "2024-03-21",
+   "email": "saude@vitormeireles.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -198,7 +199,8 @@
    "prefeito": "BENTO FRANCISCO SILVY",
    "data_consulta": "2025-05-12",
    "formato": "exercicio",
-   "data_registro": "2025-05-12"
+   "data_registro": "2025-05-12",
+   "email": "saude@vitormeireles.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@vitormeireles.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421935/fa8e63ed0b46b689f242ef634156273e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:36"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

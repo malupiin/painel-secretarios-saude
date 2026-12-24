@@ -178,7 +178,8 @@
    "prefeito": "JOSE PAULO MENEGHINE",
    "data_consulta": "2024-06-18",
    "formato": "exercicio",
-   "data_registro": "2024-06-18"
+   "data_registro": "2024-06-18",
+   "email": "saude@pmei.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +189,8 @@
    "prefeito": "JOSE PAULO MENEGHINE",
    "data_consulta": "2025-02-09",
    "formato": "exercicio",
-   "data_registro": "2025-02-09"
+   "data_registro": "2025-02-09",
+   "email": "walquiria@pmei.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -337,6 +339,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/27b51713faa831c7763ca817355047d3.pdf",
+   "secretario": "LAWRENCE UGGERI PIZETTA",
+   "prefeito": "BRASIL ANTONIO SARTORI",
+   "email": "saude@pmei.rs.gov.br",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -350,6 +367,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430693/db9f2ee946e789db7e1498c55e661d22.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/00052c895dca6f922b9ebb55f44a091a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/129a4010c9cd66828ad8844a14a7ca56.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/27b51713faa831c7763ca817355047d3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/2846eff9a0a80c058cdf0d70ab556acd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/440f1af4575384ce91ebf8e18cbb369e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/452db1dd6b2b900bd5d11cec62b44244.pdf",
@@ -373,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430693/fc574380b1c989ad914f6c24059a9726.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:21"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

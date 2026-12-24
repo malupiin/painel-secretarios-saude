@@ -98,7 +98,8 @@
    "prefeito": "JOSSIMAR JOSÉ FERNANDES",
    "data_consulta": "2024-12-20",
    "formato": "exercicio",
-   "data_registro": "2024-12-20"
+   "data_registro": "2024-12-20",
+   "email": "sms_nortelandia@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -128,7 +129,8 @@
    "prefeito": "JOSSIMAR JOSÉ FERNANDES",
    "data_consulta": "2025-01-15",
    "formato": "periodo",
-   "data_registro": "2025-01-15"
+   "data_registro": "2025-01-15",
+   "email": "sms_nortelandia@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -208,7 +210,8 @@
    "prefeito": "JOSSIMAR JOSÉ FERNANDES",
    "data_consulta": "2025-02-12",
    "formato": "exercicio",
-   "data_registro": "2025-02-12"
+   "data_registro": "2025-02-12",
+   "email": "rhfinanceiro@nortelandia.mt.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rhfinanceiro@nortelandia.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -442,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510600/fae250b118986b8e35f5853f3ee36b35.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:33"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

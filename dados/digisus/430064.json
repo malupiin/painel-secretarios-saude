@@ -98,7 +98,8 @@
    "prefeito": "JADIR JOSÉ KOVALESKI",
    "data_consulta": "2024-01-19",
    "formato": "exercicio",
-   "data_registro": "2024-01-19"
+   "data_registro": "2024-01-19",
+   "email": "contabametista@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -168,7 +169,8 @@
    "prefeito": "JADIR JOSÉ KOVALESKI",
    "data_consulta": "2025-07-03",
    "formato": "periodo",
-   "data_registro": "2025-07-03"
+   "data_registro": "2025-07-03",
+   "email": "contabametista@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -178,7 +180,8 @@
    "prefeito": "GILMAR DA SILVA",
    "data_consulta": "2025-07-04",
    "formato": "periodo",
-   "data_registro": "2025-07-04"
+   "data_registro": "2025-07-04",
+   "email": "contabilidade@ametistadosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -304,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabametista@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -352,5 +356,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430064/e72d6738ad6bd22707ec78378966389c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:56"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

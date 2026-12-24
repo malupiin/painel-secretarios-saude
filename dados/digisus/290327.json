@@ -218,7 +218,8 @@
    "prefeito": "JOSÉ JAILSON LIMA FERREIRA",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "rhavenna.nutri@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -368,7 +369,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariadesaudebarrocas2025@gmail.com"
   }
  ],
  "lidos": [
@@ -407,5 +409,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290327/f09304b672e9f9a4a3e1de8e5a64c411.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:31"
+ "atualizado_em": "2026-12-24T07:48",
+ "ciclos_com_erro": []
 }

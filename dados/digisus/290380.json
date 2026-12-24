@@ -337,6 +337,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/ab87c91620694c503175548d5291d566.pdf",
+   "secretario": "UILSON GUSTAVO MENDES MACEDO",
+   "prefeito": "SAVIO BULCAO DOS SANTOS",
+   "email": "saudepmbvt@gmail.com",
+   "data_consulta": "2026-10-19",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -364,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/8acda05ffbf7dcb2a81ff8e245207f87.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/a1de03c5414621ce5a508f0b8defff53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/aa621bed8b6a7c633d1f81f1b87da9a6.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/ab87c91620694c503175548d5291d566.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/b1621e37dd635d548098a098af7f91de.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/bd07ff9e81077459d539c50022a10979.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/bfaeb70c11312c6755f79d0d6d6946a7.pdf",
@@ -373,5 +389,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290380/edd669bdd3154006dfb9d537c90ec949.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:35"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

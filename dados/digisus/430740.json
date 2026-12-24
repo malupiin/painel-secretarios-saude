@@ -28,7 +28,8 @@
    "prefeito": "JO¿O HERMENEGILDO PEREIRA",
    "data_consulta": "2023-03-26",
    "formato": "periodo",
-   "data_registro": "2023-03-26"
+   "data_registro": "2023-03-26",
+   "email": "saude@esmeraldars.net"
   },
   {
    "documento": "3º RDQA 2023",
@@ -48,7 +49,8 @@
    "prefeito": "JO¿O HERMENEGILDO PEREIRA",
    "data_consulta": "2023-06-21",
    "formato": "exercicio",
-   "data_registro": "2023-06-21"
+   "data_registro": "2023-06-21",
+   "email": "marciareginascopelli@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -178,7 +180,8 @@
    "prefeito": "JO¿O HERMENEGILDO PEREIRA",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "saude@esmeraldars.net"
   },
   {
    "documento": "3º RDQA 2025",
@@ -304,7 +307,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@esmeraldars.net"
   },
   {
    "documento": "2º RDQA 2026",
@@ -354,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430740/e76d7b9fc000277a30ed34122fbe45a1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:14"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

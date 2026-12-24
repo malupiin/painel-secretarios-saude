@@ -238,7 +238,8 @@
    "prefeito": "CARLOS ALBERTO BOHN",
    "data_consulta": "2024-07-22",
    "formato": "exercicio",
-   "data_registro": "2024-07-22"
+   "data_registro": "2024-07-22",
+   "email": "controleinterno@matoleitao-rs.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -278,7 +279,8 @@
    "prefeito": "CARLOS ALBERTO BOHN",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "controleinterno@matoleitao-rs.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -446,7 +448,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tesouraria@matoleitao-rs.com.br"
   }
  ],
  "lidos": [
@@ -494,5 +497,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431215/dd6caeafd7f193c523f194dfd0f0038f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:43"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

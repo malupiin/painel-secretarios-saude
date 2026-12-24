@@ -48,7 +48,8 @@
    "prefeito": "OSMAR FRONER DE MELLO",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "secsaude@chapadadosguimaraes.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -195,6 +196,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-24",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/0690612e21008a646c52f812f702f873.pdf",
+   "secretario": "DJENANE SOARES DA SILVA",
+   "prefeito": "OSMAR FRONER DE MELLO",
+   "email": "secsaude@chapadadosguimaraes.mt.gov.br",
+   "data_consulta": "2026-05-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -203,6 +219,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510300/a9e4cec54ba600c92ef524b4c04b7d89.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510300/f16ef3f3944e3f5dc460dc6c2b7bba84.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/05b90537fc1f02863c7c59bd92ade11a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/0690612e21008a646c52f812f702f873.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/1bc1e7b4323bdb24a03482cf029d12f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/4fa32255fe839fa70da6aad5b079b8de.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/5389e2389babd671f260a3e529a0624c.pdf",
@@ -218,5 +235,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510300/f88ae056a3a6569ed9a606b0b25082ce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:56"
+ "atualizado_em": "2026-12-24T07:06",
+ "ciclos_com_erro": []
 }

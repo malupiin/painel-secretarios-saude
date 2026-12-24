@@ -28,7 +28,8 @@
    "prefeito": "JOSE FREITAS DE SANTANA JUNIOR",
    "data_consulta": "2024-03-07",
    "formato": "exercicio",
-   "data_registro": "2024-03-07"
+   "data_registro": "2024-03-07",
+   "email": "saudelc@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -48,7 +49,8 @@
    "prefeito": "JOSE FREITAS DE SANTANA JUNIOR",
    "data_consulta": "2024-11-21",
    "formato": "exercicio",
-   "data_registro": "2024-11-21"
+   "data_registro": "2024-11-21",
+   "email": "gaby_smoraes@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -156,7 +158,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "leo-caetite@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -190,5 +193,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291870/f1887d084256fbcaca3fcafa86e0300d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:53"
+ "atualizado_em": "2026-12-24T07:05",
+ "ciclos_com_erro": []
 }

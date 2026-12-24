@@ -200,7 +200,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@figueirao.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@figueirao.ms.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -298,7 +300,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financas@figueirao.ms.gov.br"
   }
  ],
  "lidos": [
@@ -330,5 +333,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500390/e615ace4732595896b2e7dadaf473324.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:23"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

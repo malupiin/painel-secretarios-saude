@@ -218,7 +218,8 @@
    "prefeito": "VALDECIR BIASEBETTI",
    "data_consulta": "2025-04-16",
    "formato": "exercicio",
-   "data_registro": "2025-04-16"
+   "data_registro": "2025-04-16",
+   "email": "alacesarabreu@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -410,7 +411,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financas@pinhao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -467,5 +469,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411930/fc2534ead547e5ba87500953ecf8a156.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:45"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

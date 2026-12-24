@@ -108,7 +108,8 @@
    "prefeito": "RUDI MIGUEL SANDER",
    "data_consulta": "2023-08-01",
    "formato": "exercicio",
-   "data_registro": "2023-08-01"
+   "data_registro": "2023-08-01",
+   "email": "contabil@saocarlos.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "RUDI MIGUEL SANDER",
    "data_consulta": "2024-10-17",
    "formato": "exercicio",
-   "data_registro": "2024-10-17"
+   "data_registro": "2024-10-17",
+   "email": "contabil@saocarlos.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -258,7 +260,8 @@
    "prefeito": "RUDI MIGUEL SANDER",
    "data_consulta": "2024-12-19",
    "formato": "exercicio",
-   "data_registro": "2024-12-19"
+   "data_registro": "2024-12-19",
+   "email": "contabil@saocarlos.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -450,7 +453,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@saocarlos.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -511,5 +515,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421600/f1e53373e0c2ca18433df01a3c33e25b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:18"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

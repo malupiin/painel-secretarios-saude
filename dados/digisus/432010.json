@@ -68,7 +68,8 @@
    "prefeito": "NILTON DEBASTIANI",
    "data_consulta": "2023-10-17",
    "formato": "exercicio",
-   "data_registro": "2023-10-17"
+   "data_registro": "2023-10-17",
+   "email": "contabil1@asarandi.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -158,7 +159,8 @@
    "prefeito": "NILTON DEBASTIANI",
    "data_consulta": "2024-10-03",
    "formato": "exercicio",
-   "data_registro": "2024-10-03"
+   "data_registro": "2024-10-03",
+   "email": "contabil1@sarandi.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -168,7 +170,8 @@
    "prefeito": "NILTON DEBASTIANI",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "contabilidade@sarandi.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil1@sarandi.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +389,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432010/f286aa9e53889094bc83ce555998e448.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:37"
+ "atualizado_em": "2026-12-24T06:29",
+ "ciclos_com_erro": []
 }

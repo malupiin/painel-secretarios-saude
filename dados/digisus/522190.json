@@ -182,7 +182,8 @@
    "prefeito": "RAFAEL PEREIRA MACHADO FRANCO",
    "data_consulta": "2025-06-02",
    "formato": "exercicio",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "vivanesaude21@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -238,7 +239,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edivancontador@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -266,5 +268,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522190/ec92edee62b1a6407e6ea4e5fdfdcb96.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:37"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

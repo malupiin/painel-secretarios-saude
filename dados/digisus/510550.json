@@ -68,7 +68,8 @@
    "prefeito": "JACOB ANDRE BRINGSKEN",
    "data_consulta": "2023-02-13",
    "formato": "exercicio",
-   "data_registro": "2023-02-13"
+   "data_registro": "2023-02-13",
+   "email": "clara-olivo@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "isanaty@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "migueljrvilabela@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510550/f95a99328779f63c5b85223fc5055c80.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:46"
+ "atualizado_em": "2026-12-24T07:54",
+ "ciclos_com_erro": []
 }

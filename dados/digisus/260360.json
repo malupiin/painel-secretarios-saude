@@ -8,7 +8,8 @@
    "prefeito": "TALITA CARDOZO FONSECA",
    "data_consulta": "2023-03-07",
    "formato": "exercicio",
-   "data_registro": "2023-03-07"
+   "data_registro": "2023-03-07",
+   "email": "raynier_feitosa@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contato@rfgestaopublica.com.br"
   }
  ],
  "lidos": [
@@ -331,5 +333,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260360/fc198080800be52e02dc65e787c6be3a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:13"
+ "atualizado_em": "2026-12-24T08:28",
+ "ciclos_com_erro": []
 }

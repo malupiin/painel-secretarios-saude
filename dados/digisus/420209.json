@@ -128,7 +128,8 @@
    "prefeito": "AGNALDO DERESZ",
    "data_consulta": "2024-01-31",
    "formato": "exercicio",
-   "data_registro": "2024-01-31"
+   "data_registro": "2024-01-31",
+   "email": "contabilidade@barrabonita.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@barrabonita.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420209/f931cb1d66b0f613ea3ccea269569ede.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:33"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

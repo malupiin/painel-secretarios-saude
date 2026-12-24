@@ -208,7 +208,8 @@
    "prefeito": "ADRIANO POFFO",
    "data_consulta": "2025-05-06",
    "formato": "exercicio",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "matheus@ibirama.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -218,7 +219,8 @@
    "prefeito": "DUILIO GEHRKE",
    "data_consulta": "2025-06-11",
    "formato": "exercicio",
-   "data_registro": "2025-06-11"
+   "data_registro": "2025-06-11",
+   "email": "marlete.dopke@ibirama.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibirama.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420690/d8a9570544774e9792bc42d44f46b52b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:34"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

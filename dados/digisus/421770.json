@@ -138,7 +138,8 @@
    "prefeito": "GISLANE DIAS DA CUNHA",
    "data_consulta": "2024-03-18",
    "formato": "exercicio",
-   "data_registro": "2024-03-18"
+   "data_registro": "2024-03-18",
+   "email": "saudesombrio@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -262,7 +263,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saudesombrio@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -332,7 +334,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudesombrio@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -405,6 +408,21 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/eb60c8a854feddb401703b2e32c37f5b.pdf",
+   "secretario": "RAFAEL DOS SANTOS SILVA",
+   "prefeito": "GISLANE DIAS DA CUNHA",
+   "email": "saudesombrio@gmail.com",
+   "data_consulta": "2026-06-22",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/07930d4b4a29400d031fcd3a3e4b2461.pdf",
@@ -424,6 +442,21 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/48e3997163b088cc456261f124e43f80.pdf",
    "secretario": "RAFAEL DOS SANTOS SILVA",
    "prefeito": "GISLANE DIAS DA CUNHA",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/5886da5dfd3fbe57ab8e3f39035f58ed.pdf",
+   "secretario": "RAFAEL DOS SANTOS SILVA",
+   "prefeito": "GISLANE DIAS DA CUNHA",
+   "email": "saudesombrio@gmail.com",
    "data_consulta": "2026-09-23",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -451,6 +484,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/4626560810575adf45f0acbb4923e5ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/48e3997163b088cc456261f124e43f80.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/518d44c075bc05e0c5227e03687751bf.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/5886da5dfd3fbe57ab8e3f39035f58ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/5d51744081dbc2ead1151b4c5e0449b3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/67d102291c896836ec611e04c7171965.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/7c092633aa6b33c16ee7e7eb231a86b3.pdf",
@@ -468,11 +502,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/cd255b8f208bff2608fd005aabcb1ac6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/cec9eba0c6b5c2f2a67082df663079c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/d19b625e49e52f57d73f0a42020f906a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/eb60c8a854feddb401703b2e32c37f5b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/ed7f9a8b3b1fd7744d5fa2ce752e0f8d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/ed9e6a8f79571f520717ad990b822d58.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/edf7f6c54097731c6bd1d61ebe3e2a6e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421770/f554fbd713850907fc7689c04e3f2dfa.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:57"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

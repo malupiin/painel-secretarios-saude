@@ -118,7 +118,8 @@
    "prefeito": "CARLOS ANTONIO REIS",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "saudeanahy@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "vilma.mittman@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +402,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410105/fc45c2920a4117decfd619ea9aba3c75.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:29"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

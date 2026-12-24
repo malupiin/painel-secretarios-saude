@@ -158,7 +158,8 @@
    "prefeito": "MARDEN GABRIEL ALVES DE AGUIAR JUNIOR",
    "data_consulta": "2024-06-04",
    "formato": "exercicio",
-   "data_registro": "2024-06-04"
+   "data_registro": "2024-06-04",
+   "email": "contabilidade@trindade.go.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -286,7 +287,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@trindade.go.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -370,7 +372,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@trindade.go.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -425,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522140/f95bf8ad33fce7e4ed8e9084456c6b3c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:26"
+ "atualizado_em": "2026-12-24T07:06",
+ "ciclos_com_erro": []
 }

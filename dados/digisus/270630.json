@@ -148,7 +148,8 @@
    "prefeito": "JULIO CEZAR DA SILVA",
    "data_consulta": "2024-07-23",
    "formato": "periodo",
-   "data_registro": "2024-07-23"
+   "data_registro": "2024-07-23",
+   "email": "janiojbm65@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -168,7 +169,8 @@
    "prefeito": "JULIO CEZAR DA SILVA",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "crrcbalancetes@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "crrcbalancetes@gmail.com"
   }
  ],
  "lidos": [
@@ -277,5 +280,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270630/f0c892d2c5ac4b33faa963330b6514fb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:56"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

@@ -178,7 +178,8 @@
    "prefeito": "CESAR PANINI",
    "data_consulta": "2024-09-23",
    "formato": "exercicio",
-   "data_registro": "2024-09-23"
+   "data_registro": "2024-09-23",
+   "email": "secretariadesaude@witmarsum.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "slpadoin@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -421,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421940/ff53cf1e2cd5657e5400b92212318d3c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:40"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

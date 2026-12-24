@@ -168,7 +168,8 @@
    "prefeito": "CAETANO ALBARELLO",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "saude@palmitinho.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -272,7 +273,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@palmitinho.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -300,7 +302,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "caty.albarello@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -350,5 +353,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431380/eae5cbd783604df76ba67ac5055328f1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:33"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

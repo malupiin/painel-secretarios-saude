@@ -218,7 +218,8 @@
    "prefeito": "NAZARIO RUBI KUENTZER",
    "data_consulta": "2025-02-28",
    "formato": "exercicio",
-   "data_registro": "2025-02-28"
+   "data_registro": "2025-02-28",
+   "email": "saude@herveiras.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@herveiras.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430957/fe8d952587e0bed01f217442cf387efc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:50"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

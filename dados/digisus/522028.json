@@ -8,7 +8,8 @@
    "prefeito": "DANILO MAX DE SOUZA COSTA",
    "data_consulta": "2022-09-01",
    "formato": "exercicio",
-   "data_registro": "2022-09-01"
+   "data_registro": "2022-09-01",
+   "email": "miltonsantanadasilva@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "miltonsantanadasilva@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -361,5 +363,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522028/f9ada90aa891300421ba37bfd67c99c3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:26"
+ "atualizado_em": "2026-12-24T06:20",
+ "ciclos_com_erro": []
 }

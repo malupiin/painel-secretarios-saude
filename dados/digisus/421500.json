@@ -158,7 +158,8 @@
    "prefeito": "CAIO CESAR TREML",
    "data_consulta": "2024-09-20",
    "formato": "exercicio",
-   "data_registro": "2024-09-20"
+   "data_registro": "2024-09-20",
+   "email": "rafael.schroeder@rionegrinho.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cristiane.santana@rionegrinho.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -426,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421500/f02d3fd42ab95fa6cad125394477bc2e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:57"
+ "atualizado_em": "2026-12-24T06:46",
+ "ciclos_com_erro": []
 }

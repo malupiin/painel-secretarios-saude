@@ -8,7 +8,8 @@
    "prefeito": "SEBASTIAO FERREIRA MARTINS JUNIOR",
    "data_consulta": "2022-08-30",
    "formato": "exercicio",
-   "data_registro": "2022-08-30"
+   "data_registro": "2022-08-30",
+   "email": "fmkaneta@uol.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -234,7 +235,8 @@
    "prefeito": "SEBASTIAO FERREIRA MARTINS JUNIOR",
    "data_consulta": "2025-03-29",
    "formato": "exercicio",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "jgonzela@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -390,7 +392,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jgonzela@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -445,5 +448,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410140/f9c075085205154c63f92e26551b0cc2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:06"
+ "atualizado_em": "2026-12-24T06:57",
+ "ciclos_com_erro": []
 }

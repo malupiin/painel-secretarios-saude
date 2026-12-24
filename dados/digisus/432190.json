@@ -38,7 +38,8 @@
    "prefeito": "ARLEI LUIS TOMAZONI",
    "data_consulta": "2022-11-23",
    "formato": "exercicio",
-   "data_registro": "2022-11-23"
+   "data_registro": "2022-11-23",
+   "email": "contabilidade.pmtp@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -128,7 +129,8 @@
    "prefeito": "ARLEI LUIS TOMAZONI",
    "data_consulta": "2023-07-20",
    "formato": "exercicio",
-   "data_registro": "2023-07-20"
+   "data_registro": "2023-07-20",
+   "email": "educa.contabil@trespassos-rs.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -168,7 +170,8 @@
    "prefeito": "ARLEI LUIS TOMAZONI",
    "data_consulta": "2024-03-15",
    "formato": "exercicio",
-   "data_registro": "2024-03-15"
+   "data_registro": "2024-03-15",
+   "email": "kjadel@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -198,7 +201,8 @@
    "prefeito": "ARLEI LUIS TOMAZONI",
    "data_consulta": "2024-12-03",
    "formato": "exercicio",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "educa.contabil@trespassos-rs.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -416,7 +420,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@trespassos-rs.com.br"
   }
  ],
  "lidos": [
@@ -459,5 +464,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432190/f3461704d36169159dac7619cd632f3e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:41"
+ "atualizado_em": "2026-12-24T06:24",
+ "ciclos_com_erro": []
 }

@@ -188,7 +188,8 @@
    "prefeito": "PAULA SCHILD MASCARENHAS",
    "data_consulta": "2024-07-22",
    "formato": "exercicio",
-   "data_registro": "2024-07-22"
+   "data_registro": "2024-07-22",
+   "email": "smspelgabinete@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "PAULA SCHILD MASCARENHAS",
    "data_consulta": "2024-12-17",
    "formato": "exercicio",
-   "data_registro": "2024-12-17"
+   "data_registro": "2024-12-17",
+   "email": "smspelgabinete@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "angelamoreiravitoria@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -339,5 +342,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431440/f9199c4d8439721502a000c0f6ff3861.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:33"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

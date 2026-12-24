@@ -28,7 +28,8 @@
    "prefeito": "ALBERLAN PERIS MOREIRA DA CUNHA",
    "data_consulta": "2024-06-16",
    "formato": "exercicio",
-   "data_registro": "2024-06-16"
+   "data_registro": "2024-06-16",
+   "email": "clebson_novaes@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "romualdospedro@hotmail.com"
   }
  ],
  "lidos": [
@@ -226,5 +228,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292937/ee2b323a0b60b7c23f8de641b44de3fc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:07"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

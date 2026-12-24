@@ -208,7 +208,8 @@
    "prefeito": "GERALDO ANTONIO MUNIZ",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "contabilidade@nicolauvergueiro.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@nicolauvergueiro.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@nicolauvergueiro.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -422,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431267/feaa2ca5e1f3c6b8d302d823b6d8f745.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:25"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

@@ -68,7 +68,8 @@
    "prefeito": "MARIA LUZINEIDE COSTA SILVA DE ARA¿JO",
    "data_consulta": "2024-04-22",
    "formato": "exercicio",
-   "data_registro": "2024-04-22"
+   "data_registro": "2024-04-22",
+   "email": "gueuvane88@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "MARIA LUZINEIDE COSTA SILVA DE ARA¿JO",
    "data_consulta": "2024-06-08",
    "formato": "exercicio",
-   "data_registro": "2024-06-08"
+   "data_registro": "2024-06-08",
+   "email": "francen.lopes@yahoo.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -376,7 +378,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "anapaulasilvareis2013@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -419,6 +422,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/b2578608e9269d8077054ca5b4505dfd.pdf",
+   "secretario": "JESSICA ROCHA SANTIAGO",
+   "prefeito": "MARIA LUZINEIDE COSTA SILVA DE ARA¿JO",
+   "email": "rochajessica.lasedeso23@gmail.com",
+   "data_consulta": "2026-11-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/ca5cb3c99962abcdfa9ed89a49512679.pdf",
+   "secretario": "JESSICA ROCHA SANTIAGO",
+   "prefeito": "MARIA LUZINEIDE COSTA SILVA DE ARA¿JO",
+   "email": "rochajessica.lasedeso23@gmail.com",
+   "data_consulta": "2026-11-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -447,11 +480,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/9ed4b10221d0718f1f83ee68fb59730a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/aff6827e8a576401c634aba6d47e755b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/affb20822da16f20f19893aafcbd3865.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/b2578608e9269d8077054ca5b4505dfd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/b333d4077e733dfc217f6dec1055d98c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/b8610db7288db4af232c2cc58b82dad0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/bdb491c88b4f010d7e5349c9d61a21b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/beec87b3d95daf8c7ac08e730de6d8f9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/c97d59f7fa3f47cd8098d23ec3dfd035.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/ca5cb3c99962abcdfa9ed89a49512679.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/ce045f95c7963081aaf7651806e21cf2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/d1c90b18a0c1ff00e87f91b01e962744.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/d2e45d550215b5fb72a03085b186b17a.pdf",
@@ -462,5 +497,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291910/fac887b50126196d64ad736ef17bf789.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:13"
+ "atualizado_em": "2026-12-24T08:20",
+ "ciclos_com_erro": []
 }

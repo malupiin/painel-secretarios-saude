@@ -118,7 +118,8 @@
    "prefeito": "EVERSON KIRCH",
    "data_consulta": "2024-03-21",
    "formato": "exercicio",
-   "data_registro": "2024-03-21"
+   "data_registro": "2024-03-21",
+   "email": "lisianedb@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -148,7 +149,8 @@
    "prefeito": "EVERSON KIRCH",
    "data_consulta": "2025-01-21",
    "formato": "exercicio",
-   "data_registro": "2025-01-21"
+   "data_registro": "2025-01-21",
+   "email": "secretario.saude@carlosbarbosa.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -250,7 +252,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@carlosbarbosa.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -295,5 +298,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430480/fa8e6dcbd6c91f5572ea59989a83ed1f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

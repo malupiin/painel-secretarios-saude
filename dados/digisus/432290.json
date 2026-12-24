@@ -226,7 +226,8 @@
    "prefeito": "CLAITON DOS SANTOS BRUM",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "contabilidade@viadutos.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -368,7 +369,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@viadutos.rs.gov.br"
   }
  ],
  "lidos": [
@@ -407,5 +409,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432290/ffa6446fa7fc1c7807d306f6d28b493c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

@@ -98,7 +98,8 @@
    "prefeito": "VALDECI JOS¿ DE SOUZA",
    "data_consulta": "2024-03-25",
    "formato": "exercicio",
-   "data_registro": "2024-03-25"
+   "data_registro": "2024-03-25",
+   "email": "smsjaurumt@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -342,7 +343,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsjaurumt@hotmail.com"
   }
  ],
  "lidos": [
@@ -378,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510500/f0520b8a6537e7a66837e4fa2a1718e6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:48"
+ "atualizado_em": "2026-12-24T07:59",
+ "ciclos_com_erro": []
 }

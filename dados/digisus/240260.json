@@ -218,7 +218,8 @@
    "prefeito": "JULIO CESAR SOARES CAMARA",
    "data_consulta": "2025-04-21",
    "formato": "exercicio",
-   "data_registro": "2025-04-21"
+   "data_registro": "2025-04-21",
+   "email": "claudiarobertasoarescamara@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudesmscearamirim@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -374,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudesmscearamirim@gmail.com"
   }
  ],
  "lidos": [
@@ -414,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240260/d61c332ebe9083e831d643de5ebc6826.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:51"
+ "atualizado_em": "2026-12-24T08:41",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "AURI BRANDT KOCHHANN",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "gabinete@pirapo.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +253,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@pirapo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -298,5 +300,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431455/fd7084c3fc999d24751dffdd2a9c09f4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:57"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

@@ -28,7 +28,8 @@
    "prefeito": "IRIO MIGUEL STEIN",
    "data_consulta": "2023-06-15",
    "formato": "exercicio",
-   "data_registro": "2023-06-15"
+   "data_registro": "2023-06-15",
+   "email": "secsaude@sertaosantana-rs.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "IRIO MIGUEL STEIN",
    "data_consulta": "2024-02-20",
    "formato": "exercicio",
-   "data_registro": "2024-02-20"
+   "data_registro": "2024-02-20",
+   "email": "saude@sertaosantana-rs.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -238,7 +240,8 @@
    "prefeito": "IRIO MIGUEL STEIN",
    "data_consulta": "2025-01-29",
    "formato": "exercicio",
-   "data_registro": "2025-01-29"
+   "data_registro": "2025-01-29",
+   "email": "isabombardeli@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -374,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@sertaosantana.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432055/f76f6a7a73bcae4c78a9dca0ae8394a9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:17"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

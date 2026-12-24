@@ -8,7 +8,8 @@
    "prefeito": "HENRIQUE DOMINGUES",
    "data_consulta": "2023-06-13",
    "formato": "exercicio",
-   "data_registro": "2023-06-13"
+   "data_registro": "2023-06-13",
+   "email": "henrique.d@cidadegaucha.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -148,7 +149,8 @@
    "prefeito": "HENRIQUE DOMINGUES",
    "data_consulta": "2024-12-13",
    "formato": "exercicio",
-   "data_registro": "2024-12-13"
+   "data_registro": "2024-12-13",
+   "email": "adm@cidadegaucha.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -188,7 +190,8 @@
    "prefeito": "HENRIQUE DOMINGUES",
    "data_consulta": "2025-04-10",
    "formato": "exercicio",
-   "data_registro": "2025-04-10"
+   "data_registro": "2025-04-10",
+   "email": "mauricio@cidadegaucha.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -230,7 +233,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "alexandrelucena@cidadegaucha.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -398,7 +402,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cidadegaucha.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -453,5 +458,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410560/f9a485b85909b1ac4e0231f3244515ef.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:00"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

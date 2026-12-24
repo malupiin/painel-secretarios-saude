@@ -188,7 +188,8 @@
    "prefeito": "MARILDA GAROFOLO SPERANDIO",
    "data_consulta": "2024-09-09",
    "formato": "periodo",
-   "data_registro": "2024-09-09"
+   "data_registro": "2024-09-09",
+   "email": "mbbrvida@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@altotaquari.mt.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@altotaquari.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -378,7 +381,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@altotaquari.mt.gov.br"
   }
  ],
  "lidos": [
@@ -418,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510060/fede42a149e0a68b781341f37e63a85f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:30"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

@@ -68,7 +68,8 @@
    "prefeito": "CASSIA SILVIA CAIXETA DOURADO",
    "data_consulta": "2023-09-11",
    "formato": "exercicio",
-   "data_registro": "2023-09-11"
+   "data_registro": "2023-09-11",
+   "email": "adrianopassos1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "CASSIA SILVIA CAIXETA DOURADO",
    "data_consulta": "2024-06-07",
    "formato": "exercicio",
-   "data_registro": "2024-06-07"
+   "data_registro": "2024-06-07",
+   "email": "adrianopassos1@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudestisabel@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +403,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521935/ffbf9a9898bb9b1b00e8dff4dc7dc6c9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:04"
+ "atualizado_em": "2026-12-24T06:20",
+ "ciclos_com_erro": []
 }

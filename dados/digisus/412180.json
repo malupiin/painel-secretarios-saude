@@ -98,7 +98,8 @@
    "prefeito": "JO¿O CARLOS BONATO",
    "data_consulta": "2023-09-18",
    "formato": "exercicio",
-   "data_registro": "2023-09-18"
+   "data_registro": "2023-09-18",
+   "email": "saude@ribeiraoclaro.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "JO¿O CARLOS BONATO",
    "data_consulta": "2024-11-06",
    "formato": "exercicio",
-   "data_registro": "2024-11-06"
+   "data_registro": "2024-11-06",
+   "email": "cintiacrc@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -392,7 +394,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fonteque.frigeri@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,5 +451,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412180/fadbfbb1b1effa90c9248197ca076f6e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:25"
+ "atualizado_em": "2026-12-24T08:12",
+ "ciclos_com_erro": []
 }

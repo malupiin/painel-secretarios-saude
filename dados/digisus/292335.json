@@ -98,7 +98,8 @@
    "prefeito": "JOS¿ RAIMUNDO ARAUJO DE SOUZA",
    "data_consulta": "2024-10-29",
    "formato": "exercicio",
-   "data_registro": "2024-10-29"
+   "data_registro": "2024-10-29",
+   "email": "josyrnut@bol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -192,7 +193,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ourosaudeb@gmail.com"
   }
  ],
  "lidos": [
@@ -215,5 +217,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292335/a225a8e3db1af6b69b164ad78e075dec.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:09"
+ "atualizado_em": "2026-12-24T06:57",
+ "ciclos_com_erro": []
 }

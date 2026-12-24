@@ -158,7 +158,8 @@
    "prefeito": "HERMINIO JOS¿ OLIVEIRA MERC¿S",
    "data_consulta": "2024-05-21",
    "formato": "exercicio",
-   "data_registro": "2024-05-21"
+   "data_registro": "2024-05-21",
+   "email": "smsmarcionilio@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsmarcionilio@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -369,5 +371,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292080/fe194c36edf4c7ae3dad2d34ca6f15cf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:11"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

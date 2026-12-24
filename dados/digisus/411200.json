@@ -168,7 +168,8 @@
    "prefeito": "ALCIONE LEMOS",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "saudejaguariaiva@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudejaguariaiva@gmail.com"
   }
  ],
  "lidos": [
@@ -341,5 +343,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411200/fb873b39955f0554bd15fcfed094bfca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:15"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

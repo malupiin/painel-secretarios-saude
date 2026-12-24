@@ -218,7 +218,8 @@
    "prefeito": "DALVANIA PEREIRA CARDOSO",
    "data_consulta": "2024-09-11",
    "formato": "periodo",
-   "data_registro": "2024-09-11"
+   "data_registro": "2024-09-11",
+   "email": "sandro.ressler@icara.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -328,7 +329,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "acelioc@gmail.com"
   }
  ],
  "lidos": [
@@ -365,5 +367,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420700/eff3bb5b9433d973292d427d9caa72e0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:58"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

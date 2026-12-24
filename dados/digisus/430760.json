@@ -28,7 +28,8 @@
    "prefeito": "DIEGO WILLIAN FRANCISCO",
    "data_consulta": "2023-01-18",
    "formato": "exercicio",
-   "data_registro": "2023-01-18"
+   "data_registro": "2023-01-18",
+   "email": "contabilidade@estanciavelha.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "DIEGO WILLIAN FRANCISCO",
    "data_consulta": "2023-05-09",
    "formato": "exercicio",
-   "data_registro": "2023-05-09"
+   "data_registro": "2023-05-09",
+   "email": "gabinete@estanciavelha.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -188,7 +190,8 @@
    "prefeito": "DIEGO WILLIAN FRANCISCO",
    "data_consulta": "2024-09-09",
    "formato": "exercicio",
-   "data_registro": "2024-09-09"
+   "data_registro": "2024-09-09",
+   "email": "direcaohmgv@estanciavelha.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -208,7 +211,8 @@
    "prefeito": "DIEGO WILLIAN FRANCISCO",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "contabilidade@estanciavelha.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -470,7 +474,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@estanciavelha.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -533,5 +538,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430760/f149f69f76065b89b217add80254cbc1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:20"
+ "atualizado_em": "2026-12-24T06:34",
+ "ciclos_com_erro": []
 }

@@ -180,7 +180,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "sesau@brumado.ba.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "sesau@brumado.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sesau@brumado.ba.gov.br"
   }
  ],
  "lidos": [
@@ -338,5 +341,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290460/f556df4f5fc0615fe9793b7ab897a3ce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:07"
+ "atualizado_em": "2026-12-24T07:50",
+ "ciclos_com_erro": []
 }

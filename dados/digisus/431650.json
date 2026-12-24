@@ -230,7 +230,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@salvadordosul.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -258,7 +259,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "daianacontabil@salvadordosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daianacontabil@salvadordosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -333,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431650/fd2589a23d8609f3126c57eb2858708d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:24"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

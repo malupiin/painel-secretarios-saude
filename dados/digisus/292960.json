@@ -198,7 +198,8 @@
    "prefeito": "GEORGE VIEIRA GOIS",
    "data_consulta": "2025-03-09",
    "formato": "exercicio",
-   "data_registro": "2025-03-09"
+   "data_registro": "2025-03-09",
+   "email": "sapeacusaudesms@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -232,7 +233,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "doutordeplantao@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -246,7 +248,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "daniell.sp@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -345,6 +348,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/603d0a6144c0a967f6b497e23c3afd09.pdf",
+   "secretario": "MARILYA IZABEL LOPES COSTA DE SANTANA",
+   "prefeito": "RAMON DE SENA SOUZA",
+   "email": "mlqueimados@gmail.com",
+   "data_consulta": "2026-09-27",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -361,6 +379,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/4559626a51f4bdabe7e0158d76e41ea7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/513bd865c56e1eed0f3228f169311b01.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/5fc9883019ca33de42c7f53fc3f98e96.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/603d0a6144c0a967f6b497e23c3afd09.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/636a2a315a1b527b616bf2e5e5c9401f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/652bc2cfca497e981895c3311c67267e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/65c1d363cb2812e01499f8b18cc6d114.pdf",
@@ -381,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292960/f89304a1a3391ace6eed6984d0cfe38e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:34"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

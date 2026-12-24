@@ -48,7 +48,8 @@
    "prefeito": "SUZIE APARECIDA PUCILLO ZANATTA",
    "data_consulta": "2023-08-29",
    "formato": "exercicio",
-   "data_registro": "2023-08-29"
+   "data_registro": "2023-08-29",
+   "email": "saude@astorga.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -68,7 +69,8 @@
    "prefeito": "SUZIE APARECIDA PUCILLO ZANATTA",
    "data_consulta": "2023-10-30",
    "formato": "exercicio",
-   "data_registro": "2023-10-30"
+   "data_registro": "2023-10-30",
+   "email": "saude@astorga.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@astorga.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -405,5 +408,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410210/ee88d07cc494d983ff31f1d7138b845f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:59"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

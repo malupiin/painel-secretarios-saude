@@ -8,7 +8,8 @@
    "prefeito": "JAIRO CELOY CUSTODIO",
    "data_consulta": "2022-05-15",
    "formato": "exercicio",
-   "data_registro": "2022-05-15"
+   "data_registro": "2022-05-15",
+   "email": "contabilidade@balneariorincao.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "JAIRO CELOY CUSTODIO",
    "data_consulta": "2025-02-24",
    "formato": "exercicio",
-   "data_registro": "2025-02-24"
+   "data_registro": "2025-02-24",
+   "email": "contabilidade@balneariorincao.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@balneariorincao.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -336,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@balneariorincao.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/422000/ff0c4023417d7258c5294cdaf786df12.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:19"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

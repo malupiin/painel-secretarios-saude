@@ -188,7 +188,8 @@
    "prefeito": "FABIO NUNES DIAS",
    "data_consulta": "2024-11-19",
    "formato": "exercicio",
-   "data_registro": "2024-11-19"
+   "data_registro": "2024-11-19",
+   "email": "contabilidade@bomjesusdalapa.ba.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edrianodeoliveirasilva@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290390/f5a6d57d2a82789d34e1152da3f3ccd4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:56"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

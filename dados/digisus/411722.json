@@ -158,7 +158,8 @@
    "prefeito": "NORBERTO PINZ",
    "data_consulta": "2024-08-19",
    "formato": "exercicio",
-   "data_registro": "2024-08-19"
+   "data_registro": "2024-08-19",
+   "email": "ligia.rambo@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -228,7 +229,8 @@
    "prefeito": "NORBERTO PINZ",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "maxhardt@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fischermuller@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -362,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411722/fa348b680d64b3049e7c006cf0f75277.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:02"
+ "atualizado_em": "2026-12-24T08:15",
+ "ciclos_com_erro": []
 }

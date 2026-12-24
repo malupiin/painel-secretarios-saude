@@ -228,7 +228,8 @@
    "prefeito": "ATAHYDE FERREIRA DOS SANTOS JUNIOR",
    "data_consulta": "2025-01-17",
    "formato": "exercicio",
-   "data_registro": "2025-01-17"
+   "data_registro": "2025-01-17",
+   "email": "saude@wenceslaubraz.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@wenceslaubraz.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412850/dd6cf7ed63412788bcc6f0f9c0ca9584.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:52"
+ "atualizado_em": "2026-12-24T08:21",
+ "ciclos_com_erro": []
 }

@@ -118,7 +118,8 @@
    "prefeito": "ABEL GRAVE",
    "data_consulta": "2024-03-27",
    "formato": "exercicio",
-   "data_registro": "2024-03-27"
+   "data_registro": "2024-03-27",
+   "email": "contabilidade1@ibiruba.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -208,7 +209,8 @@
    "prefeito": "ABEL GRAVE",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "epidemio@ibiruba.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -252,7 +254,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "ana.lauxen@ibiruba.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade1@ibiruba.rs.gov.br"
   }
  ],
  "lidos": [
@@ -403,5 +407,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431000/fdff9e363b7facb385fe6b501ab894b7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:54"
+ "atualizado_em": "2026-12-24T07:14",
+ "ciclos_com_erro": []
 }

@@ -138,7 +138,8 @@
    "prefeito": "ROSELI ANDERLE",
    "data_consulta": "2024-12-10",
    "formato": "exercicio",
-   "data_registro": "2024-12-10"
+   "data_registro": "2024-12-10",
+   "email": "smsangelinaagendamento@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -206,7 +207,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "assessore.contabil@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -247,5 +249,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420090/f24be6077ebc8ac39af1fa7194874581.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:46"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

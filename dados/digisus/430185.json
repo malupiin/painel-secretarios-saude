@@ -108,7 +108,8 @@
    "prefeito": "RODRIGO LOCATELLI TISOTT",
    "data_consulta": "2024-03-12",
    "formato": "exercicio",
-   "data_registro": "2024-03-12"
+   "data_registro": "2024-03-12",
+   "email": "sefazguarita@bol.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -168,7 +169,8 @@
    "prefeito": "RODRIGO LOCATELLI TISOTT",
    "data_consulta": "2025-03-10",
    "formato": "exercicio",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "sefazguarita@bol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "alineeliane15@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +366,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430185/f8f6517df9b24b7861687e1c2b32b6f4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:11"
+ "atualizado_em": "2026-12-24T06:41",
+ "ciclos_com_erro": []
 }

@@ -42,7 +42,8 @@
    "prefeito": "CLEITON GONÇALVES MARTINS",
    "data_consulta": "2025-05-19",
    "formato": "periodo",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "fernandomarques80@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -56,7 +57,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "edicarlos@dcmartins.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -70,7 +72,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "tatielle_sousa@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -97,5 +100,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521980/68ac647634c15650526c317851a2321a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:35"
+ "atualizado_em": "2026-12-24T06:20",
+ "ciclos_com_erro": []
 }

@@ -288,7 +288,8 @@
    "prefeito": "ANTONIO LUIZ BENDO",
    "data_consulta": "2025-06-12",
    "formato": "periodo",
-   "data_registro": "2025-06-12"
+   "data_registro": "2025-06-12",
+   "email": "saudesti@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -308,7 +309,8 @@
    "prefeito": "KARLA FRANCIELI GALENDE",
    "data_consulta": "2025-06-16",
    "formato": "exercicio",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "josegiembra@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -400,7 +402,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudesti@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -460,5 +463,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412405/f84e06acb56f5065c8199dea0dfbd2e8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:38"
+ "atualizado_em": "2026-12-24T07:34",
+ "ciclos_com_erro": []
 }

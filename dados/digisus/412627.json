@@ -332,7 +332,8 @@
    "prefeito": "DARLEI TRENTO",
    "data_consulta": "2025-02-17",
    "formato": "exercicio",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "maiconmezzalira03@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -428,7 +429,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fabianegrigoletto@gmail.com"
   }
  ],
  "lidos": [
@@ -475,5 +477,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412627/fc41e18082fc9164365a7e3aa49f45c6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:24"
+ "atualizado_em": "2026-12-24T06:42",
+ "ciclos_com_erro": []
 }

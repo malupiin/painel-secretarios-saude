@@ -8,7 +8,8 @@
    "prefeito": "JONAS LUIZ GUIMARÃES JÚNIOR",
    "data_consulta": "2022-05-23",
    "formato": "exercicio",
-   "data_registro": "2022-05-23"
+   "data_registro": "2022-05-23",
+   "email": "vilemhenrique@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "LUIZ MARTINS DE OLIVEIRA",
    "data_consulta": "2025-02-02",
    "formato": "exercicio",
-   "data_registro": "2025-02-02"
+   "data_registro": "2025-02-02",
+   "email": "contabilidade@mutunopolis.go.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -402,7 +404,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@mutunopolis.go.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -459,5 +462,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521410/f90f6e7fdfec64cb48b4c26d129e6d0b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:13"
+ "atualizado_em": "2026-12-24T07:54",
+ "ciclos_com_erro": []
 }

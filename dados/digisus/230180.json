@@ -8,7 +8,8 @@
    "prefeito": "JOSÉ HUMBERTO MOURA RAMALHO",
    "data_consulta": "2022-11-28",
    "formato": "exercicio",
-   "data_registro": "2022-11-28"
+   "data_registro": "2022-11-28",
+   "email": "evaribeironutri@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "RAIMUNDO AMAURILIO ARAUJO OLIVEIRA",
    "data_consulta": "2024-12-30",
    "formato": "periodo",
-   "data_registro": "2024-12-30"
+   "data_registro": "2024-12-30",
+   "email": "adilane_araujo@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +320,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "analiafernandesbx@gmail.com"
   }
  ],
  "lidos": [
@@ -352,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230180/fba76bf9e8ce0856ef5b891854f8a1fa.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:56"
+ "atualizado_em": "2026-12-24T08:43",
+ "ciclos_com_erro": []
 }

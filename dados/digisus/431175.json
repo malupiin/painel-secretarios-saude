@@ -178,7 +178,8 @@
    "prefeito": "JORGE GUSTAVO COSTA MEDEIROS",
    "data_consulta": "2025-03-29",
    "formato": "exercicio",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "saude@manoelviana.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contas@manoelviana.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +405,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431175/eb52c904ab7782973d81431a3c9f9807.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:08"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

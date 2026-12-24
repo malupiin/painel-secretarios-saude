@@ -98,7 +98,8 @@
    "prefeito": "CLODOALDO BRIANCINI",
    "data_consulta": "2024-08-21",
    "formato": "periodo",
-   "data_registro": "2024-08-21"
+   "data_registro": "2024-08-21",
+   "email": "saude@pmcordi.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -148,7 +149,8 @@
    "prefeito": "CLODOALDO BRIANCINI",
    "data_consulta": "2024-10-10",
    "formato": "exercicio",
-   "data_registro": "2024-10-10"
+   "data_registro": "2024-10-10",
+   "email": "contabilidade1@pmcordi.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adm.saude@pmcordi.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,5 +397,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420435/f163f1b83744deb7d46a82d815223293.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:01"
+ "atualizado_em": "2026-12-24T07:27",
+ "ciclos_com_erro": []
 }

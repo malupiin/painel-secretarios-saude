@@ -88,7 +88,8 @@
    "prefeito": "JO¿O CARLOS MUNARETTO",
    "data_consulta": "2023-10-23",
    "formato": "exercicio",
-   "data_registro": "2023-10-23"
+   "data_registro": "2023-10-23",
+   "email": "saude@riodasantas.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -188,7 +189,8 @@
    "prefeito": "JO¿O CARLOS MUNARETTO",
    "data_consulta": "2024-05-20",
    "formato": "exercicio",
-   "data_registro": "2024-05-20"
+   "data_registro": "2024-05-20",
+   "email": "saude@riodasantas.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -218,7 +220,8 @@
    "prefeito": "JO¿O CARLOS MUNARETTO",
    "data_consulta": "2024-09-02",
    "formato": "exercicio",
-   "data_registro": "2024-09-02"
+   "data_registro": "2024-09-02",
+   "email": "contabil@riodasantas.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -238,7 +241,8 @@
    "prefeito": "JO¿O CARLOS MUNARETTO",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "contabil@riodasantas.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +336,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "gandinelton@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -444,7 +449,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil@riodasantas.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -506,5 +512,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421440/ef135721b558bcec4b2c10d19586a007.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:43"
+ "atualizado_em": "2026-12-24T07:24",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "GILSO PAZ",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "programas@tiohugo.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@tiohugo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432146/f7de825dd653794345128a5fad1178c5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:41"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

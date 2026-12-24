@@ -208,7 +208,8 @@
    "prefeito": "JULIO CESAR DA SILVA LEITE",
    "data_consulta": "2025-03-15",
    "formato": "exercicio",
-   "data_registro": "2025-03-15"
+   "data_registro": "2025-03-15",
+   "email": "leiaprojetos@terrarica.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsterrarica@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412730/ff7ef143bb1d0c038d36bf1d61e620a9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:04"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "FÁBIO TYRONE BRAGA DE OLIVEIRA",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "amandasilveira_9@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -78,7 +79,8 @@
    "prefeito": "FÁBIO TYRONE BRAGA DE OLIVEIRA",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "saude@sousa.pb.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -268,7 +270,8 @@
    "prefeito": "HELDER MOREIRA ABRANTES DE CARVALHO",
    "data_consulta": "2025-05-29",
    "formato": "periodo",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "ocpublica@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -362,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ocpublica@hotmail.com"
   }
  ],
  "lidos": [
@@ -402,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251620/f388cc064ff5d2c1c72629d6c1e79d38.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:06"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

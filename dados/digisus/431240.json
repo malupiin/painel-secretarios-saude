@@ -8,7 +8,8 @@
    "prefeito": "GUSTAVO ZANATTA",
    "data_consulta": "2022-09-05",
    "formato": "exercicio",
-   "data_registro": "2022-09-05"
+   "data_registro": "2022-09-05",
+   "email": "sms@montenegro.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "GUSTAVO ZANATTA",
    "data_consulta": "2023-07-27",
    "formato": "exercicio",
-   "data_registro": "2023-07-27"
+   "data_registro": "2023-07-27",
+   "email": "sms.secretario@montenegro.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -282,7 +284,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms.adm@montenegro.rs.gov.br"
   }
  ],
  "lidos": [
@@ -314,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431240/f887e29fbc56ded1e70516335bbd966f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:04"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

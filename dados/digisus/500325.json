@@ -138,7 +138,8 @@
    "prefeito": "CLEVERSON ALVES DOS SANTOS",
    "data_consulta": "2024-11-01",
    "formato": "exercicio",
-   "data_registro": "2024-11-01"
+   "data_registro": "2024-11-01",
+   "email": "jovenaldofrancisco@cmcostarica.ms.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudecr@costarica.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -375,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500325/f6df33f2464c57304c0588fec132a0f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:43"
+ "atualizado_em": "2026-12-24T06:26",
+ "ciclos_com_erro": []
 }

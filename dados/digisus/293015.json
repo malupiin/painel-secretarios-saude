@@ -236,7 +236,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "marcia@acimacontabilidade.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marcia@acimacontabilidade.com.br"
   }
  ],
  "lidos": [
@@ -368,5 +370,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293015/edd750e4cce1f27d4ef6fc081df23b3f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:03"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

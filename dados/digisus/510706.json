@@ -308,7 +308,8 @@
    "prefeito": "FERNANDO GORGEN",
    "data_consulta": "2025-06-18",
    "formato": "periodo",
-   "data_registro": "2025-06-18"
+   "data_registro": "2025-06-18",
+   "email": "saude@querencia.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -380,7 +381,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "kaliljacob0107@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,7 +396,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marquinho802000@yahoo.com.br"
   }
  ],
  "lidos": [
@@ -438,5 +441,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510706/f1fe213dceb813dd6e98a34389291c09.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:43"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

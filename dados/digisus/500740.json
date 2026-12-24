@@ -8,7 +8,8 @@
    "prefeito": "MÁRIO ALBERTO KRUGER",
    "data_consulta": "2022-06-14",
    "formato": "exercicio",
-   "data_registro": "2022-06-14"
+   "data_registro": "2022-06-14",
+   "email": "sauderv@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "JOS¿ DE OLIVEIRA SANTOS",
    "data_consulta": "2023-10-10",
    "formato": "exercicio",
-   "data_registro": "2023-10-10"
+   "data_registro": "2023-10-10",
+   "email": "contabilidade_pmrv@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -188,7 +190,8 @@
    "prefeito": "REUS ANTONIO SABEDOTTI FORNARI",
    "data_consulta": "2024-10-16",
    "formato": "exercicio",
-   "data_registro": "2024-10-16"
+   "data_registro": "2024-10-16",
+   "email": "contabilidade_pmrv@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -252,7 +255,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidade_pmrv@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +368,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade_pmrv@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -418,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500740/fac36f7baea2d213c5255fb42883ac24.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:56"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "FELIPE PORTO DE BARROS WANDERLEY LIMA",
    "data_consulta": "2022-06-06",
    "formato": "exercicio",
-   "data_registro": "2022-06-06"
+   "data_registro": "2022-06-06",
+   "email": "sale.te.s@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -18,7 +19,8 @@
    "prefeito": "SANDRA REJANE LOPES DE BARROS",
    "data_consulta": "2022-12-01",
    "formato": "exercicio",
-   "data_registro": "2022-12-01"
+   "data_registro": "2022-12-01",
+   "email": "bartholomeuronaldo@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -274,7 +276,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "yona_pattricia@hotmail.com"
   }
  ],
  "lidos": [
@@ -306,5 +309,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260370/f536af33b9eee1ee24ed49e2dbcded09.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:56"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

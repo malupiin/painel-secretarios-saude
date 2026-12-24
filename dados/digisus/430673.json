@@ -178,7 +178,8 @@
    "prefeito": "MARINO JOSÉ POLLO",
    "data_consulta": "2025-05-22",
    "formato": "exercicio",
-   "data_registro": "2025-05-22"
+   "data_registro": "2025-05-22",
+   "email": "secsaude@pdrmcard.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -362,7 +363,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "aux-contabil@pdrmcard.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -415,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430673/fc9b36475c3e5a5c71ca6dc1b5089720.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:21"
+ "atualizado_em": "2026-12-24T06:34",
+ "ciclos_com_erro": []
 }

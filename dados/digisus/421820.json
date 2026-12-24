@@ -258,7 +258,8 @@
    "prefeito": "JORGE AUGUSTO KRÜGER",
    "data_consulta": "2025-02-02",
    "formato": "exercicio",
-   "data_registro": "2025-02-02"
+   "data_registro": "2025-02-02",
+   "email": "eduardoespindola@timbo.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "diretor.saude@sc.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "diretor.saude@timbo.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -362,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "krieserrt@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421820/f02863d06aaf7472b83f1966e50c77b6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:41"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

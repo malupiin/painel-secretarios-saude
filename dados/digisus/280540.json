@@ -8,7 +8,8 @@
    "prefeito": "ADEMILSON CHAGAS JUNIOR",
    "data_consulta": "2022-06-29",
    "formato": "exercicio",
-   "data_registro": "2022-06-29"
+   "data_registro": "2022-06-29",
+   "email": "ruan@erpac.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -38,7 +39,8 @@
    "prefeito": "ADEMILSON CHAGAS JUNIOR",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "andressa@erpac.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -238,7 +240,8 @@
    "prefeito": "ALINE DOS SANTOS VASCONCELOS",
    "data_consulta": "2025-02-24",
    "formato": "exercicio",
-   "data_registro": "2025-02-24"
+   "data_registro": "2025-02-24",
+   "email": "saude@pocoredondo.se.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -426,7 +429,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "enfermeuracris28@hotmail.com"
   }
  ],
  "lidos": [
@@ -470,5 +474,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280540/fd6f6a7ead2443aa33faba2af45d591f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:13"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

@@ -98,7 +98,8 @@
    "prefeito": "CLAYTON DA SILVA MARQUES",
    "data_consulta": "2023-09-01",
    "formato": "exercicio",
-   "data_registro": "2023-09-01"
+   "data_registro": "2023-09-01",
+   "email": "secretarias.cabo@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "CLAYTON DA SILVA MARQUES",
    "data_consulta": "2024-08-13",
    "formato": "exercicio",
-   "data_registro": "2024-08-13"
+   "data_registro": "2024-08-13",
+   "email": "drbruvillar81@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -205,6 +207,21 @@
    ]
   },
   {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/548d67712db7436a52c11164ddc554e0.pdf",
+   "secretario": "DANIELE UCHOA BARROS ALVES",
+   "prefeito": "CLAYTON DA SILVA MARQUES",
+   "email": "daniele.uchoa@cabo.pe.gov.br",
+   "data_consulta": "2026-01-21",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2026-03-25",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/610f80863dc6eff4a3fab902dca78e6e.pdf",
@@ -212,7 +229,8 @@
    "prefeito": "LUIZ CABRAL DE OLIVEIRA FILHO",
    "data_consulta": "2025-05-13",
    "formato": "periodo",
-   "data_registro": "2025-05-13"
+   "data_registro": "2025-05-13",
+   "email": "wilypaty@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -222,7 +240,8 @@
    "prefeito": "LUIZ CABRAL DE OLIVEIRA FILHO",
    "data_consulta": "2025-05-13",
    "formato": "periodo",
-   "data_registro": "2025-05-13"
+   "data_registro": "2025-05-13",
+   "email": "renatorhfreitas@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -236,7 +255,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smscabogabinete2025@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -265,6 +285,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/262c190eaf259a56257f3143961a6247.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/334c05cf95934895a5852900b55245cb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/5156e37657a13a634a4d1a4d1a62ac3f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/548d67712db7436a52c11164ddc554e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/5dcf591aeff96a9414801bd06235108a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/610f80863dc6eff4a3fab902dca78e6e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/6a4cbc8af846bc5163d7111d96980f43.pdf",
@@ -280,5 +301,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260290/d970e3703194ed4fe1bf0e43660dc8c3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:14"
+ "atualizado_em": "2026-12-24T08:35",
+ "ciclos_com_erro": []
 }

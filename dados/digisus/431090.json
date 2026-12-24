@@ -178,7 +178,8 @@
    "prefeito": "CARLOS ALBERTO BORDIN",
    "data_consulta": "2024-01-10",
    "formato": "exercicio",
-   "data_registro": "2024-01-10"
+   "data_registro": "2024-01-10",
+   "email": "pmjacutinga@jacutinga.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -228,7 +229,8 @@
    "prefeito": "CARLOS ALBERTO BORDIN",
    "data_consulta": "2025-03-07",
    "formato": "exercicio",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "pmjacutinga@jacutinga.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -356,7 +358,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ldemaman@jacutinga.rs.gov.br"
   }
  ],
  "lidos": [
@@ -395,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431090/e9fe882da2bb3ecdd938c1e236b15b1e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:32"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

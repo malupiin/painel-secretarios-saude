@@ -148,7 +148,8 @@
    "prefeito": "FRANCISCO DAS CHAGAS EUFR¿SIO VIEIRA DE MELO",
    "data_consulta": "2024-03-28",
    "formato": "exercicio",
-   "data_registro": "2024-03-28"
+   "data_registro": "2024-03-28",
+   "email": "larissalom@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -357,6 +358,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/a3a9ab3942ee6370622ebb8953c3c17b.pdf",
+   "secretario": "LILIANA BEZERRA DE ALMEIDA",
+   "prefeito": "FRANCISCO DAS CHAGAS EUFR¿SIO VIEIRA DE MELO",
+   "email": "lilianacgalmeida@hotmail.com",
+   "data_consulta": "2026-09-14",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -387,6 +403,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/8388551a7e69282b000f639de18b2604.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/86cbc53fdefc5a3b9b4c365a310dca72.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/91c73815cadc471cfe293dd9616b4dcb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/a3a9ab3942ee6370622ebb8953c3c17b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/b33bc443ab529df2a80ab150df26a201.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/c7d3675584805a41e5fec6904d61923d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/ca6d758807362111d532de8a7961b31c.pdf",
@@ -395,5 +412,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240130/d96df2561b0eef8202b892017c42dcdc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:22"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

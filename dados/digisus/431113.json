@@ -248,7 +248,8 @@
    "prefeito": "OSNEI DOS SANTOS AZEREDO",
    "data_consulta": "2025-02-22",
    "formato": "exercicio",
-   "data_registro": "2025-02-22"
+   "data_registro": "2025-02-22",
+   "email": "smsasjari@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -376,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "carlietaschetto@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -447,5 +449,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431113/ebddf3b175bd49b21b133ccaa54d61b4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:57"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

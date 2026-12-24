@@ -88,7 +88,8 @@
    "prefeito": "JAELSON RAMALHO MATTA",
    "data_consulta": "2024-03-25",
    "formato": "exercicio",
-   "data_registro": "2024-03-25"
+   "data_registro": "2024-03-25",
+   "email": "janz_janzcla@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@bandeirantes.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410240/f08ab2187eb59742f1a4ef48c5c01dd8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:05"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

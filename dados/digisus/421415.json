@@ -8,7 +8,8 @@
    "prefeito": "EDILSON MIGUEL VOLKWEIS",
    "data_consulta": "2023-01-06",
    "formato": "exercicio",
-   "data_registro": "2023-01-06"
+   "data_registro": "2023-01-06",
+   "email": "saude@princesa.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "EDILSON MIGUEL VOLKWEIS",
    "data_consulta": "2025-05-23",
    "formato": "periodo",
-   "data_registro": "2025-05-23"
+   "data_registro": "2025-05-23",
+   "email": "apoiadoraextremooeste1@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -260,7 +262,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@princesa.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -302,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade02@princesa.sc.gov.br"
   }
  ],
  "lidos": [
@@ -336,5 +340,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421415/eda17008ab0526ae4f482972e51c8783.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:38"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

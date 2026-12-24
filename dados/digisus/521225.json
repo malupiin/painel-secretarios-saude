@@ -8,7 +8,8 @@
    "prefeito": "NUCIA KELLY DE FREITAS OLIVEIRA",
    "data_consulta": "2023-08-05",
    "formato": "exercicio",
-   "data_registro": "2023-08-05"
+   "data_registro": "2023-08-05",
+   "email": "borges.diretoria@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -356,7 +357,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude.lagoasanta@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -410,5 +412,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521225/fe19660f73c425a4f369288898ba7a4d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:13"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

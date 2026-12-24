@@ -278,7 +278,8 @@
    "prefeito": "MANOEL CARNEIRO FILHO",
    "data_consulta": "2024-11-04",
    "formato": "periodo",
-   "data_registro": "2024-11-04"
+   "data_registro": "2024-11-04",
+   "email": "marcleidesaraujo@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -435,6 +436,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/23cc95ee3515a2789ccb2c0ff7d69cc1.pdf",
+   "secretario": "EMANUELA MENEZES LIMA",
+   "prefeito": "EVERSON MARCOS MATT",
+   "email": "secsaudevp@gmail.com",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -451,6 +467,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/09a107b12f5e3505ae76fe9f3e2df171.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/0f03341b45a4a3f5961c396c1fd9376e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/194311b30f3436aaa562134315272469.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/23cc95ee3515a2789ccb2c0ff7d69cc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/23eec7327daefd0b68158a586a38db4c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/2d4bba0864740b54e5975435d11e58c5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/311de79d570d143e094edf2d19a6514f.pdf",
@@ -480,5 +497,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293310/fac49789b113c6220f0421d0cf43459c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:21"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

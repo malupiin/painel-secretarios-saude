@@ -18,7 +18,8 @@
    "prefeito": "ADRIANE BARBOSA NOGUEIRA LOPES",
    "data_consulta": "2022-09-02",
    "formato": "exercicio",
-   "data_registro": "2022-09-02"
+   "data_registro": "2022-09-02",
+   "email": "josemaurofilho.sesau@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -128,7 +129,8 @@
    "prefeito": "ADRIANE BARBOSA NOGUEIRA LOPES",
    "data_consulta": "2024-03-11",
    "formato": "exercicio",
-   "data_registro": "2024-03-11"
+   "data_registro": "2024-03-11",
+   "email": "contabilidade.sesau@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "rosanaleitesesau@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -300,7 +303,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@campogrande.ms.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -356,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@sesau.campogrande.ms.gov.br"
   }
  ],
  "lidos": [
@@ -395,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500270/fee24acf8c826f4bf43505a029197c9a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:09"
+ "atualizado_em": "2026-12-24T06:27",
+ "ciclos_com_erro": []
 }

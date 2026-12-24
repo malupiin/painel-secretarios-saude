@@ -272,7 +272,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "pmra.andre@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -359,11 +360,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/2542f28913fb8eb5824857ff2f513901.pdf",
+   "secretario": "ANTONIA DANIELA DE JESUS VIEIRA SILVA",
+   "prefeito": "TETIANA DE PAULA FONTES CEDRO BRITTO",
+   "email": "dol@picontabilidade.com.br",
+   "data_consulta": "2026-05-27",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-30",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/09a6fe641db828e0e58183369dbfc49e.pdf",
    "secretario": "ANTONIA DANIELA DE JESUS VIEIRA SILVA",
    "prefeito": "TETIANA DE PAULA FONTES CEDRO BRITTO",
+   "data_consulta": "2026-09-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/8df0e874fa9d9f9168e9f8bead5f0cb7.pdf",
+   "secretario": "ANTONIA DANIELA DE JESUS VIEIRA SILVA",
+   "prefeito": "TETIANA DE PAULA FONTES CEDRO BRITTO",
+   "email": "dol@picontabilidade.com.br",
    "data_consulta": "2026-09-29",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -386,6 +417,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/09a6fe641db828e0e58183369dbfc49e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/1639950e96cc1fa72cda5d85213f56c2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/20e25928fd6dee462053fdab24795c4d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/2542f28913fb8eb5824857ff2f513901.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/275e4711a0c166fe68102ff6835f18fe.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/306bbcffbfeacffc67bcd9df25067afb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/34ba1247baf90d3e92f59961f8f6aa55.pdf",
@@ -393,6 +425,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/37e2027af3f3140d628a2a4144be9594.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/50f75a333321c836dc445d634d00efdd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/6c740703c2cae9290e4efbd31e44e30d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/8df0e874fa9d9f9168e9f8bead5f0cb7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/8e99a04a23958b4df14a1f555cddce0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/92e5b0a5d75ec42ac3a3edb18541d5e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/93520fd8caf294c573be18c56c4bed4d.pdf",
@@ -410,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292650/fba7080e325f41ab0016b92bac6a0da6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:49"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

@@ -218,7 +218,8 @@
    "prefeito": "PAULO JOSE MORFINATI",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "rosimarasiqueira@outlook.com"
   },
   {
    "documento": "RAG 2024",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "admsaude@japira.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "demetriosjmv@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -422,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411230/f2cdd8a76e2cbc1c96a7db71a7ebe539.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:17"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

@@ -218,7 +218,8 @@
    "prefeito": "LUIS CARLOS BALESTRIN",
    "data_consulta": "2024-10-03",
    "formato": "exercicio",
-   "data_registro": "2024-10-03"
+   "data_registro": "2024-10-03",
+   "email": "saude@braga.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@braga.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +431,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430260/fdcfae981cd6f200b5ad033da4d8819e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:16"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

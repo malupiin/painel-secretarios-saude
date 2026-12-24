@@ -8,7 +8,8 @@
    "prefeito": "SILVIO INACIO DE SOUZA KREMER",
    "data_consulta": "2022-05-24",
    "formato": "exercicio",
-   "data_registro": "2022-05-24"
+   "data_registro": "2022-05-24",
+   "email": "contabilidade@saojosedosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "JULIANE MARIA BENDER",
    "data_consulta": "2024-11-21",
    "formato": "exercicio",
-   "data_registro": "2024-11-21"
+   "data_registro": "2024-11-21",
+   "email": "pessoal@saojosedosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saojosedosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -361,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431861/ec4082eaa290258f5bbaed5837e3a172.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:42"
+ "atualizado_em": "2026-12-24T06:29",
+ "ciclos_com_erro": []
 }

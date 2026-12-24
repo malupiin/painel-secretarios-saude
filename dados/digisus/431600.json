@@ -88,7 +88,8 @@
    "prefeito": "PEDRO LUIZ RIPPEL",
    "data_consulta": "2024-02-16",
    "formato": "exercicio",
-   "data_registro": "2024-02-16"
+   "data_registro": "2024-02-16",
+   "email": "secretario.saude@rolante.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -196,7 +197,8 @@
    "prefeito": "PEDRO LUIZ RIPPEL",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "diego@rolante.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@rolante.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431600/ec18c228bda8a88110b7e742000622b8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:13"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

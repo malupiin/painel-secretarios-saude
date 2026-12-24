@@ -108,7 +108,8 @@
    "prefeito": "RICARDO RADOMSKI",
    "data_consulta": "2024-03-20",
    "formato": "exercicio",
-   "data_registro": "2024-03-20"
+   "data_registro": "2024-03-20",
+   "email": "sara_beltrame@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -359,6 +360,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/442b207b7054888797753d73faf8249d.pdf",
+   "secretario": "LUCINEIA MARQUES DE SOUZA SCHEFFER",
+   "prefeito": "SEBASTIAO ANTONIO MARTINEZ",
+   "email": "secretariadesaude@mambore.pr.gov.br",
+   "data_consulta": "2026-09-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -376,6 +392,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/231cb7d42d0d19b1eb59735f36205f6a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/23b4efaa63ad838985214fc5b83ce9b2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/2c5990cfab0aeb8e6f444158b29a8aa7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/442b207b7054888797753d73faf8249d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/4df27c8969571e45970263ea89ca696a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/5a6f79581f6d570d3ef9896c30e140e0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/5bf0a860b623a649902ca8bc57ffb38a.pdf",
@@ -396,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411400/f46b3c0aaa55e4a9340bde22f35e46a0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:03"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

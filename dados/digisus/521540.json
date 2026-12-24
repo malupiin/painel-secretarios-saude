@@ -88,7 +88,8 @@
    "prefeito": "RODRIGO PEREIRA FONSECA",
    "data_consulta": "2023-10-03",
    "formato": "exercicio",
-   "data_registro": "2023-10-03"
+   "data_registro": "2023-10-03",
+   "email": "tdbmarilia@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +189,8 @@
    "prefeito": "RODRIGO PEREIRA FONSECA",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "juliane.pereira@outlook.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mccontabilidadepublica@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521540/fb82a4e4ad99069ec839f040c4d06ccc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:52"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

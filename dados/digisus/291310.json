@@ -138,7 +138,8 @@
    "prefeito": "NILVA BARRETO DOS SANTOS",
    "data_consulta": "2024-07-04",
    "formato": "exercicio",
-   "data_registro": "2024-07-04"
+   "data_registro": "2024-07-04",
+   "email": "tanialves_3@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -178,7 +179,8 @@
    "prefeito": "NILVA BARRETO DOS SANTOS",
    "data_consulta": "2025-05-15",
    "formato": "exercicio",
-   "data_registro": "2025-05-15"
+   "data_registro": "2025-05-15",
+   "email": "secretariadesaudeibitita@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +312,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ibitita.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -359,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291310/f82c2dc096cb04af8dadb6c3ab64ec85.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:01"
+ "atualizado_em": "2026-12-24T07:05",
+ "ciclos_com_erro": []
 }

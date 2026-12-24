@@ -28,7 +28,8 @@
    "prefeito": "FERNANDA MARIA SILVA CAVALCANTI DE OLIVEIRA",
    "data_consulta": "2023-10-20",
    "formato": "exercicio",
-   "data_registro": "2023-10-20"
+   "data_registro": "2023-10-20",
+   "email": "caio_melo1@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -120,7 +121,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "caio_melo1@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -152,5 +154,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270850/e852677f8a6d28a5945baae18409c18b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:55"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

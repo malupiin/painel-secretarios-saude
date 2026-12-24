@@ -8,7 +8,8 @@
    "prefeito": "SIDINEI CUSTODIO DA SILVA",
    "data_consulta": "2022-05-31",
    "formato": "exercicio",
-   "data_registro": "2022-05-31"
+   "data_registro": "2022-05-31",
+   "email": "aplic@curvelandia.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -308,7 +309,8 @@
    "prefeito": "JADILSON ALVES DE SOUZA",
    "data_consulta": "2025-04-23",
    "formato": "periodo",
-   "data_registro": "2025-04-23"
+   "data_registro": "2025-04-23",
+   "email": "aplic@curvelandia.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -374,7 +376,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "aplic@curvelandia.mt.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -430,7 +433,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "aplic@curvelandia.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -491,5 +495,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510343/fd9b82b57eb2ab8762b0e95d0748765b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:13"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

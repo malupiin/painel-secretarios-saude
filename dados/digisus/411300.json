@@ -228,7 +228,8 @@
    "prefeito": "ROBISON PEDROSO DA SILVA",
    "data_consulta": "2024-11-27",
    "formato": "exercicio",
-   "data_registro": "2024-11-27"
+   "data_registro": "2024-11-27",
+   "email": "saude@jussara.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -238,7 +239,8 @@
    "prefeito": "ROBISON PEDROSO DA SILVA",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "saude@jussara.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -402,7 +404,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@jussara.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -461,5 +464,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411300/f1277e7b23189a2ffc92600ba87df96c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:15"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

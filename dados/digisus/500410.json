@@ -208,7 +208,8 @@
    "prefeito": "MAX ANTONIO SOUZA MORAIS",
    "data_consulta": "2025-03-27",
    "formato": "periodo",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "secretariasaudegll@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaudegll@gmail.com"
   }
  ],
  "lidos": [
@@ -331,5 +333,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500410/f276da7dc03a47c9b21499a9acc674ac.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:09"
+ "atualizado_em": "2026-12-24T07:08",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "IBANEIS LEMBECK",
    "data_consulta": "2022-08-26",
    "formato": "exercicio",
-   "data_registro": "2022-08-26"
+   "data_registro": "2022-08-26",
+   "email": "nilva-sp@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -248,7 +249,8 @@
    "prefeito": "IBANEIS LEMBECK",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "morgana@saoludgero.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -357,6 +359,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/bf1aa979c91d7b9a2906267a62dbe0ee.pdf",
+   "secretario": "VALDETE MEURER KUEHLKAMP",
+   "prefeito": "PAULO SERGIO LORENZETTI",
+   "email": "saude@saoludgero.sc.gov.br",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -384,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/9b8348072578558af18eff38cf395eef.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/9e437aba291369577f58d4dfa6e81c0d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/a1bbd81b999f7d237777c04d5e851fc8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/bf1aa979c91d7b9a2906267a62dbe0ee.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/c1a6361080852f65671d8fd68c6a917f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/d6bd3a7390f7fdd07f394a177ddb5855.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/d9361fc5de43ecd034e2295df1226ca4.pdf",
@@ -395,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421700/ff5db9c5447d62ea8fc8257caea06178.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:41"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

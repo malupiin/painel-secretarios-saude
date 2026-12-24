@@ -176,7 +176,8 @@
    "prefeito": "FRANCISCO DE ASSIS ARA¿JO J¿NIOR",
    "data_consulta": "2025-06-20",
    "formato": "periodo",
-   "data_registro": "2025-06-20"
+   "data_registro": "2025-06-20",
+   "email": "luan@erpac.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -372,7 +373,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@malhador.se.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -426,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280390/f96eb47574b719991f19646197221583.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:53"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

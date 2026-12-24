@@ -228,7 +228,8 @@
    "prefeito": "ELIAS COSTA PAULINO LUCAS",
    "data_consulta": "2024-10-02",
    "formato": "periodo",
-   "data_registro": "2024-10-02"
+   "data_registro": "2024-10-02",
+   "email": "fabiolamoura2019@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "danielemaciel@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -369,5 +371,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250730/fa717f5f8e9ca8f269e5200b23fa7ab3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:22"
+ "atualizado_em": "2026-12-24T08:29",
+ "ciclos_com_erro": []
 }

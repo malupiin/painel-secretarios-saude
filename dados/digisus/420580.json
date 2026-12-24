@@ -162,7 +162,8 @@
    "prefeito": "RODRIGO ADRIANY DAVID",
    "data_consulta": "2025-05-07",
    "formato": "exercicio",
-   "data_registro": "2025-05-07"
+   "data_registro": "2025-05-07",
+   "email": "pmgaruva@garuva.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@garuva.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -330,5 +332,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420580/eda65d8b6b47491e55bb8626e8993b11.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:13"
+ "atualizado_em": "2026-12-24T07:27",
+ "ciclos_com_erro": []
 }

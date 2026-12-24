@@ -198,7 +198,8 @@
    "prefeito": "FELIPE VOIGT",
    "data_consulta": "2025-02-18",
    "formato": "exercicio",
-   "data_registro": "2025-02-18"
+   "data_registro": "2025-02-18",
+   "email": "ingrit.r@schroeder.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adrailton.z@schroeder.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421740/f1a2204eccea379ec0ce2f2e9beda02e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:23"
+ "atualizado_em": "2026-12-24T06:42",
+ "ciclos_com_erro": []
 }

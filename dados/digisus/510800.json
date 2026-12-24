@@ -148,7 +148,8 @@
    "prefeito": "CARLOS ALBERTO CAPELETTI",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "smstapurahgestao@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@tapurah.mt.gov.br"
   }
  ],
  "lidos": [
@@ -337,5 +339,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510800/fa8847794faf92da194ad1f75b67878c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:30"
+ "atualizado_em": "2026-12-24T07:57",
+ "ciclos_com_erro": []
 }

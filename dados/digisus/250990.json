@@ -8,7 +8,8 @@
    "prefeito": "JANETE SANTOS SOUZA DA SILVA",
    "data_consulta": "2022-06-09",
    "formato": "exercicio",
-   "data_registro": "2022-06-09"
+   "data_registro": "2022-06-09",
+   "email": "nettosoaress@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "afbcontabil@hotmail.com"
   }
  ],
  "lidos": [
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250990/fd9b09aee1fbf21c0c764e0baed2d63e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:34"
+ "atualizado_em": "2026-12-24T08:40",
+ "ciclos_com_erro": []
 }

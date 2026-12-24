@@ -48,7 +48,8 @@
    "prefeito": "FERNANDO ALBERTO CADORE",
    "data_consulta": "2023-01-26",
    "formato": "exercicio",
-   "data_registro": "2023-01-26"
+   "data_registro": "2023-01-26",
+   "email": "valdecirbaldessar@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "FERNANDO ALBERTO CADORE",
    "data_consulta": "2023-08-02",
    "formato": "exercicio",
-   "data_registro": "2023-08-02"
+   "data_registro": "2023-08-02",
+   "email": "jociribeironascimento@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -315,6 +317,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/e926f894a1a2b96cd8eed47e767aa625.pdf",
+   "secretario": "ELAINE GONCALVES",
+   "prefeito": "FERNANDO ALBERTO CADORE",
+   "email": "elaine8304@hotmail.com",
+   "data_consulta": "2026-11-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/51c19c3addba5b9bf65f4e0347680333.pdf",
+   "secretario": "ELAINE GONCALVES",
+   "prefeito": "FERNANDO ALBERTO CADORE",
+   "email": "elaine8304@hotmail.com",
+   "data_consulta": "2026-11-13",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -331,6 +363,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/1f8dfd899ee98bdb1891d61a9ba772f2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/263c2dcf3b1ef83ac514a227c0225246.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/4e4001e5cf435d9e4966df4dcb4a86d0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/51c19c3addba5b9bf65f4e0347680333.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/5a7a0d0c8fce64ea47ebbf8e7f0446b0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/5b178ae96240cc39e515f1f6f23c8e62.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/5fbc4edfbe98aa7e6a20cd2b021145cf.pdf",
@@ -347,8 +380,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/c9d25a211ff3bdf6022794baf97a391e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/d414b4f585075db9ddab73928b7169b3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/e118593f0fcb61eacc83268366193e83.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/e926f894a1a2b96cd8eed47e767aa625.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412300/f653c2f276727ee9a8516c2aad2da621.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:39"
+ "atualizado_em": "2026-12-24T07:35",
+ "ciclos_com_erro": []
 }

@@ -348,7 +348,8 @@
    "prefeito": "JOSE ROBERTO DOS SANTOS TOLENTINO",
    "data_consulta": "2025-06-14",
    "formato": "periodo",
-   "data_registro": "2025-06-14"
+   "data_registro": "2025-06-14",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -418,7 +419,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "nelioufsb@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -479,5 +481,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291660/f7763f82b4d6c86d86e89bfbed72a157.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:39"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

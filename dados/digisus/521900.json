@@ -8,7 +8,8 @@
    "prefeito": "ITAMAR LEÃO DO AMARAL",
    "data_consulta": "2022-08-17",
    "formato": "exercicio",
-   "data_registro": "2022-08-17"
+   "data_registro": "2022-08-17",
+   "email": "ancomarciovieira@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -158,7 +159,8 @@
    "prefeito": "ITAMAR LEÃO DO AMARAL",
    "data_consulta": "2025-03-08",
    "formato": "exercicio",
-   "data_registro": "2025-03-08"
+   "data_registro": "2025-03-08",
+   "email": "pmsanclerlandia25@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -220,7 +222,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "ancomarciovieira@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -276,7 +279,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ancomarciovieira@gmail.com"
   }
  ],
  "lidos": [
@@ -307,5 +311,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521900/f93b3f8a53421bece8754a187d817fc8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:36"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

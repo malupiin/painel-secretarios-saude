@@ -48,7 +48,8 @@
    "prefeito": "RONALDO ANTONIO SECCO",
    "data_consulta": "2023-07-03",
    "formato": "exercicio",
-   "data_registro": "2023-07-03"
+   "data_registro": "2023-07-03",
+   "email": "saude@entreriosdosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "IRSON MILANI",
    "data_consulta": "2024-07-16",
    "formato": "exercicio",
-   "data_registro": "2024-07-16"
+   "data_registro": "2024-07-16",
+   "email": "contabilidade@entreriosdosul.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@entreriosdosul.rs.gov.rs"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +403,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430695/ff22aff60102a17d57087737cb9a2819.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

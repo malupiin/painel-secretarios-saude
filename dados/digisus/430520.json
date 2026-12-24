@@ -118,7 +118,8 @@
    "prefeito": "PAULO C¿SAR KIPPER DE ALMEIDA",
    "data_consulta": "2023-05-26",
    "formato": "exercicio",
-   "data_registro": "2023-05-26"
+   "data_registro": "2023-05-26",
+   "email": "adm.saude@cerrolargo.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -188,7 +189,8 @@
    "prefeito": "PAULO C¿SAR KIPPER DE ALMEIDA",
    "data_consulta": "2024-02-06",
    "formato": "exercicio",
-   "data_registro": "2024-02-06"
+   "data_registro": "2024-02-06",
+   "email": "administracao.saude@cerrolargo.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -268,7 +270,8 @@
    "prefeito": "PAULO C¿SAR KIPPER DE ALMEIDA",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "secsaude@cerrolargo.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -390,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@cerrolargo.rs.gov.br"
   }
  ],
  "lidos": [
@@ -434,5 +438,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430520/f98365b1e5241ce6344a6f24eb8acacc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:23"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

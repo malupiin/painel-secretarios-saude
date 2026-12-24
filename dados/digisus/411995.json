@@ -118,7 +118,8 @@
    "prefeito": "RUDISNEY GIMENES FILHO",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "carmemmoura.santos@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "RUDISNEY GIMENES FILHO",
    "data_consulta": "2025-06-30",
    "formato": "periodo",
-   "data_registro": "2025-06-30"
+   "data_registro": "2025-06-30",
+   "email": "sms@pontaldoparana.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -298,7 +300,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "michele.saudepontal@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -347,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411995/f1ee1be0ade11aa5376a703fc7d597e4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:29"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

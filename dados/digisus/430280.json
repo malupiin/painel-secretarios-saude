@@ -98,7 +98,8 @@
    "prefeito": "GIOVANI AMESTOY DA SILVA",
    "data_consulta": "2023-10-09",
    "formato": "exercicio",
-   "data_registro": "2023-10-09"
+   "data_registro": "2023-10-09",
+   "email": "smsma@farrapo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "GIOVANI AMESTOY DA SILVA",
    "data_consulta": "2024-03-20",
    "formato": "exercicio",
-   "data_registro": "2024-03-20"
+   "data_registro": "2024-03-20",
+   "email": "secretario.saude@cacapava.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "GIOVANI AMESTOY DA SILVA",
    "data_consulta": "2025-02-18",
    "formato": "exercicio",
-   "data_registro": "2025-02-18"
+   "data_registro": "2025-02-18",
+   "email": "sms@cacapava.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -302,7 +305,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sms@cacapava.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -358,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sms@cacapava.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430280/f9c7b2650a36cea7ed2296dd8e8bbbfc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:25"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "ERNESTO NATAL NICOLETTI",
    "data_consulta": "2022-06-06",
    "formato": "exercicio",
-   "data_registro": "2022-06-06"
+   "data_registro": "2022-06-06",
+   "email": "saude@bozano.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "RENATO LUIS CASAGRANDE",
    "data_consulta": "2024-10-25",
    "formato": "exercicio",
-   "data_registro": "2024-10-25"
+   "data_registro": "2024-10-25",
+   "email": "contabilidade@bozano.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -228,7 +230,8 @@
    "prefeito": "RENATO LUIS CASAGRANDE",
    "data_consulta": "2025-03-11",
    "formato": "exercicio",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "saude@bozano.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bozano.rs.gov.br"
   }
  ],
  "lidos": [
@@ -350,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430258/f9da32c66ae77f7970d2c206ee3ddc0b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:32"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

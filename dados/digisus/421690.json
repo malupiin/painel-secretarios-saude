@@ -148,7 +148,8 @@
    "prefeito": "RAFAEL CALEFFI",
    "data_consulta": "2024-03-27",
    "formato": "exercicio",
-   "data_registro": "2024-03-27"
+   "data_registro": "2024-03-27",
+   "email": "fgraciolli@saolourenco.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -238,7 +239,8 @@
    "prefeito": "AGUSTINHO ASSIS MENEGATTI",
    "data_consulta": "2025-04-29",
    "formato": "exercicio",
-   "data_registro": "2025-04-29"
+   "data_registro": "2025-04-29",
+   "email": "ajsantos@saolourenco.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ctissiani@saolourenco.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421690/fed22e2098f24de4e9ce03ec5000ca04.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:16"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

@@ -218,7 +218,8 @@
    "prefeito": "DAYANE SOVINSKI RODRIGUES",
    "data_consulta": "2025-04-29",
    "formato": "periodo",
-   "data_registro": "2025-04-29"
+   "data_registro": "2025-04-29",
+   "email": "robertofranco@sesa.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -310,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contab@imbau.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -361,5 +363,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411007/f852b11e7c79d70c7d4d0ccf12607d46.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:17"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

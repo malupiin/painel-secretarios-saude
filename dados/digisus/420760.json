@@ -28,7 +28,8 @@
    "prefeito": "MARCELO BALDISSERA",
    "data_consulta": "2023-03-08",
    "formato": "exercicio",
-   "data_registro": "2023-03-08"
+   "data_registro": "2023-03-08",
+   "email": "saude@ipira.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -222,7 +223,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@ipira.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@ipira.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ipira.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420760/fe1a0d7b16274ecef188d2a0be2bf5a6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:03"
+ "atualizado_em": "2026-12-24T06:40",
+ "ciclos_com_erro": []
 }

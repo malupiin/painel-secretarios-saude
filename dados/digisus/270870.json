@@ -128,7 +128,8 @@
    "prefeito": "JADSON LESSA DOS SANTOS",
    "data_consulta": "2024-04-09",
    "formato": "exercicio",
-   "data_registro": "2024-04-09"
+   "data_registro": "2024-04-09",
+   "email": "diegojonatha@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -440,7 +441,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joycegrazielle@icloud.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -500,5 +502,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270870/e80ba00e9e8c7e3ad8fa387387d72fcf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:14"
+ "atualizado_em": "2026-12-24T08:20",
+ "ciclos_com_erro": []
 }

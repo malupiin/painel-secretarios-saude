@@ -198,7 +198,8 @@
    "prefeito": "JO¿O LUIZ DOS SANTOS VARGAS",
    "data_consulta": "2025-02-05",
    "formato": "exercicio",
-   "data_registro": "2025-02-05"
+   "data_registro": "2025-02-05",
+   "email": "carlapint@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudesaosepecompras@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,5 +409,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431960/f8d4330628920f466501a3955f5b55be.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:44"
+ "atualizado_em": "2026-12-24T06:25",
+ "ciclos_com_erro": []
 }

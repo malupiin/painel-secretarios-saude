@@ -138,7 +138,8 @@
    "prefeito": "DELMAR RIBEIRO",
    "data_consulta": "2025-05-18",
    "formato": "periodo",
-   "data_registro": "2025-05-18"
+   "data_registro": "2025-05-18",
+   "email": "aiquara@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -176,7 +177,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cauc@simcon.cnt.br"
   },
   {
    "documento": "RAG 2025",
@@ -212,5 +214,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290060/f9a8d513350327c3fe80e2c58c9ec839.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:00"
+ "atualizado_em": "2026-12-24T06:54",
+ "ciclos_com_erro": []
 }

@@ -196,7 +196,8 @@
    "prefeito": "EDMILSON LUIS STENCEL",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "saude_kalore@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@kalore.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -371,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411310/f00c529db5c20dd92e3e7ec1d85a9d84.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:47"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

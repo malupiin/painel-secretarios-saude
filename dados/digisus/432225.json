@@ -208,7 +208,8 @@
    "prefeito": "BRUNO JUNGES",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "secretariasaude@tupandi.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -258,7 +259,8 @@
    "prefeito": "BRUNO JUNGES",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "contabilidade@tupandi.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -394,7 +396,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fazenda@tupandi.rs.gov.br"
   }
  ],
  "lidos": [
@@ -436,5 +439,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432225/f7d0b4f28d1bee0f55a2a61ba2ac0b97.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:09"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

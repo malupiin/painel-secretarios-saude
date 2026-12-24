@@ -208,7 +208,8 @@
    "prefeito": "GERALDO PAULI",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "contabilidade@antoniocarlos.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -228,7 +229,8 @@
    "prefeito": "GERALDO PAULI",
    "data_consulta": "2025-03-24",
    "formato": "periodo",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "saude@antoniocarlos.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@antoniocarlos.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@antoniocarlos.sc.gov.br"
   }
  ],
  "lidos": [
@@ -354,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420120/fdab9580967b03ccb6688bc6d6e7dc74.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:02"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

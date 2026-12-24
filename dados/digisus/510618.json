@@ -18,7 +18,8 @@
    "prefeito": "UILSON JOSE DA SILVA",
    "data_consulta": "2022-09-01",
    "formato": "exercicio",
-   "data_registro": "2022-09-01"
+   "data_registro": "2022-09-01",
+   "email": "saude@novalacerda.mt.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "UILSON JOSE DA SILVA",
    "data_consulta": "2025-04-22",
    "formato": "periodo",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "saude@novlacerda.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "UILSON JOSE DA SILVA",
    "data_consulta": "2025-04-24",
    "formato": "exercicio",
-   "data_registro": "2025-04-24"
+   "data_registro": "2025-04-24",
+   "email": "saude@novalacerda.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -387,6 +390,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/eb4c3bae1bbbccdbcfc64b211c99ebd4.pdf",
+   "secretario": "IVAIR JOSE SALOMAO COMAR",
+   "prefeito": "AIRTON JUSTINO DO NASCIMENTO",
+   "email": "ivaircomar@gmail.com",
+   "data_consulta": "2026-10-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -417,6 +435,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/b349a102c0344f205ee4f80826e15bf2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/b880f15d601f06ebbf0df30ae491482a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/e7f7fa38c1b372bf9bfa6853afad91de.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/eb4c3bae1bbbccdbcfc64b211c99ebd4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/ed18bb788fffe566811ceb8c647688be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/ed3f49f11e220b1cb409da121b67d71d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/f676711d678090c3c51a034f6ff55e62.pdf",
@@ -426,5 +445,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510618/fd79ace1a9137a99ad9cba065f3fd0d9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:27"
+ "atualizado_em": "2026-12-24T06:23",
+ "ciclos_com_erro": []
 }

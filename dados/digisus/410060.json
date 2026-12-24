@@ -98,7 +98,8 @@
    "prefeito": "CLAUDEMIR JOIA PEREIRA",
    "data_consulta": "2023-06-12",
    "formato": "exercicio",
-   "data_registro": "2023-06-12"
+   "data_registro": "2023-06-12",
+   "email": "pmaltopr@altoprnet.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "CLAUDEMIR JOIA PEREIRA",
    "data_consulta": "2024-02-28",
    "formato": "exercicio",
-   "data_registro": "2024-02-28"
+   "data_registro": "2024-02-28",
+   "email": "gilberto.martelozo@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -356,7 +358,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "altoprsec@gmail.com"
   }
  ],
  "lidos": [
@@ -395,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410060/ffa54c96890aeb1ff5a8c4d959b5f80c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:32"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

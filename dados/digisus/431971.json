@@ -218,7 +218,8 @@
    "prefeito": "GERI ANGELO MACAGNAN",
    "data_consulta": "2024-10-07",
    "formato": "exercicio",
-   "data_registro": "2024-10-07"
+   "data_registro": "2024-10-07",
+   "email": "secsaude@saovalentimdosul.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -446,7 +447,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@saovalentimdosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -552,5 +554,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431971/f99c3b7e36c80a38756e8e6615dd7888.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:40"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

@@ -178,7 +178,8 @@
    "prefeito": "MARIA LUCIA DE OLIVEIRA PORTO",
    "data_consulta": "2024-10-15",
    "formato": "exercicio",
-   "data_registro": "2024-10-15"
+   "data_registro": "2024-10-15",
+   "email": "sms@conquistadoeste.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smsconquista@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@conquistadoeste.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510336/ea968eae3307d918167e11d53734fd8f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:51"
+ "atualizado_em": "2026-12-24T06:25",
+ "ciclos_com_erro": []
 }

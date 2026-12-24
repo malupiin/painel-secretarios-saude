@@ -138,7 +138,8 @@
    "prefeito": "CORN¿LIO LUIS GRIMM",
    "data_consulta": "2024-03-11",
    "formato": "exercicio",
-   "data_registro": "2024-03-11"
+   "data_registro": "2024-03-11",
+   "email": "contabil@pmvm.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "gabinete@pmvm.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@pmvm.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -408,7 +411,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudeadm@pmvm.rs.gov.br"
   }
  ],
  "lidos": [
@@ -451,5 +455,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432375/fee95297163088ea8707dec294dc4dbb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:08"
+ "atualizado_em": "2026-12-24T07:14",
+ "ciclos_com_erro": []
 }

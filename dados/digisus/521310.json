@@ -288,7 +288,8 @@
    "prefeito": "ALEOMAR DE OLIVEIRA REZENDE",
    "data_consulta": "2025-02-12",
    "formato": "exercicio",
-   "data_registro": "2025-02-12"
+   "data_registro": "2025-02-12",
+   "email": "anacrispeixoto@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -572,7 +573,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "djanrv@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -642,7 +644,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "celio_2010@live.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -721,5 +724,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521310/fbac945bf24bf09e610b7e0ab13d1549.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:30"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

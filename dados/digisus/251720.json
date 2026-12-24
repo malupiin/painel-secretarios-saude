@@ -118,7 +118,8 @@
    "prefeito": "JOSÉ CELIO ARISTOTELES",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "ocpublica@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "genilcesmsvieiropolis@gmail.com"
   }
  ],
  "lidos": [
@@ -226,5 +228,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251720/f431798c723d4f01b1243d3bb4fd006d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:32"
+ "atualizado_em": "2026-12-24T08:39",
+ "ciclos_com_erro": []
 }

@@ -88,7 +88,8 @@
    "prefeito": "GILBERTO GONÇALVES DA SILVA",
    "data_consulta": "2024-01-17",
    "formato": "periodo",
-   "data_registro": "2024-01-17"
+   "data_registro": "2024-01-17",
+   "email": "contabilidadesede@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "GILBERTO GONÇALVES DA SILVA",
    "data_consulta": "2024-12-26",
    "formato": "periodo",
-   "data_registro": "2024-12-26"
+   "data_registro": "2024-12-26",
+   "email": "contabilidadesede@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidadesede@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -432,7 +435,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidadesede@hotmail.com"
   }
  ],
  "lidos": [
@@ -477,5 +481,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270770/ef2a0daf0aea47b4a19ecfd0ab03fa70.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:15"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

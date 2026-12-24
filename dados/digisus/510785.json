@@ -88,7 +88,8 @@
    "prefeito": "JANAILZA TAVEIRA LEITE",
    "data_consulta": "2023-11-06",
    "formato": "exercicio",
-   "data_registro": "2023-11-06"
+   "data_registro": "2023-11-06",
+   "email": "rosanefama@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "maxjhellebrandt@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -294,7 +296,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "rafael_442@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -322,7 +325,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeiturasfa2017@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -392,7 +396,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ednateixeirareiss@gmail.com"
   }
  ],
  "lidos": [
@@ -431,5 +436,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510785/f5a63abf9f3cde6aa5d03fc8c9def829.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:17"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

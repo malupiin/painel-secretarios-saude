@@ -188,7 +188,8 @@
    "prefeito": "ADELMO DUARTE RIBEIRO",
    "data_consulta": "2024-06-20",
    "formato": "exercicio",
-   "data_registro": "2024-06-20"
+   "data_registro": "2024-06-20",
+   "email": "alison_costa91@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fundodesaudelajedo23@gmail.com"
   }
  ],
  "lidos": [
@@ -377,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260880/fe3997f58dff4d42b5fefaadd9fa8b30.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:59"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

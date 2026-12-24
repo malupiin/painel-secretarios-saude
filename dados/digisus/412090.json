@@ -88,7 +88,8 @@
    "prefeito": "ELCIO JAIME DA LUZ",
    "data_consulta": "2024-02-03",
    "formato": "exercicio",
-   "data_registro": "2024-02-03"
+   "data_registro": "2024-02-03",
+   "email": "contabilidade@quedasdoiguacu.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -108,7 +109,8 @@
    "prefeito": "ELCIO JAIME DA LUZ",
    "data_consulta": "2024-02-05",
    "formato": "exercicio",
-   "data_registro": "2024-02-05"
+   "data_registro": "2024-02-05",
+   "email": "contabilidade@quedasdoiguacu.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -228,7 +230,8 @@
    "prefeito": "ELCIO JAIME DA LUZ",
    "data_consulta": "2025-01-23",
    "formato": "periodo",
-   "data_registro": "2025-01-23"
+   "data_registro": "2025-01-23",
+   "email": "contabilidade@quedasdoiguacu.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -356,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@quedasdoiguacu.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -410,5 +414,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412090/fde7645442b9d8183a27eb68ea198904.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:27"
+ "atualizado_em": "2026-12-24T06:42",
+ "ciclos_com_erro": []
 }

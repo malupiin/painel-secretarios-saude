@@ -18,7 +18,8 @@
    "prefeito": "CLEVSON RODRIGO FREITAS",
    "data_consulta": "2024-11-04",
    "formato": "exercicio",
-   "data_registro": "2024-11-04"
+   "data_registro": "2024-11-04",
+   "email": "saude@jabora.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -414,7 +415,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@jabora.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -428,7 +430,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@jabora.sc.gov.br"
   }
  ],
  "lidos": [
@@ -471,5 +474,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420860/fa591b8a581a58a8d444bbf018f40ff7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:12"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

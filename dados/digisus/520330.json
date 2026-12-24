@@ -28,7 +28,8 @@
    "prefeito": "NARCIA KELLY ALVES DA SILVA",
    "data_consulta": "2022-09-09",
    "formato": "exercicio",
-   "data_registro": "2022-09-09"
+   "data_registro": "2022-09-09",
+   "email": "tony_slmb@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -188,7 +189,8 @@
    "prefeito": "NARCIA KELLY ALVES DA SILVA",
    "data_consulta": "2025-06-10",
    "formato": "exercicio",
-   "data_registro": "2025-06-10"
+   "data_registro": "2025-06-10",
+   "email": "vanassapaula2102@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "felipe.rezenderepresentacao@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520330/f7124565429f63b873a5cd6418593f2e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:31"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

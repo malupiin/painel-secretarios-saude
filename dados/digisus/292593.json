@@ -287,6 +287,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/650d784608be6874bf43e1a1f12e50cf.pdf",
+   "secretario": "ERILBERTO OLIVEIRA LIMA",
+   "prefeito": "REGINALDO SAMPAIO SILVA",
+   "email": "erilbertolima@hotmail.com",
+   "data_consulta": "2026-05-15",
+   "formato": "periodo",
+   "data_registro": "2026-05-15",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -303,6 +318,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/4e2db93f209a3f7603a94a0ba523247e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/579a56f061214bc13cc4dab60ee462d4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/63d5042dd917e0cf091a7de6e74ab239.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/650d784608be6874bf43e1a1f12e50cf.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/721374ef4af271b7fcbfcb6331ee1085.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/76eda8d324746dc9ef3eb5f1afd743be.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/8f2d3e3a2e5f943c50401cb76eca9baa.pdf",
@@ -318,5 +334,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292593/ff193a74c2939fb943090cc045c09184.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:32"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

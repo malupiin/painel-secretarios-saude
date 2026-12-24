@@ -88,7 +88,8 @@
    "prefeito": "ADILSON LISCZKOVSKI",
    "data_consulta": "2024-09-19",
    "formato": "exercicio",
-   "data_registro": "2024-09-19"
+   "data_registro": "2024-09-19",
+   "email": "contabilidade@majorvieira.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -188,7 +189,8 @@
    "prefeito": "EDSON SIDNEI SCHROEDER",
    "data_consulta": "2025-04-14",
    "formato": "exercicio",
-   "data_registro": "2025-04-14"
+   "data_registro": "2025-04-14",
+   "email": "contabilidade@majorvieira.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@majorvieira.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@majorvieira.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -366,5 +370,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421030/f97d86e64b07b5e6d82d086cd4de9f11.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:10"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

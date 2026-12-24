@@ -218,7 +218,8 @@
    "prefeito": "CRISTIANO CARDOSO DE AZEVEDO",
    "data_consulta": "2025-06-07",
    "formato": "periodo",
-   "data_registro": "2025-06-07"
+   "data_registro": "2025-06-07",
+   "email": "saralafeta@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -408,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daniell.sp@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -466,5 +468,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292670/e9020ca53ca93d548d8c2575f6ecf8b1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:38"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

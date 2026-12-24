@@ -188,7 +188,8 @@
    "prefeito": "ARIECILIO BAHIA DA SILVA",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "saude@varzedo.ba.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adailton0101@hotmail.com"
   }
  ],
  "lidos": [
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293317/f6648828132a0ec577bc28577cb25a8c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:24"
+ "atualizado_em": "2026-12-24T07:39",
+ "ciclos_com_erro": []
 }

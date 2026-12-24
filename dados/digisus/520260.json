@@ -28,7 +28,8 @@
    "prefeito": "MARIA APARECIDA MAGALHAES FURTADO MACEDO",
    "data_consulta": "2022-12-27",
    "formato": "exercicio",
-   "data_registro": "2022-12-27"
+   "data_registro": "2022-12-27",
+   "email": "ancomarciovieira@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -398,7 +399,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ancomarciovieira@gmail.com"
   }
  ],
  "lidos": [
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520260/eb3ccd24d1c1027609e6086e9b824af3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:01"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "ALEX SANDRO PEREIRA COSTA DOMINGUES",
    "data_consulta": "2024-03-05",
    "formato": "exercicio",
-   "data_registro": "2024-03-05"
+   "data_registro": "2024-03-05",
+   "email": "contabil@conselheiromairinck.pr.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -258,7 +259,8 @@
    "prefeito": "ALEX SANDRO PEREIRA COSTA DOMINGUES",
    "data_consulta": "2025-05-26",
    "formato": "exercicio",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "epidemio_cmk@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "laerciojr@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -398,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410610/da49fc5dba1590f4880e06969f95a444.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:34"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

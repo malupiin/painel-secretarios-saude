@@ -138,7 +138,8 @@
    "prefeito": "SELMA RODRIGUES SOUTO",
    "data_consulta": "2024-02-07",
    "formato": "exercicio",
-   "data_registro": "2024-02-07"
+   "data_registro": "2024-02-07",
+   "email": "pim_2002@msn.com"
   },
   {
    "documento": "RAG 2023",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pim_2002@msn.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -344,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291970/f3794dcc32afe0dd9c85a9022f454b97.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:11"
+ "atualizado_em": "2026-12-24T08:28",
+ "ciclos_com_erro": []
 }

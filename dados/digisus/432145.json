@@ -198,7 +198,8 @@
    "prefeito": "CELSO ALO¿SIO FORNECK",
    "data_consulta": "2024-05-22",
    "formato": "exercicio",
-   "data_registro": "2024-05-22"
+   "data_registro": "2024-05-22",
+   "email": "sec.saude@teutonia.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -218,7 +219,8 @@
    "prefeito": "CELSO ALO¿SIO FORNECK",
    "data_consulta": "2025-02-21",
    "formato": "exercicio",
-   "data_registro": "2025-02-21"
+   "data_registro": "2025-02-21",
+   "email": "sec.saude@teutonia.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@teutonia.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432145/f90842a1b0358186e5aea299d03a7b7d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:32"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

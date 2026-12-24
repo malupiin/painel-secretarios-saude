@@ -38,7 +38,8 @@
    "prefeito": "KLEBER LUIZ MARRA",
    "data_consulta": "2024-12-06",
    "formato": "exercicio",
-   "data_registro": "2024-12-06"
+   "data_registro": "2024-12-06",
+   "email": "contabil@caldasnovas.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -224,7 +225,8 @@
    "prefeito": "KLEBER LUIZ MARRA",
    "data_consulta": "2025-06-20",
    "formato": "periodo",
-   "data_registro": "2025-06-20"
+   "data_registro": "2025-06-20",
+   "email": "valdecyjunior@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "valdecyjbs@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -304,7 +307,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "valdecyjunior@hotmail.com"
   }
  ],
  "lidos": [
@@ -337,5 +341,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520450/f3a62ce497daf80e29600362779b1d54.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:00"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

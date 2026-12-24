@@ -8,7 +8,8 @@
    "prefeito": "GIOVANE WICKERT",
    "data_consulta": "2022-05-31",
    "formato": "exercicio",
-   "data_registro": "2022-05-31"
+   "data_registro": "2022-05-31",
+   "email": "ramon9_9@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "JARBAS DANIEL DA ROSA",
    "data_consulta": "2024-12-17",
    "formato": "exercicio",
-   "data_registro": "2024-12-17"
+   "data_registro": "2024-12-17",
+   "email": "saude@venancioaires.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -331,6 +333,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/9326bcfba340c21d53da6bce08fe3210.pdf",
+   "secretario": "ALAN FERNANDO FLORES DA ROSA",
+   "prefeito": "JARBAS DANIEL DA ROSA",
+   "email": "rosangela@venancioaires.rs.gov.br",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-07-23",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/2be224488d1dfcd1e14d89298dcb8cf6.pdf",
+   "secretario": "ALAN FERNANDO FLORES DA ROSA",
+   "prefeito": "JARBAS DANIEL DA ROSA",
+   "email": "rosangela@venancioaires.rs.gov.br",
+   "data_consulta": "2026-07-23",
+   "formato": "periodo",
+   "data_registro": "2026-07-23",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -346,6 +378,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/19102693421f75377631aed371ca1398.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/2568f9b9111b6afbc8182857360edba9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/271a2febc20f7963cc753842880e087d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/2be224488d1dfcd1e14d89298dcb8cf6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/2d83c745318d0a17aa0a2d3c09fdd88c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/2d8dca8eb071920df0205bde9d880955.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/3190bd7b8b6a380b49261203eedfe6ba.pdf",
@@ -360,11 +393,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/841ab26cedea604e801fcc501d731358.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/86245452291bc4f9a61f84b3b6efd5e8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/885b44e27945e52728596c450b6405a5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/9326bcfba340c21d53da6bce08fe3210.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/b35b3b9337609cf7987ddbbc0bdf8a44.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/db5321d28d8c5308222e5033a626c24b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/e146d0ea68092e4b995b4049f6ad0987.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432260/f1fcc0eea47c2b079f233ac6cc58386c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:07"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

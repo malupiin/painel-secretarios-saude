@@ -208,7 +208,8 @@
    "prefeito": "NATAL ALVES DE ASSIS SOBRINHO",
    "data_consulta": "2025-03-03",
    "formato": "periodo",
-   "data_registro": "2025-03-03"
+   "data_registro": "2025-03-03",
+   "email": "adriano-santos36@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "ssaudeplanalto@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -392,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510645/fb185f30cd2ae1d06baf7f967f87fbf6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:39"
+ "atualizado_em": "2026-12-24T06:24",
+ "ciclos_com_erro": []
 }

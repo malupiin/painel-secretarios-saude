@@ -238,7 +238,8 @@
    "prefeito": "UILTON PEREIRA DOS SANTOS",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "felipe.rezenderepresentacao@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -424,7 +425,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tere20saude25@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -484,5 +486,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522119/fa7bf6ec658461fbf2ef1b20ae8a4b98.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:36"
+ "atualizado_em": "2026-12-24T06:18",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "NEURI MEURER",
    "data_consulta": "2024-10-28",
    "formato": "exercicio",
-   "data_registro": "2024-10-28"
+   "data_registro": "2024-10-28",
+   "email": "saude@irati.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@irati.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420785/ee5cd62d4be8a15406968fc828b12a6b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:02"
+ "atualizado_em": "2026-12-24T06:39",
+ "ciclos_com_erro": []
 }

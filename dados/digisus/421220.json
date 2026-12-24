@@ -68,7 +68,8 @@
    "prefeito": "LUIZ HENRIQUE SALIBA",
    "data_consulta": "2024-07-12",
    "formato": "exercicio",
-   "data_registro": "2024-07-12"
+   "data_registro": "2024-07-12",
+   "email": "papanduva@papanduva.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@papanduva.sc.gov.br"
   }
  ],
  "lidos": [
@@ -341,5 +343,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421220/fb37173aaf666b61038fbd6161eddd1e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:40"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

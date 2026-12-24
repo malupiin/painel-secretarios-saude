@@ -8,7 +8,8 @@
    "prefeito": "LEILA SILVA CESAR",
    "data_consulta": "2022-07-21",
    "formato": "exercicio",
-   "data_registro": "2022-07-21"
+   "data_registro": "2022-07-21",
+   "email": "secsantarosa@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -238,7 +239,8 @@
    "prefeito": "ULISSES ALVES DE BRITO",
    "data_consulta": "2025-02-11",
    "formato": "exercicio",
-   "data_registro": "2025-02-11"
+   "data_registro": "2025-02-11",
+   "email": "mariaaugusta21alves@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -426,7 +428,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeiturasantarosagoias@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -487,5 +490,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521950/f4bd0990b7d4d1cab5dfd3cfcaea48d6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:43"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

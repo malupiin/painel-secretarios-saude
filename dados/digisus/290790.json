@@ -28,7 +28,8 @@
    "prefeito": "JOSE MARQUES DOS REIS",
    "data_consulta": "2023-03-03",
    "formato": "exercicio",
-   "data_registro": "2023-03-03"
+   "data_registro": "2023-03-03",
+   "email": "aline23747@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "JOSE MARQUES DOS REIS",
    "data_consulta": "2023-09-22",
    "formato": "exercicio",
-   "data_registro": "2023-09-22"
+   "data_registro": "2023-09-22",
+   "email": "ramonnrabelo13@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -332,7 +334,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cruzneta@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -382,5 +385,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290790/f2d475f74ae2ce333203eef4e044a7f3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:04"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

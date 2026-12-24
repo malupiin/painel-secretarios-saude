@@ -218,7 +218,8 @@
    "prefeito": "SANDRO DONATI",
    "data_consulta": "2025-02-07",
    "formato": "exercicio",
-   "data_registro": "2025-02-07"
+   "data_registro": "2025-02-07",
+   "email": "saude01@maravilha.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude01@maravilha.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude01@maravilha.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421050/e7739504bfb5fc7960e342f0e77e2351.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:52"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

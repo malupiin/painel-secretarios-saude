@@ -158,7 +158,8 @@
    "prefeito": "FÁBIO PERSCH",
    "data_consulta": "2025-03-19",
    "formato": "exercicio",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "secretariasaudebp@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaudebp@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430235/fe57f752d330bb41cdfc68089aafd375.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:51"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

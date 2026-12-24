@@ -8,7 +8,8 @@
    "prefeito": "ELSON FARIAS DE SOUSA",
    "data_consulta": "2022-09-04",
    "formato": "exercicio",
-   "data_registro": "2022-09-04"
+   "data_registro": "2022-09-04",
+   "email": "prefeitura_snd@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -48,7 +49,8 @@
    "prefeito": "ELSON FARIAS DE SOUSA",
    "data_consulta": "2023-01-23",
    "formato": "exercicio",
-   "data_registro": "2023-01-23"
+   "data_registro": "2023-01-23",
+   "email": "adileiabl@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +170,8 @@
    "prefeito": "ELSON FARIAS DE SOUSA",
    "data_consulta": "2024-05-23",
    "formato": "exercicio",
-   "data_registro": "2024-05-23"
+   "data_registro": "2024-05-23",
+   "email": "maridenedemourasoares@gamail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -228,7 +231,8 @@
    "prefeito": "ELSON FARIAS DE SOUSA",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "prefeitura_snd@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -370,7 +374,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@serranovadourada.mt.gov.br"
   }
  ],
  "lidos": [
@@ -410,5 +415,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510788/f570a106da916321649872917bc9bd74.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:05"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

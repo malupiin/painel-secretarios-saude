@@ -248,7 +248,8 @@
    "prefeito": "ALBERONE NERI DE OLIVEIRA LIMA",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "smsencanto@rn.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admencanto@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/240330/fd480063a62ada17b6384c081864d9a4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:22"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

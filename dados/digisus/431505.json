@@ -268,7 +268,8 @@
    "prefeito": "LEOCIR WEISS",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "contabilidade@portomaua.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@portomaua.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -394,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431505/fc6b623fa83e25aaae687e2c90516567.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:47"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

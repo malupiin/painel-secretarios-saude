@@ -8,7 +8,8 @@
    "prefeito": "KATIANA PINTO DE OLIVEIRA",
    "data_consulta": "2022-08-02",
    "formato": "exercicio",
-   "data_registro": "2022-08-02"
+   "data_registro": "2022-08-02",
+   "email": "cleomir-primo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -28,7 +29,8 @@
    "prefeito": "FERNANDO MANSUR GONZAGA",
    "data_consulta": "2022-09-05",
    "formato": "exercicio",
-   "data_registro": "2022-09-05"
+   "data_registro": "2022-09-05",
+   "email": "afmrios@uesc.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -48,7 +50,8 @@
    "prefeito": "FERNANDO MANSUR GONZAGA",
    "data_consulta": "2023-01-23",
    "formato": "exercicio",
-   "data_registro": "2023-01-23"
+   "data_registro": "2023-01-23",
+   "email": "aratacasms@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -208,7 +211,8 @@
    "prefeito": "FERNANDO MANSUR GONZAGA",
    "data_consulta": "2025-04-10",
    "formato": "periodo",
-   "data_registro": "2025-04-10"
+   "data_registro": "2025-04-10",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -394,7 +398,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -451,5 +456,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290225/fdacea034231ac0d9c0f9d0eef9198ee.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:45"
+ "atualizado_em": "2026-12-24T08:33",
+ "ciclos_com_erro": []
 }

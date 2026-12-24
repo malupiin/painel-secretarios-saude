@@ -78,7 +78,8 @@
    "prefeito": "EDSON GUIMARAES DE FARIA",
    "data_consulta": "2023-09-04",
    "formato": "exercicio",
-   "data_registro": "2023-09-04"
+   "data_registro": "2023-09-04",
+   "email": "sebastiaovrosa@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -470,7 +471,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudepontalina2013@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -561,5 +563,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521770/fae379eb3d88ee912473dae8c339da7b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:38"
+ "atualizado_em": "2026-12-24T07:50",
+ "ciclos_com_erro": []
 }

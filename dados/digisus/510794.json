@@ -268,7 +268,8 @@
    "prefeito": "SIRINEU MOLETA",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "convenio.tabapora@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -298,7 +299,8 @@
    "prefeito": "SIRINEU MOLETA",
    "data_consulta": "2025-03-17",
    "formato": "exercicio",
-   "data_registro": "2025-03-17"
+   "data_registro": "2025-03-17",
+   "email": "convenio.tabapora@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -490,7 +492,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@tabapora.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -555,5 +558,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510794/e71049a2b189897db755a35043241cca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:09"
+ "atualizado_em": "2026-12-24T07:09",
+ "ciclos_com_erro": []
 }

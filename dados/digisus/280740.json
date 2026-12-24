@@ -18,7 +18,8 @@
    "prefeito": "ADILSON DE JESUS SANTOS",
    "data_consulta": "2023-04-05",
    "formato": "exercicio",
-   "data_registro": "2023-04-05"
+   "data_registro": "2023-04-05",
+   "email": "saude@tobiasbarreto.se.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -274,7 +275,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "andreapaula1@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -319,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280740/fd128a69e2afe1b999e50a58b6a1d338.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:48"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

@@ -98,7 +98,8 @@
    "prefeito": "RITA DE CASSIA CAMPOS PEREIRA",
    "data_consulta": "2023-06-01",
    "formato": "exercicio",
-   "data_registro": "2023-06-01"
+   "data_registro": "2023-06-01",
+   "email": "contador@muitoscapoes.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "RITA DE CASSIA CAMPOS PEREIRA",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "janaina@muitoscapoes.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -364,7 +366,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "elenise.saude@muitoscapoes.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431261/fb66140e36620836e8e31e96696b1108.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:25"
+ "atualizado_em": "2026-12-24T08:03",
+ "ciclos_com_erro": []
 }

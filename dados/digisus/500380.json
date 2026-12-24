@@ -208,7 +208,8 @@
    "prefeito": "ILDA SALGADO MACHADO",
    "data_consulta": "2024-11-18",
    "formato": "periodo",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "simonegrape@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adm@fatimadosul.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500380/ef71cf99886c2c20a5bb0e336b05bd65.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:58"
+ "atualizado_em": "2026-12-24T06:26",
+ "ciclos_com_erro": []
 }

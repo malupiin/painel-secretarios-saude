@@ -218,7 +218,8 @@
    "prefeito": "ROBERTO CARLOS MESSIAS",
    "data_consulta": "2025-06-16",
    "formato": "exercicio",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "joseaugustofabri@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -360,7 +361,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contatonovafatima@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -414,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411700/ff9640157f3cc576e68b2c98d23a4371.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:11"
+ "atualizado_em": "2026-12-24T07:02",
+ "ciclos_com_erro": []
 }

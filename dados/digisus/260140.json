@@ -8,7 +8,8 @@
    "prefeito": "CARLOS ARTUR SOARES DE AVELLAR JUNIOR",
    "data_consulta": "2023-05-30",
    "formato": "exercicio",
-   "data_registro": "2023-05-30"
+   "data_registro": "2023-05-30",
+   "email": "contato@mwf.primeassessoria.net.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "CARLOS ARTUR SOARES DE AVELLAR JUNIOR",
    "data_consulta": "2024-03-05",
    "formato": "exercicio",
-   "data_registro": "2024-03-05"
+   "data_registro": "2024-03-05",
+   "email": "fisioanamaria@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contato@mwf.primeassessoria.net.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -395,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260140/fb42699adc2f2802442e4c8ff8c8b758.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:55"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

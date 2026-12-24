@@ -158,7 +158,8 @@
    "prefeito": "EDIFRANCIO DE JESUS OLIVEIRA",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "jucy_loy@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lunamenezes@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292750/feb81af2331a6ac9be9160b3a00d985b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:08"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

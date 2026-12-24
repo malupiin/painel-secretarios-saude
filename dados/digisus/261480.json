@@ -8,7 +8,8 @@
    "prefeito": "WASHINGTON ANGELO DE ARAUJO",
    "data_consulta": "2023-04-20",
    "formato": "exercicio",
-   "data_registro": "2023-04-20"
+   "data_registro": "2023-04-20",
+   "email": "saude@tacaratu.pe.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -198,7 +199,8 @@
    "prefeito": "WASHINGTON ANGELO DE ARAUJO",
    "data_consulta": "2024-10-21",
    "formato": "exercicio",
-   "data_registro": "2024-10-21"
+   "data_registro": "2024-10-21",
+   "email": "brunalopesmelo@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "welisson@naap.com.br"
   }
  ],
  "lidos": [
@@ -380,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261480/f73d4887b70b5a246caac1888c8aeb02.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:18"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

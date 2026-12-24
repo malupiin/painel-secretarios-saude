@@ -198,7 +198,8 @@
    "prefeito": "JOÃO CIDINEI DA SILVA",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "fms_ag@live.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "JOÃO CIDINEI DA SILVA",
    "data_consulta": "2025-05-21",
    "formato": "exercicio",
-   "data_registro": "2025-05-21"
+   "data_registro": "2025-05-21",
+   "email": "secretariasaude@anitagaribaldi.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -330,7 +332,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@anitagaribaldi.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -387,6 +390,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/ebf8e8af98c0cd588f1ccf2ec79c5cc0.pdf",
+   "secretario": "ANGELA MARA CANANI XAVIER",
+   "prefeito": "HENRIQUE MENEGAZZO",
+   "email": "angelacananixavier@gmail.com",
+   "data_consulta": "2026-08-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -423,10 +441,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/d5170f9a6a67495f73341b003db75b64.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/deb5cef866203cd2169bf050bca6aae4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/e4777166190ba9d89e3fe4224b156883.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/ebf8e8af98c0cd588f1ccf2ec79c5cc0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/f10167de395aff4af3d7989f466e7210.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/f278057ae2ec2f026a57d3db4b600059.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420100/fb627d9024408b07ed16cdc56ad90860.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:20"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

@@ -228,7 +228,8 @@
    "prefeito": "DOUGLAS FERNANDO DE MELLO",
    "data_consulta": "2024-11-12",
    "formato": "exercicio",
-   "data_registro": "2024-11-12"
+   "data_registro": "2024-11-12",
+   "email": "contabil.prefeitura@lebonregis.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lebonregis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,5 +450,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420970/f41340fa907b401131bc6795174e4068.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:58"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

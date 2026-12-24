@@ -18,7 +18,8 @@
    "prefeito": "TARCILIO SECCO",
    "data_consulta": "2022-12-15",
    "formato": "exercicio",
-   "data_registro": "2022-12-15"
+   "data_registro": "2022-12-15",
+   "email": "adm@castellobranco.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "NEIVA KLEEMANN TONIELO",
    "data_consulta": "2024-11-19",
    "formato": "exercicio",
-   "data_registro": "2024-11-19"
+   "data_registro": "2024-11-19",
+   "email": "edmilsoncervelin6@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@castellobranco.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -328,7 +331,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "vilmar@castellobranco.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,6 +354,21 @@
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/8c861aff9ef51c40083f5d97f532652c.pdf",
    "secretario": "JONES CLEO GEMI",
    "prefeito": "NEIVA KLEEMANN TONIELO",
+   "data_consulta": "2026-12-03",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/c3d2b82402dacca9c0de02097e3466f9.pdf",
+   "secretario": "JONES CLEO GEMI",
+   "prefeito": "NEIVA KLEEMANN TONIELO",
+   "email": "saude@castellobranco.sc.gov.br",
    "data_consulta": "2026-12-03",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -388,6 +407,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/9fb0e1b8bd436accf22f8392b18591c5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/adbfccc4fd71745c4448aadf8d692140.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/b797f0713371183bbd6835e315ca538a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/c3d2b82402dacca9c0de02097e3466f9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/c67935de2e2f4317007d79cb49dbbf22.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/c6d11a270bc03a2b682d891c5b67e0ba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/c6f3f86b3e8a52377d4bbed3bced0f05.pdf",
@@ -395,5 +415,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421390/ed30712cf34b54a899e14596a28849ac.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:58"
+ "atualizado_em": "2026-12-24T08:14",
+ "ciclos_com_erro": []
 }

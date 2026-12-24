@@ -308,7 +308,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@praiagrande.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@praiagrande.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +405,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421380/f65f9f8fedfe18cefe9e43478dad7fc0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:52"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

@@ -108,7 +108,8 @@
    "prefeito": "ALCIDES EMILIO PAGANOTTO",
    "data_consulta": "2024-03-07",
    "formato": "exercicio",
-   "data_registro": "2024-03-07"
+   "data_registro": "2024-03-07",
+   "email": "saudepantano@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -148,7 +149,8 @@
    "prefeito": "ALCIDES EMILIO PAGANOTTO",
    "data_consulta": "2024-05-29",
    "formato": "exercicio",
-   "data_registro": "2024-05-29"
+   "data_registro": "2024-05-29",
+   "email": "saleteforgiarini19@yahoo.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "francelesaude@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431395/f8608344f6d3ea1dfa2849b19e2ae989.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:34"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

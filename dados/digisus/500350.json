@@ -148,7 +148,8 @@
    "prefeito": "JEAN SERGIO CLAVISSO FOGAÇA",
    "data_consulta": "2024-07-03",
    "formato": "exercicio",
-   "data_registro": "2024-07-03"
+   "data_registro": "2024-07-03",
+   "email": "prefeitura@douradina.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -188,7 +189,8 @@
    "prefeito": "JEAN SERGIO CLAVISSO FOGAÇA",
    "data_consulta": "2025-03-19",
    "formato": "exercicio",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "1jessica.rocha@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -232,7 +234,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@douradina.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -344,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeitura@douradina.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500350/fea18bd981850930400e0f54b685a32f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:01"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

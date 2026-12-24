@@ -58,7 +58,8 @@
    "prefeito": "ALCIDIR FELCHILCHER",
    "data_consulta": "2023-09-01",
    "formato": "exercicio",
-   "data_registro": "2023-09-01"
+   "data_registro": "2023-09-01",
+   "email": "prefeito@arroiotrinta.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "paulousbat@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -397,5 +399,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420160/f705bf653c482e8f028dcf90e206d0cc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:46"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

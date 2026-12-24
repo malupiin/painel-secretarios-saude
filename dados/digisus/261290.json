@@ -208,7 +208,8 @@
    "prefeito": "CLAUDIO JOSE GOMES DE AMORIM JUNIOR",
    "data_consulta": "2024-12-02",
    "formato": "exercicio",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "heloascampo@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "bartholomeuronaldo@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +420,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261290/faccc102e806eeffcbf8f7ac16b3f72b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:18"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

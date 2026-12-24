@@ -8,7 +8,8 @@
    "prefeito": "ADILTO LUIS FERRARI",
    "data_consulta": "2022-09-06",
    "formato": "exercicio",
-   "data_registro": "2022-09-06"
+   "data_registro": "2022-09-06",
+   "email": "gabinete@missal.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -148,7 +149,8 @@
    "prefeito": "ADILTO LUIS FERRARI",
    "data_consulta": "2024-07-08",
    "formato": "exercicio",
-   "data_registro": "2024-07-08"
+   "data_registro": "2024-07-08",
+   "email": "saude@missal.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -284,7 +286,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@missal.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -332,5 +335,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411605/fbdb3abb2fab116f4554a4969f5d6eaf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:17"
+ "atualizado_em": "2026-12-24T08:22",
+ "ciclos_com_erro": []
 }

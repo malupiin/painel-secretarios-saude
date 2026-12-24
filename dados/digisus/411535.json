@@ -88,7 +88,8 @@
    "prefeito": "RODRIGO ANDR¿ SCHANOSKI",
    "data_consulta": "2024-01-19",
    "formato": "exercicio",
-   "data_registro": "2024-01-19"
+   "data_registro": "2024-01-19",
+   "email": "contabilidade@maripa.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -240,7 +241,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "contabilidade@maripa.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -366,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adm.saude@maripa.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -419,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411535/fc3f7040ec392441514682b27722d023.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:17"
+ "atualizado_em": "2026-12-24T06:55",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "DEODATO MATIAS",
    "data_consulta": "2024-10-25",
    "formato": "exercicio",
-   "data_registro": "2024-10-25"
+   "data_registro": "2024-10-25",
+   "email": "prefeituradearapua@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "prefeituradearapua@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -342,5 +344,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410165/fd450c6fa9390a30e217c8dff4b28955.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:30"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

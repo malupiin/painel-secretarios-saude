@@ -128,7 +128,8 @@
    "prefeito": "MANOEL MARCOS ALVES FERREIRA",
    "data_consulta": "2024-05-31",
    "formato": "exercicio",
-   "data_registro": "2024-05-31"
+   "data_registro": "2024-05-31",
+   "email": "fmspombosfinanceiro@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -232,7 +233,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "emanuelato82@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -400,7 +402,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dayanecespam@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -471,5 +474,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261130/ea689192dd40b4683e0fd4bca20135d1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:58"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

@@ -168,7 +168,8 @@
    "prefeito": "GARDEL MACHADO DE ARAUJO",
    "data_consulta": "2025-01-27",
    "formato": "exercicio",
-   "data_registro": "2025-01-27"
+   "data_registro": "2025-01-27",
+   "email": "thaislemosjulie@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -188,7 +189,8 @@
    "prefeito": "GILMAR FERREIRA DE LEMOS",
    "data_consulta": "2025-03-21",
    "formato": "exercicio",
-   "data_registro": "2025-03-21"
+   "data_registro": "2025-03-21",
+   "email": "saudetavares@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marcelolemosdesouza@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432135/e709fb48ecddb7d79a698783c98e9870.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:28"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

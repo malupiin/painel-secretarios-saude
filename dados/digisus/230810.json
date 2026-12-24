@@ -178,7 +178,8 @@
    "prefeito": "JOAO PAULO FURTADO",
    "data_consulta": "2025-02-08",
    "formato": "exercicio",
-   "data_registro": "2025-02-08"
+   "data_registro": "2025-02-08",
+   "email": "valeriaglucena@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +307,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "evaniafurtado@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mariaaparecidasilva7506@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230810/ff38421a1ada79d093cc26d02ca679e1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:51"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

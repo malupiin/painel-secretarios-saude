@@ -8,7 +8,8 @@
    "prefeito": "RODRIGO MIRANDA MENDON¿A",
    "data_consulta": "2023-02-06",
    "formato": "exercicio",
-   "data_registro": "2023-02-06"
+   "data_registro": "2023-02-06",
+   "email": "juliana@agileassessoria.com.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "RODRIGO MIRANDA MENDON¿A",
    "data_consulta": "2023-09-01",
    "formato": "exercicio",
-   "data_registro": "2023-09-01"
+   "data_registro": "2023-09-01",
+   "email": "avancaasaude@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -208,7 +210,8 @@
    "prefeito": "MARCELO BATISTA DE PAULA",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "leticia.fleury@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -323,6 +326,36 @@
     "2025-08-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/2decc6f26251a5ddd8f6b6fd8f10ec12.pdf",
+   "secretario": "DENISE ALVES DA COSTA SOUZA",
+   "prefeito": "MARCELO BATISTA DE PAULA",
+   "email": "denisecosta000@gmail.com",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/60fc338fb020f70e61bb12463b090508.pdf",
+   "secretario": "DENISE ALVES DA COSTA SOUZA",
+   "prefeito": "MARCELO BATISTA DE PAULA",
+   "email": "denisecosta000@gmail.com",
+   "data_consulta": "2026-12-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -336,6 +369,8 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/16757505c02c861e2faf56957c5471b5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/19bfc339c93efcfd5dfca272d02b75d8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/2d00a80973807df38df752a48fd89b86.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/2decc6f26251a5ddd8f6b6fd8f10ec12.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/60fc338fb020f70e61bb12463b090508.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/75d74cb14b8bc16dee5b6615365c1775.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/80ad357f1e0a7409d3e3b57ad8cc14a9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/8cc7b1014112afc2b55deb6950a05f2b.pdf",
@@ -358,5 +393,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520410/f29b437c909ed0bb062cbac574e5ec77.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:59"
+ "atualizado_em": "2026-12-24T07:52",
+ "ciclos_com_erro": []
 }

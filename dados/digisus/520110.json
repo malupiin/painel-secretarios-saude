@@ -172,7 +172,8 @@
    "prefeito": "ROBERTO NAVES E SIQUEIRA",
    "data_consulta": "2023-10-19",
    "formato": "exercicio",
-   "data_registro": "2023-10-19"
+   "data_registro": "2023-10-19",
+   "email": "contabilidade@anapolis.go.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "aladimjr@anapolis.go.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -362,7 +364,8 @@
    "prefeito": "ROBERTO NAVES E SIQUEIRA",
    "data_consulta": "2025-01-29",
    "formato": "periodo",
-   "data_registro": "2025-01-29"
+   "data_registro": "2025-01-29",
+   "email": "elinner_rosa@anapolis.go.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -389,11 +392,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2025",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/2f5c14baa8a32bab841c6fec237293bc.pdf",
+   "secretario": "ELIANE PEREIRA DOS SANTOS",
+   "prefeito": "MARCIO AURELIO CORREA",
+   "email": "semusa@anapolis.go.gov.br",
+   "data_consulta": "2026-03-24",
+   "formato": "periodo",
+   "data_registro": "2025-04-30",
+   "periodo_ref": [
+    "2025-01-01",
+    "2025-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2025",
    "emissao": "2026-04-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/3f8d36cd6c863e7f674fbabc7fcaae50.pdf",
    "secretario": "ELIANE PEREIRA DOS SANTOS",
    "prefeito": "MARCIO AURELIO CORREA",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-08-31",
+   "periodo_ref": [
+    "2025-05-01",
+    "2025-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2025",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/af9bd5ec1fd2592eccbbc7328f31c1ad.pdf",
+   "secretario": "ELIANE PEREIRA DOS SANTOS",
+   "prefeito": "MARCIO AURELIO CORREA",
+   "email": "semusa@anapolis.go.gov.br",
    "data_consulta": "2026-04-06",
    "formato": "periodo",
    "data_registro": "2025-08-31",
@@ -431,6 +464,36 @@
    ]
   },
   {
+   "documento": "3º RDQA 2025",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/455c33902c450819e61fbf0dead94adb.pdf",
+   "secretario": "ELIANE PEREIRA DOS SANTOS",
+   "prefeito": "MARCIO AURELIO CORREA",
+   "email": "semusa@anapolis.go.gov.br",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/3472100dd074df08f407617d22bbc0d6.pdf",
+   "secretario": "ELIANE PEREIRA DOS SANTOS",
+   "prefeito": "MARCIO AURELIO CORREA",
+   "email": "semusa@anapolis.go.gov.br",
+   "data_consulta": "2026-04-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2026",
    "emissao": "2026-12-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/b7a9acf7bcdf0aa01b8c19620e7318c4.pdf",
@@ -442,11 +505,13 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-05-31"
-   ]
+   ],
+   "email": "semusa@anapolis.go.gov.br"
   }
  ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/255482f17c353eef641217554f0b1a0c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/3472100dd074df08f407617d22bbc0d6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/51a06b083e5509ab2c70df7d99f774da.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/616bda774a3d33c301bc32c320a4de4d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/66b17954d2ba65c897649f2420539d07.pdf",
@@ -458,9 +523,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/520110/fd6c827df95803bd4b379f73d3c53b13.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/1d30edf8273aba6caa35b80b98c92a2c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/220b766d26c46bf8777d67eb8bfb9205.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/2f5c14baa8a32bab841c6fec237293bc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/3f8d36cd6c863e7f674fbabc7fcaae50.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/3fa67a84ec4fbdfde6e4181c4b609ca5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/400d59dbb31396364126a408adb2b960.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/455c33902c450819e61fbf0dead94adb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/45f22ae5e315627d80819e68675d2a96.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/5db315e198dbe40dbcc99f802d2506f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/684672a59e24c215e6d0d198e978bd46.pdf",
@@ -475,6 +542,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/a4a2455d5ed09d53afe259dca71b0878.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/a5e728e8303b5721af44d777cbe3f5dd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/ab9ebd25fc2d9f37da6c32291ec9b7f1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/af9bd5ec1fd2592eccbbc7328f31c1ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/b3c29f8be0bdca5f16586aaf03a18e1e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/b569f1eaa9bac70217006ae326ffcb97.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/b7a9acf7bcdf0aa01b8c19620e7318c4.pdf",
@@ -484,5 +552,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520110/f942fbc1bd46ad221e7f6343a758c992.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:04"
+ "atualizado_em": "2026-12-24T07:07",
+ "ciclos_com_erro": []
 }

@@ -82,7 +82,8 @@
    "prefeito": "SAMIR AZMI IBRAHIM MUHAMMAD AHMAD",
    "data_consulta": "2024-05-10",
    "formato": "periodo",
-   "data_registro": "2024-05-10"
+   "data_registro": "2024-05-10",
+   "email": "alenairbarreto@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -140,7 +141,8 @@
    "prefeito": "SAMIR AZMI IBRAHIM MUHAMMAD AHMAD",
    "data_consulta": "2025-05-29",
    "formato": "periodo",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "contabilidade@laguna.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -168,7 +170,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "tesouraria@laguna.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -210,7 +213,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tesouraria@laguna.sc.gov.br"
   }
  ],
  "lidos": [
@@ -234,5 +238,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420940/f1e9b09e36853b6ad592ecc65e856358.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:52"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

@@ -108,7 +108,8 @@
    "prefeito": "JOÃO INÁCIO LAUFER",
    "data_consulta": "2023-10-27",
    "formato": "exercicio",
-   "data_registro": "2023-10-27"
+   "data_registro": "2023-10-27",
+   "email": "saude@quatropontes.pr.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -208,7 +209,8 @@
    "prefeito": "JOÃO INÁCIO LAUFER",
    "data_consulta": "2025-01-21",
    "formato": "exercicio",
-   "data_registro": "2025-01-21"
+   "data_registro": "2025-01-21",
+   "email": "saude@quatropontes.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -369,6 +371,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/0fa6d8e4a401d9a934b3d606d1ba7a36.pdf",
+   "secretario": "MIGUEL WANDERLEI LANG",
+   "prefeito": "CESAR ALEXANDRE SEIDEL",
+   "email": "saude@quatropontes.pr.gov.br",
+   "data_consulta": "2026-11-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -383,6 +400,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/412085/ff11a2cf10f3df743a89c03d35af9465.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/0180f05b6423657283334d6e5c210f87.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/0aeea8d72f060688ee62ed02d61ddc1a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/0fa6d8e4a401d9a934b3d606d1ba7a36.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/134d0ed731fa4053001b5d29439a9368.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/168676aeb8a0f8d29936305df814e008.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/31ef208b9576adec96768df8f903a7e2.pdf",
@@ -407,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412085/f9559471e2228c86f47165a84df4f03d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:42"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

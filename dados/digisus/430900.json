@@ -248,7 +248,8 @@
    "prefeito": "RUBEN WEIMER",
    "data_consulta": "2025-02-17",
    "formato": "exercicio",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "enf.nando@bol.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -382,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.gestor@girua.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -439,5 +441,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430900/fd32a96b31fd67e1d47a7e72a3320c8f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:17"
+ "atualizado_em": "2026-12-24T06:33",
+ "ciclos_com_erro": []
 }

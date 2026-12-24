@@ -178,5 +178,17 @@
   "precisao": "intervalo",
   "fonte": "Troca entre 15/12/2026 e 23/12/2026: 1º registro em Cadastro SIOPS coletado em 23/12/2026",
   "detectado_em": "2026-12-24T04:13"
+ },
+ {
+  "ibge": "3524303",
+  "municipio": "Jaboticabal",
+  "uf": "SP",
+  "anterior": "Diego Cassio Rafael Braulino Nogueira",
+  "novo": "Ana Carolina dos Santos",
+  "data_troca": "2026-11-05",
+  "troca_desde": null,
+  "precisao": "dia",
+  "fonte": "Diário Oficial — Ato de nomeação no Diário Oficial (05/11/2026)",
+  "detectado_em": "2026-12-24T11:23"
  }
 ]

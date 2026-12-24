@@ -128,7 +128,8 @@
    "prefeito": "NERI VANDRESEN",
    "data_consulta": "2024-04-16",
    "formato": "exercicio",
-   "data_registro": "2024-04-16"
+   "data_registro": "2024-04-16",
+   "email": "saude@riofortuna.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -138,7 +139,8 @@
    "prefeito": "NERI VANDRESEN",
    "data_consulta": "2024-06-26",
    "formato": "exercicio",
-   "data_registro": "2024-06-26"
+   "data_registro": "2024-06-26",
+   "email": "saude@riofortuna.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -236,7 +238,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@riofortuna.sc.gov.br"
   }
  ],
  "lidos": [
@@ -263,5 +266,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421490/fdc90f10eb6e4705adc9dd793151ec27.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:51"
+ "atualizado_em": "2026-12-24T06:39",
+ "ciclos_com_erro": []
 }

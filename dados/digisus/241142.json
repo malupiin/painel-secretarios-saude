@@ -138,7 +138,8 @@
    "prefeito": "HUDSON PEREIRA DE BRITO",
    "data_consulta": "2024-09-03",
    "formato": "exercicio",
-   "data_registro": "2024-09-03"
+   "data_registro": "2024-09-03",
+   "email": "santanadoserido.rn@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -355,6 +356,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/a162132eec870cf1c58a939defc86a71.pdf",
+   "secretario": "JOSILENE MARIA DOS SANTOS BARROS",
+   "prefeito": "TATIANA FATIMA FERREIRA DE ARAUJO",
+   "email": "santanadoserido.rn@hotmail.com",
+   "data_consulta": "2026-07-16",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -381,6 +397,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/85aa0c9dd15871faa83cd57d2e91a473.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/9377fb170f5cf5edd18dc8d93aaeccc4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/9787c567f21b8e331eba64583950eccb.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/a162132eec870cf1c58a939defc86a71.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/b0878ee641f4cdb90d74d07bde3f13e6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/b5facedb4ec49c7ded88a58a602033c1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/bc0a5e551fe5839e48ac5eae63d3f122.pdf",
@@ -392,5 +409,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241142/fe507f1c5e755876df41b495dd06489c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:49"
+ "atualizado_em": "2026-12-24T08:41",
+ "ciclos_com_erro": []
 }

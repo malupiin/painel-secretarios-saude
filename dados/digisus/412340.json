@@ -202,7 +202,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "moacirpavan@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -301,6 +302,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/b304a57baae113399e632d6bec371c6d.pdf",
+   "secretario": "MARCELO CANDIDO DA SILVA",
+   "prefeito": "EDSON PALOTTA NETTO",
+   "email": "secretariodesaude@santafe.pr.gov.br",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -326,6 +342,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/9826c47ef258e98ddd9c656e7f9108fd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/a03c3e0f0ee69768bfde996f4d29cd11.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/a17eaf3143753f3f2c3182d14b6ee101.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/b304a57baae113399e632d6bec371c6d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/d84ebf82b02afd64a8632e78f612fa63.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/dbbf7a2b2a2800a6311d3ca8165208ec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/e2b3816006c29f24e0c94a9a0585bf31.pdf",
@@ -333,5 +350,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412340/f147d57cf35bb38ee7192c4669ff1d79.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:54"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

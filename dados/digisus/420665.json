@@ -128,7 +128,8 @@
    "prefeito": "LUIZ CLOVIS DAL PIVA",
    "data_consulta": "2023-09-20",
    "formato": "exercicio",
-   "data_registro": "2023-09-20"
+   "data_registro": "2023-09-20",
+   "email": "contabilidade@gutambu.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "LUIZ CLOVIS DAL PIVA",
    "data_consulta": "2024-02-20",
    "formato": "exercicio",
-   "data_registro": "2024-02-20"
+   "data_registro": "2024-02-20",
+   "email": "contabilidade@guatambu.sc.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +190,8 @@
    "prefeito": "LUIZ CLOVIS DAL PIVA",
    "data_consulta": "2024-11-09",
    "formato": "exercicio",
-   "data_registro": "2024-11-09"
+   "data_registro": "2024-11-09",
+   "email": "contabilidade@guatambu.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -238,7 +241,8 @@
    "prefeito": "LUIZ CLOVIS DAL PIVA",
    "data_consulta": "2025-01-31",
    "formato": "exercicio",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "saude@guatambu.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -390,7 +394,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@guatambu.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -447,5 +452,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420665/fed3c99dd42d3d728590625d5c7a15ff.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:06"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

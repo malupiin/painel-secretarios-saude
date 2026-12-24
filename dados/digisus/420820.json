@@ -188,7 +188,8 @@
    "prefeito": "VOLNEI JOSÉ MORASTONI",
    "data_consulta": "2025-04-22",
    "formato": "exercicio",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "gabinente.sms@itajai.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -260,7 +261,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "fms@itajai.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -306,5 +308,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420820/f1466538ef464ca3311aeb0a45dff890.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:05"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

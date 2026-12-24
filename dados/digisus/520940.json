@@ -22,7 +22,8 @@
    "prefeito": "JAN¿ZIO PEREIRA DA SILVA",
    "data_consulta": "2023-05-08",
    "formato": "exercicio",
-   "data_registro": "2023-05-08"
+   "data_registro": "2023-05-08",
+   "email": "laramelllo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -204,7 +205,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "fernandomarques80@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -257,5 +259,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520940/ec2395892b357f2d4aa1e5d06b4fb6ae.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:54"
+ "atualizado_em": "2026-12-24T06:27",
+ "ciclos_com_erro": []
 }

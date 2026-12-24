@@ -8,7 +8,8 @@
    "prefeito": "ADEMIR MÁRCIO SAKREZENSKI",
    "data_consulta": "2022-06-29",
    "formato": "exercicio",
-   "data_registro": "2022-06-29"
+   "data_registro": "2022-06-29",
+   "email": "contabilidade@pontepreta.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -424,7 +425,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "empenho@pontepreta.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -452,7 +454,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@pontepreta.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -512,5 +515,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431478/eb859fcbe6a937e82f001e33a0afaf01.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:28"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

@@ -346,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmipe.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +400,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431043/fc6561cbe81e8adcecefd23f281d318a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:05"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

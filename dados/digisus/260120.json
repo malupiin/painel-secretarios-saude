@@ -28,7 +28,8 @@
    "prefeito": "JOSE WELLINGTON CORDEIRO MACIEL",
    "data_consulta": "2023-06-25",
    "formato": "exercicio",
-   "data_registro": "2023-06-25"
+   "data_registro": "2023-06-25",
+   "email": "daniel_kinto@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -148,7 +149,8 @@
    "prefeito": "JOSE WELLINGTON CORDEIRO MACIEL",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "andressapma12@outlook.com"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +200,8 @@
    "prefeito": "JOSE WELLINGTON CORDEIRO MACIEL",
    "data_consulta": "2024-12-17",
    "formato": "exercicio",
-   "data_registro": "2024-12-17"
+   "data_registro": "2024-12-17",
+   "email": "flaviane.smsarcoverde@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -338,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudearcoverdeforte@gmail.com"
   }
  ],
  "lidos": [
@@ -376,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260120/fe4459a14eeaf8829cf65900d379cab2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:31"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

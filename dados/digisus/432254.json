@@ -28,7 +28,8 @@
    "prefeito": "PEDRO KASPARY",
    "data_consulta": "2023-03-23",
    "formato": "exercicio",
-   "data_registro": "2023-03-23"
+   "data_registro": "2023-03-23",
+   "email": "contabilidade@valereal.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +169,8 @@
    "prefeito": "PEDRO KASPARY",
    "data_consulta": "2024-12-20",
    "formato": "exercicio",
-   "data_registro": "2024-12-20"
+   "data_registro": "2024-12-20",
+   "email": "contabilidade@valereal.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@valereal.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +366,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432254/f49160dda632e6631252ae549efe4341.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:14"
+ "atualizado_em": "2026-12-24T07:16",
+ "ciclos_com_erro": []
 }

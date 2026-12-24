@@ -180,7 +180,8 @@
    "prefeito": "JUSTINO DAS VIRGENS NETO",
    "data_consulta": "2025-05-26",
    "formato": "periodo",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "smspga@terra.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "controleinterno.paripiranga@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -334,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292380/eadc1e4cdb58999dc47308320eb252ca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:35"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

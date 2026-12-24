@@ -148,7 +148,8 @@
    "prefeito": "RONIO CONDÃO BARROS MILHOMEM",
    "data_consulta": "2024-09-12",
    "formato": "exercicio",
-   "data_registro": "2024-09-12"
+   "data_registro": "2024-09-12",
+   "email": "elton-messias@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "gabiente.saude@confresa.mt.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -324,7 +326,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gabinete@confresa.mt.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -408,7 +411,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rh@confresa.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -464,5 +468,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510335/fca3998d09030875b9daaebad690dfa2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:46"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

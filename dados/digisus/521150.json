@@ -18,7 +18,8 @@
    "prefeito": "DIONE JOS¿ DE ARAUJO",
    "data_consulta": "2023-06-28",
    "formato": "exercicio",
-   "data_registro": "2023-06-28"
+   "data_registro": "2023-06-28",
+   "email": "daybervieira@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -238,7 +239,8 @@
    "prefeito": "DIONE JOS¿ DE ARAUJO",
    "data_consulta": "2024-10-21",
    "formato": "exercicio",
-   "data_registro": "2024-10-21"
+   "data_registro": "2024-10-21",
+   "email": "daybervieira@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daybervieira@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -424,5 +427,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521150/f1943336a4a4236553b32cfae9ee31c0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:22"
+ "atualizado_em": "2026-12-24T07:52",
+ "ciclos_com_erro": []
 }

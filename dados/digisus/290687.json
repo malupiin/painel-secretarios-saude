@@ -178,7 +178,8 @@
    "prefeito": "JOS¿ SIVALDO RIOS DE CARVALHO",
    "data_consulta": "2024-08-15",
    "formato": "exercicio",
-   "data_registro": "2024-08-15"
+   "data_registro": "2024-08-15",
+   "email": "leiderios@hotnail.com"
   },
   {
    "documento": "RAG 2024",
@@ -396,7 +397,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "maguiberangel@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -452,5 +454,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290687/fd64fe077711f83fb33d5f0d4b0e4538.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:37"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

@@ -88,7 +88,8 @@
    "prefeito": "MILENA ANDERSEN LOPES BECHER",
    "data_consulta": "2024-08-15",
    "formato": "exercicio",
-   "data_registro": "2024-08-15"
+   "data_registro": "2024-08-15",
+   "email": "saude@vargem.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "MILENA ANDERSEN LOPES BECHER",
    "data_consulta": "2025-01-28",
    "formato": "exercicio",
-   "data_registro": "2025-01-28"
+   "data_registro": "2025-01-28",
+   "email": "natalia.vargem@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@vargem.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421915/fbea22b43b50ea1e50420220b791e60d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:00"
+ "atualizado_em": "2026-12-24T07:24",
+ "ciclos_com_erro": []
 }

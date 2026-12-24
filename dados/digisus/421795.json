@@ -198,7 +198,8 @@
    "prefeito": "DERLI ANTONIO DE OLIVEIRA",
    "data_consulta": "2025-02-10",
    "formato": "exercicio",
-   "data_registro": "2025-02-10"
+   "data_registro": "2025-02-10",
+   "email": "saudetg@mhnet.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tigrinhos.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -373,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421795/f7ec30c1fe1ee5f2100206b317486632.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:46"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

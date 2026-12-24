@@ -28,7 +28,8 @@
    "prefeito": "LUIS CLOVES MOLINARI SILVA",
    "data_consulta": "2023-03-29",
    "formato": "exercicio",
-   "data_registro": "2023-03-29"
+   "data_registro": "2023-03-29",
+   "email": "itamarcorteze@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -178,7 +179,8 @@
    "prefeito": "LUIS CLOVES MOLINARI SILVA",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "giseli@jaboticaba.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@jaboticaba.rs.gov.br"
   }
  ],
  "lidos": [
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431085/f7c498d89c22ffe31ef6c3ebc9792a11.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:02"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

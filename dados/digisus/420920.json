@@ -208,7 +208,8 @@
    "prefeito": "SÉRGIO LUIZ CALEGARI",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "contabilidade@lacerdopolis.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -250,7 +251,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@lacerdopolis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -404,7 +406,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@lacerdopolis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -460,5 +463,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420920/f7556609860baf61beea76e5f91a6c85.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:00"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

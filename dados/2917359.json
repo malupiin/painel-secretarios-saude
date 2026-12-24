@@ -1,0 +1,48 @@
+{
+ "municipio": "Jaborandi",
+ "uf": "BA",
+ "ibge": "2917359",
+ "diarios": 1172,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Valdeir Brito Santana",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-08-22",
+   "ultima_assinatura": "2023-11-27",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2917359/2023-08-22/133d501055f64bc779b5d4c42a9e96dd04f3c58b.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2917359/2023-11-27/1ca7f60d4e100fb8c1f669e6bf4c483c9457eb8a.pdf",
+   "data_entrada": "2023-08-22",
+   "data_saida": "2023-11-27",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-08-22",
+     "trecho": "andi, Estado da Bahia, CEP 47,655-000, legalmente representado pelo Senhor Valdeir Brito Santana, Secretário Municipal de Saúde, brasileiro, portador do RG n.° 16.548.",
+     "url": "https://data.queridodiario.ok.org.br/2917359/2023-08-22/133d501055f64bc779b5d4c42a9e96dd04f3c58b.pdf"
+    },
+    {
+     "data": "2023-11-27",
+     "trecho": "l n.º 14.133/2021. Jaborandi, Bahia, 27 de outubro de 2023. Valdeir Brito Santana Secretária Municipal de Saúde Decreto nº 186/2023 Marcos Antonio ",
+     "url": "https://data.queridodiario.ok.org.br/2917359/2023-11-27/1ca7f60d4e100fb8c1f669e6bf4c483c9457eb8a.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T08:30"
+ }
+}

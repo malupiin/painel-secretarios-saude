@@ -88,7 +88,8 @@
    "prefeito": "MARCELO PASSOS DE ARAUJO",
    "data_consulta": "2023-07-13",
    "formato": "exercicio",
-   "data_registro": "2023-07-13"
+   "data_registro": "2023-07-13",
+   "email": "arthursaude@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -238,7 +239,8 @@
    "prefeito": "MARCELO PASSOS DE ARAUJO",
    "data_consulta": "2025-05-06",
    "formato": "exercicio",
-   "data_registro": "2025-05-06"
+   "data_registro": "2025-05-06",
+   "email": "laracardim@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +320,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "semsa@conceicaodocoite.ba.gov.br"
   }
  ],
  "lidos": [
@@ -354,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290840/fd79139f6940efc82886f03310fd2da7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:03"
+ "atualizado_em": "2026-12-24T06:56",
+ "ciclos_com_erro": []
 }

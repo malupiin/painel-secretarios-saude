@@ -8,7 +8,8 @@
    "prefeito": "DJAIR MAGNO DANTAS",
    "data_consulta": "2022-07-06",
    "formato": "periodo",
-   "data_registro": "2022-07-06"
+   "data_registro": "2022-07-06",
+   "email": "cp@asteccontadores.cnt.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -78,7 +79,8 @@
    "prefeito": "H¿LIO SEVERINO DE SOUZA",
    "data_consulta": "2023-09-14",
    "formato": "exercicio",
-   "data_registro": "2023-09-14"
+   "data_registro": "2023-09-14",
+   "email": "mariofilho.sena@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -278,7 +280,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rosemarypicui@gmail.com"
   }
  ],
  "lidos": [
@@ -310,5 +313,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250523/d2a0cfcf2b8e35a714a38b7cff187113.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:23"
+ "atualizado_em": "2026-12-24T08:29",
+ "ciclos_com_erro": []
 }

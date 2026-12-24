@@ -248,7 +248,8 @@
    "prefeito": "HEMERSON LOUREN¿O MAXIMO",
    "data_consulta": "2024-10-25",
    "formato": "exercicio",
-   "data_registro": "2024-10-25"
+   "data_registro": "2024-10-25",
+   "email": "saudesevircos@colider.mt.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -510,7 +511,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@colider.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -576,5 +578,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510320/e8dbcebd211b6932ef54840def6ef2d5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:52"
+ "atualizado_em": "2026-12-24T08:01",
+ "ciclos_com_erro": []
 }

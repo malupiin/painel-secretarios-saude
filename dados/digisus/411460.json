@@ -242,7 +242,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "sec.saude@mcr.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -396,7 +397,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@mcr.pr.gov.br"
   }
  ],
  "lidos": [
@@ -437,5 +439,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411460/f6382eaa525211918e44aec54e51f1eb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:08"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

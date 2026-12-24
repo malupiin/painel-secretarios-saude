@@ -248,7 +248,8 @@
    "prefeito": "SÍLVIO RAMALHO DA SILVA",
    "data_consulta": "2025-05-07",
    "formato": "exercicio",
-   "data_registro": "2025-05-07"
+   "data_registro": "2025-05-07",
+   "email": "marinaramalhos@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -377,6 +378,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/849dad4ad69bf8ecf024e0d41677787d.pdf",
+   "secretario": "TACYANE CRISTINA ALCANTARA",
+   "prefeito": "ADAUTO RONALDO AZEVEDO DA COSTA",
+   "email": "tacy.enfermagem@hotmail.com",
+   "data_consulta": "2026-08-22",
+   "formato": "periodo",
+   "data_registro": "2026-08-22",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -400,6 +416,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/67aed05ee3fe6437f77813ab191ab644.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/683c391d8fab11d2265ad7dbe71f6c78.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/7fbc5538c93a748f9a10feb47d61b8d3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/849dad4ad69bf8ecf024e0d41677787d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/8590d96b319e4e0135a6896e10358360.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/879c1a1b8f4f250db5dacb499da5d589.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/89125a724272be9df994a491fe8e45a4.pdf",
@@ -417,5 +434,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290690/feeffbfa9dc9da79ac825ebbb635a0fb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:03"
+ "atualizado_em": "2026-12-24T06:56",
+ "ciclos_com_erro": []
 }

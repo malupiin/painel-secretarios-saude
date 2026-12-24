@@ -246,7 +246,8 @@
    "prefeito": "ALINE COSTA AGUIAR SILVEIRA",
    "data_consulta": "2025-05-26",
    "formato": "periodo",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "smsaudemaetinga@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -274,7 +275,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "equipesiga10@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -288,7 +290,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "equipesiga10@gmail.com"
   }
  ],
  "lidos": [
@@ -321,5 +324,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291995/ef523efad7d7ca416df52a042b208355.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:12"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

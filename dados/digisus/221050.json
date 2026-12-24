@@ -98,7 +98,8 @@
    "prefeito": "JOSÉ MARIA RIBEIRO DE AQUINO JÚNIOR",
    "data_consulta": "2023-06-15",
    "formato": "exercicio",
-   "data_registro": "2023-06-15"
+   "data_registro": "2023-06-15",
+   "email": "analourdes5@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "JOSÉ MARIA RIBEIRO DE AQUINO JÚNIOR",
    "data_consulta": "2025-01-01",
    "formato": "exercicio",
-   "data_registro": "2025-01-01"
+   "data_registro": "2025-01-01",
+   "email": "mariialima18@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "barbosatamires946@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -300,7 +303,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "flaviocastro8@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -384,7 +388,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marciancc25@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +445,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/221050/f8edab1a2f9dfa05b1dbf0f2fc46a10a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:26"
+ "atualizado_em": "2026-12-24T08:38",
+ "ciclos_com_erro": []
 }

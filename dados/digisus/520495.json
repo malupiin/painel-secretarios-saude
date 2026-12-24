@@ -38,7 +38,8 @@
    "prefeito": "HAROLDO NAVES SOARES",
    "data_consulta": "2022-09-01",
    "formato": "exercicio",
-   "data_registro": "2022-09-01"
+   "data_registro": "2022-09-01",
+   "email": "saude@camposverdes.go.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "merito_c@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,5 +409,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520495/f9ab59d79a2bec5ff2b55b3d5929bdff.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:27"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

@@ -28,7 +28,8 @@
    "prefeito": "GILMAR JO¿O ALBA",
    "data_consulta": "2023-02-24",
    "formato": "exercicio",
-   "data_registro": "2023-02-24"
+   "data_registro": "2023-02-24",
+   "email": "alexandre@cerrograndedosul.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -48,7 +49,8 @@
    "prefeito": "GILMAR JO¿O ALBA",
    "data_consulta": "2023-11-24",
    "formato": "exercicio",
-   "data_registro": "2023-11-24"
+   "data_registro": "2023-11-24",
+   "email": "contabilidade@cerrograndedosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -168,7 +170,8 @@
    "prefeito": "GILMAR JO¿O ALBA",
    "data_consulta": "2024-06-07",
    "formato": "exercicio",
-   "data_registro": "2024-06-07"
+   "data_registro": "2024-06-07",
+   "email": "alexandre@cerrograndedosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -308,7 +311,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cerrograndedosul.gov.br"
   }
  ],
  "lidos": [
@@ -343,5 +347,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430517/fe92cc84310949b7dcc29984d61d3d44.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:59"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

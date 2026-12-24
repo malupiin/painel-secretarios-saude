@@ -118,7 +118,8 @@
    "prefeito": "JULIANO SCHNEIDER",
    "data_consulta": "2024-03-07",
    "formato": "exercicio",
-   "data_registro": "2024-03-07"
+   "data_registro": "2024-03-07",
+   "email": "ana.miotto@luzerna.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -198,7 +199,8 @@
    "prefeito": "JULIANO SCHNEIDER",
    "data_consulta": "2024-09-18",
    "formato": "exercicio",
-   "data_registro": "2024-09-18"
+   "data_registro": "2024-09-18",
+   "email": "ana.miotto@luzerna.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -398,7 +400,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ana.miotto@luzerna.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -455,5 +458,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421003/fd527c634a888405b9eb840c5ea0f5d1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:48"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

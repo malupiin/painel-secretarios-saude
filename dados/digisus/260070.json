@@ -268,7 +268,8 @@
    "prefeito": "XISTO LOURENÇO DE FREITAS NETO",
    "data_consulta": "2025-01-13",
    "formato": "exercicio",
-   "data_registro": "2025-01-13"
+   "data_registro": "2025-01-13",
+   "email": "julierme@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -414,7 +415,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@alianca.pe.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -473,5 +475,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260070/f8e9e0319e93653ba67d759cd5e8d89b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:55"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

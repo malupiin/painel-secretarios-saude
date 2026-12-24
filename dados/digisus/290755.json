@@ -178,7 +178,8 @@
    "prefeito": "PAULO HUMBERTO NEVES MENDONCA",
    "data_consulta": "2024-06-07",
    "formato": "exercicio",
-   "data_registro": "2024-06-07"
+   "data_registro": "2024-06-07",
+   "email": "mary.cavalcante1@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "charlesjonathas90@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +402,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290755/f64cdc0ded758d3d5102914631378195.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:31"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

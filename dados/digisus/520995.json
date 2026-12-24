@@ -108,7 +108,8 @@
    "prefeito": "DIVINO MARQUES DE SOUSA",
    "data_consulta": "2024-01-30",
    "formato": "exercicio",
-   "data_registro": "2024-01-30"
+   "data_registro": "2024-01-30",
+   "email": "merito_c@yahoo.com.br"
   },
   {
    "documento": "RAG 2023",
@@ -208,7 +209,8 @@
    "prefeito": "DIVINO MARQUES DE SOUSA",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "adm@indiara-go.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -340,7 +342,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edmoraes002@gmail.com"
   }
  ],
  "lidos": [
@@ -377,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520995/f4b49c8767b4f833883a7daa1f5bf8ce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:51"
+ "atualizado_em": "2026-12-24T06:25",
+ "ciclos_com_erro": []
 }

@@ -130,7 +130,8 @@
    "prefeito": "JOARES CARLOS PONTICELLI",
    "data_consulta": "2024-09-09",
    "formato": "periodo",
-   "data_registro": "2024-09-09"
+   "data_registro": "2024-09-09",
+   "email": "contabilidade@tubarao.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -210,7 +211,8 @@
    "prefeito": "JAIRO DOS PASSOS CASCAES",
    "data_consulta": "2024-10-22",
    "formato": "periodo",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "marceloribeiro.chicago@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -230,7 +232,8 @@
    "prefeito": "JAIRO DOS PASSOS CASCAES",
    "data_consulta": "2025-01-27",
    "formato": "periodo",
-   "data_registro": "2025-01-27"
+   "data_registro": "2025-01-27",
+   "email": "chaianamarcon@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -302,7 +305,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "otaviolpiva@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -330,7 +334,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "luciano.valerio74@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -411,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421870/fb6361b19b5a71bde2d0e65401395aaf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:38"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

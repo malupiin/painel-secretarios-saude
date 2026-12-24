@@ -222,7 +222,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@ivoti.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -250,7 +251,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "thais.dilleburg@ivoti.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@ivoti.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431080/f8212159d54009700862f86724fd5d87.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:29"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

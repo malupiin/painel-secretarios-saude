@@ -28,7 +28,8 @@
    "prefeito": "CARLOS SEIXO DE BRITO JUNIOR",
    "data_consulta": "2023-02-13",
    "formato": "exercicio",
-   "data_registro": "2023-02-13"
+   "data_registro": "2023-02-13",
+   "email": "depadm@crixas.go.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -238,7 +239,8 @@
    "prefeito": "CARLOS SEIXO DE BRITO JUNIOR",
    "data_consulta": "2025-04-04",
    "formato": "exercicio",
-   "data_registro": "2025-04-04"
+   "data_registro": "2025-04-04",
+   "email": "silasalves1988@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -386,7 +388,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edicarlos@dcmartins.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -443,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520640/ea4976f6cf19c0e84eae545af1e249da.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:58"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

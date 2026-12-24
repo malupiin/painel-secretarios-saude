@@ -182,7 +182,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "fplspessoa@bol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@apiacas.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -371,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510080/ed61395118567edfc646fcb20d463a55.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:55"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

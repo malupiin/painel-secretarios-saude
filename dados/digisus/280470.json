@@ -198,7 +198,8 @@
    "prefeito": "LAERTE GOMES DE ANDRADE",
    "data_consulta": "2025-01-28",
    "formato": "exercicio",
-   "data_registro": "2025-01-28"
+   "data_registro": "2025-01-28",
+   "email": "sms.lourdes@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil4@catconsultoria.com.br"
   }
  ],
  "lidos": [
@@ -310,5 +312,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280470/ff35d65716907fc34b314b65a53e3a00.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:02"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

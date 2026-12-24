@@ -38,7 +38,8 @@
    "prefeito": "VALMOR FELIPE JUNIOR",
    "data_consulta": "2023-02-01",
    "formato": "exercicio",
-   "data_registro": "2023-02-01"
+   "data_registro": "2023-02-01",
+   "email": "contabilidade@fssul.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -158,7 +159,8 @@
    "prefeito": "VALMOR FELIPE JUNIOR",
    "data_consulta": "2024-05-15",
    "formato": "exercicio",
-   "data_registro": "2024-05-15"
+   "data_registro": "2024-05-15",
+   "email": "secsaude@fssul.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -272,7 +274,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "secsaude@fssul.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -328,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@fssul.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410785/f92bff835e2df0e7367739b60051a65a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:28"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

@@ -178,7 +178,8 @@
    "prefeito": "GILSON ADRIANO BECKER",
    "data_consulta": "2025-02-13",
    "formato": "exercicio",
-   "data_registro": "2025-02-13"
+   "data_registro": "2025-02-13",
+   "email": "saude1@veracruz.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "l-alberto35@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432270/f9aa8a5c11b7ff9ba7502a3d85371cd5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:24"
+ "atualizado_em": "2026-12-24T07:59",
+ "ciclos_com_erro": []
 }

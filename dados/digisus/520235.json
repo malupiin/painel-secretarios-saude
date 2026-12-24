@@ -8,7 +8,8 @@
    "prefeito": "DELMIRO DE OLIVEIRA CANO",
    "data_consulta": "2022-08-05",
    "formato": "exercicio",
-   "data_registro": "2022-08-05"
+   "data_registro": "2022-08-05",
+   "email": "taniakarllacont@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -394,7 +395,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariafinancasarenopolis@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -451,5 +453,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520235/fd067ec14d5899810e461c9eb1bc4a34.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:09"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

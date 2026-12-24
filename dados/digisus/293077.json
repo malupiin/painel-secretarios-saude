@@ -58,7 +58,8 @@
    "prefeito": "REGIS CLEIVYS SAMPAIO BETO",
    "data_consulta": "2023-10-25",
    "formato": "exercicio",
-   "data_registro": "2023-10-25"
+   "data_registro": "2023-10-25",
+   "email": "maysaberti@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -332,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "josinha.moreira@hotmail.com"
   }
  ],
  "lidos": [
@@ -367,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293077/ec0c642c74abfe8ffd7a1f6243aa034b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T08:11"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

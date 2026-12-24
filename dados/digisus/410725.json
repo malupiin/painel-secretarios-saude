@@ -8,7 +8,8 @@
    "prefeito": "JOÃO JORGE SOSSAI",
    "data_consulta": "2022-07-15",
    "formato": "exercicio",
-   "data_registro": "2022-07-15"
+   "data_registro": "2022-07-15",
+   "email": "bethesaude@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -198,7 +199,8 @@
    "prefeito": "OBERDAM JOS¿ DE OLIVEIRA",
    "data_consulta": "2025-06-17",
    "formato": "periodo",
-   "data_registro": "2025-06-17"
+   "data_registro": "2025-06-17",
+   "email": "adrianosaudedouradina@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -325,6 +327,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/7a52e7bab0ce57e152872acd121a520c.pdf",
+   "secretario": "RODRIGO WESLEY SOBREIRA REVESSO",
+   "prefeito": "OBERDAM JOS¿ DE OLIVEIRA",
+   "email": "rodrigorevesso@gmail.com",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -348,6 +365,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/4e0cea8632d458a23216a26caad310a5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/5955d2e1a6a976a4a38beec080513420.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/7625714912614f7fa625b3c623184e22.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/7a52e7bab0ce57e152872acd121a520c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/8581f4c4edc5de6c4c1ac211b3b83fd3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/a426e5014f484aced379c38bc1d27319.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/c53ccd617a4ad35e84c0fecfb0e015bf.pdf",
@@ -359,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410725/f8ee2e6c6457f87a5bed70cd92540989.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:28"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

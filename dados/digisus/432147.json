@@ -98,7 +98,8 @@
    "prefeito": "ALCEU DIEL",
    "data_consulta": "2024-12-09",
    "formato": "exercicio",
-   "data_registro": "2024-12-09"
+   "data_registro": "2024-12-09",
+   "email": "fin@tiradentesdosul.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -138,7 +139,8 @@
    "prefeito": "ALCEU DIEL",
    "data_consulta": "2024-12-27",
    "formato": "exercicio",
-   "data_registro": "2024-12-27"
+   "data_registro": "2024-12-27",
+   "email": "fin@tiradentesdosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tiradentesdosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -333,5 +336,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432147/e7d41ac94fefbeb7d45b2e8f2925bf54.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:31"
+ "atualizado_em": "2026-12-24T07:58",
+ "ciclos_com_erro": []
 }

@@ -96,7 +96,8 @@
    "prefeito": "NOELINO MAGALHAES OLIVEIRA LYRA",
    "data_consulta": "2024-11-29",
    "formato": "periodo",
-   "data_registro": "2024-11-29"
+   "data_registro": "2024-11-29",
+   "email": "atendimento@cetecpublica.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -194,7 +195,8 @@
    "prefeito": "NOELINO MAGALHAES OLIVEIRA LYRA",
    "data_consulta": "2025-04-22",
    "formato": "periodo",
-   "data_registro": "2025-04-22"
+   "data_registro": "2025-04-22",
+   "email": "atendimento@cetecpublica.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -218,7 +220,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "atendimento@cetecpublica.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -344,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "eteilacanto@gmail.com"
   }
  ],
  "lidos": [
@@ -379,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260040/f2fc7fa9505c97d31edb65c63b6908da.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:28"
+ "atualizado_em": "2026-12-24T07:41",
+ "ciclos_com_erro": []
 }

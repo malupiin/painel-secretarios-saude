@@ -48,7 +48,8 @@
    "prefeito": "OBERDAN LUIS RHODEN",
    "data_consulta": "2023-03-23",
    "formato": "exercicio",
-   "data_registro": "2023-03-23"
+   "data_registro": "2023-03-23",
+   "email": "secsaudespm@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -188,7 +189,8 @@
    "prefeito": "OBERDAN LUIS RHODEN",
    "data_consulta": "2025-03-14",
    "formato": "exercicio",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "diego.contadorspm@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "diego.contadorspm@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431930/f1d21e1c0332cb1e2500ac8e61a961a5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:20"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

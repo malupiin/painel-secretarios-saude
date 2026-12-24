@@ -158,7 +158,8 @@
    "prefeito": "MARIO JOSÉ SALLES",
    "data_consulta": "2024-09-02",
    "formato": "exercicio",
-   "data_registro": "2024-09-02"
+   "data_registro": "2024-09-02",
+   "email": "mariaeduardamarquesg@outlook.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -314,7 +315,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudeitapaci2015@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521090/e8b805e71e1673efe9df44307d37fc14.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:52"
+ "atualizado_em": "2026-12-24T06:25",
+ "ciclos_com_erro": []
 }

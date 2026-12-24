@@ -357,6 +357,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/d3d6a683dbfe8a42309c8889dafc68c7.pdf",
+   "secretario": "ADRIA APARECIDA LEANDRO E SA GRANJA",
+   "prefeito": "HELBE DA SILVA RODRIGUES NASCIMENTO",
+   "email": "adria.enzo@hotmail.com",
+   "data_consulta": "2026-09-15",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -389,11 +404,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/971a6f3a4bb3aa45040a3172ba6a7f5d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/af2ebc18ddbe528baa20e39dc698071e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/b8f73aea79df9bf5e3eafc8a6f091713.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/d3d6a683dbfe8a42309c8889dafc68c7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/d403f75c600a4ce865bf1bf28a283202.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/d5179dc10f980827e3a5c2aca953e923.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/e97797ace2a070c2170e08eefa29e1e5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261560/fb61b5722b7ae9fb228ce2fb8c0bedc6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:58"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

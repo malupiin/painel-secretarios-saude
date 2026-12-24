@@ -8,7 +8,8 @@
    "prefeito": "ELIOENAI DIAS SANTOS FILHO",
    "data_consulta": "2024-05-13",
    "formato": "exercicio",
-   "data_registro": "2024-05-13"
+   "data_registro": "2024-05-13",
+   "email": "gilcamoraes@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -168,7 +169,8 @@
    "prefeito": "ELIOENAI DIAS SANTOS FILHO",
    "data_consulta": "2024-10-23",
    "formato": "exercicio",
-   "data_registro": "2024-10-23"
+   "data_registro": "2024-10-23",
+   "email": "gabinetesmscabrobo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "fernanda_torresoliveira@hotmail.com"
   }
  ],
  "lidos": [
@@ -381,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260300/d9a6b81472e5bfb874aea490e3c513bc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:56"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

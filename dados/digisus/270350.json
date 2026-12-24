@@ -38,7 +38,8 @@
    "prefeito": "AMARO FERREIRA DA SILVA JUNIOR",
    "data_consulta": "2025-04-10",
    "formato": "exercicio",
-   "data_registro": "2025-04-10"
+   "data_registro": "2025-04-10",
+   "email": "mm.assessoriacontabil@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -52,7 +53,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "mayaralaisbomfim@gmail.com"
   }
  ],
  "lidos": [
@@ -63,5 +65,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270350/b17b1f5a3574305243391b03b3d04f4c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:55"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

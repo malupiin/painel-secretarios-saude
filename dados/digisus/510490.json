@@ -8,7 +8,8 @@
    "prefeito": "ROGERIO DE OLIVEIRA MEIRA",
    "data_consulta": "2022-11-11",
    "formato": "exercicio",
-   "data_registro": "2022-11-11"
+   "data_registro": "2022-11-11",
+   "email": "ericaebranco@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +169,8 @@
    "prefeito": "ROGERIO DE OLIVEIRA MEIRA",
    "data_consulta": "2025-01-31",
    "formato": "exercicio",
-   "data_registro": "2025-01-31"
+   "data_registro": "2025-01-31",
+   "email": "h.beleza88@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -248,7 +250,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "smsjangada@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -322,5 +325,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510490/edcc5f3ad103ce8db6ea930d1586c9a5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:46"
+ "atualizado_em": "2026-12-24T08:01",
+ "ciclos_com_erro": []
 }

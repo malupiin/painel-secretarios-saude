@@ -216,7 +216,8 @@
    "prefeito": "LUIZ ANTONIO CHIODINI",
    "data_consulta": "2025-05-05",
    "formato": "exercicio",
-   "data_registro": "2025-05-05"
+   "data_registro": "2025-05-05",
+   "email": "saude@guaramirim.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -226,7 +227,8 @@
    "prefeito": "LUIZ ANTONIO CHIODINI",
    "data_consulta": "2025-05-05",
    "formato": "exercicio",
-   "data_registro": "2025-05-05"
+   "data_registro": "2025-05-05",
+   "email": "saude@guaramirim.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@guaramirim.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420650/fb11be5da47162be78627d4207a46f02.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:09"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

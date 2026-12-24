@@ -188,7 +188,8 @@
    "prefeito": "GENIVAL DEOLINO SOUZA",
    "data_consulta": "2024-05-24",
    "formato": "exercicio",
-   "data_registro": "2024-05-24"
+   "data_registro": "2024-05-24",
+   "email": "emerson.ribeiro1@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "arianabastos@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -450,5 +452,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292870/f7316d63c7f0fee92796dd9a095290e8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:44"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

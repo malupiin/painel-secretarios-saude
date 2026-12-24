@@ -48,7 +48,8 @@
    "prefeito": "MARCIA DETOFOL",
    "data_consulta": "2023-12-20",
    "formato": "exercicio",
-   "data_registro": "2023-12-20"
+   "data_registro": "2023-12-20",
+   "email": "saudestp@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -118,7 +119,8 @@
    "prefeito": "MARCIA DETOFOL",
    "data_consulta": "2025-02-14",
    "formato": "exercicio",
-   "data_registro": "2025-02-14"
+   "data_registro": "2025-02-14",
+   "email": "contabilidadestp@mhnet.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -236,7 +238,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "allicestaudt@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -278,5 +281,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421568/fbc7a2788292fb819afda754a946070e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:51"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

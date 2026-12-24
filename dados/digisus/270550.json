@@ -178,7 +178,8 @@
    "prefeito": "OLAVO CALHEIROS NOVAIS NETO",
    "data_consulta": "2024-12-09",
    "formato": "exercicio",
-   "data_registro": "2024-12-09"
+   "data_registro": "2024-12-09",
+   "email": "ewerton.matias@murici.al.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -343,11 +344,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/8e3860743c7ce06ec37c8a384f5bf863.pdf",
+   "secretario": "TEREZA LUCIA GOMES QUIRINO MARANHAO",
+   "prefeito": "REMI VASCONCELOS CALHEIROS FILHO",
+   "email": "tereza.lucia@murici.al.gov.br",
+   "data_consulta": "2026-08-03",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-12-14",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/839f2e8e721d0e1fd8c87a75d4b986d6.pdf",
    "secretario": "TEREZA LUCIA GOMES QUIRINO MARANHAO",
    "prefeito": "REMI VASCONCELOS CALHEIROS FILHO",
+   "data_consulta": "2026-11-29",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/2a5a0d03cdc29ae503769eac0324a3b7.pdf",
+   "secretario": "TEREZA LUCIA GOMES QUIRINO MARANHAO",
+   "prefeito": "REMI VASCONCELOS CALHEIROS FILHO",
+   "email": "tereza.lucia@murici.al.gov.br",
    "data_consulta": "2026-11-29",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -370,6 +401,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/117225c9101674bd1f950cc7974b892b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/14da7ad28cdfc5c7623a8d9ae1441fc1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/15f5b5f0dbbec18c55cd8d77c2948b21.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/2a5a0d03cdc29ae503769eac0324a3b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/346ec1bc799ca20c9f2b6480e4218ea4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/454b4e8225f00ef0f78d2f6fe397f172.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/52a0335ad1b55f499b8a6d1349fffeba.pdf",
@@ -380,6 +412,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/839f2e8e721d0e1fd8c87a75d4b986d6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/854ff76825b6ae17d0323cc8310b08df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/8e35375d0c5ecfb6cd93d79953de06ad.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/8e3860743c7ce06ec37c8a384f5bf863.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/93c0b3b315e711aab20828b4f682923e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/9487e24e81c31a5dfce8df425081d06b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/954bd8448b478784f012eacbb48285f9.pdf",
@@ -392,5 +425,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270550/f1629848463ceb42fafcb33507be0323.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:16"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

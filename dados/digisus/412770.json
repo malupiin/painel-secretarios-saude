@@ -8,7 +8,8 @@
    "prefeito": "LUCIO DE MARCHI",
    "data_consulta": "2022-05-18",
    "formato": "exercicio",
-   "data_registro": "2022-05-18"
+   "data_registro": "2022-05-18",
+   "email": "saude@toledo.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -278,7 +279,8 @@
    "prefeito": "LUIS ADALBERTO BETO LUNITTI PAGNUSSATT",
    "data_consulta": "2024-12-03",
    "formato": "exercicio",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "gabriela.ravache@toledo.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -426,7 +428,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@toledo.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -487,5 +490,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412770/ed6ef7bd35e44454b86b6390e168a038.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:02"
+ "atualizado_em": "2026-12-24T06:54",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "WALTER VOLPATO",
    "data_consulta": "2025-02-14",
    "formato": "exercicio",
-   "data_registro": "2025-02-14"
+   "data_registro": "2025-02-14",
+   "email": "marciomanoel.sdi@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -248,7 +249,8 @@
    "prefeito": "CARLOS ALBERTO DE PAULA JUNIOR",
    "data_consulta": "2025-06-11",
    "formato": "periodo",
-   "data_registro": "2025-06-11"
+   "data_registro": "2025-06-11",
+   "email": "erasmovereador@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -338,7 +340,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "lucaszaqui@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -380,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "diego.demiranda13@gamil.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -436,5 +440,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412625/eb1db39a1af64f75511f5c5db03c0a10.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:59"
+ "atualizado_em": "2026-12-24T08:13",
+ "ciclos_com_erro": []
 }

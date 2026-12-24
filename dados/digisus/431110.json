@@ -158,7 +158,8 @@
    "prefeito": "ROBERTO CARLOS BOFF TURCHIELLO",
    "data_consulta": "2024-09-26",
    "formato": "exercicio",
-   "data_registro": "2024-09-26"
+   "data_registro": "2024-09-26",
+   "email": "saude@jaguari.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@jaguari.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431110/f6a720c0ee1763255fcc5cb18d123e72.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:09"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

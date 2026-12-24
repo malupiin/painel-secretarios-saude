@@ -8,7 +8,8 @@
    "prefeito": "MARCELO ANTÔNIO BURIN",
    "data_consulta": "2022-07-06",
    "formato": "exercicio",
-   "data_registro": "2022-07-06"
+   "data_registro": "2022-07-06",
+   "email": "saude@tucunduva.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -118,7 +119,8 @@
    "prefeito": "JONAS FERNANDO HAUSCHILD",
    "data_consulta": "2024-02-23",
    "formato": "exercicio",
-   "data_registro": "2024-02-23"
+   "data_registro": "2024-02-23",
+   "email": "planejamento@tucunduva.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -218,7 +220,8 @@
    "prefeito": "JONAS FERNANDO HAUSCHILD",
    "data_consulta": "2024-12-26",
    "formato": "exercicio",
-   "data_registro": "2024-12-26"
+   "data_registro": "2024-12-26",
+   "email": "fazenda@tucunduva.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -380,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tucunduva.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -436,5 +440,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432210/f5c2625482cb2ab2ff6e75c47dd351d1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:56"
+ "atualizado_em": "2026-12-24T07:11",
+ "ciclos_com_erro": []
 }

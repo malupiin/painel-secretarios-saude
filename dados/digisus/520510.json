@@ -178,7 +178,8 @@
    "prefeito": "ADIB ELIAS JÚNIOR",
    "data_consulta": "2025-01-24",
    "formato": "exercicio",
-   "data_registro": "2025-01-24"
+   "data_registro": "2025-01-24",
+   "email": "ricardorsm86@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -355,6 +356,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/e9a579a8c2ab12f1ed56b4450b78c6a7.pdf",
+   "secretario": "LEONARDO PEREIRA SANTA CECILIA",
+   "prefeito": "VELOMAR GONCALVES RIOS",
+   "email": "ricardorsm86@gmail.com",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/267fc46bf0a3783fbabfff93aa7db222.pdf",
+   "secretario": "LEONARDO PEREIRA SANTA CECILIA",
+   "prefeito": "VELOMAR GONCALVES RIOS",
+   "email": "ricardorsm86@gmail.com",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -368,6 +399,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/0ddaf1552364a57aa6eaba6d8a498b4c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/11b1822bc1ac78a9b041551c82e32074.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/1ad95c5f7d42ef46f943c382a635ac84.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/267fc46bf0a3783fbabfff93aa7db222.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/37ae482aae0312dda6e38e0518eb6a67.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/3dd399baee42bab2db4ef4d9ab6327ac.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/4b2ed9750e79f98ad027c8730192a10c.pdf",
@@ -388,9 +420,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/dd5953b64b4272356ba723d5a19ea34a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/e5d9e7e456c026644e9a4893ad3b8442.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/e8c1b521e6ae153663771b40fb5e95d1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/e9a579a8c2ab12f1ed56b4450b78c6a7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/fa623559a9031d2970fcfebb72848a44.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520510/fbbbad7c5e9bfe981416a150287934dd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:09"
+ "atualizado_em": "2026-12-24T07:58",
+ "ciclos_com_erro": []
 }

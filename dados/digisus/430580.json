@@ -108,7 +108,8 @@
    "prefeito": "FIDELVINO MENEGAZZO",
    "data_consulta": "2024-02-29",
    "formato": "exercicio",
-   "data_registro": "2024-02-29"
+   "data_registro": "2024-02-29",
+   "email": "saude@constantina.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "FIDELVINO MENEGAZZO",
    "data_consulta": "2025-03-07",
    "formato": "exercicio",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "saude@constatnina.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -202,7 +204,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@constantina.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -314,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "silvana_casagrande@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +367,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430580/ffdff106615bda843e64ffb1dcbef0ad.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:20"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

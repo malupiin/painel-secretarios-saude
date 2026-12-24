@@ -128,7 +128,8 @@
    "prefeito": "THIAGO GILLENO SALES DE OLIVEIRA",
    "data_consulta": "2024-02-22",
    "formato": "exercicio",
-   "data_registro": "2024-02-22"
+   "data_registro": "2024-02-22",
+   "email": "controleinternopn@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -408,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetepmpn@gmil.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -464,5 +466,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292525/fe1cdf18749f843b65e0dd5d139e62f0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:26"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

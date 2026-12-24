@@ -178,7 +178,8 @@
    "prefeito": "ULISSES DE JESUS MAIA KOTSIFAS",
    "data_consulta": "2024-06-03",
    "formato": "exercicio",
-   "data_registro": "2024-06-03"
+   "data_registro": "2024-06-03",
+   "email": "clovismelo@maringa.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -228,7 +229,8 @@
    "prefeito": "ULISSES DE JESUS MAIA KOTSIFAS",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "saude_tesouraria@maringa.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -370,7 +372,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude_contabil@maringa.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -485,5 +488,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411520/f2e3a8ac4fd2da5afaec61b25da2bc2a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:47"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

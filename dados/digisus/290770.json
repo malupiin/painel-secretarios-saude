@@ -28,7 +28,8 @@
    "prefeito": "HUMBERTO GOMES RAMOS",
    "data_consulta": "2022-10-11",
    "formato": "exercicio",
-   "data_registro": "2022-10-11"
+   "data_registro": "2022-10-11",
+   "email": "sheilajmaraujo@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -178,7 +179,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "leoderui@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -388,7 +390,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daniel.almeida1993@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -455,5 +458,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290770/f9bc35a3317dfa6bb2096c6a215beb99.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:54"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

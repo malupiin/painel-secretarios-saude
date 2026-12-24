@@ -218,7 +218,8 @@
    "prefeito": "ALTAMIR KURTEN",
    "data_consulta": "2025-03-10",
    "formato": "exercicio",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "robinson@forgov.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@claudia.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510305/ef63f1962404252afcde83fed273fe93.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:43"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

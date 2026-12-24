@@ -128,7 +128,8 @@
    "prefeito": "RODRIGO DE OLIVEIRA SOUZA KOIKE",
    "data_consulta": "2024-03-06",
    "formato": "exercicio",
-   "data_registro": "2024-03-06"
+   "data_registro": "2024-03-06",
+   "email": "edisouza30@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "RODRIGO DE OLIVEIRA SOUZA KOIKE",
    "data_consulta": "2024-11-18",
    "formato": "exercicio",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "saude@tapejara.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -238,7 +240,8 @@
    "prefeito": "RONALDO ADRIANO VILAS BOAS",
    "data_consulta": "2025-06-16",
    "formato": "exercicio",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "saude@tapejara.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -374,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@tapejara.pr.fov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412680/fd369bc6cebf96e477c85c10e2920ee1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:40"
+ "atualizado_em": "2026-12-24T06:50",
+ "ciclos_com_erro": []
 }

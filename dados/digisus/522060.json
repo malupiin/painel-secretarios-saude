@@ -38,7 +38,8 @@
    "prefeito": "GERALDO LUIZ SANTANA",
    "data_consulta": "2023-04-05",
    "formato": "exercicio",
-   "data_registro": "2023-04-05"
+   "data_registro": "2023-04-05",
+   "email": "escritoriodecampanha@outlook.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -108,7 +109,8 @@
    "prefeito": "GERALDO LUIZ SANTANA",
    "data_consulta": "2023-11-06",
    "formato": "exercicio",
-   "data_registro": "2023-11-06"
+   "data_registro": "2023-11-06",
+   "email": "secretariasaude@silvania.go.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -202,7 +204,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "flavinhadalila@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -216,7 +219,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "jayneoliveiraorz@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -258,5 +262,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522060/f8f1d8df23a8fb4a3350452628f1c67c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:27"
+ "atualizado_em": "2026-12-24T07:06",
+ "ciclos_com_erro": []
 }

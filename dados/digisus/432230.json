@@ -148,7 +148,8 @@
    "prefeito": "LEONEL FERNANDO PETRY",
    "data_consulta": "2024-10-17",
    "formato": "exercicio",
-   "data_registro": "2024-10-17"
+   "data_registro": "2024-10-17",
+   "email": "contabilidade.tuparendi@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -208,7 +209,8 @@
    "prefeito": "LEONEL FERNANDO PETRY",
    "data_consulta": "2025-06-02",
    "formato": "exercicio",
-   "data_registro": "2025-06-02"
+   "data_registro": "2025-06-02",
+   "email": "saude@tuparendi.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tuparendi.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432230/f60130cf6779588ce4d392d78faff9ca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:25"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

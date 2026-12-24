@@ -178,7 +178,8 @@
    "prefeito": "ADAILTON RESENDE SOUSA",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "ruan@erpac.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +199,8 @@
    "prefeito": "VALMIR DOS SANTOS COSTA",
    "data_consulta": "2025-04-29",
    "formato": "periodo",
-   "data_registro": "2025-04-29"
+   "data_registro": "2025-04-29",
+   "email": "emanuellych@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "genilza_santos@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280290/f654607d2249026a5287913cb7a14815.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:10"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

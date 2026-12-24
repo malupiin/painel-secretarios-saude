@@ -148,7 +148,8 @@
    "prefeito": "DANRLEI PILATTI",
    "data_consulta": "2025-03-17",
    "formato": "exercicio",
-   "data_registro": "2025-03-17"
+   "data_registro": "2025-03-17",
+   "email": "diretor.saude@novapadua.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -318,7 +319,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@novapadua.rs.gov.br"
   }
  ],
  "lidos": [
@@ -352,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431308/f5dd0bb15cba182392609c81980339a6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:54"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

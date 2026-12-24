@@ -8,7 +8,8 @@
    "prefeito": "GUILHERME EUGÊNIO GRANZOTTO",
    "data_consulta": "2022-05-23",
    "formato": "exercicio",
-   "data_registro": "2022-05-23"
+   "data_registro": "2022-05-23",
+   "email": "saude@pmaratiba.com.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -188,7 +189,8 @@
    "prefeito": "GILBERTO LUIZ HENDGES",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "rogerio.aratiba@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pmaratiba.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -372,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430090/fa089467fb335d2458f296d987769f2d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

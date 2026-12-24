@@ -38,7 +38,8 @@
    "prefeito": "GERALDO PAULO FERNANDES",
    "data_consulta": "2023-06-01",
    "formato": "exercicio",
-   "data_registro": "2023-06-01"
+   "data_registro": "2023-06-01",
+   "email": "jo-simarcoelho@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -108,7 +109,8 @@
    "prefeito": "GERALDO PAULO FERNANDES",
    "data_consulta": "2024-09-19",
    "formato": "exercicio",
-   "data_registro": "2024-09-19"
+   "data_registro": "2024-09-19",
+   "email": "bethe.mar.cardoso@gmail.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -162,7 +164,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "dionicerodrigues19@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -274,7 +277,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "adv.marcosjose@hotmail.com"
   }
  ],
  "lidos": [
@@ -304,5 +308,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521120/f83484ece92b88e10734f9c127832cb9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:15"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "JOACIR ANT¿NIO DOCENA",
    "data_consulta": "2022-10-20",
    "formato": "periodo",
-   "data_registro": "2022-10-20"
+   "data_registro": "2022-10-20",
+   "email": "saude@westfalia.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -218,7 +219,8 @@
    "prefeito": "JOACIR ANT¿NIO DOCENA",
    "data_consulta": "2024-12-26",
    "formato": "exercicio",
-   "data_registro": "2024-12-26"
+   "data_registro": "2024-12-26",
+   "email": "patricia@westfalia.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@westfalia.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432377/eb39b9769cfadbe1f1af2453c7d1d411.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:26"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

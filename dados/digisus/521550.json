@@ -168,7 +168,8 @@
    "prefeito": "CEBIO MACHADO DO NASCIMENTO",
    "data_consulta": "2025-01-10",
    "formato": "exercicio",
-   "data_registro": "2025-01-10"
+   "data_registro": "2025-01-10",
+   "email": "w.anderson23@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -372,7 +373,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "administracao@ouvidor.go.gov.br"
   }
  ],
  "lidos": [
@@ -413,5 +415,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521550/f9565044459ff9eb3e1db332509ffd15.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:47"
+ "atualizado_em": "2026-12-24T07:51",
+ "ciclos_com_erro": []
 }

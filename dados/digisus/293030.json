@@ -128,7 +128,8 @@
    "prefeito": "AUZENILDO SOUZA COSTA",
    "data_consulta": "2025-03-02",
    "formato": "periodo",
-   "data_registro": "2025-03-02"
+   "data_registro": "2025-03-02",
+   "email": "secretariasaude.sd@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -288,7 +289,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@serradourada.ba.gov.br"
   }
  ],
  "lidos": [
@@ -319,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293030/fc08008b17939c202203bf3afa030118.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:06"
+ "atualizado_em": "2026-12-24T08:19",
+ "ciclos_com_erro": []
 }

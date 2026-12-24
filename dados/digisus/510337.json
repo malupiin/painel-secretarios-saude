@@ -138,7 +138,8 @@
    "prefeito": "VALDIVINO MENDES DOS SANTOS",
    "data_consulta": "2024-10-01",
    "formato": "exercicio",
-   "data_registro": "2024-10-01"
+   "data_registro": "2024-10-01",
+   "email": "saude@cotriguacu.mt.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -178,7 +179,8 @@
    "prefeito": "VALDIVINO MENDES DOS SANTOS",
    "data_consulta": "2025-03-26",
    "formato": "exercicio",
-   "data_registro": "2025-03-26"
+   "data_registro": "2025-03-26",
+   "email": "preficotriguacu@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -330,7 +332,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria@cotriguacu.gov.br"
   }
  ],
  "lidos": [
@@ -366,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510337/fbedb1c847c0a55657e2325a59135bc9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:29"
+ "atualizado_em": "2026-12-24T07:09",
+ "ciclos_com_erro": []
 }

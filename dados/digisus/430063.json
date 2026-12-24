@@ -8,7 +8,8 @@
    "prefeito": "NATANIEL SATIRO DO VAL CANDIA",
    "data_consulta": "2022-08-12",
    "formato": "exercicio",
-   "data_registro": "2022-08-12"
+   "data_registro": "2022-08-12",
+   "email": "financaseorcamento@amaralferrador.rs.gov"
   },
   {
    "documento": "2º RDQA 2022",
@@ -18,7 +19,8 @@
    "prefeito": "NATANIEL SATIRO DO VAL CANDIA",
    "data_consulta": "2022-11-14",
    "formato": "exercicio",
-   "data_registro": "2022-11-14"
+   "data_registro": "2022-11-14",
+   "email": "saude.amaral@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -208,7 +210,8 @@
    "prefeito": "NATANIEL SATIRO DO VAL CANDIA",
    "data_consulta": "2025-06-21",
    "formato": "exercicio",
-   "data_registro": "2025-06-21"
+   "data_registro": "2025-06-21",
+   "email": "saude.amaral@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jardelborges84@hotmail.com"
   }
  ],
  "lidos": [
@@ -403,5 +407,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430063/fb6841d324300941fdf226daa5a93acd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

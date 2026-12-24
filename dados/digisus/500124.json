@@ -36,7 +36,8 @@
    "prefeito": "ALEXANDRINO ARÉVALO GARCIA",
    "data_consulta": "2022-08-19",
    "formato": "exercicio",
-   "data_registro": "2022-08-19"
+   "data_registro": "2022-08-19",
+   "email": "carol@aralmoreira.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -252,7 +253,8 @@
    "prefeito": "ALEXANDRINO ARÉVALO GARCIA",
    "data_consulta": "2025-03-20",
    "formato": "periodo",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "veron.adri@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -282,7 +284,8 @@
    "prefeito": "ALEXANDRINO ARÉVALO GARCIA",
    "data_consulta": "2025-06-22",
    "formato": "periodo",
-   "data_registro": "2025-06-22"
+   "data_registro": "2025-06-22",
+   "email": "ricardo.s.miranda@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -432,7 +435,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rafaelasoligo@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -490,5 +494,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500124/f36944fa7065db7da6b29f80cd649e19.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:05"
+ "atualizado_em": "2026-12-24T06:27",
+ "ciclos_com_erro": []
 }

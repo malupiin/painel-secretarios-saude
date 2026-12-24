@@ -8,7 +8,8 @@
    "prefeito": "ANA PAULA MENDES MACHADO DELOLMO",
    "data_consulta": "2022-09-08",
    "formato": "exercicio",
-   "data_registro": "2022-09-08"
+   "data_registro": "2022-09-08",
+   "email": "secretariasaudecacequi@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -299,6 +300,66 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/2225e23482af0c789e347234faba1f93.pdf",
+   "secretario": "SONIA MARIA MARETOLI DOS ANJOS",
+   "prefeito": "ANA PAULA MENDES MACHADO DELOLMO",
+   "email": "sonia@cacequi.rs.gov.br",
+   "data_consulta": "2026-06-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/4319a91bd4f45e3ef885e81ac8638dad.pdf",
+   "secretario": "SONIA MARIA MARETOLI DOS ANJOS",
+   "prefeito": "ANA PAULA MENDES MACHADO DELOLMO",
+   "email": "sonia@cacequi.rs.gov.br",
+   "data_consulta": "2026-06-29",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/faa5765378f11176b3d3f1c1f1c065a6.pdf",
+   "secretario": "SONIA MARIA MARETOLI DOS ANJOS",
+   "prefeito": "EDSON LUIZ LIMA FRAGOSO",
+   "email": "sonia@cacequi.rs.gov.br",
+   "data_consulta": "2026-12-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/ed752a22afc84edc3b5596c977e784b5.pdf",
+   "secretario": "SONIA MARIA MARETOLI DOS ANJOS",
+   "prefeito": "EDSON LUIZ LIMA FRAGOSO",
+   "email": "sonia@cacequi.rs.gov.br",
+   "data_consulta": "2026-12-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -311,10 +372,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/430290/c6770f49c6ee7e33c88bcc3f088cf18c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/0b4c6e2b50bfea32c66e416eb92149b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/0eb726aeaf86a82a1c567af88149a4c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/2225e23482af0c789e347234faba1f93.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/2fedbbbda2b6a6a5169ff15f4560f52a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/30940899f6e95a21fcab79e593f7879a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/37a9e36112f423de124bf21d513a1dfb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/3875d258096ac80ce5eaa5f52992a487.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/4319a91bd4f45e3ef885e81ac8638dad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/5a9d6ed20b301c0772a591d5e7685bb1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/5cd4c8bc7f8d80bdae3071d836c54530.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/67bdb6ebdaab56185e339b9623b374c6.pdf",
@@ -328,9 +391,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/d2a30cb5dd32d4003faa39bc07f31ca5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/e296d8a04fcf1e6f23929e4e43bccaff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/ea08c0b2c678d6ed8625c61583b06760.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/ed752a22afc84edc3b5596c977e784b5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/f510286c0d976d7847c0d5052a6adbe8.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/f8930234e02bafc1496921df88b7d05d.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/f8930234e02bafc1496921df88b7d05d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430290/faa5765378f11176b3d3f1c1f1c065a6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:05"
+ "atualizado_em": "2026-12-24T06:41",
+ "ciclos_com_erro": []
 }

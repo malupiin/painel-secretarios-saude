@@ -278,7 +278,8 @@
    "prefeito": "DONIZETE APARECIDO VIARO",
    "data_consulta": "2024-10-22",
    "formato": "exercicio",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "marcos.wender@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "marcos.wender@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -438,7 +440,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sanderbiesekpatricia@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -499,5 +502,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500635/f7873cbe7d3244cc08fb73ad1f99e4e7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:31"
+ "atualizado_em": "2026-12-24T06:23",
+ "ciclos_com_erro": []
 }

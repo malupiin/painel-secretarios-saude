@@ -68,7 +68,8 @@
    "prefeito": "LUCIMAR DE SOUZA MORAIS ASSUNÇÃO",
    "data_consulta": "2023-04-18",
    "formato": "exercicio",
-   "data_registro": "2023-04-18"
+   "data_registro": "2023-04-18",
+   "email": "saude@jardimolinda.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -248,7 +249,8 @@
    "prefeito": "LUCIMAR DE SOUZA MORAIS ASSUNÇÃO",
    "data_consulta": "2024-11-18",
    "formato": "exercicio",
-   "data_registro": "2024-11-18"
+   "data_registro": "2024-11-18",
+   "email": "saude@jardimolinda.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@jardimolinda.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -358,7 +361,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@jardimolinda.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -413,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411260/ff71a7b7335fd6f7c66caf9c14963831.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:20"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

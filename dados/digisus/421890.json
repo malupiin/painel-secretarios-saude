@@ -98,7 +98,8 @@
    "prefeito": "MARIZA COSTA",
    "data_consulta": "2024-04-03",
    "formato": "exercicio",
-   "data_registro": "2024-04-03"
+   "data_registro": "2024-04-03",
+   "email": "sec.saude@urubici.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "MARIZA COSTA",
    "data_consulta": "2025-04-30",
    "formato": "exercicio",
-   "data_registro": "2025-04-30"
+   "data_registro": "2025-04-30",
+   "email": "eduardo.albino.pereira@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rodriguesjuliane@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421890/f9481ba677fca84a9f9b73f33b7c1256.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:22"
+ "atualizado_em": "2026-12-24T08:10",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "M¿RCIO MANETTI PORTO",
    "data_consulta": "2024-04-15",
    "formato": "exercicio",
-   "data_registro": "2024-04-15"
+   "data_registro": "2024-04-15",
+   "email": "daniel.vfarias@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -178,7 +179,8 @@
    "prefeito": "M¿RCIO MANETTI PORTO",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "drwilborpinheiro@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "marciomporto@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -362,7 +365,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "leonardopolina10@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -415,5 +419,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431460/faea607719a152dc96dcdd82c335de09.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:29"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

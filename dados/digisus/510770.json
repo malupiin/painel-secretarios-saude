@@ -328,7 +328,8 @@
    "prefeito": "MARIANO BALABAM",
    "data_consulta": "2025-05-16",
    "formato": "periodo",
-   "data_registro": "2025-05-16"
+   "data_registro": "2025-05-16",
+   "email": "saudepmro@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -386,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "anderson.rodrigo2@outlook.com"
   }
  ],
  "lidos": [
@@ -430,5 +432,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510770/fb316bcdc14ba2ced944527b8591b034.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:11"
+ "atualizado_em": "2026-12-24T06:22",
+ "ciclos_com_erro": []
 }

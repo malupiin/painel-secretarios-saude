@@ -188,7 +188,8 @@
    "prefeito": "SAULO PICCININ",
    "data_consulta": "2024-11-06",
    "formato": "periodo",
-   "data_registro": "2024-11-06"
+   "data_registro": "2024-11-06",
+   "email": "jordanomoro@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "SAULO PICCININ",
    "data_consulta": "2025-02-05",
    "formato": "exercicio",
-   "data_registro": "2025-02-05"
+   "data_registro": "2025-02-05",
+   "email": "pmivorasaude@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -359,6 +361,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/81d4193ee16108c8d0f51a0059523467.pdf",
+   "secretario": "GABRIELA DE PAULA",
+   "prefeito": "JOSEMAR ZORZI OSMARI",
+   "email": "saude@ivora.rs.gov.br",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/b74219819cabc9121412c51a1ea38ae0.pdf",
+   "secretario": "GABRIELA DE PAULA",
+   "prefeito": "JOSEMAR ZORZI OSMARI",
+   "email": "saude@ivora.rs.gov.br",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -383,9 +415,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/786e471186f6de012234edd8e699c119.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/7e01fc6015b6db23a47806381eeed794.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/81c169ad91a886d756b64041e490b4c2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/81d4193ee16108c8d0f51a0059523467.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/8261eb23376d2b86d69ccd3e8ac9964e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/92540add1d5c4e7d46767df2171fbe1f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/b56c98106b979d2cce9e22ce3e0b2fb8.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/b74219819cabc9121412c51a1ea38ae0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/c27433b59e48afc5cf0bf8e285d796ad.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/cb84dec9052801ebd616f679a768ebeb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/cdb5e0c723b0e2e5e3848ac9c24cbc62.pdf",
@@ -396,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431075/f994f53584f7cd75a2778f5b112b1fa1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:12"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

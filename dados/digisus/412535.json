@@ -158,7 +158,8 @@
    "prefeito": "JOSE CARLOS BARALDI",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "soniaeschembach@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "leandromcruz@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -427,5 +429,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412535/f40b41ee30062cdf5448244949717edb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:42"
+ "atualizado_em": "2026-12-24T06:44",
+ "ciclos_com_erro": []
 }

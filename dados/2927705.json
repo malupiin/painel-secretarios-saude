@@ -1,0 +1,108 @@
+{
+ "municipio": "Santa Cruz Cabrália",
+ "uf": "BA",
+ "ibge": "2927705",
+ "diarios": 1455,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2026-12-19",
+ "periodos": [
+  {
+   "nome": "Danielle Rodrigues Lima de Jesus",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-11-25",
+   "ultima_assinatura": "2026-09-29",
+   "n_publicacoes": 5,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2927705/2025-11-25/c7477863171e36ab0f6c5cf4933281bdfbeae0ed.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2927705/2026-09-29/be0b9bbba9307ee46fa6ca02a35ea9f1c84c6845.pdf",
+   "data_entrada": "2025-11-25",
+   "data_saida": "2026-09-29",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-11-25",
+     "trecho": " novembro de 2025 Danielle R. Lima de Jesus Decreto n° 601/205 DANIELLE RODRIGUES LIMA DE JESUS Secretária Municipal de Saúde Edição 2.483 | Ano 9 25 de novembro de",
+     "url": "https://data.queridodiario.ok.org.br/2927705/2025-11-25/c7477863171e36ab0f6c5cf4933281bdfbeae0ed.pdf"
+    },
+    {
+     "data": "2026-09-29",
+     "trecho": "ição Santos Alves Presidente do Conselho Municipal de Saúde Danielle Rodrigues Lima de Jesus Secretária Municipal de Saúde – Santa Cruz Cabrália/BA Decreto N.º",
+     "url": "https://data.queridodiario.ok.org.br/2927705/2026-09-29/be0b9bbba9307ee46fa6ca02a35ea9f1c84c6845.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Luis Otavio da Silva Borges",
+   "tipo": "Interino(a)",
+   "primeira_assinatura": "2023-11-10",
+   "ultima_assinatura": "2024-04-23",
+   "n_publicacoes": 3,
+   "dias_com_assinatura": 3,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2927705/2023-11-10/6c2439abc18fcf47633a8257fc8339e59e980b4d.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2927705/2024-04-23/1e54f6c3b3e320919fa0dce7b59d3574044d9bc0.pdf",
+   "data_entrada": "2023-11-10",
+   "data_saida": "2024-04-23",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Designado(a) para responder pela pasta",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-11-10",
+     "trecho": "Versão eletrônica disponível em: http://www.santacruzcabralia.ba.gov.br Luís Otavio da Silva Bo Secretário Municipal de Saúde Decreto n\" 286/2023 Prefeitura Muni",
+     "url": "https://data.queridodiario.ok.org.br/2927705/2023-11-10/6c2439abc18fcf47633a8257fc8339e59e980b4d.pdf"
+    },
+    {
+     "data": "2024-04-23",
+     "trecho": "o as disposições em contrário. Santa Cruz Cabrália/BA. 18/03/2024 LUIS OTAVIO DA SILVA BORGES Secretário de Saúde (lENGA DO SER VIDOR DESIGNADO Eu, G",
+     "url": "https://data.queridodiario.ok.org.br/2927705/2024-04-23/1e54f6c3b3e320919fa0dce7b59d3574044d9bc0.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-09-22",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "LUIS OTAVIO DA SILVA BORGES",
+   "trecho": "8, Inciso IV, da Lei Orgânica Municipal, DECRETA: Art. l. - Nomeia o Senhor LUIS OTAVIO DA SILVA BORGES, Secretario Municipal de Finanças, para assumir INTERINAMENTE, o cargo de SECRETARIO MUNICIPAL DE SAUDE, deste município de Santa Cruz Cabrália, Estado da Bahia. Art. 20. - Este Decre",
+   "url": "https://data.queridodiario.ok.org.br/2927705/2023-09-22/a9c1a0aee14e41f8770f07afc69e72a7fb3cdd4a.pdf"
+  },
+  {
+   "data": "2024-04-04",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "CARLOS RENATO DA SILVA ANTUNES",
+   "trecho": ", Inciso IV, da Lei Orgânica Municipal, DECRETA: Art. 1°. — Nomeia o Senhor CARLOS RENATO DA SILVA ANTUNES, para assumir o cargo de SECRETARIO MUNICIPAL DE SAUDE, DAS 1, deste município de Santa Cruz Cabrália, Estado da Bahia. Art. 2°. — Est",
+   "url": "https://data.queridodiario.ok.org.br/2927705/2024-04-04/8defd4bf974385a0e4e184e456dd0681f7b25c87.pdf"
+  },
+  {
+   "data": "2025-08-18",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "LUZIA SILVA MATOS",
+   "trecho": " inciso I, da Lei Orgânica do Município, RESOLVE: Art. 1º - Exonerar a Sra. LUZIA SILVA MATOS, inscrita no CPF sob o nº ***.***.***-**, do cargo de SECRETÁRIA DE SAÚDE do Município de Santa Cruz Cabrália. Art. 2º - Este decreto entra em vigor na d",
+   "url": "https://data.queridodiario.ok.org.br/2927705/2025-08-18/eb2b7ee9ff448c33132b2062fe541cb670388331.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T08:10"
+ }
+}

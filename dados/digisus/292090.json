@@ -98,7 +98,8 @@
    "prefeito": "ARNALDO LOPES COSTA",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "smsmascote@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -304,7 +305,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@mascote.ba.gov.br"
   }
  ],
  "lidos": [
@@ -335,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292090/fa74403e30c7d8a4d27f64864f9f5c34.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:45"
+ "atualizado_em": "2026-12-24T08:18",
+ "ciclos_com_erro": []
 }

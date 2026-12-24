@@ -8,7 +8,8 @@
    "prefeito": "CARLOS ANDRE PAES BARRETO DOS ANJOS",
    "data_consulta": "2022-08-05",
    "formato": "exercicio",
-   "data_registro": "2022-08-05"
+   "data_registro": "2022-08-05",
+   "email": "ricardom.rosa@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "isabelledoaanjos@hotmail.com"
   }
  ],
  "lidos": [
@@ -239,5 +241,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270570/d1c3450c372787b984ae86e995d99f1a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:52"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

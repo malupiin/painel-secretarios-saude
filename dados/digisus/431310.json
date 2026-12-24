@@ -128,7 +128,8 @@
    "prefeito": "ANDRE LUIZ ROSSATO",
    "data_consulta": "2024-03-26",
    "formato": "exercicio",
-   "data_registro": "2024-03-26"
+   "data_registro": "2024-03-26",
+   "email": "nf@novapalma.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -198,7 +199,8 @@
    "prefeito": "ANDRE LUIZ ROSSATO",
    "data_consulta": "2025-03-10",
    "formato": "exercicio",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "tatieligardin@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudenp@novapalma.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -433,5 +436,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431310/ee7d79821d4793ccd70b95e98cd935ef.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:54"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

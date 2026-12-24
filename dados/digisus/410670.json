@@ -198,7 +198,8 @@
    "prefeito": "MARCOS CESAR SUGIGAN",
    "data_consulta": "2025-03-20",
    "formato": "exercicio",
-   "data_registro": "2025-03-20"
+   "data_registro": "2025-03-20",
+   "email": "contabilidade@cruzeirodosul.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@cruzeirososul.pr.gov.br"
   }
  ],
  "lidos": [
@@ -362,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410670/f497848b7c5d1c059052b5fd76bea8d5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:50"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

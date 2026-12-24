@@ -198,7 +198,8 @@
    "prefeito": "JOSE APARECIDO ALVES DINIZ",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "adscontabilidade01@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contato@cfads.com.br"
   }
  ],
  "lidos": [
@@ -355,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520010/e30a12052fb8803a96e7592b8e3c3a5e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:20"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

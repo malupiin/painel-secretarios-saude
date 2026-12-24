@@ -218,7 +218,8 @@
    "prefeito": "CLAUDIOMIRO JACINTO DE QUEIROZ",
    "data_consulta": "2025-01-13",
    "formato": "exercicio",
-   "data_registro": "2025-01-13"
+   "data_registro": "2025-01-13",
+   "email": "lr.bulla@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@uniaodosul.mt.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +431,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510830/f5e652fed4071cc16f27d50227a3e7a4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:09"
+ "atualizado_em": "2026-12-24T07:08",
+ "ciclos_com_erro": []
 }

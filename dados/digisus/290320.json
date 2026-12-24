@@ -148,7 +148,8 @@
    "prefeito": "JOÃO BARBOSA DE SOUZA SOBRINHO",
    "data_consulta": "2024-09-27",
    "formato": "exercicio",
-   "data_registro": "2024-09-27"
+   "data_registro": "2024-09-27",
+   "email": "lenon22maia@outlook.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -188,7 +189,8 @@
    "prefeito": "JOÃO BARBOSA DE SOUZA SOBRINHO",
    "data_consulta": "2025-03-06",
    "formato": "exercicio",
-   "data_registro": "2025-03-06"
+   "data_registro": "2025-03-06",
+   "email": "mneves.saudebarreiras@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "larismsbarreiras2025@gmail.com"
   }
  ],
  "lidos": [
@@ -425,5 +428,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290320/f56082102714d3469e10ee4dd2dc5ed8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:01"
+ "atualizado_em": "2026-12-24T06:54",
+ "ciclos_com_erro": []
 }

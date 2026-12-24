@@ -260,7 +260,8 @@
    "prefeito": "LUIZ CARLOS BELETTI",
    "data_consulta": "2024-11-04",
    "formato": "periodo",
-   "data_registro": "2024-11-04"
+   "data_registro": "2024-11-04",
+   "email": "saude@tupassi.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -400,7 +401,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tupassi.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -458,5 +460,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412795/fadaba52b7c124ba30b98f4e01ab593d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:56"
+ "atualizado_em": "2026-12-24T08:12",
+ "ciclos_com_erro": []
 }

@@ -158,7 +158,8 @@
    "prefeito": "EDVALDO NOGUEIRA FILHO",
    "data_consulta": "2024-06-03",
    "formato": "exercicio",
-   "data_registro": "2024-06-03"
+   "data_registro": "2024-06-03",
+   "email": "waneskabarbosa@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "EDVALDO NOGUEIRA FILHO",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "jvitormota@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +346,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "debora.leite@aracaju.se.gov.br"
   }
  ],
  "lidos": [
@@ -381,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280030/eb1a3dfc1c0c6bc0c058dab0be3f6fd6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:13"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

@@ -128,7 +128,8 @@
    "prefeito": "CONSTANTINO ORSOLIN",
    "data_consulta": "2024-03-08",
    "formato": "exercicio",
-   "data_registro": "2024-03-08"
+   "data_registro": "2024-03-08",
+   "email": "admsaude@canela.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -148,7 +149,8 @@
    "prefeito": "CONSTANTINO ORSOLIN",
    "data_consulta": "2024-04-01",
    "formato": "exercicio",
-   "data_registro": "2024-04-01"
+   "data_registro": "2024-04-01",
+   "email": "admsaude@canela.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -178,7 +180,8 @@
    "prefeito": "CONSTANTINO ORSOLIN",
    "data_consulta": "2025-03-10",
    "formato": "exercicio",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "admsaude@canela.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ronaldopavao@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430440/fe3657bbf3b61e1a637a7f8e7a7a7882.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:25"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

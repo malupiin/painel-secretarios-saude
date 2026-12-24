@@ -212,7 +212,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "secretariasaudeita@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -408,7 +409,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cauc@simcon.cnt.br"
   }
  ],
  "lidos": [
@@ -449,5 +451,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291670/dd7b07d8f8316e81a6522d34517f8887.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:57"
+ "atualizado_em": "2026-12-24T08:26",
+ "ciclos_com_erro": []
 }

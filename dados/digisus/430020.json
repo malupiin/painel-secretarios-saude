@@ -158,7 +158,8 @@
    "prefeito": "IVAN CHAGAS",
    "data_consulta": "2024-11-19",
    "formato": "exercicio",
-   "data_registro": "2024-11-19"
+   "data_registro": "2024-11-19",
+   "email": "sandro.schneider@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@ajuricaba.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -296,7 +298,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@ajuricaba.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -359,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430020/fae26de8ab115c154bb2424cb212f044.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:48"
+ "atualizado_em": "2026-12-24T06:44",
+ "ciclos_com_erro": []
 }

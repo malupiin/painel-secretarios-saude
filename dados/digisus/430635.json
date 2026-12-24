@@ -168,7 +168,8 @@
    "prefeito": "JOHNNI RAM¿O LOMBALDO BOCACIO",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "secsaude@pm16nov.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@pm16nov.com.br"
   }
  ],
  "lidos": [
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430635/fa5067e3a3aac962792e7255d4d4a0ae.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:56"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

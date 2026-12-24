@@ -148,7 +148,8 @@
    "prefeito": "EDUARDO ESGAIB CAMPOS",
    "data_consulta": "2024-01-18",
    "formato": "exercicio",
-   "data_registro": "2024-01-18"
+   "data_registro": "2024-01-18",
+   "email": "saude@pontapora.ms.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "EDUARDO ESGAIB CAMPOS",
    "data_consulta": "2025-01-07",
    "formato": "exercicio",
-   "data_registro": "2025-01-07"
+   "data_registro": "2025-01-07",
+   "email": "sec.saude@pontapora.ms.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -374,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinetesaudepp@outlook.com"
   }
  ],
  "lidos": [
@@ -414,5 +417,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500660/f95555b1a43dfd2d9b54a5f0db3fc511.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:02"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

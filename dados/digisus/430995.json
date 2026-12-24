@@ -48,7 +48,8 @@
    "prefeito": "JOSE NICOLODI PROVENCI",
    "data_consulta": "2023-06-15",
    "formato": "exercicio",
-   "data_registro": "2023-06-15"
+   "data_registro": "2023-06-15",
+   "email": "contabil@ibirapuita.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "JOSE NICOLODI PROVENCI",
    "data_consulta": "2024-10-11",
    "formato": "exercicio",
-   "data_registro": "2024-10-11"
+   "data_registro": "2024-10-11",
+   "email": "admsaude@ibirapuita.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -198,7 +200,8 @@
    "prefeito": "JOSE NICOLODI PROVENCI",
    "data_consulta": "2025-06-01",
    "formato": "exercicio",
-   "data_registro": "2025-06-01"
+   "data_registro": "2025-06-01",
+   "email": "saude@ibirapuita.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -324,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "admsaude@ibirapuita.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +378,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430995/ecf56ff1709641fec1a56fc89a8c7541.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:13"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

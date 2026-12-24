@@ -208,7 +208,8 @@
    "prefeito": "THYAGO WANDERLAN GNOATTO GONÇALVES",
    "data_consulta": "2025-05-13",
    "formato": "exercicio",
-   "data_registro": "2025-05-13"
+   "data_registro": "2025-05-13",
+   "email": "wcladm@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -426,7 +427,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "evandrorocesski30@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -485,5 +487,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420500/feda0bd07a41a4bd969501332c1cb491.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:16"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

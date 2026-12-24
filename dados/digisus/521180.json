@@ -8,7 +8,8 @@
    "prefeito": "ZILOMAR ANTONIO DE OLIVEIRA",
    "data_consulta": "2022-05-25",
    "formato": "exercicio",
-   "data_registro": "2022-05-25"
+   "data_registro": "2022-05-25",
+   "email": "saudejaragua2017@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "prefeitura@jaragua.go.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -326,7 +328,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ludimilamo@gmail.com"
   }
  ],
  "lidos": [
@@ -362,5 +365,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521180/f15e24b604537434f87a797ad059748e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:54"
+ "atualizado_em": "2026-12-24T06:20",
+ "ciclos_com_erro": []
 }

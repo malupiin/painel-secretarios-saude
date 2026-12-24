@@ -152,7 +152,8 @@
    "periodo_ref": [
     "2023-05-01",
     "2023-07-31"
-   ]
+   ],
+   "email": "fabricio@digitaltecnologia.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -460,7 +461,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "controleinterno@canelinha.sc.gov.br"
   }
  ],
  "lidos": [
@@ -499,5 +501,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420370/ed9e0f5d5773fe89291f52861180deb0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:02"
+ "atualizado_em": "2026-12-24T06:39",
+ "ciclos_com_erro": []
 }

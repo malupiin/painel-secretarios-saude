@@ -168,7 +168,8 @@
    "prefeito": "IVELTON MATEUS ZARDO",
    "data_consulta": "2025-02-26",
    "formato": "exercicio",
-   "data_registro": "2025-02-26"
+   "data_registro": "2025-02-26",
+   "email": "saude@cotipora.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cotipora.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -347,5 +349,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430595/fd50e37da9796751ff8c4c3225716504.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:58"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

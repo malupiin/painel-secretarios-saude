@@ -296,7 +296,8 @@
    "prefeito": "CELSO BASSANI BARBOSA",
    "data_consulta": "2025-07-01",
    "formato": "periodo",
-   "data_registro": "2025-07-01"
+   "data_registro": "2025-07-01",
+   "email": "sec.saude@xangrila.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec.saude@xangrila.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -402,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432380/e843ee1a54ad4fa08f0c445632402a17.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:38"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

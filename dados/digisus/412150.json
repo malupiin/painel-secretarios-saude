@@ -158,7 +158,8 @@
    "prefeito": "LUIZ EVERALDO ZAK",
    "data_consulta": "2024-03-20",
    "formato": "exercicio",
-   "data_registro": "2024-03-20"
+   "data_registro": "2024-03-20",
+   "email": "contabilidade@reboucas.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -208,7 +209,8 @@
    "prefeito": "LUIZ EVERALDO ZAK",
    "data_consulta": "2024-10-31",
    "formato": "exercicio",
-   "data_registro": "2024-10-31"
+   "data_registro": "2024-10-31",
+   "email": "contabilidade@reboucas.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -246,7 +248,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gestao.saude@reboucas.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -330,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "anaiara.fadamante@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,5 +385,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412150/f52b06bd2f0876ab6ff794b451489a4e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:57"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

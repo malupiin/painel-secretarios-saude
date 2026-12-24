@@ -228,7 +228,8 @@
    "prefeito": "JOS¿ MARCOS CALDERAN",
    "data_consulta": "2024-09-13",
    "formato": "exercicio",
-   "data_registro": "2024-09-13"
+   "data_registro": "2024-09-13",
+   "email": "contabilidade@maracaju.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.secretario@maracaju.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500540/f1300ed6419219d4a867f6144b20885b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:05"
+ "atualizado_em": "2026-12-24T06:27",
+ "ciclos_com_erro": []
 }

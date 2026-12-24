@@ -188,7 +188,8 @@
    "prefeito": "NERCI BARP",
    "data_consulta": "2024-09-05",
    "formato": "exercicio",
-   "data_registro": "2024-09-05"
+   "data_registro": "2024-09-05",
+   "email": "prefeitura@donaemma.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -218,7 +219,8 @@
    "prefeito": "NERCI BARP",
    "data_consulta": "2025-06-11",
    "formato": "exercicio",
-   "data_registro": "2025-06-11"
+   "data_registro": "2025-06-11",
+   "email": "prefeitura@donaemma.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "paula@donaemma.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +369,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420510/faf6505a0455def2763345fea880e5f7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:40"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

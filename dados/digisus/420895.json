@@ -172,7 +172,8 @@
    "prefeito": "MAURO FRANCISCO RISSO",
    "data_consulta": "2024-09-22",
    "formato": "periodo",
-   "data_registro": "2024-09-22"
+   "data_registro": "2024-09-22",
+   "email": "administracao@jardinopolis.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "contabilidade@jardinopolis.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@jardinopolis.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -420,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420895/f242d37207ce75441947b4f775ae67d5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:00"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

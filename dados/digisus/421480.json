@@ -138,7 +138,8 @@
    "prefeito": "JOSE EDUARDO ROTHBARTH THOME",
    "data_consulta": "2025-05-01",
    "formato": "exercicio",
-   "data_registro": "2025-05-01"
+   "data_registro": "2025-05-01",
+   "email": "sau.secretario@riodosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -354,7 +355,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sau.secretario@riodosul.sc.gov.br"
   }
  ],
  "lidos": [
@@ -392,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421480/ffb050ef958d9b216ce01bf906f70b0f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:49"
+ "atualizado_em": "2026-12-24T06:37",
+ "ciclos_com_erro": []
 }

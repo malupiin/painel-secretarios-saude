@@ -198,7 +198,8 @@
    "prefeito": "MAURO LEMOS",
    "data_consulta": "2024-07-05",
    "formato": "exercicio",
-   "data_registro": "2024-07-05"
+   "data_registro": "2024-07-05",
+   "email": "secretaria21@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -238,7 +239,8 @@
    "prefeito": "MAURO LEMOS",
    "data_consulta": "2025-02-28",
    "formato": "exercicio",
-   "data_registro": "2025-02-28"
+   "data_registro": "2025-02-28",
+   "email": "secretariasaude21@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -258,7 +260,8 @@
    "prefeito": "MARCOS MARIN",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "jackboni27@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -388,7 +391,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@amapora.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -446,5 +450,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410090/f9b8ca0378e1f0457b75d3b70e563581.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:23"
+ "atualizado_em": "2026-12-24T07:02",
+ "ciclos_com_erro": []
 }

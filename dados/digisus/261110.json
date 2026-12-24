@@ -198,7 +198,8 @@
    "prefeito": "SIMAO AMORIM DURANDO FILHO",
    "data_consulta": "2024-12-09",
    "formato": "exercicio",
-   "data_registro": "2024-12-09"
+   "data_registro": "2024-12-09",
+   "email": "smspetrolina.pe@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -426,7 +427,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "valkiria_acb@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -485,5 +487,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261110/fd3e0dad79d99cb697a13dd4c79ff090.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:59"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

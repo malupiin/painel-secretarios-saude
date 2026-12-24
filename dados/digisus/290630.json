@@ -48,7 +48,8 @@
    "prefeito": "CLOVIS ROBERTO ALMEIDA DE SOUZA",
    "data_consulta": "2024-11-08",
    "formato": "periodo",
-   "data_registro": "2024-11-08"
+   "data_registro": "2024-11-08",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -90,7 +91,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "conceito.consultoria2@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -118,7 +120,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "conceito.consultoria2@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -179,5 +182,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290630/ebc3bd4500652ba16ebf9d538bfa2a77.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:11"
+ "atualizado_em": "2026-12-24T08:27",
+ "ciclos_com_erro": []
 }

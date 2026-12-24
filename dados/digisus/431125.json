@@ -268,7 +268,8 @@
    "prefeito": "CIRANO DE CAMARGO",
    "data_consulta": "2024-11-29",
    "formato": "exercicio",
-   "data_registro": "2024-11-29"
+   "data_registro": "2024-11-29",
+   "email": "saude@lagoao.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -422,7 +423,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "hospital@lagoao.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -481,5 +483,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431125/f369023ab8be18b3e0dbda7ebd0254da.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:10"
+ "atualizado_em": "2026-12-24T06:32",
+ "ciclos_com_erro": []
 }

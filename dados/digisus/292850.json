@@ -8,7 +8,8 @@
    "prefeito": "JOSE SANTANA DE OLIVEIRA JUNIOR",
    "data_consulta": "2022-05-07",
    "formato": "periodo",
-   "data_registro": "2022-05-07"
+   "data_registro": "2022-05-07",
+   "email": "luckaps@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -38,7 +39,8 @@
    "prefeito": "AGNALDO FIGUEIREDO ANDRADE",
    "data_consulta": "2023-11-13",
    "formato": "exercicio",
-   "data_registro": "2023-11-13"
+   "data_registro": "2023-11-13",
+   "email": "saude@santateresinha.ba.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -218,7 +220,8 @@
    "prefeito": "AGNALDO FIGUEIREDO ANDRADE",
    "data_consulta": "2025-06-27",
    "formato": "periodo",
-   "data_registro": "2025-06-27"
+   "data_registro": "2025-06-27",
+   "email": "saude@santateresinha.ba.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -243,6 +246,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/86f00d65c710c7740a2755324e3a1e9a.pdf",
+   "secretario": "BALBINO SOUZA MOTA FILHO",
+   "prefeito": "AGNALDO FIGUEIREDO ANDRADE",
+   "email": "balbinomotta@gmail.com",
+   "data_consulta": "2026-12-17",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/9ce4da8add29116d7fdc33c44702ae53.pdf",
+   "secretario": "BALBINO SOUZA MOTA FILHO",
+   "prefeito": "AGNALDO FIGUEIREDO ANDRADE",
+   "email": "balbinomotta@gmail.com",
+   "data_consulta": "2026-11-12",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -263,8 +296,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/6ca965b0dd6d166dd642c412e534b914.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/6fde3a86cecb7d144525510a6e1f83e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/800d5996eaba1bed9eeb5f19aee6002e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/86f00d65c710c7740a2755324e3a1e9a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/942f6dc4a3d1290cf03bf10d0503afeb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/95f0e45e7e0219756d2b48da5611f27b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/9ce4da8add29116d7fdc33c44702ae53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/ae9084f98c892473912642a7714f2668.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/b2dd0e9f34ddf71c46eb416d94efc339.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/c771642e6e775a6c498ed37802ab9dd6.pdf",
@@ -272,5 +307,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292850/ecabff60a46565e5747a97c8446c8349.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:37"
+ "atualizado_em": "2026-12-24T08:17",
+ "ciclos_com_erro": []
 }

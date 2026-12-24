@@ -108,7 +108,8 @@
    "prefeito": "NIVALDO ANTONIO DE MELO",
    "data_consulta": "2023-08-08",
    "formato": "exercicio",
-   "data_registro": "2023-08-08"
+   "data_registro": "2023-08-08",
+   "email": "hishamhamida@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "NIVALDO ANTONIO DE MELO",
    "data_consulta": "2024-09-23",
    "formato": "exercicio",
-   "data_registro": "2024-09-23"
+   "data_registro": "2024-09-23",
+   "email": "marceloop.26@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "hishamhamida@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521730/fdd284c9016a47d0897b139861055862.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:44"
+ "atualizado_em": "2026-12-24T07:06",
+ "ciclos_com_erro": []
 }

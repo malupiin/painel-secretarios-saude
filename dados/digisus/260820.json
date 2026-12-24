@@ -236,7 +236,8 @@
    "prefeito": "CHARLES BATISTA DE MELO",
    "data_consulta": "2025-04-28",
    "formato": "periodo",
-   "data_registro": "2025-04-28"
+   "data_registro": "2025-04-28",
+   "email": "grivaldojose@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -400,7 +401,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeiturajoaquimnabuco.gov@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -456,5 +458,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260820/fbb9236f82e3c53e25e0a93e2fc7eaa6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:31"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

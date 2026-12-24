@@ -138,7 +138,8 @@
    "prefeito": "VANDERLEI CANCI",
    "data_consulta": "2024-06-18",
    "formato": "exercicio",
-   "data_registro": "2024-06-18"
+   "data_registro": "2024-06-18",
+   "email": "saude@irani.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@irani.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -349,5 +351,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420780/f4977ac31efeeb0edd7a3944fb24de3a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:57"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

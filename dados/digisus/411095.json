@@ -88,7 +88,8 @@
    "prefeito": "CLEIDE INES GRIEBELER PRATES",
    "data_consulta": "2023-04-18",
    "formato": "exercicio",
-   "data_registro": "2023-04-18"
+   "data_registro": "2023-04-18",
+   "email": "cassianop.sch@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -218,7 +219,8 @@
    "prefeito": "CLEIDE INES GRIEBELER PRATES",
    "data_consulta": "2025-03-17",
    "formato": "exercicio",
-   "data_registro": "2025-03-17"
+   "data_registro": "2025-03-17",
+   "email": "saudeitaipulandia@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -372,7 +374,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fernando.antunes@itaipulandia.pr.gov.br"
   }
  ],
  "lidos": [
@@ -411,5 +414,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411095/ef28c89b160960f7e2d4b2f97a171a56.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:02"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

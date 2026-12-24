@@ -118,7 +118,8 @@
    "prefeito": "GILMAR WEBER TOLFO",
    "data_consulta": "2024-02-13",
    "formato": "exercicio",
-   "data_registro": "2024-02-13"
+   "data_registro": "2024-02-13",
+   "email": "adm@saojosedasmissoes.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -352,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ronaldosilvaconceicao@hotmail.com"
   }
  ],
  "lidos": [
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431845/f742d696531187b26bdc80d3b6e2d8bd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:46"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

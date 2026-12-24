@@ -228,7 +228,8 @@
    "prefeito": "PABIO CORREIA LOPES",
    "data_consulta": "2024-05-03",
    "formato": "exercicio",
-   "data_registro": "2024-05-03"
+   "data_registro": "2024-05-03",
+   "email": "wederica@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -358,7 +359,8 @@
    "prefeito": "PABIO CORREIA LOPES",
    "data_consulta": "2025-05-07",
    "formato": "exercicio",
-   "data_registro": "2025-05-07"
+   "data_registro": "2025-05-07",
+   "email": "wederica@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -494,7 +496,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "wederica@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -561,5 +564,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522185/f18f032df03bdc64c89c39ea122da1e7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:25"
+ "atualizado_em": "2026-12-24T07:05",
+ "ciclos_com_erro": []
 }

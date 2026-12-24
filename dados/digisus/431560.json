@@ -8,7 +8,8 @@
    "prefeito": "ALEXANDRE DUARTE LINDENMEYER",
    "data_consulta": "2022-05-19",
    "formato": "exercicio",
-   "data_registro": "2022-05-19"
+   "data_registro": "2022-05-19",
+   "email": "maiconsms@riogrande.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -248,7 +249,8 @@
    "prefeito": "F¿BIO DE OLIVEIRA BRANCO",
    "data_consulta": "2025-02-23",
    "formato": "periodo",
-   "data_registro": "2025-02-23"
+   "data_registro": "2025-02-23",
+   "email": "zelionara.branco@riogrande.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juliana.acosta@riogrande.rs.gov.br"
   }
  ],
  "lidos": [
@@ -427,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431560/f03ce7830663c2ce672cadb231288964.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:25"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

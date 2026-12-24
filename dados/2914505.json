@@ -1,0 +1,48 @@
+{
+ "municipio": "Irará",
+ "uf": "BA",
+ "ibge": "2914505",
+ "diarios": 1361,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2025-05-07",
+ "periodos": [
+  {
+   "nome": "Ana Maria Pinto Cerqueira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-03-20",
+   "ultima_assinatura": "2024-12-10",
+   "n_publicacoes": 10,
+   "dias_com_assinatura": 8,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2914505/2024-03-20/767a35efd0357de78e60f314731069a96d1a78ab.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2914505/2024-12-10/135a44989230cc75dc474db3e26b6265e4dfe2dd.pdf",
+   "data_entrada": "2024-03-20",
+   "data_saida": "2024-12-10",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2024-03-20",
+     "trecho": " e descumpram o resultado final do objeto. Ana Maria Pinto Cerqueira Secretária Municipal de Saúde Cadastro nº 9757-8 ",
+     "url": "https://data.queridodiario.ok.org.br/2914505/2024-03-20/767a35efd0357de78e60f314731069a96d1a78ab.pdf"
+    },
+    {
+     "data": "2024-12-10",
+     "trecho": "ação da informação na internet. Irará, 04 de dezembro de 2024. Ana Maria Pinto Cerqueira Secretária Municipal de Saúde Edição 3.835 | Ano 16 10 de dezembro d",
+     "url": "https://data.queridodiario.ok.org.br/2914505/2024-12-10/135a44989230cc75dc474db3e26b6265e4dfe2dd.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T06:42"
+ }
+}

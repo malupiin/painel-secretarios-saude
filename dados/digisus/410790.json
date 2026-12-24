@@ -148,7 +148,8 @@
    "prefeito": "ADEMIR LUIZ MACIEL",
    "data_consulta": "2023-09-11",
    "formato": "exercicio",
-   "data_registro": "2023-09-11"
+   "data_registro": "2023-09-11",
+   "email": "vvsanches@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -228,7 +229,8 @@
    "prefeito": "ADEMIR LUIZ MACIEL",
    "data_consulta": "2024-10-17",
    "formato": "periodo",
-   "data_registro": "2024-10-17"
+   "data_registro": "2024-10-17",
+   "email": "vvsanches@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -471,6 +473,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/7807f4b58e18f10fd9db7bddf8ccbe37.pdf",
+   "secretario": "RENATA CAROLINE BIZ PAZINATO MARANGONI",
+   "prefeito": "ADEMIR LUIZ MACIEL",
+   "email": "vvsanches@hotmail.com",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -503,6 +520,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/6ac37bede4f510042546cd0a1f74fc11.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/6ad739d28f6e7ef5ddca7177cf35982b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/779094c866b9b220e914a0da916b09a7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/7807f4b58e18f10fd9db7bddf8ccbe37.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/7dda2e65caffe5b4b2bddd8210d6bf9f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/86b1981d6fedac8b90471e3b02c21d89.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/88c53b58024f847c8d2aba0cd2df763f.pdf",
@@ -518,5 +536,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410790/fb08fc268dec7c494af3ee2f376f6886.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:42"
+ "atualizado_em": "2026-12-24T07:00",
+ "ciclos_com_erro": []
 }

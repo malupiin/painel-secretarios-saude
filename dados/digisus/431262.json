@@ -8,7 +8,8 @@
    "prefeito": "ADAIR BARILLI",
    "data_consulta": "2023-01-10",
    "formato": "exercicio",
-   "data_registro": "2023-01-10"
+   "data_registro": "2023-01-10",
+   "email": "saude@muliterno-rs.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -268,7 +269,8 @@
    "prefeito": "ADAIR BARILLI",
    "data_consulta": "2024-12-04",
    "formato": "periodo",
-   "data_registro": "2024-12-04"
+   "data_registro": "2024-12-04",
+   "email": "contabilidade@muliterno-rs.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -288,7 +290,8 @@
    "prefeito": "ADAIR BARILLI",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "titomarini138@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -388,7 +391,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@muliterno-rs.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -446,5 +450,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431262/df8e7883f5a6d5ae91f709f538855ac5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:56"
+ "atualizado_em": "2026-12-24T06:30",
+ "ciclos_com_erro": []
 }

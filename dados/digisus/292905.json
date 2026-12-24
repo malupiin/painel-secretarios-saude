@@ -130,7 +130,8 @@
    "prefeito": "JUTAI EUDES RIBEIRO FERREIRA",
    "data_consulta": "2024-12-11",
    "formato": "periodo",
-   "data_registro": "2024-12-11"
+   "data_registro": "2024-12-11",
+   "email": "anabahia82@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -174,7 +175,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "rafaelmuller94@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -212,7 +214,8 @@
    "prefeito": "JUTAI EUDES RIBEIRO FERREIRA",
    "data_consulta": "2025-01-21",
    "formato": "periodo",
-   "data_registro": "2025-01-21"
+   "data_registro": "2025-01-21",
+   "email": "cassiakal@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "marcos.cliool@hotmail.com"
   }
  ],
  "lidos": [
@@ -383,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292905/e16d575e7dc96ff53fb7ad28dc470d2e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:30"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

@@ -58,7 +58,8 @@
    "prefeito": "HENRIQUE PETRY",
    "data_consulta": "2023-05-08",
    "formato": "exercicio",
-   "data_registro": "2023-05-08"
+   "data_registro": "2023-05-08",
+   "email": "saude@linhanova.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -198,7 +199,8 @@
    "prefeito": "HENRIQUE PETRY",
    "data_consulta": "2025-02-06",
    "formato": "exercicio",
-   "data_registro": "2025-02-06"
+   "data_registro": "2025-02-06",
+   "email": "saude@linhanova.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@linhanova.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431164/fe91eaedd697f9ea66543365aa2a726a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:55"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

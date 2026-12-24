@@ -8,7 +8,8 @@
    "prefeito": "DAVI JOSÉ DE SOUSA",
    "data_consulta": "2022-05-26",
    "formato": "exercicio",
-   "data_registro": "2022-05-26"
+   "data_registro": "2022-05-26",
+   "email": "celioeduardo.2012@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -98,7 +99,8 @@
    "prefeito": "EUDES RODRIGUES DE ARAUJO",
    "data_consulta": "2023-03-02",
    "formato": "exercicio",
-   "data_registro": "2023-03-02"
+   "data_registro": "2023-03-02",
+   "email": "saude@novoplanalto.go.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "supremaconsultoriacontabil@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,5 +410,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521525/f300ebc39ae31f440af4d1cda4f577cc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:58"
+ "atualizado_em": "2026-12-24T07:02",
+ "ciclos_com_erro": []
 }

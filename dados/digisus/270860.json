@@ -198,7 +198,8 @@
    "prefeito": "GEORGE CLEMENTE VIEIRA",
    "data_consulta": "2025-03-27",
    "formato": "exercicio",
-   "data_registro": "2025-03-27"
+   "data_registro": "2025-03-27",
+   "email": "adelinesmc@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -462,7 +463,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ademir-euro@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -538,5 +540,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270860/fecfc9f6f1a3f1a6bf234498c4661fd0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:45"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

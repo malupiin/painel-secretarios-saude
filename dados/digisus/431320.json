@@ -168,7 +168,8 @@
    "prefeito": "JORGE DARLEI WOLF",
    "data_consulta": "2025-03-12",
    "formato": "exercicio",
-   "data_registro": "2025-03-12"
+   "data_registro": "2025-03-12",
+   "email": "saudenp@novapetropolis.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "dionatan.pradella@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -306,7 +308,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "dionatanpradella@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431320/f391bbf7ed06cce38bedce89b83f4361.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:23"
+ "atualizado_em": "2026-12-24T07:59",
+ "ciclos_com_erro": []
 }

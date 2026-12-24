@@ -18,7 +18,8 @@
    "prefeito": "JADIR LUIZ DE SOUZA",
    "data_consulta": "2022-12-13",
    "formato": "exercicio",
-   "data_registro": "2022-12-13"
+   "data_registro": "2022-12-13",
+   "email": "contabilidade@abdonbatista.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -208,7 +209,8 @@
    "prefeito": "JADIR LUIZ DE SOUZA",
    "data_consulta": "2025-02-28",
    "formato": "exercicio",
-   "data_registro": "2025-02-28"
+   "data_registro": "2025-02-28",
+   "email": "contabilidade@abdonbatista.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contador@abdonbatista.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +414,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420005/f3b56bed5e27784b17628768e9d9cd58.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:21"
+ "atualizado_em": "2026-12-24T08:09",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "SELSO PELIN",
    "data_consulta": "2022-07-05",
    "formato": "exercicio",
-   "data_registro": "2022-07-05"
+   "data_registro": "2022-07-05",
+   "email": "saude@faxinalzinho.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -148,7 +149,8 @@
    "prefeito": "JAMES AYRES TORRES",
    "data_consulta": "2024-02-01",
    "formato": "exercicio",
-   "data_registro": "2024-02-01"
+   "data_registro": "2024-02-01",
+   "email": "saude@faxinalzinho.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -208,7 +210,8 @@
    "prefeito": "JAMES AYRES TORRES",
    "data_consulta": "2025-02-19",
    "formato": "exercicio",
-   "data_registro": "2025-02-19"
+   "data_registro": "2025-02-19",
+   "email": "contabilidade.faxinal@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -364,7 +367,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade.faxinal@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +422,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430805/ef40e61f7f3453ed21a6fec5f9a46e45.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:11"
+ "atualizado_em": "2026-12-24T06:41",
+ "ciclos_com_erro": []
 }

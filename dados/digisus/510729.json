@@ -18,7 +18,8 @@
    "prefeito": "IVANILDO VILELA DA SILVA",
    "data_consulta": "2023-01-02",
    "formato": "exercicio",
-   "data_registro": "2023-01-02"
+   "data_registro": "2023-01-02",
+   "email": "sara_freiresjp@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "IVANILDO VILELA DA SILVA",
    "data_consulta": "2024-07-24",
    "formato": "periodo",
-   "data_registro": "2024-07-24"
+   "data_registro": "2024-07-24",
+   "email": "siga.araguaia@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lennybiol@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -407,5 +410,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510729/fa8f7f0ae26cf29e383ee328ae520996.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:19"
+ "atualizado_em": "2026-12-24T07:08",
+ "ciclos_com_erro": []
 }

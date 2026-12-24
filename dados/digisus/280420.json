@@ -158,7 +158,8 @@
    "prefeito": "MARINEZ SILVA PEREIRA LINO",
    "data_consulta": "2024-02-02",
    "formato": "exercicio",
-   "data_registro": "2024-02-02"
+   "data_registro": "2024-02-02",
+   "email": "evandro.spc@icloud.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -302,7 +303,8 @@
    "prefeito": "MARINEZ SILVA PEREIRA LINO",
    "data_consulta": "2025-05-20",
    "formato": "exercicio",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "contabil1@catconsultoria.com"
   },
   {
    "documento": "RAG 2024",
@@ -382,7 +384,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "psico.cris43@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -452,5 +455,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280420/f57ac4ee420e0d52cc49d1b2cd751a83.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:43"
+ "atualizado_em": "2026-12-24T08:24",
+ "ciclos_com_erro": []
 }

@@ -128,7 +128,8 @@
    "prefeito": "TIAGO MACIEL BALTT",
    "data_consulta": "2024-06-27",
    "formato": "exercicio",
-   "data_registro": "2024-06-27"
+   "data_registro": "2024-06-27",
+   "email": "saudegabinete@picarras.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudegabinete@picarras.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -374,5 +376,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421280/fb1abb6a715c6b05ba3384360930a283.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:54"
+ "atualizado_em": "2026-12-24T06:39",
+ "ciclos_com_erro": []
 }

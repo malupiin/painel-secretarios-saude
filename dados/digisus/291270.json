@@ -68,7 +68,8 @@
    "prefeito": "JUNILSON BATISTA GOMES",
    "data_consulta": "2024-06-18",
    "formato": "exercicio",
-   "data_registro": "2024-06-18"
+   "data_registro": "2024-06-18",
+   "email": "cauc@simcon.cnt.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "JUNILSON BATISTA GOMES",
    "data_consulta": "2024-12-04",
    "formato": "periodo",
-   "data_registro": "2024-12-04"
+   "data_registro": "2024-12-04",
+   "email": "cauc@simcon.cnt.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -290,7 +292,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contato.nucleo@conmac.com.br"
   }
  ],
  "lidos": [
@@ -322,5 +325,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291270/f52a8dc26493d1982a1086158e329674.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:26"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

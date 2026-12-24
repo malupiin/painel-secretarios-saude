@@ -188,7 +188,8 @@
    "prefeito": "ENELTO RAMOS DA SILVA",
    "data_consulta": "2025-03-28",
    "formato": "exercicio",
-   "data_registro": "2025-03-28"
+   "data_registro": "2025-03-28",
+   "email": "indiana_dantas@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -270,7 +271,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "neiva_zanatta@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -347,5 +349,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500793/f167c1667219d0967848696534eec75c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:52"
+ "atualizado_em": "2026-12-24T06:26",
+ "ciclos_com_erro": []
 }

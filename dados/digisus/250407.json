@@ -68,7 +68,8 @@
    "prefeito": "JOSE SILVANO FERNANDES DA SILVA",
    "data_consulta": "2023-03-02",
    "formato": "exercicio",
-   "data_registro": "2023-03-02"
+   "data_registro": "2023-03-02",
+   "email": "leonardoalmeidasmscaraubas@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -238,7 +239,8 @@
    "prefeito": "JOSE SILVANO FERNANDES DA SILVA",
    "data_consulta": "2025-03-29",
    "formato": "periodo",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "douglassoares82@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -346,7 +348,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@caraubas.pb.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -399,5 +402,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250407/e86b25895a35f7f093e192c8782557b8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:40"
+ "atualizado_em": "2026-12-24T08:40",
+ "ciclos_com_erro": []
 }

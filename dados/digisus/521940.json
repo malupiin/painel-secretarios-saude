@@ -288,7 +288,8 @@
    "prefeito": "CARLOS TADEU ROCHA VIEIRA",
    "data_consulta": "2024-01-10",
    "formato": "exercicio",
-   "data_registro": "2024-01-10"
+   "data_registro": "2024-01-10",
+   "email": "leiacamara@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -378,7 +379,8 @@
    "prefeito": "CARLOS TADEU ROCHA VIEIRA",
    "data_consulta": "2025-03-19",
    "formato": "periodo",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "marcospaulo.cx2@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -450,7 +452,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "ddynamene@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -478,7 +481,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "raimundomirandaaia@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -562,7 +566,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marcospaulo.cx2@gmail.com"
   }
  ],
  "lidos": [
@@ -620,5 +625,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521940/f7b6544ae28fe67ab5c0e1fddc0ea980.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:48"
+ "atualizado_em": "2026-12-24T06:21",
+ "ciclos_com_erro": []
 }

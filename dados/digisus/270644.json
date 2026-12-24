@@ -358,7 +358,8 @@
    "prefeito": "CARLOS ABRAH¿O GOMES DE MOURA",
    "data_consulta": "2024-05-06",
    "formato": "exercicio",
-   "data_registro": "2024-05-06"
+   "data_registro": "2024-05-06",
+   "email": "caio_melo1@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -572,7 +573,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "caio_melo1@hotmail.com"
   }
  ],
  "lidos": [
@@ -631,5 +633,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270644/ff25e8a14216fe3be2ed130183a36d5b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:01"
+ "atualizado_em": "2026-12-24T08:26",
+ "ciclos_com_erro": []
 }

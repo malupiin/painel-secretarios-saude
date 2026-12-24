@@ -98,7 +98,8 @@
    "prefeito": "ALAN ANDRELINO NUNES SANTOS",
    "data_consulta": "2023-11-03",
    "formato": "exercicio",
-   "data_registro": "2023-11-03"
+   "data_registro": "2023-11-03",
+   "email": "contabil1@catconsultoria.com.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -218,7 +219,8 @@
    "prefeito": "ALAN ANDRELINO NUNES SANTOS",
    "data_consulta": "2024-12-27",
    "formato": "exercicio",
-   "data_registro": "2024-12-27"
+   "data_registro": "2024-12-27",
+   "email": "clariceservicosocial2015@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -416,7 +418,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ana.secareiabranca@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -489,5 +492,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280050/e1fc937f3faf4de6ca094e22d7fce32c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:14"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

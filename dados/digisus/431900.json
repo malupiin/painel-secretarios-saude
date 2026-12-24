@@ -168,7 +168,8 @@
    "prefeito": "EVANDRO CARLOS KUWER",
    "data_consulta": "2025-02-06",
    "formato": "exercicio",
-   "data_registro": "2025-02-06"
+   "data_registro": "2025-02-06",
+   "email": "vanderly@veritaconsultoria.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -178,7 +179,8 @@
    "prefeito": "VOLMIR NAZARENO RECH",
    "data_consulta": "2025-05-20",
    "formato": "exercicio",
-   "data_registro": "2025-05-20"
+   "data_registro": "2025-05-20",
+   "email": "contabil02@saomarcos.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@saomarcos.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -393,5 +396,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431900/f7ea796c7a4f15ee283dd0fea8446b4d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:40"
+ "atualizado_em": "2026-12-24T07:58",
+ "ciclos_com_erro": []
 }

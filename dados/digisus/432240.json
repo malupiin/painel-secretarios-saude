@@ -208,7 +208,8 @@
    "prefeito": "RONNIE PETERSON COLPO MELLO",
    "data_consulta": "2025-06-24",
    "formato": "periodo",
-   "data_registro": "2025-06-24"
+   "data_registro": "2025-06-24",
+   "email": "saude@uruguaiana.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -298,7 +299,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "taisetrindade@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -362,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432240/f31d75b9c473abe3d8e88f6b2932c707.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:25"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

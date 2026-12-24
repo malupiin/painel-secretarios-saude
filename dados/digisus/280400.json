@@ -340,7 +340,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@maruim.se.gov.br"
   }
  ],
  "lidos": [
@@ -379,5 +380,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280400/ffceeb88cbdb64ac5f68c0a5b4bfd2b3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:40"
+ "atualizado_em": "2026-12-24T07:35",
+ "ciclos_com_erro": []
 }

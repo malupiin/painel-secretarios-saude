@@ -8,7 +8,8 @@
    "prefeito": "EDVALDO RUFINO DE MELO E SILVA",
    "data_consulta": "2022-05-23",
    "formato": "exercicio",
-   "data_registro": "2022-05-23"
+   "data_registro": "2022-05-23",
+   "email": "anaaraujo@moreno.pe.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -238,7 +239,8 @@
    "prefeito": "EDMILSON CUPERTINO DE ALMEIDA",
    "data_consulta": "2025-06-12",
    "formato": "exercicio",
-   "data_registro": "2025-06-12"
+   "data_registro": "2025-06-12",
+   "email": "ladyodeyse@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ramon.nascimento@moreno.pe.gov.br"
   }
  ],
  "lidos": [
@@ -350,5 +353,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260940/f9bbb96a330016569b4f277b3a522962.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:09"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

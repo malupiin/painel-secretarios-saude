@@ -158,7 +158,8 @@
    "prefeito": "JOAO MANOEL BAHIA MENEZES",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "theo-lins@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudeameliarodrigues@yahoo.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290110/fb146c82c9bae2d721080c184584af30.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:58"
+ "atualizado_em": "2026-12-24T08:20",
+ "ciclos_com_erro": []
 }

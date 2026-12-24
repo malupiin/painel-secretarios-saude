@@ -28,7 +28,8 @@
    "prefeito": "FERNANDO LUIZ FAVRETTO",
    "data_consulta": "2023-01-25",
    "formato": "exercicio",
-   "data_registro": "2023-01-25"
+   "data_registro": "2023-01-25",
+   "email": "saude@tupancidosul.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -238,7 +239,8 @@
    "prefeito": "FERNANDO LUIZ FAVRETTO",
    "data_consulta": "2025-06-23",
    "formato": "periodo",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "saude@tupancidosul.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -328,7 +330,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@tupancidosul.hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -380,5 +383,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432218/fa0075c6f592fd5380092029326100d8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:15"
+ "atualizado_em": "2026-12-24T08:02",
+ "ciclos_com_erro": []
 }

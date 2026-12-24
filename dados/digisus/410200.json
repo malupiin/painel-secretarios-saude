@@ -188,7 +188,8 @@
    "prefeito": "VALTER APARECIDO SOUZA CORREIA",
    "data_consulta": "2025-02-10",
    "formato": "exercicio",
-   "data_registro": "2025-02-10"
+   "data_registro": "2025-02-10",
+   "email": "fabiongl@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -208,7 +209,8 @@
    "prefeito": "MARCEL HENRIQUE MICHELETTO",
    "data_consulta": "2025-03-19",
    "formato": "periodo",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "furlan.turismo@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -330,7 +332,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "francianesmartins@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,5 +384,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410200/facd64e70d386da4e98570b9d8cd0782.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:39"
+ "atualizado_em": "2026-12-24T06:48",
+ "ciclos_com_erro": []
 }

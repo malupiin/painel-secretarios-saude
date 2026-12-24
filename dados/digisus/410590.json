@@ -218,7 +218,8 @@
    "prefeito": "MARCOS JOSE CONSALTER DE MELLO",
    "data_consulta": "2024-10-23",
    "formato": "exercicio",
-   "data_registro": "2024-10-23"
+   "data_registro": "2024-10-23",
+   "email": "contabilidade@colorado.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -268,7 +269,8 @@
    "prefeito": "MARCOS JOSE CONSALTER DE MELLO",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "contabilidade@colorado.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -392,7 +394,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@colorado.pr.gov.br"
   }
  ],
  "lidos": [
@@ -435,5 +438,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410590/ff5549c1eb941bdb4d8bdb3dbb92788e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:16"
+ "atualizado_em": "2026-12-24T08:21",
+ "ciclos_com_erro": []
 }

@@ -138,7 +138,8 @@
    "prefeito": "ADAUTO APARECIDO MANDU",
    "data_consulta": "2024-03-20",
    "formato": "exercicio",
-   "data_registro": "2024-03-20"
+   "data_registro": "2024-03-20",
+   "email": "luiz.casagrande01@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -386,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "zanonit14@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -443,5 +445,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411342/d5b11ab12308d5acc72045ba321e97bc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:19"
+ "atualizado_em": "2026-12-24T06:59",
+ "ciclos_com_erro": []
 }

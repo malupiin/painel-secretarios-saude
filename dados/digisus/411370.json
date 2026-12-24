@@ -162,7 +162,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "regiane.colognesi@londrina.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -186,7 +187,8 @@
    "prefeito": "MARCELO BELINATI MARTINS",
    "data_consulta": "2025-05-26",
    "formato": "exercicio",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "felippe_2202@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -286,7 +288,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "feijovivif@mail.com"
   }
  ],
  "lidos": [
@@ -318,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411370/fe577181d4f9b4541e22bed4e1c39311.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:14"
+ "atualizado_em": "2026-12-24T08:16",
+ "ciclos_com_erro": []
 }

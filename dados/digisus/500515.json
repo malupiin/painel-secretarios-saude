@@ -88,7 +88,8 @@
    "prefeito": "GILSON MARCOS DA CRUZ",
    "data_consulta": "2023-09-12",
    "formato": "exercicio",
-   "data_registro": "2023-09-12"
+   "data_registro": "2023-09-12",
+   "email": "maki-sc@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -388,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsjuti@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -444,5 +446,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500515/ff396a65919112e5d1cc0a90c4489243.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:22"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

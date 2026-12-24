@@ -168,7 +168,8 @@
    "prefeito": "VALDELIRIO PRETTO DA SILVA",
    "data_consulta": "2024-02-05",
    "formato": "exercicio",
-   "data_registro": "2024-02-05"
+   "data_registro": "2024-02-05",
+   "email": "administracao@miraguai.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -258,7 +259,8 @@
    "prefeito": "LUIS CARLOS HERRMANN",
    "data_consulta": "2025-03-10",
    "formato": "exercicio",
-   "data_registro": "2025-03-10"
+   "data_registro": "2025-03-10",
+   "email": "fabiano.mewes@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -400,7 +402,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "administracao@miraguai.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -458,5 +461,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431230/fa570b6a4286867c6984305199f38e9c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:58"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

@@ -256,7 +256,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "seplan@jatei.ms.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -536,7 +537,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@jatei.ms.gov.br"
   }
  ],
  "lidos": [
@@ -583,5 +585,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500510/f9d24e7f0072a1b9d70c3cc7779b2eac.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:56"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

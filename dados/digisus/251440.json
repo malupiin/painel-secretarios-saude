@@ -78,7 +78,8 @@
    "prefeito": "ANTONIO GOMES DA COSTA NETTO",
    "data_consulta": "2023-03-18",
    "formato": "exercicio",
-   "data_registro": "2023-03-18"
+   "data_registro": "2023-03-18",
+   "email": "jaimewanderley@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "sabrina_leonardofilho@hotmail.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -435,6 +437,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/f961278366ad7f0262ecdae053a9cc56.pdf",
+   "secretario": "LARISSA PEREIRA MONTEIRO",
+   "prefeito": "THAISE GOMES DE SOUSA",
+   "email": "saude@saojosedeespinharas.pb.gov.br",
+   "data_consulta": "2026-09-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -477,8 +494,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/e8158a3cf1d9d7a3a1acbb56d6abc27f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/e944be188427c72e9a19d9a2765731ab.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/e9c02e0d2823e882e83e9fd8c2d1189c.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/eabfa7fb173856e4ccd87c115a349e89.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/eabfa7fb173856e4ccd87c115a349e89.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251440/f961278366ad7f0262ecdae053a9cc56.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:09"
+ "atualizado_em": "2026-12-24T07:45",
+ "ciclos_com_erro": []
 }

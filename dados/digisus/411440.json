@@ -78,7 +78,8 @@
    "prefeito": "ELIDIO ZIMERMAN DE MORAES",
    "data_consulta": "2023-11-21",
    "formato": "exercicio",
-   "data_registro": "2023-11-21"
+   "data_registro": "2023-11-21",
+   "email": "ivoliciano@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -330,7 +331,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "luanarogenski@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -383,5 +385,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411440/fc99ed4ea905793bd0ebebd12b591ee6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:02"
+ "atualizado_em": "2026-12-24T06:56",
+ "ciclos_com_erro": []
 }

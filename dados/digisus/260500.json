@@ -198,7 +198,8 @@
    "prefeito": "JOSÉ MARIA LEITE DE MACEDO",
    "data_consulta": "2024-12-15",
    "formato": "exercicio",
-   "data_registro": "2024-12-15"
+   "data_registro": "2024-12-15",
+   "email": "fmscupira@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -376,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "emilliane_beatriz@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -430,5 +432,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260500/fb86c888e1e13af3ff828ff91d5c06f3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:11"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

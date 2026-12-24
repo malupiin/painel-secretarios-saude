@@ -198,7 +198,8 @@
    "prefeito": "DOUGLAS ROSSONI",
    "data_consulta": "2024-10-04",
    "formato": "exercicio",
-   "data_registro": "2024-10-04"
+   "data_registro": "2024-10-04",
+   "email": "secretaria.saude@pmibiraiaras.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretaria.saude@ibiraiaras.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430990/ffdc720fb688fbfcf7c8d302d6869db0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:09"
+ "atualizado_em": "2026-12-24T07:15",
+ "ciclos_com_erro": []
 }

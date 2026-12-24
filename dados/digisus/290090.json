@@ -8,7 +8,8 @@
    "prefeito": "MILTON SILVA CERQUEIRA",
    "data_consulta": "2022-09-05",
    "formato": "periodo",
-   "data_registro": "2022-09-05"
+   "data_registro": "2022-09-05",
+   "email": "cleomir-primo@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -88,7 +89,8 @@
    "prefeito": "MILTON SILVA CERQUEIRA",
    "data_consulta": "2023-09-04",
    "formato": "exercicio",
-   "data_registro": "2023-09-04"
+   "data_registro": "2023-09-04",
+   "email": "vicepalmadina@outlook.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -218,7 +220,8 @@
    "prefeito": "MILTON SILVA CERQUEIRA",
    "data_consulta": "2024-11-26",
    "formato": "exercicio",
-   "data_registro": "2024-11-26"
+   "data_registro": "2024-11-26",
+   "email": "edsonrs86@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -288,7 +291,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "edsonrs86@gmail.com"
   }
  ],
  "lidos": [
@@ -321,5 +325,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290090/e6a80714400f4905bcf550dfc9cbd67f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:45"
+ "atualizado_em": "2026-12-24T07:41",
+ "ciclos_com_erro": []
 }

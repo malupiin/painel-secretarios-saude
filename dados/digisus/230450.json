@@ -258,7 +258,8 @@
    "prefeito": "HELTON LUIS AGUIAR JUNIOR",
    "data_consulta": "2025-06-14",
    "formato": "periodo",
-   "data_registro": "2025-06-14"
+   "data_registro": "2025-06-14",
+   "email": "frecheirinha@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "carlosg.cont@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -386,7 +388,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "carlosg.cont@gmail.com"
   }
  ],
  "lidos": [
@@ -426,5 +429,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230450/f6fd1880e0eebe4d365bbd38991901f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:53"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

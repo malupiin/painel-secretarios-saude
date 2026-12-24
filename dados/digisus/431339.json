@@ -98,7 +98,8 @@
    "prefeito": "LEODEGAR RODRIGUES",
    "data_consulta": "2023-12-01",
    "formato": "exercicio",
-   "data_registro": "2023-12-01"
+   "data_registro": "2023-12-01",
+   "email": "saude@novocabrais.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@saude.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -244,7 +246,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@novocabrais.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -288,5 +291,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431339/fbc99498cee130a1d5fa26721ea53ca8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:34"
+ "atualizado_em": "2026-12-24T07:20",
+ "ciclos_com_erro": []
 }

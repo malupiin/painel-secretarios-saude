@@ -8,7 +8,8 @@
    "prefeito": "FRANCISCO DUTRA SOBRINHO",
    "data_consulta": "2022-05-25",
    "formato": "exercicio",
-   "data_registro": "2022-05-25"
+   "data_registro": "2022-05-25",
+   "email": "francys.dutra@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmbrejodocruz@gmail.com"
   }
  ],
  "lidos": [
@@ -370,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250280/eb036820e67ded12f758fb1a74a5ef9b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:19"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

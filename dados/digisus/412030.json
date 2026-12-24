@@ -28,7 +28,8 @@
    "prefeito": "MARISA DE F¿TIMA ILKIU DE SOUZA",
    "data_consulta": "2023-02-13",
    "formato": "exercicio",
-   "data_registro": "2023-02-13"
+   "data_registro": "2023-02-13",
+   "email": "contabilidade@portovitoria.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -138,7 +139,8 @@
    "prefeito": "MARISA DE F¿TIMA ILKIU DE SOUZA",
    "data_consulta": "2024-05-13",
    "formato": "exercicio",
-   "data_registro": "2024-05-13"
+   "data_registro": "2024-05-13",
+   "email": "contabilidade@portovitoria.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -168,7 +170,8 @@
    "prefeito": "MARISA DE F¿TIMA ILKIU DE SOUZA",
    "data_consulta": "2024-09-05",
    "formato": "exercicio",
-   "data_registro": "2024-09-05"
+   "data_registro": "2024-09-05",
+   "email": "contabilidade@portovitoria.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -240,7 +243,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cristinewgomes@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -338,7 +342,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@portovitoria.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412030/fe9b9247c0269e8f11ad1ec8b05961e5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:54"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "JOSE CARLOS JUNQUEIRA DE ARAUJO",
    "data_consulta": "2024-07-31",
    "formato": "exercicio",
-   "data_registro": "2024-07-31"
+   "data_registro": "2024-07-31",
+   "email": "izalbadiva@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -210,7 +211,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "ione.rodrigues.santos@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -266,7 +268,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "siopsrondonopolismt@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -407,6 +410,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/3af5ab6e9024e418be0ed67d78db28df.pdf",
+   "secretario": "MYKAELL THIAGO DOS SANTOS VITORINO BANDEIRA",
+   "prefeito": "CLAUDIO FERREIRA DE SOUZA",
+   "email": "siopsrondonopolismt@gmail.com",
+   "data_consulta": "2026-08-05",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/d0e79876ca6c6bf1cf0d221305d01375.pdf",
+   "secretario": "ISRAEL SILVEIRA PANIAGO",
+   "prefeito": "CLAUDIO FERREIRA DE SOUZA",
+   "email": "israelpaniago@gmail.com",
+   "data_consulta": "2026-12-02",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -427,6 +460,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/1f08f59aad62c4cb564de6c13714a23c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/27f725e1ce816453a39279bd5bd4ce92.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/2c3c1f8bcaa5c83cbc0b155c251a138b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/3af5ab6e9024e418be0ed67d78db28df.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/471549506885a34a5ebd82a95a48311b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/4aebc18caa4a798e12770e6f2441e652.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/62414558af5f646842b696b4d78b7912.pdf",
@@ -441,10 +475,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/bb9456292493a12dd9d7afc289652ca9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/bd7683ee9a46881b958e8acd1f52e2ab.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/ce321e5aab69162d1072a5f1cc88c214.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/d0e79876ca6c6bf1cf0d221305d01375.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/d18dc4214f6c6c23e971ceeb08c77de9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/d4783fb54403364d66f3a1939bbbd1c0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510760/dbaecef38cd2d3493cd3fe37b8757879.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:35"
+ "atualizado_em": "2026-12-24T06:24",
+ "ciclos_com_erro": []
 }

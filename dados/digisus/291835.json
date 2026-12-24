@@ -178,7 +178,8 @@
    "prefeito": "DIAMERSON COSTA CARDOSO DOURADO",
    "data_consulta": "2024-10-02",
    "formato": "exercicio",
-   "data_registro": "2024-10-02"
+   "data_registro": "2024-10-02",
+   "email": "cheise@alconta.com.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "charles@alconta.com.br"
   }
  ],
  "lidos": [
@@ -329,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291835/eabd7736791920b714d9c4eaaa6ce938.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:13"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

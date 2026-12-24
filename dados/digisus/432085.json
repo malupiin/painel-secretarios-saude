@@ -48,7 +48,8 @@
    "prefeito": "ARSÊNIO PEREIRA CARDOSO",
    "data_consulta": "2023-09-19",
    "formato": "exercicio",
-   "data_registro": "2023-09-19"
+   "data_registro": "2023-09-19",
+   "email": "kellibeatriz86@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -166,7 +167,8 @@
    "prefeito": "ARSÊNIO PEREIRA CARDOSO",
    "data_consulta": "2025-05-28",
    "formato": "exercicio",
-   "data_registro": "2025-05-28"
+   "data_registro": "2025-05-28",
+   "email": "saude@tabai.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -312,7 +314,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juliana.pereira@tabai.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -360,5 +363,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432085/feddd294eda2fc4729b09ba116edd033.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:33"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

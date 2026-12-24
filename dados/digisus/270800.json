@@ -8,7 +8,8 @@
    "prefeito": "ISNALDO BULHOES BARROS",
    "data_consulta": "2022-05-20",
    "formato": "exercicio",
-   "data_registro": "2022-05-20"
+   "data_registro": "2022-05-20",
+   "email": "normandasantiago@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -178,7 +179,8 @@
    "prefeito": "CHRISTIANE SILVA BULH¿ES BARROS",
    "data_consulta": "2024-12-02",
    "formato": "exercicio",
-   "data_registro": "2024-12-02"
+   "data_registro": "2024-12-02",
+   "email": "sibelearroxellas@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -341,6 +343,36 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/d4dc5a8a5e71927c2b958bdabdffa6b1.pdf",
+   "secretario": "FABIANA SOARES XAVIER CINTRA",
+   "prefeito": "JOAO EDUARDO BULHOES PORTELA DE MELO",
+   "email": "contabilidade.santanadoipanema@gmail.com",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/f5bef626614e755ca2ae30d16b7c6f0d.pdf",
+   "secretario": "FABIANA SOARES XAVIER CINTRA",
+   "prefeito": "JOAO EDUARDO BULHOES PORTELA DE MELO",
+   "email": "contabilidade.santanadoipanema@gmail.com",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -370,12 +402,15 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/b7c1c1f4893fc8148f9c3212c80caf26.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/b8ec328aedc25ade09d2c34110d27c6b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/d27cf75dc9adb094f9479fe778120819.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/d4dc5a8a5e71927c2b958bdabdffa6b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/e50af962b2716b7e712c37bf5739794a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/ed5b74c50a7b670d7f64dc0b2b2815b3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/f526452a01c58eed75acdc39db08ec7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/f5bef626614e755ca2ae30d16b7c6f0d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/f660eac3ccaeb612ddb5923d1d9750d4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270800/fd5a185d61451422584789eb92d941b9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:54"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

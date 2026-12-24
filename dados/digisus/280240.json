@@ -78,7 +78,8 @@
    "prefeito": "GILZETE DIONIZA DE MATOS",
    "data_consulta": "2023-10-09",
    "formato": "exercicio",
-   "data_registro": "2023-10-09"
+   "data_registro": "2023-10-09",
+   "email": "evertonlimagoisgois@yahoo.com.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@gararu.se.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -360,7 +362,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@gararu.se.gov.br"
   }
  ],
  "lidos": [
@@ -399,5 +402,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280240/f984ad159f7cf99922ceffd2b4ab4be5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:37"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

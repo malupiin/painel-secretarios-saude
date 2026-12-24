@@ -96,7 +96,8 @@
    "prefeito": "ARY DE OLIVEIRA MATTOS",
    "data_consulta": "2025-06-10",
    "formato": "exercicio",
-   "data_registro": "2025-06-10"
+   "data_registro": "2025-06-10",
+   "email": "saude@ortigueira.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "cleverton.soares@ortigueira.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -360,5 +362,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411730/fe6c25aafa359ca943942c4f75e6da0c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:39"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

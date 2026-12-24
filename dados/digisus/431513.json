@@ -28,7 +28,8 @@
    "prefeito": "MOACIR LUIS SEVERGNINI",
    "data_consulta": "2023-01-18",
    "formato": "exercicio",
-   "data_registro": "2023-01-18"
+   "data_registro": "2023-01-18",
+   "email": "secretaria@pousonovo.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -268,7 +269,8 @@
    "prefeito": "MOACIR LUIS SEVERGNINI",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "secretaria@pousonovo.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -308,7 +310,8 @@
    "prefeito": "CARLOS ALBERTO BONACINA",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "secretaria@pousonovo.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -454,7 +457,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pousonovo.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -532,5 +536,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431513/fc0362c3f9d07d5b7dec3881fccef88d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:56"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

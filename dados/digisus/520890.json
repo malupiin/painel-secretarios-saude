@@ -148,7 +148,8 @@
    "prefeito": "ADERSON LIBERATO GOUVEA",
    "data_consulta": "2024-03-20",
    "formato": "exercicio",
-   "data_registro": "2024-03-20"
+   "data_registro": "2024-03-20",
+   "email": "marlosbarreira1@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -302,7 +303,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "claricedomingues@hotmail.com"
   }
  ],
  "lidos": [
@@ -336,5 +338,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520890/fdbad42c87101ef2812c06581955b913.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:53"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "URBANO JOSE DALCANALE",
    "data_consulta": "2022-06-13",
    "formato": "exercicio",
-   "data_registro": "2022-06-13"
+   "data_registro": "2022-06-13",
+   "email": "sirlene_contabil@agrolandia.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -278,7 +279,8 @@
    "prefeito": "JOS¿ CONSTANTE",
    "data_consulta": "2024-10-24",
    "formato": "exercicio",
-   "data_registro": "2024-10-24"
+   "data_registro": "2024-10-24",
+   "email": "saude@agrolandia.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -436,7 +438,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sirlene_contabil@agrolandia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -498,5 +501,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420020/f6ccb7596e3e064c4a3ef43c2bb53b36.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:03"
+ "atualizado_em": "2026-12-24T06:46",
+ "ciclos_com_erro": []
 }

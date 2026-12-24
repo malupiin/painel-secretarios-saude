@@ -148,7 +148,8 @@
    "prefeito": "IONE ELIZABETH ALVES ABIB",
    "data_consulta": "2024-11-01",
    "formato": "exercicio",
-   "data_registro": "2024-11-01"
+   "data_registro": "2024-11-01",
+   "email": "contabilidade@andira.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabrielafantinatti6@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410110/faed41e2de95f281f3d9f07b36af3c74.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:40"
+ "atualizado_em": "2026-12-24T07:35",
+ "ciclos_com_erro": []
 }

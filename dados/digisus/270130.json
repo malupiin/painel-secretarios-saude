@@ -8,7 +8,8 @@
    "prefeito": "LUCILA REGIA ALBUQUERQUE TOLEDO",
    "data_consulta": "2023-03-30",
    "formato": "exercicio",
-   "data_registro": "2023-03-30"
+   "data_registro": "2023-03-30",
+   "email": "gabinetesecretariadesaude2021@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -28,7 +29,8 @@
    "prefeito": "LUCILA REGIA ALBUQUERQUE TOLEDO",
    "data_consulta": "2025-04-29",
    "formato": "exercicio",
-   "data_registro": "2025-04-29"
+   "data_registro": "2025-04-29",
+   "email": "dario_cesar_jr@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -42,7 +44,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cajueiro@saude.al.gov.br"
   }
  ],
  "lidos": [
@@ -52,5 +55,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/270130/e50fd70ed69018783c891c6fbcea3810.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:55"
+ "atualizado_em": "2026-12-24T08:35",
+ "ciclos_com_erro": []
 }

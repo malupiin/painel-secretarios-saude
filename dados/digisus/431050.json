@@ -218,7 +218,8 @@
    "prefeito": "ANTONIO VILSON BERNARDI",
    "data_consulta": "2025-04-04",
    "formato": "exercicio",
-   "data_registro": "2025-04-04"
+   "data_registro": "2025-04-04",
+   "email": "irai_saude@hotmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -246,7 +247,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "vilsonb@speedrs.com.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -302,7 +304,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@irai.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -330,7 +333,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "amaralgringo73@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -381,5 +385,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431050/f59a1fa8dcb47510cfa3e1629ae2d3f0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:07"
+ "atualizado_em": "2026-12-24T08:01",
+ "ciclos_com_erro": []
 }

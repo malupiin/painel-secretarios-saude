@@ -148,7 +148,8 @@
    "prefeito": "ADALMIR JOS¿ GARBIM JUNIOR",
    "data_consulta": "2023-11-01",
    "formato": "exercicio",
-   "data_registro": "2023-11-01"
+   "data_registro": "2023-11-01",
+   "email": "spx@engenheirobeltrao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -412,7 +413,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "spx@engenheirobeltrao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -470,5 +472,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410750/e8af1762420d6a7d1ccfdfdc1864a731.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:48"
+ "atualizado_em": "2026-12-24T08:24",
+ "ciclos_com_erro": []
 }

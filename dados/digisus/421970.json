@@ -118,7 +118,8 @@
    "prefeito": "EDILSON ANTONIO FOLLE",
    "data_consulta": "2024-03-18",
    "formato": "exercicio",
-   "data_registro": "2024-03-18"
+   "data_registro": "2024-03-18",
+   "email": "uilian.cavalheiro@xaxim.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -158,7 +159,8 @@
    "prefeito": "EDILSON ANTONIO FOLLE",
    "data_consulta": "2024-05-14",
    "formato": "exercicio",
-   "data_registro": "2024-05-14"
+   "data_registro": "2024-05-14",
+   "email": "cleverson_frigo@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -168,7 +170,8 @@
    "prefeito": "EDILSON ANTONIO FOLLE",
    "data_consulta": "2025-01-24",
    "formato": "exercicio",
-   "data_registro": "2025-01-24"
+   "data_registro": "2025-01-24",
+   "email": "saude@xaxim.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -286,7 +289,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@xaxim.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -333,5 +337,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421970/f95fba53aa944ee4a374426ed4915d9e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:20"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

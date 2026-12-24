@@ -278,7 +278,8 @@
    "periodo_ref": [
     "2025-08-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "semusaband@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@bandeirantes.ms.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@bandeirantes.ms.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500150/f61af53c0d00c250276bd290229a2cab.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:25"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

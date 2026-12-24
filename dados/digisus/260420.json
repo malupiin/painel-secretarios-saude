@@ -98,7 +98,8 @@
    "prefeito": "GRACINA MARIA RAMOS BRAZ DA SILVA",
    "data_consulta": "2024-08-30",
    "formato": "exercicio",
-   "data_registro": "2024-08-30"
+   "data_registro": "2024-08-30",
+   "email": "j_avelane@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -122,7 +123,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "controladoriacatende@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -262,7 +264,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fonoboy@gmail.com"
   }
  ],
  "lidos": [
@@ -290,5 +293,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260420/e18e710d83c2532fbaad25f8bf1d5fda.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:29"
+ "atualizado_em": "2026-12-24T08:39",
+ "ciclos_com_erro": []
 }

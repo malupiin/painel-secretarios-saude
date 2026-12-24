@@ -228,7 +228,8 @@
    "prefeito": "ANA LUIZA RODRIGUES DA SILVA PASSOS",
    "data_consulta": "2025-01-14",
    "formato": "exercicio",
-   "data_registro": "2025-01-14"
+   "data_registro": "2025-01-14",
+   "email": "saudesentose@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "financas.sse@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -414,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293020/f129e4ae449a2d6cb7786002d5f08d90.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:30"
+ "atualizado_em": "2026-12-24T08:17",
+ "ciclos_com_erro": []
 }

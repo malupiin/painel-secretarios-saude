@@ -28,7 +28,8 @@
    "prefeito": "DIVALDO VIEIRA LARA",
    "data_consulta": "2023-02-06",
    "formato": "exercicio",
-   "data_registro": "2023-02-06"
+   "data_registro": "2023-02-06",
+   "email": "fms@bage.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -188,7 +189,8 @@
    "prefeito": "DIVALDO VIEIRA LARA",
    "data_consulta": "2025-05-26",
    "formato": "exercicio",
-   "data_registro": "2025-05-26"
+   "data_registro": "2025-05-26",
+   "email": "sms@bage.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -222,7 +224,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "sms@bage.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -348,7 +351,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fms@bage.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430160/e7892acc92becc43d2b2c386fe8af864.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:32"
+ "atualizado_em": "2026-12-24T07:19",
+ "ciclos_com_erro": []
 }

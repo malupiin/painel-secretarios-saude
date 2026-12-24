@@ -1,0 +1,90 @@
+{
+ "municipio": "Itaberaba",
+ "uf": "BA",
+ "ibge": "2914703",
+ "diarios": 1870,
+ "primeiro_diario": "2023-01-02",
+ "ultimo_diario": "2025-01-30",
+ "periodos": [
+  {
+   "nome": "Aline Barros Negrão Oliveira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-04-10",
+   "ultima_assinatura": "2024-12-27",
+   "n_publicacoes": 179,
+   "dias_com_assinatura": 57,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2914703/2024-04-10/eb1f8c81ded404f09f7da1aeb8a7d1d8ac04d46d.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2914703/2024-12-27/59115ba93e281d5415a155bfc1d7771d9e28ed2d.pdf",
+   "data_entrada": "2024-04-08",
+   "data_saida": "2024-12-27",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (08/04/2024)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": " 87, inciso XI, da Lei Orgânica Municipal, DECRETA Art. 1.º NOMEAR a Srª. ALINE BARROS NEGRÃO OLIVEIRA, para exercer interinamente, o Cargo em Comissão de Secretária Municipal de Saúde, do quadro da Secretaria Municipal de Saúde. Art. 2º Este ato entra em vigor na",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/2914703/2024-04-08/c989198449dfc0f31f640dd7470335cf5d7f656b.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-04-10",
+     "trecho": "t. 75 inciso II da Lei 14.133/21. Itaberaba-BA, 09 de abril de 2024: Aline Barros Negrão Oliveira – Secretária Municipal de Saúde. Edição 1.486 | Ano 2024 10 de abril d",
+     "url": "https://data.queridodiario.ok.org.br/2914703/2024-04-10/eb1f8c81ded404f09f7da1aeb8a7d1d8ac04d46d.pdf"
+    },
+    {
+     "data": "2024-12-27",
+     "trecho": "ro de 2025, amparado pela Lei 8.666/93. Data do Aditivo: 27/12/2024; Aline Barros Negão Oliveira – Secretária Municipal de Saúde. 3º Termo Aditivo ao Contrato nº.",
+     "url": "https://data.queridodiario.ok.org.br/2914703/2024-12-27/59115ba93e281d5415a155bfc1d7771d9e28ed2d.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "João Rodrigues de Goes Junior",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-01-05",
+   "ultima_assinatura": "2024-04-09",
+   "n_publicacoes": 634,
+   "dias_com_assinatura": 102,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2914703/2023-01-05/0a0a2f3483b4d032ff74f7c5db7cdc4c43a5da60.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2914703/2024-04-09/c78cd7f4abf164a6ccda13a2f6d9c0cc6ca26463.pdf",
+   "data_entrada": "2023-01-05",
+   "data_saida": "2024-04-09",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "Já ocupava o cargo antes de 2023 (início da coleta)",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-01-05",
+     "trecho": "de Janeiro de 2023. _____________________________________________ JOÃO RODRIGUES DE GÓES JUNIOR Secretária Municipal de Saúde AUTORIDADE COMPETENTE Edição 331 | An",
+     "url": "https://data.queridodiario.ok.org.br/2914703/2023-01-05/0a0a2f3483b4d032ff74f7c5db7cdc4c43a5da60.pdf"
+    },
+    {
+     "data": "2024-04-09",
+     "trecho": "ntes. Itaberaba, 01 de abril de 2024. _____________________________ João Rodrigues de Góes Junior Secretário Municipal de saúde Decreto 018/2021 Edição 1.478 | Ano 2",
+     "url": "https://data.queridodiario.ok.org.br/2914703/2024-04-09/c78cd7f4abf164a6ccda13a2f6d9c0cc6ca26463.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2024-04-08",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ALINE BARROS NEGRÃO OLIVEIRA",
+   "trecho": " 87, inciso XI, da Lei Orgânica Municipal, DECRETA Art. 1.º NOMEAR a Srª. ALINE BARROS NEGRÃO OLIVEIRA, para exercer interinamente, o Cargo em Comissão de Secretária Municipal de Saúde, do quadro da Secretaria Municipal de Saúde. Art. 2º Este ato entra em vigor na",
+   "url": "https://data.queridodiario.ok.org.br/2914703/2024-04-08/c989198449dfc0f31f640dd7470335cf5d7f656b.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T08:10"
+ }
+}

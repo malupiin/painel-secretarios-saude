@@ -8,7 +8,8 @@
    "prefeito": "EUG¿NIA DE SOUSA NUNES",
    "data_consulta": "2022-10-17",
    "formato": "exercicio",
-   "data_registro": "2022-10-17"
+   "data_registro": "2022-10-17",
+   "email": "pmfcayres@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -48,7 +49,8 @@
    "prefeito": "EUG¿NIA DE SOUSA NUNES",
    "data_consulta": "2023-11-07",
    "formato": "exercicio",
-   "data_registro": "2023-11-07"
+   "data_registro": "2023-11-07",
+   "email": "pmfcayres@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -282,7 +284,8 @@
    "prefeito": "EUG¿NIA DE SOUSA NUNES",
    "data_consulta": "2025-06-17",
    "formato": "periodo",
-   "data_registro": "2025-06-17"
+   "data_registro": "2025-06-17",
+   "email": "pmfcayres@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "pmfcayres@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -390,7 +394,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pmfcayres@gmail.com"
   }
  ],
  "lidos": [
@@ -428,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220410/eca8a0171cc4789508192946cfc72618.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:57"
+ "atualizado_em": "2026-12-24T08:43",
+ "ciclos_com_erro": []
 }

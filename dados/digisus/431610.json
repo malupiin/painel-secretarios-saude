@@ -38,7 +38,8 @@
    "prefeito": "MARCOS MIGUEL BEUX",
    "data_consulta": "2023-01-27",
    "formato": "exercicio",
-   "data_registro": "2023-01-27"
+   "data_registro": "2023-01-27",
+   "email": "secsaude@rondaalta.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -308,7 +309,8 @@
    "prefeito": "MARCOS MIGUEL BEUX",
    "data_consulta": "2025-01-17",
    "formato": "exercicio",
-   "data_registro": "2025-01-17"
+   "data_registro": "2025-01-17",
+   "email": "fazenda@rondaalta.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -348,7 +350,8 @@
    "prefeito": "MARCOS MIGUEL BEUX",
    "data_consulta": "2025-05-14",
    "formato": "periodo",
-   "data_registro": "2025-05-14"
+   "data_registro": "2025-05-14",
+   "email": "fazenda@rondaalta.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -554,7 +557,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@rondaalta.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -625,5 +629,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431610/ff7d0f83d3e1ccd632b3a15c4cce3252.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:41"
+ "atualizado_em": "2026-12-24T07:17",
+ "ciclos_com_erro": []
 }

@@ -92,7 +92,8 @@
    "prefeito": "JONES COELHO DIAS",
    "data_consulta": "2024-09-11",
    "formato": "periodo",
-   "data_registro": "2024-09-11"
+   "data_registro": "2024-09-11",
+   "email": "joellimameira@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -200,7 +201,8 @@
    "prefeito": "JONES COELHO DIAS",
    "data_consulta": "2025-05-24",
    "formato": "periodo",
-   "data_registro": "2025-05-24"
+   "data_registro": "2025-05-24",
+   "email": "equipesiga10@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -242,7 +244,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeitura@caraibas.ba.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -326,7 +329,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pim_2002@msn.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -375,5 +379,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290689/fbe8df58e4953efdb7cf5f2c86cb5270.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:05"
+ "atualizado_em": "2026-12-24T07:05",
+ "ciclos_com_erro": []
 }

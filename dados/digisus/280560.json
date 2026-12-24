@@ -88,7 +88,8 @@
    "prefeito": "MIGUEL DE LOUREIRO FEITOSA NETO",
    "data_consulta": "2023-09-13",
    "formato": "exercicio",
-   "data_registro": "2023-09-13"
+   "data_registro": "2023-09-13",
+   "email": "creuniceunit@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "ayrlaramathila@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -352,7 +354,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@portodafolha.se.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -380,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "erisgois@gmail.com"
   }
  ],
  "lidos": [
@@ -419,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280560/eccdc11149bf1bb3f03e6feb0df83285.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:48"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

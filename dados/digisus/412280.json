@@ -188,7 +188,8 @@
    "prefeito": "VOLMAR DUARTE",
    "data_consulta": "2025-03-18",
    "formato": "exercicio",
-   "data_registro": "2025-03-18"
+   "data_registro": "2025-03-18",
+   "email": "saudesf@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -269,6 +270,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/c6ae598271ae00e4c1268a9799bcf42c.pdf",
+   "secretario": "SILMAR TAFAREL",
+   "prefeito": "VOLMAR DUARTE",
+   "email": "contabilidade.salgadofilho@hotmail.com",
+   "data_consulta": "2026-08-26",
+   "formato": "periodo",
+   "data_registro": "2026-08-26",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -294,10 +310,12 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/b0765ec9da6a68a2d0017e13f33c1fc2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/b3bd8f11097127dcfa5113997840d269.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/bca92fe02ca89b196ec812d8be0fbe7e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/c6ae598271ae00e4c1268a9799bcf42c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/d9173ada46a60235a201a06c220b3888.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/ec41b6ce988d295eb3c05b4fd302c651.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412280/f8dd1ba93181e9e76a9f3279c78b4e4d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:38"
+ "atualizado_em": "2026-12-24T07:27",
+ "ciclos_com_erro": []
 }

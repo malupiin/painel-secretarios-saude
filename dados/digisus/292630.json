@@ -118,7 +118,8 @@
    "prefeito": "JOSE CARLOS DE MATOS SOARES",
    "data_consulta": "2023-09-04",
    "formato": "exercicio",
-   "data_registro": "2023-09-04"
+   "data_registro": "2023-09-04",
+   "email": "smsriachaodojacuipe@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -138,7 +139,8 @@
    "prefeito": "JOSE CARLOS DE MATOS SOARES",
    "data_consulta": "2023-12-12",
    "formato": "exercicio",
-   "data_registro": "2023-12-12"
+   "data_registro": "2023-12-12",
+   "email": "gessicanutri9@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lip_guimaraes@hotmail.com"
   }
  ],
  "lidos": [
@@ -357,5 +360,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292630/eec0c6da343af0c38184f3e35320c8e2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:42"
+ "atualizado_em": "2026-12-24T08:17",
+ "ciclos_com_erro": []
 }

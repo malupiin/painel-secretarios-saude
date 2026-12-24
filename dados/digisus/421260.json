@@ -188,7 +188,8 @@
    "prefeito": "PAULO JOS¿ DEITOS",
    "data_consulta": "2025-03-31",
    "formato": "exercicio",
-   "data_registro": "2025-03-31"
+   "data_registro": "2025-03-31",
+   "email": "admsaude@peritiba.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaude@peritiba.sc.gov.br"
   }
  ],
  "lidos": [
@@ -351,5 +353,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421260/fee5aabbaef8a0227a9817785dbab5bf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:23"
+ "atualizado_em": "2026-12-24T08:05",
+ "ciclos_com_erro": []
 }

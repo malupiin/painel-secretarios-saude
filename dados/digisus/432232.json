@@ -8,7 +8,8 @@
    "prefeito": "IVAN EDUARDO SCHERDIEN",
    "data_consulta": "2022-08-17",
    "formato": "exercicio",
-   "data_registro": "2022-08-17"
+   "data_registro": "2022-08-17",
+   "email": "saudetur@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mprasdio@hotmail.com"
   }
  ],
  "lidos": [
@@ -351,5 +353,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432232/ff9dbaa6b805ab977352ec1ccff1b631.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:58"
+ "atualizado_em": "2026-12-24T07:13",
+ "ciclos_com_erro": []
 }

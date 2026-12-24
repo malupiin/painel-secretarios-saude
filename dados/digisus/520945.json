@@ -18,7 +18,8 @@
    "prefeito": "JOS¿ ANT¿NIO DA SILVA",
    "data_consulta": "2022-09-08",
    "formato": "exercicio",
-   "data_registro": "2022-09-08"
+   "data_registro": "2022-09-08",
+   "email": "beleza.silva99@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -38,7 +39,8 @@
    "prefeito": "JOS¿ ANT¿NIO DA SILVA",
    "data_consulta": "2023-02-24",
    "formato": "exercicio",
-   "data_registro": "2023-02-24"
+   "data_registro": "2023-02-24",
+   "email": "smsguarinos@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -232,7 +234,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "prefeituraguarinos@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -344,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeituraguarinos@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +415,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520945/fb27f6b7e6f909008336e20e445e872a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:56"
+ "atualizado_em": "2026-12-24T06:20",
+ "ciclos_com_erro": []
 }

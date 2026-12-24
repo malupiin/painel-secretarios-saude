@@ -238,7 +238,8 @@
    "prefeito": "ADNA FERREIRA DE ALMEIDA MARTINS",
    "data_consulta": "2025-01-21",
    "formato": "exercicio",
-   "data_registro": "2025-01-21"
+   "data_registro": "2025-01-21",
+   "email": "prefeituraguaraita@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -436,7 +437,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "raquelmarquesdossantos@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -494,5 +496,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520929/f3fd4ea4b4b06c74ec6e27d0876ea75c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:54"
+ "atualizado_em": "2026-12-24T06:20",
+ "ciclos_com_erro": []
 }

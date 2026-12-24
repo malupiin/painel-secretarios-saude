@@ -128,7 +128,8 @@
    "prefeito": "ZIANIA MARIA BOLZAN",
    "data_consulta": "2024-09-18",
    "formato": "exercicio",
-   "data_registro": "2024-09-18"
+   "data_registro": "2024-09-18",
+   "email": "sec-saude@saopedrodosul.org"
   },
   {
    "documento": "RAG 2024",
@@ -268,7 +269,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "raquelmendoncamenezes@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -314,5 +316,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431940/f75c3ef0d17bc3300251010288de0894.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:26"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

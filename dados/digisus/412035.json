@@ -238,7 +238,8 @@
    "prefeito": "ELOIR NELSON LANGE",
    "data_consulta": "2024-11-28",
    "formato": "periodo",
-   "data_registro": "2024-11-28"
+   "data_registro": "2024-11-28",
+   "email": "smspranchita@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -343,6 +344,66 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/de89014e9c46715f944b659e9283e68a.pdf",
+   "secretario": "GRASIELA CRISTINA GIACOBBO NODARI",
+   "prefeito": "RONIMAR ELEANDRO SARTOR",
+   "email": "nodarigrasiela@gmail.com",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/e8783f83acf47a46c3cb8225c736a2f8.pdf",
+   "secretario": "GRASIELA CRISTINA GIACOBBO NODARI",
+   "prefeito": "RONIMAR ELEANDRO SARTOR",
+   "email": "nodarigrasiela@gmail.com",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/fe890d77d8f1bde354aaf7f8ff1a35a3.pdf",
+   "secretario": "GRASIELA CRISTINA GIACOBBO NODARI",
+   "prefeito": "RONIMAR ELEANDRO SARTOR",
+   "email": "nodarigrasiela@gmail.com",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/b58daa68e566f78cd4ff8c2866b1d4ae.pdf",
+   "secretario": "GRASIELA CRISTINA GIACOBBO NODARI",
+   "prefeito": "RONIMAR ELEANDRO SARTOR",
+   "email": "nodarigrasiela@gmail.com",
+   "data_consulta": "2026-09-23",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -374,11 +435,16 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/a5e6d766813ab304f672d697e14f931c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/ace258114c1adbc51d04dbcf378ffdec.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/b01d42434dd734b63b70dbdecad562c0.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/b58daa68e566f78cd4ff8c2866b1d4ae.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/c6acd00d59983c20698ec1e225f8b885.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/d979d359acfebe1363f1a1f003a5a7d7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/de89014e9c46715f944b659e9283e68a.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/e8783f83acf47a46c3cb8225c736a2f8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/f35d8b699d11bd977b85edaa599daa48.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/f6767ae46dbb57248ce5b5b77dfc2789.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/f6767ae46dbb57248ce5b5b77dfc2789.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412035/fe890d77d8f1bde354aaf7f8ff1a35a3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:10"
+ "atualizado_em": "2026-12-24T06:55",
+ "ciclos_com_erro": []
 }

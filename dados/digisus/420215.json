@@ -178,7 +178,8 @@
    "prefeito": "JAIR ANTONIO GIUMBELLI",
    "data_consulta": "2024-05-14",
    "formato": "exercicio",
-   "data_registro": "2024-05-14"
+   "data_registro": "2024-05-14",
+   "email": "postosaude@belmonte.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -228,7 +229,8 @@
    "prefeito": "JAIR ANTONIO GIUMBELLI",
    "data_consulta": "2025-02-20",
    "formato": "exercicio",
-   "data_registro": "2025-02-20"
+   "data_registro": "2025-02-20",
+   "email": "apoiadoraextremooeste1@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -308,7 +310,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "juliana_scaranti@gmail.com"
   }
  ],
  "lidos": [
@@ -343,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420215/fa439fc026f239bc09001029a462aa5f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:06"
+ "atualizado_em": "2026-12-24T06:39",
+ "ciclos_com_erro": []
 }

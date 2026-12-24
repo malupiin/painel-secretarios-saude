@@ -218,7 +218,8 @@
    "prefeito": "MAUR¿CIO DE VASCONCELOS HOLANDA",
    "data_consulta": "2025-06-07",
    "formato": "periodo",
-   "data_registro": "2025-06-07"
+   "data_registro": "2025-06-07",
+   "email": "chapreta@saude.al.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -382,7 +383,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidaderesulte@gmail.com"
   }
  ],
  "lidos": [
@@ -422,5 +424,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270190/fef8a0ef686a0995a2cc6e1827a65f7f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:01"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "FRANCISCO LORIVAL MARATTA",
    "data_consulta": "2022-05-17",
    "formato": "exercicio",
-   "data_registro": "2022-05-17"
+   "data_registro": "2022-05-17",
+   "email": "roberto.nsg@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -98,7 +99,8 @@
    "prefeito": "CLODOALDO APARECIDO RIGIERI",
    "data_consulta": "2023-10-31",
    "formato": "exercicio",
-   "data_registro": "2023-10-31"
+   "data_registro": "2023-10-31",
+   "email": "saude@nossasenhoradasgracas.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@nossasenhoradasgracas.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -405,5 +408,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411640/fb347330e84cce6bec97c6695b31d4e4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:04"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

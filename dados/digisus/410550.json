@@ -28,7 +28,8 @@
    "prefeito": "MARCO ANTONIO FRANZATO",
    "data_consulta": "2023-03-07",
    "formato": "exercicio",
-   "data_registro": "2023-03-07"
+   "data_registro": "2023-03-07",
+   "email": "saude@cianorte.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -222,7 +223,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "natan.scotini@cianorte.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -292,7 +294,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@cianorte.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410550/fc13c7d3f3ae1f9f508b1d95d90415cb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:42"
+ "atualizado_em": "2026-12-24T07:34",
+ "ciclos_com_erro": []
 }

@@ -58,7 +58,8 @@
    "prefeito": "SEBASTIAO LEITE DA SILVA NETO",
    "data_consulta": "2023-01-12",
    "formato": "exercicio",
-   "data_registro": "2023-01-12"
+   "data_registro": "2023-01-12",
+   "email": "thiagonura@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "smspesqueira.pe@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -322,5 +324,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/261090/f24b67a3bd84afc26b65a3c74e6d78ff.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:19"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

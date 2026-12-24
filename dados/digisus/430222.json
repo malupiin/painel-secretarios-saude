@@ -253,6 +253,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/c13444b7fa92fb1002596b021b666db3.pdf",
+   "secretario": "VANDERLEI SILVA RIBAS JUNIOR",
+   "prefeito": "JO¿O PAULO BELTR¿O DOS SANTOS",
+   "email": "vanderleisrjj@hotmail.com",
+   "data_consulta": "2026-07-02",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -273,6 +288,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/948447464bf9c9f8f2671b005737b517.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/aaba576f979702d2153b767afd638f8e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/bd638bad7a1f40f1dea3d4d8dbcf7117.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/c13444b7fa92fb1002596b021b666db3.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/e59d9680dd1bb2c9465732e0170d2602.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/efe28d6df82cc2648264d514b7eb8229.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/f2fe4ca074efb2cf49ac743e657ccdfe.pdf",
@@ -281,5 +297,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430222/f9744bec58c416e4d05174cd6e9d2283.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:12"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

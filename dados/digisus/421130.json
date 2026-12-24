@@ -8,7 +8,8 @@
    "prefeito": "LIBARDONI LAURO CLAUDINO FRONZA",
    "data_consulta": "2022-11-17",
    "formato": "exercicio",
-   "data_registro": "2022-11-17"
+   "data_registro": "2022-11-17",
+   "email": "neselloluciane@gmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -328,7 +329,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "edineia.santiago@navegantes.sc.gov.br"
   }
  ],
  "lidos": [
@@ -365,5 +367,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421130/fda861fe1fd292ff409531d655b0bd5c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:51"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

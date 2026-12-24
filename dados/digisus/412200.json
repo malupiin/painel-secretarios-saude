@@ -188,7 +188,8 @@
    "prefeito": "LEANDRO JASINSKI",
    "data_consulta": "2024-11-11",
    "formato": "exercicio",
-   "data_registro": "2024-11-11"
+   "data_registro": "2024-11-11",
+   "email": "cristianaenf@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -359,6 +360,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/1c4fbf4bf391fa548e45f159d5bbb9d5.pdf",
+   "secretario": "MARIA ELAINE PACANARO",
+   "prefeito": "LEANDRO JASINSKI",
+   "email": "mepacanaro@gmail.com",
+   "data_consulta": "2026-09-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -373,6 +389,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/0ec4dcac4752f2325adbd245ec661fa1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/113e1c2c8326e2f17589624316d85595.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/16a10fbb141fc6d6b232223df3a7ec6d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/1c4fbf4bf391fa548e45f159d5bbb9d5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/269801d14a1bb3f00ae19d5a85628112.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/41c0820e273552656c0f67c310db08ff.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/45a3f4f51dd6b33bb38bfd6744e1394b.pdf",
@@ -396,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412200/ff196d53ee8f8fe9f776e65277de642e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:48"
+ "atualizado_em": "2026-12-24T06:44",
+ "ciclos_com_erro": []
 }

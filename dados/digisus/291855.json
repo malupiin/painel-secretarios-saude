@@ -172,7 +172,8 @@
    "prefeito": "ANTONIO CARLOS BANDEIRA VALETE",
    "data_consulta": "2025-07-01",
    "formato": "periodo",
-   "data_registro": "2025-07-01"
+   "data_registro": "2025-07-01",
+   "email": "sj.josimar@uol.com.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -308,7 +309,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "mazilho@gmail.com"
   }
  ],
  "lidos": [
@@ -339,5 +341,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291855/f05d1d611cdc05a74d6b5266903a732e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:52"
+ "atualizado_em": "2026-12-24T08:25",
+ "ciclos_com_erro": []
 }

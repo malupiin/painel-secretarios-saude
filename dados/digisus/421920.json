@@ -188,7 +188,8 @@
    "prefeito": "NELSON BACK",
    "data_consulta": "2025-04-16",
    "formato": "exercicio",
-   "data_registro": "2025-04-16"
+   "data_registro": "2025-04-16",
+   "email": "saude@vidalramos.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@vidalramos.sc.gov.br"
   }
  ],
  "lidos": [
@@ -329,5 +331,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421920/fec499b6c23318ed391049267ad22020.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:51"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

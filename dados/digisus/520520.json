@@ -58,7 +58,8 @@
    "prefeito": "DIVINA APARECIDA ZAGO SOUSA",
    "data_consulta": "2024-02-08",
    "formato": "exercicio",
-   "data_registro": "2024-02-08"
+   "data_registro": "2024-02-08",
+   "email": "miltonsantanadasilva@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "miltonsantanadasilva@hotmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -344,5 +346,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520520/f4ceeac230c826ce2e6d1f86116ed6e9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:58"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

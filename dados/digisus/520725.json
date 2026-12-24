@@ -356,7 +356,8 @@
    "prefeito": "GENILVA KATIA RODRIGUES DE ASSIS",
    "data_consulta": "2025-05-08",
    "formato": "exercicio",
-   "data_registro": "2025-05-08"
+   "data_registro": "2025-05-08",
+   "email": "daniellima91@outlook.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -484,7 +485,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "senilsonantonio@gmail.com"
   }
  ],
  "lidos": [
@@ -535,5 +537,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520725/fda79ba673c83e5356bc093478b021ea.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:15"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

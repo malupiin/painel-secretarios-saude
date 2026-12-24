@@ -48,7 +48,8 @@
    "prefeito": "EVERALDO DOS SANTOS",
    "data_consulta": "2023-05-22",
    "formato": "exercicio",
-   "data_registro": "2023-05-22"
+   "data_registro": "2023-05-22",
+   "email": "contabolidade@balnestiogaivota.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -198,7 +199,8 @@
    "prefeito": "EVERALDO DOS SANTOS",
    "data_consulta": "2025-03-29",
    "formato": "exercicio",
-   "data_registro": "2025-03-29"
+   "data_registro": "2025-03-29",
+   "email": "contabilidade@balneariogaivota.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -250,7 +252,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@balneariogaivota.sc.gov.br"
   }
  ],
  "lidos": [
@@ -280,5 +283,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420207/fcdda123127100d0bfcd82299dad6bb0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:02"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

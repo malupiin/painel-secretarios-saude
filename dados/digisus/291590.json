@@ -28,7 +28,8 @@
    "prefeito": "MARCUS GUSTAVO DE SOUZA SARMENTO",
    "data_consulta": "2023-01-16",
    "formato": "exercicio",
-   "data_registro": "2023-01-16"
+   "data_registro": "2023-01-16",
+   "email": "amarildodantasschramm@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "MARCUS GUSTAVO DE SOUZA SARMENTO",
    "data_consulta": "2023-06-09",
    "formato": "exercicio",
-   "data_registro": "2023-06-09"
+   "data_registro": "2023-06-09",
+   "email": "angela_schramm@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -262,7 +264,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "hary_enfermeira@yahoo.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -318,7 +321,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "daniele@outlook.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -346,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.itanagra@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291590/f9ed41af7e996a8f550521df5c264a2d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:59"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

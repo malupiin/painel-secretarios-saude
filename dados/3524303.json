@@ -1,0 +1,194 @@
+{
+ "municipio": "Jaboticabal",
+ "uf": "SP",
+ "ibge": "3524303",
+ "diarios": 867,
+ "primeiro_diario": "2023-01-03",
+ "ultimo_diario": "2026-12-23",
+ "periodos": [
+  {
+   "nome": "Ana Carolina dos Santos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2026-12-05",
+   "ultima_assinatura": "2026-12-21",
+   "n_publicacoes": 9,
+   "dias_com_assinatura": 5,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3524303/2026-12-05/84d259887668397245f399b4168906e25ab75786.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3524303/2026-12-21/55ee9ab28b6290e658a689c4f3cb11c61c49ed78.pdf",
+   "data_entrada": "2026-11-05",
+   "data_saida": "2026-12-21",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (05/11/2026)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, a partir de 03 de novembro de 2026, ANA CAROLINA DOS SANTOS, portadora do R.G. nº 45.***.***-6 e PIS/PASEP nº 200.*****.**-0, para exercer o cargo em comissão de Secretária Municipal de Saúde. Prefeitura Municipal de Jaboticabal, aos 04 de novembro de 2026. EMERSON RODRI",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/3524303/2026-11-05/79a070671fe5ccd946cbc834e4886c847b08e4d9.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2026-12-05",
+     "trecho": "aboticabal aos 05 de dezembro de 2026. EMERSON RODRIGO CAMARGO Prefeito ANA CAROLINA DOS SANTOS Secretária de Saúde Registrado e publicado no Departam",
+     "url": "https://data.queridodiario.ok.org.br/3524303/2026-12-05/84d259887668397245f399b4168906e25ab75786.pdf"
+    },
+    {
+     "data": "2026-12-21",
+     "trecho": "mano e inclusão social. Jaboticabal/SP, 21 de dezembro de 2026. ANA CAROLINA DOS SANTOS Secretária Municipal de Saúde Prefeito Emerson Rodrigo Camarg",
+     "url": "https://data.queridodiario.ok.org.br/3524303/2026-12-21/55ee9ab28b6290e658a689c4f3cb11c61c49ed78.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Diego Cassio Rafael Braulino Nogueira",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-02-07",
+   "ultima_assinatura": "2026-10-29",
+   "n_publicacoes": 22,
+   "dias_com_assinatura": 19,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3524303/2025-02-07/4f1b56150424c7c5c6d1543c8d7cf83f7600566d.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3524303/2026-10-29/6f22e0eab1788648c69f5d77c57c1ec0a058496b.pdf",
+   "data_entrada": "2025-01-06",
+   "data_saida": "2026-11-05",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (06/01/2025)",
+   "fonte_saida": "Ato de exoneração no Diário Oficial (05/11/2026)",
+   "observacao": "",
+   "ato_nomeacao": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, a partir de 01 de janeiro de 2024, DIEGO CÁSSIO RAFAEL BRAULINO NOGUEIRA, portador do R.G. nº 40.376.878-0, CPF nº ***.***.***-** e PIS/PASEP nº 127.49823.15-5, para exercer o cargo em comissão de Secretário Municipal de Saúde. Prefeitura Municipal de Jaboticabal, em 01 de janeiro de 2025. EMERSON RODRIGO",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/3524303/2025-01-06/ee68fda5603286331502a1afd2874ca2c88c7497.pdf",
+   "ato_exoneracao": "al, Estado de São Paulo, no uso de suas atribuições legais, EXONERA, a partir de 03 de novembro de 2026, DIEGO CASSIO RAFAEL BRAULINO NOGUEIRA, portador do R.G. nº 40.***.***-0 e PIS/PASEP nº 127.*****.**-5 do cargo em comissão de Secretário Municipal de Saúde, da Prefeitura Municipal de Jaboticabal. Prefeitura Municipal de Jaboticabal, a",
+   "ato_exoneracao_url": "https://data.queridodiario.ok.org.br/3524303/2026-11-05/79a070671fe5ccd946cbc834e4886c847b08e4d9.pdf",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-02-07",
+     "trecho": "vereiro de 2025. EMERSON RODRIGO CAMARGO Prefeito Municipal DIEGO CASSIO RAFAEL BRAULINO NOGUEIRA Secretário de Saúde RENATO MARQUES QUINTEIRO Secretário de",
+     "url": "https://data.queridodiario.ok.org.br/3524303/2025-02-07/4f1b56150424c7c5c6d1543c8d7cf83f7600566d.pdf"
+    },
+    {
+     "data": "2026-10-29",
+     "trecho": "aos 26 de outubro de 2026. EMERSON RODRIGO CAMARGO Prefeito DIEGO CÁSSIO RAFAEL BRAULINO NOGUEIRA Secretário de Saúde Registrada e publicada no Departamento",
+     "url": "https://data.queridodiario.ok.org.br/3524303/2026-10-29/6f22e0eab1788648c69f5d77c57c1ec0a058496b.pdf"
+    }
+   ]
+  },
+  {
+   "nome": "Sérgio Aparecido Ramos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2023-05-11",
+   "ultima_assinatura": "2024-11-29",
+   "n_publicacoes": 16,
+   "dias_com_assinatura": 14,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3524303/2023-05-11/900dcf9344dc322e18ff6afcaea945daf19e6044.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3524303/2024-11-29/d20d83fa1d930e5a2d9eb2e6fc367eec25163cc7.pdf",
+   "data_entrada": "2023-04-11",
+   "data_saida": "2024-11-29",
+   "fonte_entrada": "Ato de nomeação no Diário Oficial (11/04/2023)",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, a partir de 08 de abril de 2023, SÉRGIO APARECIDO RAMOS, portador do R.G. nº 21.244.077-9 e do PIS/PASEP nº 124.22551.30-2, para exercer o cargo em comissão de Secretário Municipal de Saúde. Prefeitura Municipal de Jaboticabal, aos 08 de abril de 2023. EMERSON RODRIGO ",
+   "ato_nomeacao_url": "https://data.queridodiario.ok.org.br/3524303/2023-04-11/31b9f23ba976253af5740ac7a5ed6d555eb97d7a.pdf",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2023-05-11",
+     "trecho": "o, Março e Abril). Jaboticabal, 10 de Maio de 2023. Sérgio Aparecido Ramos Secretário Municipal de Saúde Prefeito Emerson Rodrigo Camargo | ANO",
+     "url": "https://data.queridodiario.ok.org.br/3524303/2023-05-11/900dcf9344dc322e18ff6afcaea945daf19e6044.pdf"
+    },
+    {
+     "data": "2024-11-29",
+     "trecho": "al, aos 29 de novembro de 2024. EMERSON RODRIGO CAMARGO Prefeito Municipal SÉRGIO APARECIDO RAMOS Secretário de Saúde Registrado e publicado no Departamento",
+     "url": "https://data.queridodiario.ok.org.br/3524303/2024-11-29/d20d83fa1d930e5a2d9eb2e6fc367eec25163cc7.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "data": "2023-04-11",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "ANDRÉ LUIZ",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais; EXONERA, a partir desta data, ANDRÉ LUIZ DOMINGUES, portador do R.G. nº 28.630.022-9 e do PIS/PASEP nº 126.65456.24-0, do cargo em comissão de Secretário Municipal Saúde. Prefeitura Municipal de Jaboticabal, aos 08 de abril de 2023. EMERSON RODRIGO ",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2023-04-11/31b9f23ba976253af5740ac7a5ed6d555eb97d7a.pdf"
+  },
+  {
+   "data": "2023-04-11",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "SÉRGIO APARECIDO RAMOS",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, a partir de 08 de abril de 2023, SÉRGIO APARECIDO RAMOS, portador do R.G. nº 21.244.077-9 e do PIS/PASEP nº 124.22551.30-2, para exercer o cargo em comissão de Secretário Municipal de Saúde. Prefeitura Municipal de Jaboticabal, aos 08 de abril de 2023. EMERSON RODRIGO ",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2023-04-11/31b9f23ba976253af5740ac7a5ed6d555eb97d7a.pdf"
+  },
+  {
+   "data": "2024-10-18",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "RENATO MARQUES QUINTEIRO",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, no período de 14 à 23 de outubro de 2024, RENATO MARQUES QUINTEIRO, portador do RG. n° M-6.984.100 e do PIS/PASEP nº ***.***.***-**, para exercer o cargo em comissão de Secretário Municipal de Saúde Interino. Prefeitura Municipal de Jaboticabal, aos 15 de outubro de 2024. EMERS",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2024-10-18/4d22ccf2fedba1602225eb6238b07f41a36e496a.pdf"
+  },
+  {
+   "data": "2024-10-25",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "RENATO MARQUES QUINTEIRO",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, no período de 24 de outubro à 07 de novembro de 2024, RENATO MARQUES QUINTEIRO, portador do RG. n° M-6.984.100 e do PIS/PASEP nº ***.***.***-**, para exercer o cargo em comissão de Secretário Municipal de Saúde Interino. Prefeitura Municipal de Jaboticabal, aos 24 de outubro de 2024. EMERS",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2024-10-25/e56fd8aaac481a565599e4af8da18e90a2a84f9c.pdf"
+  },
+  {
+   "data": "2025-01-06",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "DIEGO CÁSSIO RAFAEL BRAULINO NOGUEIRA",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, a partir de 01 de janeiro de 2024, DIEGO CÁSSIO RAFAEL BRAULINO NOGUEIRA, portador do R.G. nº 40.376.878-0, CPF nº ***.***.***-** e PIS/PASEP nº 127.49823.15-5, para exercer o cargo em comissão de Secretário Municipal de Saúde. Prefeitura Municipal de Jaboticabal, em 01 de janeiro de 2025. EMERSON RODRIGO",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2025-01-06/ee68fda5603286331502a1afd2874ca2c88c7497.pdf"
+  },
+  {
+   "data": "2026-04-16",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "AURICIMAR ADELSON GRIGÓRIO",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, no período de 16 de abril a 15 de maio de 2026, AURICIMAR ADELSON GRIGÓRIO portador do RG. nº 30.556.715-9 e do PIS/PASEP nº ***.***.***-**, para exercer o cargo em comissão de Secretário Municipal de Saúde Interino. Prefeitura Municipal de Jaboticabal, aos 16 de abril de 2026. EMERSON",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2026-04-16/750baee8abdba6c65b11c189b99fdfb93c5a7b6b.pdf"
+  },
+  {
+   "data": "2026-08-11",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "designacao",
+   "nome": "LENIRA PAULA FRANCIOSI SCATOLIN",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, no período de 10 de agosto a 09 de setembro de 2026, LENIRA PAULA FRANCIOSI SCATOLIN portadora do RG nº 18.069.044 e do PIS/PASEP nº 120.46970.25-1, para exercer o cargo em comissão de Secretária Municipal de Saúde Interina. Prefeitura Municipal de Jaboticabal, aos 10 de agosto de 2026. EMERSO",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2026-08-11/b343dc84c5fde58105d33c00cd04e0e0d9831d41.pdf"
+  },
+  {
+   "data": "2026-11-05",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "exoneracao",
+   "nome": "DIEGO CASSIO RAFAEL BRAULINO NOGUEIRA",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, EXONERA, a partir de 03 de novembro de 2026, DIEGO CASSIO RAFAEL BRAULINO NOGUEIRA, portador do R.G. nº 40.***.***-0 e PIS/PASEP nº 127.*****.**-5 do cargo em comissão de Secretário Municipal de Saúde, da Prefeitura Municipal de Jaboticabal. Prefeitura Municipal de Jaboticabal, a",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2026-11-05/79a070671fe5ccd946cbc834e4886c847b08e4d9.pdf"
+  },
+  {
+   "data": "2026-11-05",
+   "efetivo": null,
+   "efetivo_fim": null,
+   "tipo": "nomeacao",
+   "nome": "ANA CAROLINA DOS SANTOS",
+   "trecho": "al, Estado de São Paulo, no uso de suas atribuições legais, NOMEIA, a partir de 03 de novembro de 2026, ANA CAROLINA DOS SANTOS, portadora do R.G. nº 45.***.***-6 e PIS/PASEP nº 200.*****.**-0, para exercer o cargo em comissão de Secretária Municipal de Saúde. Prefeitura Municipal de Jaboticabal, aos 04 de novembro de 2026. EMERSON RODRI",
+   "url": "https://data.queridodiario.ok.org.br/3524303/2026-11-05/79a070671fe5ccd946cbc834e4886c847b08e4d9.pdf"
+  }
+ ],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T08:55"
+ }
+}

@@ -68,7 +68,8 @@
    "prefeito": "OBERDAM ROCHA DIAS",
    "data_consulta": "2024-08-15",
    "formato": "exercicio",
-   "data_registro": "2024-08-15"
+   "data_registro": "2024-08-15",
+   "email": "pim_2002@msn.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -278,7 +279,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "pim_2002@msn.com"
   }
  ],
  "lidos": [
@@ -308,5 +310,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290290/d0a59d1993c6b913a94bde65a8791dfd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:56"
+ "atualizado_em": "2026-12-24T08:19",
+ "ciclos_com_erro": []
 }

@@ -197,6 +197,21 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/5dd51f8e84587635956ec1642ecbc1f1.pdf",
+   "secretario": "EVERSON CARLOS BRIZOLLA DE OLIVEIRA",
+   "prefeito": "RAFAEL FUMAGALLI E SILVA",
+   "email": "everson.cbrizolla@gmail.com",
+   "data_consulta": "2026-11-24",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -210,6 +225,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/0b1cedd21a2ed65671f9de078b590583.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/206ad30f3f40f44f6af7a12c9a35f770.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/3d44321faa4d4d55d556436416a2debd.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/5dd51f8e84587635956ec1642ecbc1f1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/85c925b59c24fca47469fabc4b53f841.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/94cb82dcc2341caa04644b7e996316ba.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/9631ed5a142b84fc73f06388df88e9b9.pdf",
@@ -221,5 +237,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431936/f3039c5410f85069b07f92192f0931c0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:39"
+ "atualizado_em": "2026-12-24T08:01",
+ "ciclos_com_erro": []
 }

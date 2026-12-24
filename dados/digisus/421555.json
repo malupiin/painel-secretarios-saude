@@ -208,7 +208,8 @@
    "prefeito": "BLASIO IVO HICKMANN",
    "data_consulta": "2025-05-29",
    "formato": "periodo",
-   "data_registro": "2025-05-29"
+   "data_registro": "2025-05-29",
+   "email": "saudesth@yahoo.com.br"
   },
   {
    "documento": "RAG 2025",
@@ -300,7 +301,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidade@santahelena.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -350,5 +352,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421555/fe427fa6c204b2cef94182bc6c394dd6.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:47"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

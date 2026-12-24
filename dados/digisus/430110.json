@@ -118,7 +118,8 @@
    "prefeito": "JOS¿ CARLOS GARCIA DE AZEREDO",
    "data_consulta": "2024-02-20",
    "formato": "exercicio",
-   "data_registro": "2024-02-20"
+   "data_registro": "2024-02-20",
+   "email": "saude@arroiodosratos.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -168,7 +169,8 @@
    "prefeito": "JOS¿ CARLOS GARCIA DE AZEREDO",
    "data_consulta": "2025-02-19",
    "formato": "exercicio",
-   "data_registro": "2025-02-19"
+   "data_registro": "2025-02-19",
+   "email": "saude@arroiodosratos.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -316,7 +318,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete@arroiodosratos.rs.gov.br"
   }
  ],
  "lidos": [
@@ -351,5 +354,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430110/f873336bb83038951b00c136fb56e37b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:15"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

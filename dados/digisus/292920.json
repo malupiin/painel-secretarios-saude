@@ -8,7 +8,8 @@
    "prefeito": "ANT¿NIO CARLOS VASCONCELOS CALMON",
    "data_consulta": "2022-09-14",
    "formato": "exercicio",
-   "data_registro": "2022-09-14"
+   "data_registro": "2022-09-14",
+   "email": "martarejane@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -78,7 +79,8 @@
    "prefeito": "ANT¿NIO CARLOS VASCONCELOS CALMON",
    "data_consulta": "2024-01-26",
    "formato": "exercicio",
-   "data_registro": "2024-01-26"
+   "data_registro": "2024-01-26",
+   "email": "dorath.sfc@gmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -290,7 +292,8 @@
    "prefeito": "ANT¿NIO CARLOS VASCONCELOS CALMON",
    "data_consulta": "2025-07-03",
    "formato": "periodo",
-   "data_registro": "2025-07-03"
+   "data_registro": "2025-07-03",
+   "email": "thylacmendes@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -332,7 +335,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "gracetanferi@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -412,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292920/f9c56c6dee826c20f1f1c024b21d5b10.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:47"
+ "atualizado_em": "2026-12-24T08:25",
+ "ciclos_com_erro": []
 }

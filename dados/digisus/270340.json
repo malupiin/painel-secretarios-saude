@@ -18,7 +18,8 @@
    "prefeito": "JOSE FLORIANO BENTO DE MELO",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "flavia.cristhina@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -188,7 +189,8 @@
    "prefeito": "JOSE FLORIANO BENTO DE MELO",
    "data_consulta": "2025-02-04",
    "formato": "exercicio",
-   "data_registro": "2025-02-04"
+   "data_registro": "2025-02-04",
+   "email": "santinamelo@uol.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "lauzinha_mello@hotmal.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,5 +373,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270340/f1e7e595b2b3359863f7474adc55ab53.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:54"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

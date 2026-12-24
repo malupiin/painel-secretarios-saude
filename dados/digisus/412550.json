@@ -28,7 +28,8 @@
    "prefeito": "MARGARIDA MARIA SINGER",
    "data_consulta": "2023-02-23",
    "formato": "exercicio",
-   "data_registro": "2023-02-23"
+   "data_registro": "2023-02-23",
+   "email": "giuvana.casagrande@sjp.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -78,7 +79,8 @@
    "prefeito": "MARGARIDA MARIA SINGER",
    "data_consulta": "2023-05-30",
    "formato": "exercicio",
-   "data_registro": "2023-05-30"
+   "data_registro": "2023-05-30",
+   "email": "saude@sjp.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -128,7 +130,8 @@
    "prefeito": "MARGARIDA MARIA SINGER",
    "data_consulta": "2024-03-07",
    "formato": "exercicio",
-   "data_registro": "2024-03-07"
+   "data_registro": "2024-03-07",
+   "email": "saude@sjp.pr.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -252,7 +255,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "jose.dissenha@sjp.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -364,7 +368,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "irani.santos@sjp.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -418,5 +423,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412550/f58b1a18a8d63c4cfe89573f67c56ea1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:37"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

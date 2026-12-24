@@ -358,7 +358,8 @@
    "prefeito": "JOSE FLAVIO RAPHAELLI TRESCASTRO",
    "data_consulta": "2025-04-01",
    "formato": "exercicio",
-   "data_registro": "2025-04-01"
+   "data_registro": "2025-04-01",
+   "email": "marciaseixassaude21@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -480,7 +481,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@sentineladosul.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -508,7 +510,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@sentineladosul.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -621,5 +624,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432035/ff8cc1581d4242f4d555e20bea046e5b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:36"
+ "atualizado_em": "2026-12-24T06:29",
+ "ciclos_com_erro": []
 }

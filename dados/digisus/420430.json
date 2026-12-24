@@ -228,7 +228,8 @@
    "prefeito": "ROGÉRIO LUCIANO PACHECO",
    "data_consulta": "2025-02-17",
    "formato": "exercicio",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "leide@concordia.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -384,7 +385,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "rodinei@concordia.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +442,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420430/fa27d036f68607d505d7f96808305f08.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:42"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

@@ -1,0 +1,48 @@
+{
+ "municipio": "Jundiaí",
+ "uf": "SP",
+ "ibge": "3525904",
+ "diarios": 677,
+ "primeiro_diario": "2023-01-04",
+ "ultimo_diario": "2026-12-23",
+ "periodos": [
+  {
+   "nome": "Marcia Pereira Dobarro Facci",
+   "tipo": "Titular",
+   "primeira_assinatura": "2025-09-10",
+   "ultima_assinatura": "2026-03-06",
+   "n_publicacoes": 4,
+   "dias_com_assinatura": 4,
+   "url_primeira": "https://data.queridodiario.ok.org.br/3525904/2025-09-10/7c1af53bae3648c84837fb9754a16bcc9711c769.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/3525904/2026-03-06/f5a96b6f980165d4e1f3ee804eddb6962ca10b17.pdf",
+   "data_entrada": "2025-09-10",
+   "data_saida": "2026-03-06",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": false,
+   "trechos": [
+    {
+     "data": "2025-09-10",
+     "trecho": "RCIO LTDA no valor de R$ 9.204,00. Publique-se o respectivo Ato. (Marcia Pereira Dobarro Facci) Secretária Municipal de Saúde EXTRATO DE CONTRATOS E ADITIVOS TERMO ",
+     "url": "https://data.queridodiario.ok.org.br/3525904/2025-09-10/7c1af53bae3648c84837fb9754a16bcc9711c769.pdf"
+    },
+    {
+     "data": "2026-03-06",
+     "trecho": " (Marcia Pereira Dobarro Facci) Secretária Municipal de Saúde ATO DE AUTORIZAÇÃO DE LICITAÇÃO INEXIG",
+     "url": "https://data.queridodiario.ok.org.br/3525904/2026-03-06/f5a96b6f980165d4e1f3ee804eddb6962ca10b17.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T09:17"
+ }
+}

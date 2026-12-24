@@ -128,7 +128,8 @@
    "prefeito": "JORAILDES SOARES DE SOUSA",
    "data_consulta": "2023-12-11",
    "formato": "exercicio",
-   "data_registro": "2023-12-11"
+   "data_registro": "2023-12-11",
+   "email": "luhenfermeira31@gmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -324,7 +325,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "guga.gg338@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -394,7 +396,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@santacruz.mt.gov.br"
   }
  ],
  "lidos": [
@@ -436,5 +439,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510774/f076f2146ab94de322417e508c152af8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:28"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

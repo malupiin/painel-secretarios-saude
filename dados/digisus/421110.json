@@ -288,7 +288,8 @@
    "prefeito": "JEAN CARLO MEDEIROS DE SOUZA",
    "data_consulta": "2025-05-05",
    "formato": "exercicio",
-   "data_registro": "2025-05-05"
+   "data_registro": "2025-05-05",
+   "email": "contabilidade@montecastelo.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -552,7 +553,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@montecastelo.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -624,5 +626,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421110/fcc2ef344215c0fa7d9b96dc7b148703.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:49"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

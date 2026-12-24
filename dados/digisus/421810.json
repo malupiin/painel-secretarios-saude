@@ -176,7 +176,8 @@
    "prefeito": "ROBERTO BIAVA",
    "data_consulta": "2025-05-27",
    "formato": "periodo",
-   "data_registro": "2025-05-27"
+   "data_registro": "2025-05-27",
+   "email": "pmtscontabil@contato.net"
   },
   {
    "documento": "2º RDQA 2024",
@@ -352,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sabrinamoropizzolo@outlook.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -404,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421810/fc93b86dd63d02383f15cc35ec58b287.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:24"
+ "atualizado_em": "2026-12-24T07:26",
+ "ciclos_com_erro": []
 }

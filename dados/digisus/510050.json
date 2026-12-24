@@ -8,7 +8,8 @@
    "prefeito": "ADAIR JOS¿ ALVES MOREIRA",
    "data_consulta": "2022-09-20",
    "formato": "exercicio",
-   "data_registro": "2022-09-20"
+   "data_registro": "2022-09-20",
+   "email": "jeniceliaxaxim@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -171,6 +172,17 @@
    "data_registro": "2024-03-07"
   },
   {
+   "documento": "RAG 2023",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/de41ad913ad3b80a3d1c973add23d1b8.pdf",
+   "secretario": "ROSILENE PEREIRA GAMA",
+   "prefeito": "ADAIR JOS¿ ALVES MOREIRA",
+   "email": "smsaltop@hotmail.com",
+   "data_consulta": "2024-03-07",
+   "formato": "periodo",
+   "data_registro": "2024-03-07"
+  },
+  {
    "documento": "1º RDQA 2024",
    "emissao": "2026-01-20",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/a6356ee3e7ed58ac8e4e2d0dd1538d0a.pdf",
@@ -227,6 +239,21 @@
    ]
   },
   {
+   "documento": "RAG 2024",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/6700a03fc40b0d1b6b7bc7f4073763ba.pdf",
+   "secretario": "DANIELLE PRISCILLA TAVARES WASSELAI",
+   "prefeito": "ADAIR JOS¿ ALVES MOREIRA",
+   "email": "dani.priscilla@hotmail.com",
+   "data_consulta": "2026-01-20",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
+  },
+  {
    "documento": "1º RDQA 2025",
    "emissao": "2026-05-06",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/3a87a20dce4bcabeb593f4ced2263bb7.pdf",
@@ -252,7 +279,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "vailde_luciana30@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -281,19 +309,68 @@
     "2025-09-01",
     "2025-12-31"
    ]
+  },
+  {
+   "documento": "RAG 2025",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/7473daae0e6b46ada9a1f492f7046935.pdf",
+   "secretario": "VANESSA PEREIRA STOCCO",
+   "prefeito": "ADAIR JOS¿ ALVES MOREIRA",
+   "email": "vstoccomt@gmail.com",
+   "data_consulta": "2026-05-06",
+   "formato": "periodo",
+   "data_registro": "2025-12-31",
+   "periodo_ref": [
+    "2025-09-01",
+    "2025-12-31"
+   ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/1736b3825d7dbbe2a92aed41c6500f73.pdf",
+   "secretario": "VANESSA PEREIRA STOCCO",
+   "prefeito": "ADAIR JOS¿ ALVES MOREIRA",
+   "email": "vstoccomt@gmail.com",
+   "data_consulta": "2026-12-21",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/9de32935e29e6ab351b95f3906540086.pdf",
+   "secretario": "VANESSA PEREIRA STOCCO",
+   "prefeito": "ADAIR JOS¿ ALVES MOREIRA",
+   "email": "vstoccomt@gmail.com",
+   "data_consulta": "2026-12-21",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/1062c83df11f3e5344e12355ef0b56ed.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/4633d72da44822f1e62c4f762f4ac775.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/60fd67ab4808fa2f7bbd9e7dc57351c5.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/6700a03fc40b0d1b6b7bc7f4073763ba.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/7473daae0e6b46ada9a1f492f7046935.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/a2bef143262c1dfc42cc6fa4e32ff2ca.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/c793b39216d7d4eb6cc6d5d78230eb0c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/d72ac5bd5b920f9ac23b56f11890df50.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/de41ad913ad3b80a3d1c973add23d1b8.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/510050/e2b57cb7a2a825e30230123c8f384cdb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/07ac6fb751833630b15366beae5ce940.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/0cc21dfc7911a2cfdb5cbf2fd18d9321.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/1028f1d0c645c3f6aa0a622376b3f839.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/1736b3825d7dbbe2a92aed41c6500f73.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/1abae04ab4d7bb95ccfab27ef00aeb53.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/3a87a20dce4bcabeb593f4ced2263bb7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/4c923796467582e93196b92390fd20d0.pdf",
@@ -303,6 +380,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/7dd37722325c3bd5fc9038a69013a2f7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/8e916065130c163f607d67251063f7cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/8e9e7172440c62fa080252a05e80fa6c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/9de32935e29e6ab351b95f3906540086.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/a6356ee3e7ed58ac8e4e2d0dd1538d0a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/af060389a3cecd5c26dd5e0b02f3027e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/b04929963404f05874f9e0e7110a99f0.pdf",
@@ -311,5 +389,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510050/f0142c842a1c1956f76b062728c900db.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:46"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

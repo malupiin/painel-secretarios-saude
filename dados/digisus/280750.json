@@ -58,7 +58,8 @@
    "prefeito": "PEDRO SILVA COSTA FILHO",
    "data_consulta": "2023-05-18",
    "formato": "exercicio",
-   "data_registro": "2023-05-18"
+   "data_registro": "2023-05-18",
+   "email": "contabil4@catconsultoria.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -158,7 +159,8 @@
    "prefeito": "PEDRO SILVA COSTA FILHO",
    "data_consulta": "2024-07-01",
    "formato": "exercicio",
-   "data_registro": "2024-07-01"
+   "data_registro": "2024-07-01",
+   "email": "controleinterno@tomardogeru.se.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -218,7 +220,8 @@
    "prefeito": "PEDRO SILVA COSTA FILHO",
    "data_consulta": "2025-06-28",
    "formato": "periodo",
-   "data_registro": "2025-06-28"
+   "data_registro": "2025-06-28",
+   "email": "controleinterno@tomardogeru.se.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -386,7 +389,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tomardogeruprefeitura@gmail.com"
   }
  ],
  "lidos": [
@@ -426,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280750/f642c867f3ac10ea25ce7425315f8ce5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:36"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

@@ -118,7 +118,8 @@
    "prefeito": "JARDEL MAGALH¿ES CARDOSO",
    "data_consulta": "2023-10-11",
    "formato": "exercicio",
-   "data_registro": "2023-10-11"
+   "data_registro": "2023-10-11",
+   "email": "idagmachado@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -252,7 +253,8 @@
    "prefeito": "JARDEL MAGALH¿ES CARDOSO",
    "data_consulta": "2025-05-15",
    "formato": "exercicio",
-   "data_registro": "2025-05-15"
+   "data_registro": "2025-05-15",
+   "email": "saude@arambare.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -370,7 +372,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@arambare.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -440,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430085/fc2b15a2acada451f20a30af631d1fc4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:33"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }

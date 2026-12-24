@@ -278,7 +278,8 @@
    "prefeito": "EDVONILSON SILVA SANTOS",
    "data_consulta": "2025-04-23",
    "formato": "exercicio",
-   "data_registro": "2025-04-23"
+   "data_registro": "2025-04-23",
+   "email": "kelliane_pires@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -398,7 +399,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ipira.fundosaude@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -457,5 +459,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291400/f2dcf52a782c18c3b0bc4288d3521ebb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:50"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

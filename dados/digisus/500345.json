@@ -192,7 +192,8 @@
    "periodo_ref": [
     "2024-05-01",
     "2024-08-31"
-   ]
+   ],
+   "email": "nanda_delgrand@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -250,7 +251,8 @@
    "prefeito": "VALDIR LUIZ SARTOR",
    "data_consulta": "2025-06-09",
    "formato": "periodo",
-   "data_registro": "2025-06-09"
+   "data_registro": "2025-06-09",
+   "email": "saude@deodapolis.ms.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -274,7 +276,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "pmd_contabilidade@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -288,7 +291,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "prefeituradedeodapolis@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -351,5 +355,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500345/f7a6620d85f67e8b47d0a1b689a343f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:07"
+ "atualizado_em": "2026-12-24T07:14",
+ "ciclos_com_erro": []
 }

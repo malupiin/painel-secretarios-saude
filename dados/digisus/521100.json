@@ -148,7 +148,8 @@
    "prefeito": "ERIVALDO ALEXANDRE DA SILVA",
    "data_consulta": "2024-03-14",
    "formato": "exercicio",
-   "data_registro": "2024-03-14"
+   "data_registro": "2024-03-14",
+   "email": "luziacontrole@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -212,7 +213,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "alaerciorodigues@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -268,7 +270,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "primeconsulte@gmail.com"
   }
  ],
  "lidos": [
@@ -299,5 +302,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521100/ecf2ada8827a6474c8705315822c23ab.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:35"
+ "atualizado_em": "2026-12-24T07:04",
+ "ciclos_com_erro": []
 }

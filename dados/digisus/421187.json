@@ -48,7 +48,8 @@
    "prefeito": "NEVIO ANTONIO MORTARI",
    "data_consulta": "2023-03-28",
    "formato": "exercicio",
-   "data_registro": "2023-03-28"
+   "data_registro": "2023-03-28",
+   "email": "saude@paial.sc.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -168,7 +169,8 @@
    "prefeito": "NEVIO ANTONIO MORTARI",
    "data_consulta": "2024-10-31",
    "formato": "exercicio",
-   "data_registro": "2024-10-31"
+   "data_registro": "2024-10-31",
+   "email": "saude@paial.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -320,7 +322,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@paial.sc.gov.br"
   }
  ],
  "lidos": [
@@ -355,5 +358,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421187/f5e2f8563afab557f87eb574c26bcfb5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:09"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

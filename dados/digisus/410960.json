@@ -248,7 +248,8 @@
    "prefeito": "ROBERTO CORDEIRO JUSTUS",
    "data_consulta": "2025-04-30",
    "formato": "exercicio",
-   "data_registro": "2025-04-30"
+   "data_registro": "2025-04-30",
+   "email": "sec.saude@guaratuba.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -268,7 +269,8 @@
    "prefeito": "MAURICIO LENSE",
    "data_consulta": "2025-07-03",
    "formato": "periodo",
-   "data_registro": "2025-07-03"
+   "data_registro": "2025-07-03",
+   "email": "thronickeeveline@gmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "adonispm@gmail.com"
   }
  ],
  "lidos": [
@@ -382,5 +385,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410960/ef42762d40940c025dc55519ea0fa6cb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:57"
+ "atualizado_em": "2026-12-24T06:52",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "CLAUDIO CESAR CASAGRANDE",
    "data_consulta": "2025-01-09",
    "formato": "exercicio",
-   "data_registro": "2025-01-09"
+   "data_registro": "2025-01-09",
+   "email": "aridecker@campomagro.pr.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -294,7 +295,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "sesau@campomagro.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -350,7 +352,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "josedias@campomagro.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -403,5 +406,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410425/ff1cb235bdca6670fa9c5d1405f7f7dc.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:11"
+ "atualizado_em": "2026-12-24T07:38",
+ "ciclos_com_erro": []
 }

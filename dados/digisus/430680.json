@@ -68,7 +68,8 @@
    "prefeito": "JONAS CALVI",
    "data_consulta": "2023-05-18",
    "formato": "exercicio",
-   "data_registro": "2023-05-18"
+   "data_registro": "2023-05-18",
+   "email": "contabilidade02@encantado-rs.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -370,7 +371,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade02@encantado-rs.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -425,5 +427,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430680/f4b216c41f4715736c36805b734ba11f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:54"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

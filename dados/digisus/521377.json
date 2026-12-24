@@ -178,7 +178,8 @@
    "prefeito": "JACIRA MARTINS FERNANDES",
    "data_consulta": "2025-02-21",
    "formato": "exercicio",
-   "data_registro": "2025-02-21"
+   "data_registro": "2025-02-21",
+   "email": "clientes@dcmartins.com.br"
   },
   {
    "documento": "1º RDQA 2022",
@@ -340,7 +341,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jdrassessoriacontabil@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -392,5 +394,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521377/f169bdffab548cbfdcea20230ed8d0b5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:50"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

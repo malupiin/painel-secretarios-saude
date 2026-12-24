@@ -108,7 +108,8 @@
    "prefeito": "FABIANO MERENCE BRAND¿O",
    "data_consulta": "2023-12-15",
    "formato": "exercicio",
-   "data_registro": "2023-12-15"
+   "data_registro": "2023-12-15",
+   "email": "secretariosaude@paverama.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -128,7 +129,8 @@
    "prefeito": "FABIANO MERENCE BRAND¿O",
    "data_consulta": "2023-12-22",
    "formato": "exercicio",
-   "data_registro": "2023-12-22"
+   "data_registro": "2023-12-22",
+   "email": "secretariosaude@paverama.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -218,7 +220,8 @@
    "prefeito": "FABIANO MERENCE BRAND¿O",
    "data_consulta": "2025-03-07",
    "formato": "exercicio",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "secretariosaude@paverama.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -546,7 +549,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariosaude@paverama.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -613,5 +617,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431415/fda039f294ca9928c87dbafa6ca2336a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:00"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

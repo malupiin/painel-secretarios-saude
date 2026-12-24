@@ -8,7 +8,8 @@
    "prefeito": "JOAO COELHO DE SANTANA",
    "data_consulta": "2022-08-25",
    "formato": "exercicio",
-   "data_registro": "2022-08-25"
+   "data_registro": "2022-08-25",
+   "email": "andreiabritophb@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -347,6 +348,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/8f71b20d397be36fb5545e8e077a4ee5.pdf",
+   "secretario": "SILVANA DE SOUSA SILVA",
+   "prefeito": "ANDRESSA MARIA LEAL DE SOUSA",
+   "email": "silvanawey@hotmail.com",
+   "data_consulta": "2026-09-04",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -371,6 +387,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/46c570200c3df4114e2b8c0109582222.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/4f186f55d159bc2a3be66cce92481cb9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/83843fde3da9d2ddaf5dbdedb808f0d2.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/8f71b20d397be36fb5545e8e077a4ee5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/a93ea266a4576a37c694e2ff0e14ab2f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/b34b6de6999d172567d8494c343b7924.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/b9a528ae9e480dfa08235732770d27f2.pdf",
@@ -384,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220253/f40d8f06b14cdf43a31c712ac045feef.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:56"
+ "atualizado_em": "2026-12-24T08:43",
+ "ciclos_com_erro": []
 }

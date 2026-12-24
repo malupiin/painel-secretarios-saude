@@ -88,7 +88,8 @@
    "prefeito": "ANA OLIMPIA HORA MEDRADO",
    "data_consulta": "2023-11-15",
    "formato": "exercicio",
-   "data_registro": "2023-11-15"
+   "data_registro": "2023-11-15",
+   "email": "mucugesms@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -360,7 +361,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "silvana.medrado@mucuge.ba.gov.br"
   }
  ],
  "lidos": [
@@ -399,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292190/fef82d16a18bf009128ba40b4083ab73.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:45"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

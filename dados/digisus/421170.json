@@ -188,7 +188,8 @@
    "prefeito": "JORGE LUIZ KOCH",
    "data_consulta": "2024-10-22",
    "formato": "periodo",
-   "data_registro": "2024-10-22"
+   "data_registro": "2024-10-22",
+   "email": "contabilidade2@orleans.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -352,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@orleans.sc.gov.br"
   }
  ],
  "lidos": [
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421170/fa3db26722077954e550ea3b614745dd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:44"
+ "atualizado_em": "2026-12-24T07:25",
+ "ciclos_com_erro": []
 }

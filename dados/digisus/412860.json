@@ -168,7 +168,8 @@
    "prefeito": "ADEMILSO ROSIN",
    "data_consulta": "2024-10-17",
    "formato": "exercicio",
-   "data_registro": "2024-10-17"
+   "data_registro": "2024-10-17",
+   "email": "contabilidade@vere.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -268,7 +269,8 @@
    "prefeito": "ADEMILSO ROSIN",
    "data_consulta": "2025-05-07",
    "formato": "periodo",
-   "data_registro": "2025-05-07"
+   "data_registro": "2025-05-07",
+   "email": "contabilidade@vere.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -460,7 +462,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudevere@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -535,5 +538,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412860/fed2d304f03944529be7515ba2350caf.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:39"
+ "atualizado_em": "2026-12-24T06:50",
+ "ciclos_com_erro": []
 }

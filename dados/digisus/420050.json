@@ -168,7 +168,8 @@
    "prefeito": "LEONIR ANTONIO HENTGES",
    "data_consulta": "2025-04-07",
    "formato": "exercicio",
-   "data_registro": "2025-04-07"
+   "data_registro": "2025-04-07",
+   "email": "adm@aguasdechapeco.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@aguasdechapeco.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -386,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420050/fbeb671182ffad7b6266dace3d5b70ae.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:21"
+ "atualizado_em": "2026-12-24T07:33",
+ "ciclos_com_erro": []
 }

@@ -48,7 +48,8 @@
    "prefeito": "ANTONIO CARLOS TAMAIS",
    "data_consulta": "2023-01-10",
    "formato": "exercicio",
-   "data_registro": "2023-01-10"
+   "data_registro": "2023-01-10",
+   "email": "rafaelmetodista2010@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -392,7 +393,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@santaamelia.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,5 +450,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412310/eb98bee2bac8466523dabd982c41b204.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:08"
+ "atualizado_em": "2026-12-24T08:22",
+ "ciclos_com_erro": []
 }

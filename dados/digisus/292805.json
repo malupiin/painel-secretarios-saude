@@ -8,7 +8,8 @@
    "prefeito": "FERNANDO SCHUELER BRITO",
    "data_consulta": "2023-02-15",
    "formato": "exercicio",
-   "data_registro": "2023-02-15"
+   "data_registro": "2023-02-15",
+   "email": "joycejz@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -326,7 +327,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "evilanevianademoraes@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -375,5 +377,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292805/fbbec89543e5ede1ae70662d25473829.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:30"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

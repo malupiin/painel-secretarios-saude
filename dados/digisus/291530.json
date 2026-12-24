@@ -78,7 +78,8 @@
    "prefeito": "LUIZ CARLOS JUNIOR SILVA DE OLIVEIRA",
    "data_consulta": "2023-12-05",
    "formato": "exercicio",
-   "data_registro": "2023-12-05"
+   "data_registro": "2023-12-05",
+   "email": "fabianoemmanuelsouza@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -236,7 +237,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "saude@itagimirim.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saude@itagimirim.ba.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -308,5 +311,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291530/ff0f4cc845bdd4d6ff19d35968c5296e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:00"
+ "atualizado_em": "2026-12-24T07:05",
+ "ciclos_com_erro": []
 }

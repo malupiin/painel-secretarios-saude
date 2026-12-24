@@ -124,7 +124,8 @@
    "periodo_ref": [
     "2023-01-01",
     "2023-04-30"
-   ]
+   ],
+   "email": "saude@calmon.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -376,7 +377,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@calmon.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -488,7 +490,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@calmon.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -574,5 +577,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420315/e98bae1e9b6896a3a72d31535a821117.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:19"
+ "atualizado_em": "2026-12-24T06:42",
+ "ciclos_com_erro": []
 }

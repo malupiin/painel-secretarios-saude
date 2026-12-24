@@ -128,7 +128,8 @@
    "prefeito": "JAMES MARLAN FERREIRA BARBOSA",
    "data_consulta": "2024-04-10",
    "formato": "exercicio",
-   "data_registro": "2024-04-10"
+   "data_registro": "2024-04-10",
+   "email": "exame.contabilidade@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -290,7 +291,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "exame.contabilidade@hotmail.com"
   }
  ],
  "lidos": [
@@ -322,5 +324,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270420/f981791b3b1371fbe77bc7e70d1bfa9a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:03"
+ "atualizado_em": "2026-12-24T08:26",
+ "ciclos_com_erro": []
 }

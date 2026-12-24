@@ -148,7 +148,8 @@
    "prefeito": "JOAQUIM FERNANDO MOREIRA ARAUJO",
    "data_consulta": "2025-03-24",
    "formato": "exercicio",
-   "data_registro": "2025-03-24"
+   "data_registro": "2025-03-24",
+   "email": "darcimeirefarm@hotmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -258,7 +259,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edicarlos07@outlook.com"
   }
  ],
  "lidos": [
@@ -288,5 +290,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521060/e9e67b8a8c9835da792252aa2b546a53.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:52"
+ "atualizado_em": "2026-12-24T06:19",
+ "ciclos_com_erro": []
 }

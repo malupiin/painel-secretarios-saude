@@ -108,7 +108,8 @@
    "prefeito": "NELSON VIRTUOSO",
    "data_consulta": "2024-10-10",
    "formato": "exercicio",
-   "data_registro": "2024-10-10"
+   "data_registro": "2024-10-10",
+   "email": "saude@presidentegetulio.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -275,6 +276,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/9cc9e62875e11d3e84ec97f31f319646.pdf",
+   "secretario": "CARLOS EDUARDO XAVIER TOLFO",
+   "prefeito": "JACI JOSE FILLAGRANNA BORTOLON",
+   "email": "saude@presidentegetulio.sc.gov.br",
+   "data_consulta": "2026-06-16",
+   "formato": "periodo",
+   "data_registro": "2026-06-16",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -291,6 +307,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/3af36a12941a9f4b30fef9aa9f9d9e1e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/7065fc69fcc82b557134c098179a554c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/883fcbe1f754cdceaee7df7cd7340cb1.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/9cc9e62875e11d3e84ec97f31f319646.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/a18fb8d8038e43350e7274a6cc4d38b4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/aa7afd1cb70d155410b9df87d0e8d8af.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/c2de5d9c4f0aaff99a45800e8d2aeca9.pdf",
@@ -304,5 +321,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421400/fdb0a76ce2bb97f47521c11a19da793a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:36"
+ "atualizado_em": "2026-12-24T08:11",
+ "ciclos_com_erro": []
 }

@@ -148,7 +148,8 @@
    "prefeito": "BARBARA TEIXEIRA QUEIROZ",
    "data_consulta": "2024-06-17",
    "formato": "exercicio",
-   "data_registro": "2024-06-17"
+   "data_registro": "2024-06-17",
+   "email": "vivaldo.ascom@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -412,7 +413,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsserrinhadospintos@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -470,5 +472,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241355/ffe0ca698ce95a156ce28c399fdfda6f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:48"
+ "atualizado_em": "2026-12-24T08:41",
+ "ciclos_com_erro": []
 }

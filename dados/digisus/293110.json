@@ -98,7 +98,8 @@
    "prefeito": "JOSE LUIZ DOS SANTOS REIS",
    "data_consulta": "2024-01-05",
    "formato": "exercicio",
-   "data_registro": "2024-01-05"
+   "data_registro": "2024-01-05",
+   "email": "secsaudetanquinho@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -228,7 +229,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "tanquinhosecretariadesaude@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -300,5 +302,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293110/ebbe8a8b708b054593915436446505c2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:06"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

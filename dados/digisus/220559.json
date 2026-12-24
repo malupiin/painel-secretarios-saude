@@ -242,7 +242,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "francinedamelo@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -313,6 +314,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/556533a1de4408efcf2af0e9e42deb0a.pdf",
+   "secretario": "RODRIGO DE MOURA E SILVA",
+   "prefeito": "JOS¿ S¿VIO DE MOURA E SILVA",
+   "email": "pmlagoadositio@gmail.com",
+   "data_consulta": "2026-08-25",
+   "formato": "periodo",
+   "data_registro": "2026-08-25",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -332,6 +348,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/2ac42676391bf48f5aadb9c64d9e2fe1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/2b5a7a4134d73f9b3ae3a5dacb4736b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/2befe62f9b0f23bbd7ed3b102ee8d22b.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/556533a1de4408efcf2af0e9e42deb0a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/56792698d435d17d8afe8bb1769c38f4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/57d07c7a14a22cdea416091158b9cbfc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/68f886b25d1e9030e69f62683a1bfcf9.pdf",
@@ -347,5 +364,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220559/f715b2eefba2e61ffa6e338eee90a527.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:57"
+ "atualizado_em": "2026-12-24T08:44",
+ "ciclos_com_erro": []
 }

@@ -208,7 +208,8 @@
    "prefeito": "JOSE ALVES VIEIRA",
    "data_consulta": "2024-05-16",
    "formato": "exercicio",
-   "data_registro": "2024-05-16"
+   "data_registro": "2024-05-16",
+   "email": "leandro.augusto@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -412,7 +413,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gtb.lrodrigues@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -470,5 +472,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520910/fe41b9d63b5355eea85ebb2e926f0731.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:14"
+ "atualizado_em": "2026-12-24T07:09",
+ "ciclos_com_erro": []
 }

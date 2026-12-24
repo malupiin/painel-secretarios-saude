@@ -158,7 +158,8 @@
    "prefeito": "JOÃO MACHADO RIBEIRO",
    "data_consulta": "2024-07-26",
    "formato": "exercicio",
-   "data_registro": "2024-07-26"
+   "data_registro": "2024-07-26",
+   "email": "eudesalves2016@outlook.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -271,6 +272,51 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/da52e3d8b15876df861e2d87b4677602.pdf",
+   "secretario": "MARIA APARECIDA CORREIA MOURA",
+   "prefeito": "UILSON ROBSON SILVA ALVES",
+   "email": "equipesiga10@gmail.com",
+   "data_consulta": "2026-11-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-17",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/6c6149d04729e7930762aac84d22718e.pdf",
+   "secretario": "MARIA APARECIDA CORREIA MOURA",
+   "prefeito": "UILSON ROBSON SILVA ALVES",
+   "email": "equipesiga10@gmail.com",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/4d668e1e89e3cdeda2240699b25266ac.pdf",
+   "secretario": "MARIA APARECIDA CORREIA MOURA",
+   "prefeito": "UILSON ROBSON SILVA ALVES",
+   "email": "equipesiga10@gmail.com",
+   "data_consulta": "2026-12-16",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -287,8 +333,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/23a01a9f509e21060a824cfa25fd78c4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/27250419ea8cf28e0df8995933fc08b1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/2d876db07a6de84919fe511b20d07b5f.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/4d668e1e89e3cdeda2240699b25266ac.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/55977099e42f8e0d32373b5e33f8667b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/570be3f6799abe0f564e693950a686ab.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/6c6149d04729e7930762aac84d22718e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/6c83938147d57b4b2e4b626bd68da4d9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/7bff07506bf2c97c6e8016113b79a029.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/8cae9a64263c1c186755bc602e574c05.pdf",
@@ -297,8 +345,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/bfa3643b9cdaa138006a87fc2461928e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/ccfe4f306aeb036bce3a07b40438dc6f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/d08d98f51248e3656fb726e48558be00.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/d2304d762fc1d0cfb33ba5584ef79ac3.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/d2304d762fc1d0cfb33ba5584ef79ac3.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290280/da52e3d8b15876df861e2d87b4677602.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:35"
+ "atualizado_em": "2026-12-24T07:34",
+ "ciclos_com_erro": []
 }

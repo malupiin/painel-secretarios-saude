@@ -28,7 +28,8 @@
    "prefeito": "DIEGO MARTINELLI BERGAMASCHI",
    "data_consulta": "2023-04-11",
    "formato": "exercicio",
-   "data_registro": "2023-04-11"
+   "data_registro": "2023-04-11",
+   "email": "adm@engenhovelho.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -228,7 +229,8 @@
    "prefeito": "DIEGO MARTINELLI BERGAMASCHI",
    "data_consulta": "2025-03-13",
    "formato": "exercicio",
-   "data_registro": "2025-03-13"
+   "data_registro": "2025-03-13",
+   "email": "saude@engenhovelho.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -392,7 +394,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@engenhovelho.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -448,5 +451,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430692/f785816e47929f6687de865d56d33774.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:56"
+ "atualizado_em": "2026-12-24T07:21",
+ "ciclos_com_erro": []
 }

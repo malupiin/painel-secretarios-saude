@@ -8,7 +8,8 @@
    "prefeito": "ÉDER UILSON FRANÇA LIMA",
    "data_consulta": "2022-05-26",
    "formato": "exercicio",
-   "data_registro": "2022-05-26"
+   "data_registro": "2022-05-26",
+   "email": "soniahenriques23@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -108,7 +109,8 @@
    "prefeito": "JULIANO FERRO BARROS DONATO",
    "data_consulta": "2023-10-05",
    "formato": "exercicio",
-   "data_registro": "2023-10-05"
+   "data_registro": "2023-10-05",
+   "email": "bps.ivinhema@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -346,7 +348,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@ivinhema.ms.gov.br"
   }
  ],
  "lidos": [
@@ -384,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500470/ffe44c3abd5cd2f38b4811d6d530b6e2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:58"
+ "atualizado_em": "2026-12-24T06:31",
+ "ciclos_com_erro": []
 }

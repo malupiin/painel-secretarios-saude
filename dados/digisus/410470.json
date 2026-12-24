@@ -108,7 +108,8 @@
    "prefeito": "HIROSHI KUBO",
    "data_consulta": "2024-07-03",
    "formato": "exercicio",
-   "data_registro": "2024-07-03"
+   "data_registro": "2024-07-03",
+   "email": "rodrigo.lima@carlopolis.pr.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -158,7 +159,8 @@
    "prefeito": "HIROSHI KUBO",
    "data_consulta": "2024-07-05",
    "formato": "exercicio",
-   "data_registro": "2024-07-05"
+   "data_registro": "2024-07-05",
+   "email": "rodrigo.lima@carlopolis.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -182,7 +184,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "flavia040984@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -294,7 +297,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@carlopolis.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -341,5 +345,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410470/fe14e82d38b319971c37f2fa5f09915d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:19"
+ "atualizado_em": "2026-12-24T07:43",
+ "ciclos_com_erro": []
 }

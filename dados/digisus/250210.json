@@ -208,7 +208,8 @@
    "prefeito": "TALITA LOPES ARRUDA",
    "data_consulta": "2025-03-14",
    "formato": "periodo",
-   "data_registro": "2025-03-14"
+   "data_registro": "2025-03-14",
+   "email": "kamillavital@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -436,7 +437,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "kamilavital@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -543,5 +545,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250210/eb2dfa523eb17e9b6e63156b1aa882ce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:47"
+ "atualizado_em": "2026-12-24T08:40",
+ "ciclos_com_erro": []
 }

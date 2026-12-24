@@ -128,7 +128,8 @@
    "prefeito": "CLEOMAR MARTINS DE ARA¿JO",
    "data_consulta": "2024-03-27",
    "formato": "exercicio",
-   "data_registro": "2024-03-27"
+   "data_registro": "2024-03-27",
+   "email": "bisneiateixeira@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -148,7 +149,8 @@
    "prefeito": "CLEOMAR MARTINS DE ARA¿JO",
    "data_consulta": "2024-11-19",
    "formato": "exercicio",
-   "data_registro": "2024-11-19"
+   "data_registro": "2024-11-19",
+   "email": "bisneiateixeira@hotmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -396,7 +398,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "joyce.kelle@hotmail.cm"
   },
   {
    "documento": "2º RDQA 2026",
@@ -452,5 +455,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520470/fb5297650528da46af752460675731e0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:58"
+ "atualizado_em": "2026-12-24T07:55",
+ "ciclos_com_erro": []
 }

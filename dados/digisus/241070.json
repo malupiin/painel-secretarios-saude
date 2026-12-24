@@ -148,7 +148,8 @@
    "prefeito": "MARCOS AUR¿LIO DE PAIVA R¿GO",
    "data_consulta": "2024-04-15",
    "formato": "exercicio",
-   "data_registro": "2024-04-15"
+   "data_registro": "2024-04-15",
+   "email": "atualcontabilidade01@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -418,7 +419,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "atualcontabilidade01@gmail.com"
   }
  ],
  "lidos": [
@@ -460,5 +462,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/241070/e8d3aa09ab243aab4839fddb4d2d5d5f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:29"
+ "atualizado_em": "2026-12-24T08:30",
+ "ciclos_com_erro": []
 }

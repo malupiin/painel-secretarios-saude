@@ -88,7 +88,8 @@
    "prefeito": "EVANDRO MIGUEL GRADE",
    "data_consulta": "2023-03-27",
    "formato": "exercicio",
-   "data_registro": "2023-03-27"
+   "data_registro": "2023-03-27",
+   "email": "vanessa.biesdorf@santahelena.pr.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -118,7 +119,8 @@
    "prefeito": "EVANDRO MIGUEL GRADE",
    "data_consulta": "2024-03-11",
    "formato": "exercicio",
-   "data_registro": "2024-03-11"
+   "data_registro": "2024-03-11",
+   "email": "poliana.schley@santahelena.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -286,7 +288,8 @@
    "prefeito": "EVANDRO MIGUEL GRADE",
    "data_consulta": "2025-05-30",
    "formato": "exercicio",
-   "data_registro": "2025-05-30"
+   "data_registro": "2025-05-30",
+   "email": "dilson_dill@yahoo.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -394,7 +397,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "daniel.remonti@santahelena.pr.gov.br"
   }
  ],
  "lidos": [
@@ -436,5 +440,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412350/f7f54f7202869e9b0231e13a034a55e3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:53"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

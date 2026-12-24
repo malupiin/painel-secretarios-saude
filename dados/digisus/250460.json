@@ -8,7 +8,8 @@
    "prefeito": "KARLA MARIA MARTINS PIMENTEL R¿GIS",
    "data_consulta": "2023-01-24",
    "formato": "exercicio",
-   "data_registro": "2023-01-24"
+   "data_registro": "2023-01-24",
+   "email": "afbcontabil@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -322,7 +323,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "afbcontabil@hotmail.com"
   }
  ],
  "lidos": [
@@ -358,5 +360,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/250460/fef455c180bbc71a893de2636811efc5.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:19"
+ "atualizado_em": "2026-12-24T08:36",
+ "ciclos_com_erro": []
 }

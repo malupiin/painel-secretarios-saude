@@ -158,7 +158,8 @@
    "prefeito": "JEAN CARLOS NYLAND",
    "data_consulta": "2024-07-31",
    "formato": "exercicio",
-   "data_registro": "2024-07-31"
+   "data_registro": "2024-07-31",
+   "email": "ci@iraceminha.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -198,7 +199,8 @@
    "prefeito": "JEAN CARLOS NYLAND",
    "data_consulta": "2025-01-03",
    "formato": "exercicio",
-   "data_registro": "2025-01-03"
+   "data_registro": "2025-01-03",
+   "email": "ci@iraceminha.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ci@iraceminha.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +414,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420775/fa23b7597de3ac1eef896ad8043d2f99.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:33"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

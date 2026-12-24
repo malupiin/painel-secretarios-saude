@@ -330,7 +330,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "matheusmoretto.saude@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -358,7 +359,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "neto_abadio@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +413,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500025/fde322b6ec5de69549cfd218bb41e08f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:22"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

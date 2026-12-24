@@ -128,7 +128,8 @@
    "prefeito": "SEBASTIAO BRINDAROLLI JUNIOR",
    "data_consulta": "2023-11-13",
    "formato": "exercicio",
-   "data_registro": "2023-11-13"
+   "data_registro": "2023-11-13",
+   "email": "aaron.ramathan@morretes.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "loana.conforto@morretes.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@morretes.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -433,5 +436,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411620/ffa2d5199837de3ac7b68a5f96199462.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:01"
+ "atualizado_em": "2026-12-24T06:55",
+ "ciclos_com_erro": []
 }

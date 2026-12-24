@@ -8,7 +8,8 @@
    "prefeito": "MOACIR DIAS BARBOSA",
    "data_consulta": "2022-05-20",
    "formato": "exercicio",
-   "data_registro": "2022-05-20"
+   "data_registro": "2022-05-20",
+   "email": "enedino83@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -28,7 +29,8 @@
    "prefeito": "CLAYTON PEREIRA DE MELO",
    "data_consulta": "2023-01-11",
    "formato": "exercicio",
-   "data_registro": "2023-01-11"
+   "data_registro": "2023-01-11",
+   "email": "grayce_ciccontabildade@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -332,7 +334,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jpaulo_fagundes@hotmail.com"
   }
  ],
  "lidos": [
@@ -369,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/521140/ffe49dfd390869095e4f03ddbf86f26c.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:54"
+ "atualizado_em": "2026-12-24T07:52",
+ "ciclos_com_erro": []
 }

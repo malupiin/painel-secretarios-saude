@@ -8,7 +8,8 @@
    "prefeito": "ANDRE LUIS BOVO",
    "data_consulta": "2022-05-20",
    "formato": "exercicio",
-   "data_registro": "2022-05-20"
+   "data_registro": "2022-05-20",
+   "email": "saude@pmsjivai.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -355,11 +356,41 @@
    ]
   },
   {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/d76676a00fa19f9f2217e7d6de11b419.pdf",
+   "secretario": "WESLEY RODRIGO MULATI",
+   "prefeito": "AGNALDO CARVALHO GUIMARAES",
+   "email": "saude@pmsjivai.pr.gov.br",
+   "data_consulta": "2026-05-11",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
+  },
+  {
    "documento": "2º RDQA 2026",
    "emissao": "2026-10-02",
    "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/b53abe4dbf61fc80e1f04e1c6a690390.pdf",
    "secretario": "WESLEY RODRIGO MULATI",
    "prefeito": "AGNALDO CARVALHO GUIMARAES",
+   "data_consulta": "2026-09-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/c386e3b656283139adea4116f23b8af7.pdf",
+   "secretario": "WESLEY RODRIGO MULATI",
+   "prefeito": "AGNALDO CARVALHO GUIMARAES",
+   "email": "saude@pmsjivai.pr.gov.br",
    "data_consulta": "2026-09-08",
    "formato": "periodo",
    "data_registro": "2026-08-31",
@@ -397,6 +428,8 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/af919ddaffc2f212c7689b6d8e8f8494.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/b53abe4dbf61fc80e1f04e1c6a690390.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/c369af523a93d6c0ca576ee86a1a446e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/c386e3b656283139adea4116f23b8af7.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/d76676a00fa19f9f2217e7d6de11b419.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/dcbb32240f52f3ab1608a6106cdb488c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/ec1350ec955485a1fef4345f60886d5c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/ee6a1214b56465a842d4a8f6cb2391af.pdf",
@@ -406,5 +439,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412530/feb79d2b49467088365b7c733d53405d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:42"
+ "atualizado_em": "2026-12-24T06:51",
+ "ciclos_com_erro": []
 }

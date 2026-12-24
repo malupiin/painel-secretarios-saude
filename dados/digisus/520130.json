@@ -8,7 +8,8 @@
    "prefeito": "JOSE JORGE DE SOUZA",
    "data_consulta": "2022-07-28",
    "formato": "exercicio",
-   "data_registro": "2022-07-28"
+   "data_registro": "2022-07-28",
+   "email": "carlosandre_contador@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -48,7 +49,8 @@
    "prefeito": "PAULO CESAR JOSE DO NASCIMENTO",
    "data_consulta": "2023-01-11",
    "formato": "exercicio",
-   "data_registro": "2023-01-11"
+   "data_registro": "2023-01-11",
+   "email": "gian.abreu@live.com"
   },
   {
    "documento": "RAG 2022",
@@ -326,7 +328,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "rh.claudetemagid@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -392,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520130/f875819c8d2be68bf57c6d69b9ebae54.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:09"
+ "atualizado_em": "2026-12-24T07:12",
+ "ciclos_com_erro": []
 }

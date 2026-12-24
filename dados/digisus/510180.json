@@ -158,7 +158,8 @@
    "prefeito": "ADILSON GONCALVES DE MACEDO",
    "data_consulta": "2024-08-06",
    "formato": "exercicio",
-   "data_registro": "2024-08-06"
+   "data_registro": "2024-08-06",
+   "email": "adilson.mt@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -407,6 +408,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/ded4b7339ab52aa7a51c96aff656d7e1.pdf",
+   "secretario": "SALETE TEREZINHA LAUERMANN",
+   "prefeito": "ADILSON GONCALVES DE MACEDO",
+   "email": "notafiscalsmsbg@gmail.com",
+   "data_consulta": "2026-12-01",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -442,11 +458,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/d56a6a0eb26fdff4a0e4bed6d9f256cd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/d796bc387bf6c3bcebdf9b7ed2e66fd4.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/d8cfe3e9f2b30f4e5f89586a280bb19e.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/ded4b7339ab52aa7a51c96aff656d7e1.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/e3efa567133145f2beab36a63a104669.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/ef05dd122c581170b1b4e7d8a9f4d4b0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/f046bd7f077e36348c7d48a270502702.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510180/f97e5f5c0bb47c714fa221c6222ada66.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:23"
+ "atualizado_em": "2026-12-24T07:54",
+ "ciclos_com_erro": []
 }

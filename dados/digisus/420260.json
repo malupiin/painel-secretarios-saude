@@ -178,7 +178,8 @@
    "prefeito": "ALBINO GON¿ALVES PADILHA",
    "data_consulta": "2025-05-19",
    "formato": "exercicio",
-   "data_registro": "2025-05-19"
+   "data_registro": "2025-05-19",
+   "email": "secsaude.br@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -296,7 +297,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "secsaude.br@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -359,5 +361,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420260/ff55f2b1ed33682a161eb0295d6025b2.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:29"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

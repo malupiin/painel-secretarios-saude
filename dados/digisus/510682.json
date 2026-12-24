@@ -222,7 +222,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "tesouraria@portoesperidiao.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@portoesperdiao.mt.gov.br"
   }
  ],
  "lidos": [
@@ -355,5 +357,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510682/e600e4a068208d3bde57b7e85d75e47a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:21"
+ "atualizado_em": "2026-12-24T07:56",
+ "ciclos_com_erro": []
 }

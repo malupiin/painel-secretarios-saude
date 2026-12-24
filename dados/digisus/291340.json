@@ -188,7 +188,8 @@
    "prefeito": "NEWTON FRANCISCO NEVES COTRIM",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "gabinete.igapora@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@igapora.ba.gov.br"
   }
  ],
  "lidos": [
@@ -370,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291340/f92a2ba8dbd6bbefab22aed79363460a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:01"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

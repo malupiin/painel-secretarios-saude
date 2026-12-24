@@ -218,7 +218,8 @@
    "prefeito": "CARLOS JOGLI ALBUQUERQUE TAVARES UCH¿A",
    "data_consulta": "2025-04-29",
    "formato": "periodo",
-   "data_registro": "2025-04-29"
+   "data_registro": "2025-04-29",
+   "email": "saude@aracoiaba.pe.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -274,7 +275,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "cms.aracoiaba.pe@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -351,5 +353,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260105/f1acc819c657c5ecdef629ce336e1d15.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:06"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

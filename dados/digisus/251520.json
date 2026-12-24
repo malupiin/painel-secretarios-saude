@@ -168,7 +168,8 @@
    "prefeito": "ADRIANO JERONIMO WOLFF",
    "data_consulta": "2025-04-03",
    "formato": "exercicio",
-   "data_registro": "2025-04-03"
+   "data_registro": "2025-04-03",
+   "email": "jefersonroberto35@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "edvone.ssu@gmail.com"
   }
  ],
  "lidos": [
@@ -317,5 +319,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/251520/ebd6c0553c2cf38abb6c20f63d67c3db.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:32"
+ "atualizado_em": "2026-12-24T08:39",
+ "ciclos_com_erro": []
 }

@@ -198,7 +198,8 @@
    "prefeito": "DANIEL HINNAH",
    "data_consulta": "2025-06-18",
    "formato": "periodo",
-   "data_registro": "2025-06-18"
+   "data_registro": "2025-06-18",
+   "email": "secretariosaude@panambi.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -334,7 +335,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeito@panambi.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -385,5 +387,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431390/faf1d131563e02346e2f0e2037f0cd2f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:47"
+ "atualizado_em": "2026-12-24T08:09",
+ "ciclos_com_erro": []
 }

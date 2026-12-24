@@ -108,7 +108,8 @@
    "prefeito": "ANTONIO DOS SANTOS MENDES",
    "data_consulta": "2024-01-11",
    "formato": "exercicio",
-   "data_registro": "2024-01-11"
+   "data_registro": "2024-01-11",
+   "email": "joliveira.jo@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -188,7 +189,8 @@
    "prefeito": "ANTONIO DOS SANTOS MENDES",
    "data_consulta": "2024-09-18",
    "formato": "periodo",
-   "data_registro": "2024-09-18"
+   "data_registro": "2024-09-18",
+   "email": "admizaiajunior@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -212,7 +214,8 @@
    "prefeito": "ANTONIO DOS SANTOS MENDES",
    "data_consulta": "2025-07-01",
    "formato": "periodo",
-   "data_registro": "2025-07-01"
+   "data_registro": "2025-07-01",
+   "email": "jucineiacardoso@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -268,7 +271,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "semus.ptn@gmail.com"
   }
  ],
  "lidos": [
@@ -299,5 +303,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292575/f6c9de0c3fe0bf1ed5552566ff60ff17.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:35"
+ "atualizado_em": "2026-12-24T08:31",
+ "ciclos_com_erro": []
 }

@@ -64,7 +64,8 @@
    "prefeito": "LEONARDO LAZZARETTI ROMERO",
    "data_consulta": "2023-11-21",
    "formato": "periodo",
-   "data_registro": "2023-11-21"
+   "data_registro": "2023-11-21",
+   "email": "w.a.romero@hotmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -418,7 +419,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "smsqtadosol@hotmail.com"
   }
  ],
  "lidos": [
@@ -458,5 +460,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/412110/f8f77a80e887cbca855e6db2c390a67e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:52"
+ "atualizado_em": "2026-12-24T07:31",
+ "ciclos_com_erro": []
 }

@@ -28,7 +28,8 @@
    "prefeito": "TIAGO MANOEL FERREIRA MICHELON",
    "data_consulta": "2023-02-22",
    "formato": "exercicio",
-   "data_registro": "2023-02-22"
+   "data_registro": "2023-02-22",
+   "email": "saude@vespasianocorrears.com.br"
   },
   {
    "documento": "RAG 2022",
@@ -198,7 +199,8 @@
    "prefeito": "TIAGO MANOEL FERREIRA MICHELON",
    "data_consulta": "2024-11-08",
    "formato": "exercicio",
-   "data_registro": "2024-11-08"
+   "data_registro": "2024-11-08",
+   "email": "contabil@vespasianocorrears.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -262,7 +264,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "fazenda@vespasianocorrears.com.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -374,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "fazenda@vespasianocorrears.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -474,5 +478,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432285/f9cfd170f1a23f7a3d75d1e7116aecab.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:10"
+ "atualizado_em": "2026-12-24T06:27",
+ "ciclos_com_erro": []
 }

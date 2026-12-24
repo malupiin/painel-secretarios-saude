@@ -236,7 +236,8 @@
    "prefeito": "LINDENBERG VIEIRA DA SILVA",
    "data_consulta": "2025-05-10",
    "formato": "exercicio",
-   "data_registro": "2025-05-10"
+   "data_registro": "2025-05-10",
+   "email": "contarltda@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -386,7 +387,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "raimundatrindaded@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -441,5 +443,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220890/ff5b1a7a34d6b7d7382b5f8b3f622eb4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:57"
+ "atualizado_em": "2026-12-24T08:44",
+ "ciclos_com_erro": []
 }

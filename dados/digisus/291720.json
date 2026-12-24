@@ -128,7 +128,8 @@
    "prefeito": "PHELLIPE RAMONN GON¿ALVES BRITO",
    "data_consulta": "2024-05-17",
    "formato": "exercicio",
-   "data_registro": "2024-05-17"
+   "data_registro": "2024-05-17",
+   "email": "pim_2002@msn.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -222,7 +223,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "pim_2002@msn.com"
   },
   {
    "documento": "RAG 2025",
@@ -264,7 +266,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "pim_2002@msn.com"
   }
  ],
  "lidos": [
@@ -295,5 +298,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291720/d0cfe686c9a9781b8f65dd1785c5fa4f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:13"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

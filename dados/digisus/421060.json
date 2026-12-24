@@ -68,7 +68,8 @@
    "prefeito": "ARMINDO SESAR TASSI",
    "data_consulta": "2023-09-12",
    "formato": "exercicio",
-   "data_registro": "2023-09-12"
+   "data_registro": "2023-09-12",
+   "email": "secsaude@massaranduba.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -178,7 +179,8 @@
    "prefeito": "ODENIR DERETTI",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "laisa@massaranduba.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -336,7 +338,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaude@massaranduba.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421060/ee7cd0ef3848f9aa57bba3084314f86f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:58"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

@@ -58,7 +58,8 @@
    "prefeito": "WEVERTON WILLIAN VIZENTIN",
    "data_consulta": "2023-03-06",
    "formato": "exercicio",
-   "data_registro": "2023-03-06"
+   "data_registro": "2023-03-06",
+   "email": "solangeazzolini@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -336,7 +337,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@campodotenente.pr.gov.br"
   }
  ],
  "lidos": [
@@ -373,5 +375,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410410/d336652afab1b6d16ac359019400f940.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:35"
+ "atualizado_em": "2026-12-24T07:01",
+ "ciclos_com_erro": []
 }

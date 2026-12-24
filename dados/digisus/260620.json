@@ -264,7 +264,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "sesau@goiana.pe.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -292,7 +293,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "fms.goiana@outlook.com"
   },
   {
    "documento": "RAG 2025",
@@ -334,7 +336,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "gabinete@goiana.pe.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -385,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260620/fc8ffe3a7aed670a0851581a77ffbe0d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:30"
+ "atualizado_em": "2026-12-24T07:42",
+ "ciclos_com_erro": []
 }

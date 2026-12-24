@@ -308,7 +308,8 @@
    "prefeito": "GILVANDER ALVES PEREIRA",
    "data_consulta": "2024-06-16",
    "formato": "exercicio",
-   "data_registro": "2024-06-16"
+   "data_registro": "2024-06-16",
+   "email": "administracao@crominia.go.gov.br"
   },
   {
    "documento": "2º RDQA 2024",
@@ -408,7 +409,8 @@
    "prefeito": "GILVANDER ALVES PEREIRA",
    "data_consulta": "2025-01-03",
    "formato": "exercicio",
-   "data_registro": "2025-01-03"
+   "data_registro": "2025-01-03",
+   "email": "saude@crominia.go.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -674,7 +676,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "reysedaluz@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -759,5 +762,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520650/f8e84836086326aa62e57e45d7a2f06f.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:58"
+ "atualizado_em": "2026-12-24T07:11",
+ "ciclos_com_erro": []
 }

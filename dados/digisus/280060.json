@@ -58,7 +58,8 @@
    "prefeito": "ALBERTO JORGE SANTOS MACEDO",
    "data_consulta": "2024-10-14",
    "formato": "exercicio",
-   "data_registro": "2024-10-14"
+   "data_registro": "2024-10-14",
+   "email": "saude@barradoscoqueiros.se.gov.br"
   },
   {
    "documento": "3º RDQA 2023",
@@ -138,7 +139,8 @@
    "prefeito": "ALBERTO JORGE SANTOS MACEDO",
    "data_consulta": "2025-04-27",
    "formato": "periodo",
-   "data_registro": "2025-04-27"
+   "data_registro": "2025-04-27",
+   "email": "ouvidoria@barradoscoqueiros.se.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabil2@catconsultoria.com.br"
   }
  ],
  "lidos": [
@@ -348,5 +351,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/280060/da5fa836dfc439642644ab61e1f12cec.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:37"
+ "atualizado_em": "2026-12-24T07:44",
+ "ciclos_com_erro": []
 }

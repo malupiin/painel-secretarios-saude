@@ -68,7 +68,8 @@
    "prefeito": "TITO PEREIRA FREITAS",
    "data_consulta": "2023-10-13",
    "formato": "exercicio",
-   "data_registro": "2023-10-13"
+   "data_registro": "2023-10-13",
+   "email": "gislainefjap@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "TITO PEREIRA FREITAS",
    "data_consulta": "2024-09-23",
    "formato": "exercicio",
-   "data_registro": "2024-09-23"
+   "data_registro": "2024-09-23",
+   "email": "cirurgiaseletivascapaoalto@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -284,7 +286,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "lili.tiago@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -390,5 +393,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420325/f852c72b6daa1ed8f211adebb20eaf78.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:01"
+ "atualizado_em": "2026-12-24T07:30",
+ "ciclos_com_erro": []
 }

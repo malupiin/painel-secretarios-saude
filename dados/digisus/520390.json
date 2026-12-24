@@ -148,7 +148,8 @@
    "prefeito": "ANDRÉ DE SOUSA CHAVES",
    "data_consulta": "2024-03-11",
    "formato": "exercicio",
-   "data_registro": "2024-03-11"
+   "data_registro": "2024-03-11",
+   "email": "rodrigohcr@hotmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -218,7 +219,8 @@
    "prefeito": "ANDRÉ DE SOUSA CHAVES",
    "data_consulta": "2025-04-16",
    "formato": "periodo",
-   "data_registro": "2025-04-16"
+   "data_registro": "2025-04-16",
+   "email": "rodrigohcr@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -346,7 +348,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "prefeito@buritialegre.go.gov.br"
   },
   {
    "documento": "1º RDQA 2026",
@@ -374,7 +377,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeito@buritialegre.go.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +433,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520390/ef71830cce688915c8a130f132c80cb7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:34"
+ "atualizado_em": "2026-12-24T06:23",
+ "ciclos_com_erro": []
 }

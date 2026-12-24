@@ -128,7 +128,8 @@
    "prefeito": "DAVID DE SOUZA CAVALCANTI",
    "data_consulta": "2025-02-22",
    "formato": "periodo",
-   "data_registro": "2025-02-22"
+   "data_registro": "2025-02-22",
+   "email": "flaviosouza@gloria.ba.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saudegloriaba@gloria.ba.gov.br"
   }
  ],
  "lidos": [
@@ -315,5 +317,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/291140/fea73ec0072ceed2da1743ffd5ad25fe.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:58"
+ "atualizado_em": "2026-12-24T07:46",
+ "ciclos_com_erro": []
 }

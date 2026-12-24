@@ -18,7 +18,8 @@
    "prefeito": "RUBENS FRANCISCO LOPES",
    "data_consulta": "2023-08-28",
    "formato": "exercicio",
-   "data_registro": "2023-08-28"
+   "data_registro": "2023-08-28",
+   "email": "saudevilaboa@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -58,7 +59,8 @@
    "prefeito": "RUBENS FRANCISCO LOPES",
    "data_consulta": "2024-04-09",
    "formato": "exercicio",
-   "data_registro": "2024-04-09"
+   "data_registro": "2024-04-09",
+   "email": "saudevilaboa@gmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -220,7 +222,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "saudefn2020@gmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -262,5 +265,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522220/eae9c6958a5c812475a8cc86f86edad9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:25"
+ "atualizado_em": "2026-12-24T06:18",
+ "ciclos_com_erro": []
 }

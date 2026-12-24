@@ -186,7 +186,8 @@
    "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
    "data_consulta": "2025-05-25",
    "formato": "periodo",
-   "data_registro": "2025-05-25"
+   "data_registro": "2025-05-25",
+   "email": "santeiro_7@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -216,7 +217,8 @@
    "prefeito": "FABIO MARCOS PEREIRA DE FARIA",
    "data_consulta": "2025-05-25",
    "formato": "periodo",
-   "data_registro": "2025-05-25"
+   "data_registro": "2025-05-25",
+   "email": "smscanarana@gmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -354,7 +356,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@canarana.mt.gov.br"
   }
  ],
  "lidos": [
@@ -392,5 +395,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510270/f8f15863872f72d7d9d7f5c279888d85.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:43"
+ "atualizado_em": "2026-12-24T06:25",
+ "ciclos_com_erro": []
 }

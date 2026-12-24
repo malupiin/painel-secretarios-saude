@@ -178,7 +178,8 @@
    "prefeito": "ISABEL CORETE JONER CORNELIUS",
    "data_consulta": "2025-01-27",
    "formato": "exercicio",
-   "data_registro": "2025-01-27"
+   "data_registro": "2025-01-27",
+   "email": "saude@saopedrodaserra.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -316,7 +317,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade3@saopedrodaserra.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -366,5 +368,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431935/fdc26411ebed3e793e52b18317fca3fd.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:18"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

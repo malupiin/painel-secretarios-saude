@@ -28,7 +28,8 @@
    "prefeito": "JOSU¿ MENDES DA SILVA",
    "data_consulta": "2023-04-06",
    "formato": "exercicio",
-   "data_registro": "2023-04-06"
+   "data_registro": "2023-04-06",
+   "email": "scheyla.mgmota@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -198,7 +199,8 @@
    "prefeito": "JOSU¿ MENDES DA SILVA",
    "data_consulta": "2024-08-12",
    "formato": "exercicio",
-   "data_registro": "2024-08-12"
+   "data_registro": "2024-08-12",
+   "email": "gheiziannef_nutri@hotmail.com"
   },
   {
    "documento": "1º RDQA 2024",
@@ -209,6 +211,36 @@
    "data_consulta": "2024-08-12",
    "formato": "exercicio",
    "data_registro": "2024-08-12"
+  },
+  {
+   "documento": "2º RDQA 2024",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/f4eeae09f18b28935d1c4647efbbf5a4.pdf",
+   "secretario": "PRISCYLLA WANESSA DE MELO SILVA",
+   "prefeito": "JOSU¿ MENDES DA SILVA",
+   "email": "priscyllawanessamsilva@outlook.com",
+   "data_consulta": "2026-12-07",
+   "formato": "periodo",
+   "data_registro": "2024-08-31",
+   "periodo_ref": [
+    "2024-05-01",
+    "2024-08-31"
+   ]
+  },
+  {
+   "documento": "3º RDQA 2024",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/0a755278eeeeb41fe80091a096bb94e7.pdf",
+   "secretario": "PRISCYLLA WANESSA DE MELO SILVA",
+   "prefeito": "JOSU¿ MENDES DA SILVA",
+   "email": "priscyllawanessamsilva@outlook.com",
+   "data_consulta": "2026-12-07",
+   "formato": "periodo",
+   "data_registro": "2024-12-31",
+   "periodo_ref": [
+    "2024-09-01",
+    "2024-12-31"
+   ]
   },
   {
    "documento": "RAG 2024",
@@ -410,6 +442,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260030/f5ca274a35f36e009aace7fc90277dda.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rag/260030/f9d5acd1a8445ac09af4ab50ae7e3010.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/094562db6ca85b58dc5616e6d21ce26d.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/0a755278eeeeb41fe80091a096bb94e7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/1144b081ac909636664b14328af70d16.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/12ff18fff797572ac2958b148835b36d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/15c84400d866c2d5b29afb89f7479717.pdf",
@@ -434,8 +467,10 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/c2af24296b8192a9bde9611c0bccbf40.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/e2fd780d77527207a41fe90e61277796.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/e5c794e7cc9a678e6f88f65001a9d562.pdf",
-  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/ea18c260a49176dc2072136aeeef3d01.pdf"
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/ea18c260a49176dc2072136aeeef3d01.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260030/f4eeae09f18b28935d1c4647efbbf5a4.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:21"
+ "atualizado_em": "2026-12-24T07:48",
+ "ciclos_com_erro": []
 }

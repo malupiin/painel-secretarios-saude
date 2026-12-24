@@ -78,7 +78,8 @@
    "prefeito": "CULESTINO KIARA",
    "data_consulta": "2024-08-13",
    "formato": "periodo",
-   "data_registro": "2024-08-13"
+   "data_registro": "2024-08-13",
+   "email": "sarahgabi9@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -202,7 +203,8 @@
    "periodo_ref": [
     "2024-09-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "secretaria.saude@cafelandia.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -314,7 +316,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gestorsaude@cafelandia.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -363,5 +366,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410345/e7eff3fd0f5b1dbd42d92b38aee8522a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:12"
+ "atualizado_em": "2026-12-24T08:20",
+ "ciclos_com_erro": []
 }

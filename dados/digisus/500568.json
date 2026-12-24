@@ -393,6 +393,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-23",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/54154db92f88e529b175116102ac378a.pdf",
+   "secretario": "FABIO ROBERTO DIAS DONA",
+   "prefeito": "ROSARIA DE FATIMA IVANTES LUCCA ANDRADE",
+   "email": "saudemn@hotmail.com",
+   "data_consulta": "2026-05-05",
+   "formato": "periodo",
+   "data_registro": "2026-05-05",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -414,6 +429,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/21eef3f7b173c52b9d66566d0b8cf734.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/3a6c8cc0be14fca5cd4a5f100e0fde6d.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/45112eb60fb939de55c2744b2325d388.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/54154db92f88e529b175116102ac378a.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/558bf11309a70d501279a3eced5ed242.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/6e56b591257aa32332d090808226646c.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/79f6a42b031182292d46b0ca0a55a91b.pdf",
@@ -433,5 +449,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500568/e54b73b88819eac24d2d753603ff4bb8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:06"
+ "atualizado_em": "2026-12-24T06:32",
+ "ciclos_com_erro": []
 }

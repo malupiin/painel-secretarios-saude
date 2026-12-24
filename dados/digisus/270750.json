@@ -108,7 +108,8 @@
    "prefeito": "ALDO ENIO BORGES",
    "data_consulta": "2024-08-16",
    "formato": "exercicio",
-   "data_registro": "2024-08-16"
+   "data_registro": "2024-08-16",
+   "email": "lg_assessoriacontabil@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -168,7 +169,8 @@
    "prefeito": "ALDO ENIO BORGES",
    "data_consulta": "2025-02-07",
    "formato": "periodo",
-   "data_registro": "2025-02-07"
+   "data_registro": "2025-02-07",
+   "email": "prefeituraportorealdocolegio@gmail.com"
   },
   {
    "documento": "1º RDQA 2025",
@@ -238,7 +240,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "contabilidaderesulte@gmail.com"
   }
  ],
  "lidos": [
@@ -266,5 +269,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270750/e707ea7b3a50a1881e4331b3a3096101.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:16"
+ "atualizado_em": "2026-12-24T06:53",
+ "ciclos_com_erro": []
 }

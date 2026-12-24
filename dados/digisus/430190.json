@@ -208,7 +208,8 @@
    "prefeito": "JAIR MACHADO",
    "data_consulta": "2025-02-25",
    "formato": "exercicio",
-   "data_registro": "2025-02-25"
+   "data_registro": "2025-02-25",
+   "email": "saude@barradoribeiro.rs.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -360,7 +361,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "kellin@barradoribeiro.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -414,5 +416,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430190/f234f48505ec3b9ae44bb6ad37df4c76.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:53"
+ "atualizado_em": "2026-12-24T07:22",
+ "ciclos_com_erro": []
 }

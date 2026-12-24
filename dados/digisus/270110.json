@@ -258,7 +258,8 @@
    "prefeito": "RAIMUNDO JOS¿ DE FREITAS LOPES",
    "data_consulta": "2025-04-01",
    "formato": "exercicio",
-   "data_registro": "2025-04-01"
+   "data_registro": "2025-04-01",
+   "email": "saude@branquinha.al.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -498,7 +499,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@branquinha.al.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -565,5 +567,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/270110/fd5d6e72aaf56053271e44aa6088c3e1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:17"
+ "atualizado_em": "2026-12-24T07:47",
+ "ciclos_com_erro": []
 }

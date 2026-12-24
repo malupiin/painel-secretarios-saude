@@ -58,7 +58,8 @@
    "prefeito": "TAUILLO TEZELLI",
    "data_consulta": "2023-07-11",
    "formato": "exercicio",
-   "data_registro": "2023-07-11"
+   "data_registro": "2023-07-11",
+   "email": "financeirosaudecm@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -337,6 +338,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-21",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/b32a486db5b6c7a05c2f3c69e82df461.pdf",
+   "secretario": "CAMILA KRAVICZ CORCHAK",
+   "prefeito": "JOAO DOUGLAS FABRICIO",
+   "email": "diretoria.sesaucm@gmail.com",
+   "data_consulta": "2026-12-08",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -366,6 +382,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/92b30822a0086096835c218a90deb18f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/9e452efba4288352ae0d312cb83703bd.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/afd362fb12101a4758c229d7c30f505c.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/b32a486db5b6c7a05c2f3c69e82df461.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/b55c0a5857bff38f4c920be6984621a2.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/d3d09ebcf1435646120ad4bcdf514b91.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/e4c73c6b3c6f175b47bf9e2da04ef8a2.pdf",
@@ -373,5 +390,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410430/eb290239e50c2a1cc2f7af057e60bc00.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:34"
+ "atualizado_em": "2026-12-24T07:34",
+ "ciclos_com_erro": []
 }

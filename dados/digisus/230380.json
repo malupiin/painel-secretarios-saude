@@ -178,7 +178,8 @@
    "prefeito": "JO¿O BATISTA DINIZ",
    "data_consulta": "2025-01-15",
    "formato": "exercicio",
-   "data_registro": "2025-01-15"
+   "data_registro": "2025-01-15",
+   "email": "normaenf33@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -220,7 +221,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "fw.fernandes@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -305,6 +307,21 @@
     "2026-01-01",
     "2026-04-30"
    ]
+  },
+  {
+   "documento": "1º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/c8edf4fe4f3bd35f6c7d6bc8b68b77d9.pdf",
+   "secretario": "MARIA MARCLEIDE DO NASCIMENTO",
+   "prefeito": "FRANCISCO NILSON ALVES DINIZ",
+   "email": "mariamariamarcleide@gmail.com",
+   "data_consulta": "2026-11-26",
+   "formato": "periodo",
+   "data_registro": "2026-04-30",
+   "periodo_ref": [
+    "2026-01-01",
+    "2026-04-30"
+   ]
   }
  ],
  "lidos": [
@@ -331,11 +348,13 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/b5287a4fbf861107c476a9b1ec6c8e52.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/bb7bf18becdec22921fe51ecdbfb65a0.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/c7a88bc55010921cca66308075435a36.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/c8edf4fe4f3bd35f6c7d6bc8b68b77d9.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/db46ef7ec76840573b89002a1672c5c5.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/ddab9365895ce181acf4ddddb6552afb.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/df0479b23179a7b7e1d4d5a1c9c72811.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/230380/fc411a5d76ecb9d5631c8402756130e7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:56"
+ "atualizado_em": "2026-12-24T08:43",
+ "ciclos_com_erro": []
 }

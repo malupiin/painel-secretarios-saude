@@ -198,7 +198,8 @@
    "prefeito": "MICHEL ANGELO BOMTEMPO",
    "data_consulta": "2024-12-03",
    "formato": "exercicio",
-   "data_registro": "2024-12-03"
+   "data_registro": "2024-12-03",
+   "email": "saude@saude.pr.gov.br"
   },
   {
    "documento": "3º RDQA 2024",
@@ -250,7 +251,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-08-31"
-   ]
+   ],
+   "email": "saude@assai.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@assai.pr.gov.br"
   }
  ],
  "lidos": [
@@ -385,5 +388,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410190/e9c95415ed4d15af6dec6df54b4f1fc7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:26"
+ "atualizado_em": "2026-12-24T08:21",
+ "ciclos_com_erro": []
 }

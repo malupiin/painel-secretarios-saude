@@ -118,7 +118,8 @@
    "prefeito": "GLAUBER BURTET",
    "data_consulta": "2023-09-11",
    "formato": "exercicio",
-   "data_registro": "2023-09-11"
+   "data_registro": "2023-09-11",
+   "email": "projetos@caxambudosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -168,7 +169,8 @@
    "prefeito": "GLAUBER BURTET",
    "data_consulta": "2024-09-16",
    "formato": "exercicio",
-   "data_registro": "2024-09-16"
+   "data_registro": "2024-09-16",
+   "email": "contabil@caxambudosul.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -208,7 +210,8 @@
    "prefeito": "GLAUBER BURTET",
    "data_consulta": "2025-03-25",
    "formato": "exercicio",
-   "data_registro": "2025-03-25"
+   "data_registro": "2025-03-25",
+   "email": "contabil2@caxambudosul.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -334,7 +337,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabil2@caxambudosul.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -387,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420410/d540de4f19b1b04944c65341d0512622.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:17"
+ "atualizado_em": "2026-12-24T07:23",
+ "ciclos_com_erro": []
 }

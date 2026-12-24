@@ -28,7 +28,8 @@
    "prefeito": "JOS¿ PAULO PALEARI",
    "data_consulta": "2022-09-12",
    "formato": "exercicio",
-   "data_registro": "2022-09-12"
+   "data_registro": "2022-09-12",
+   "email": "enfpatricia_mm@hotmail.com"
   },
   {
    "documento": "1º RDQA 2022",
@@ -228,7 +229,8 @@
    "prefeito": "JOS¿ PAULO PALEARI",
    "data_consulta": "2025-02-05",
    "formato": "exercicio",
-   "data_registro": "2025-02-05"
+   "data_registro": "2025-02-05",
+   "email": "ampaline@hotmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -434,7 +436,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "edallafranco@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -493,5 +496,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/500600/fea280baae6e52459c50363a55c23d87.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:58"
+ "atualizado_em": "2026-12-24T07:14",
+ "ciclos_com_erro": []
 }

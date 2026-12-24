@@ -258,7 +258,8 @@
    "prefeito": "ROGÉRIO JOSÉ FRIGO",
    "data_consulta": "2025-03-19",
    "formato": "exercicio",
-   "data_registro": "2025-03-19"
+   "data_registro": "2025-03-19",
+   "email": "cesarpasetto@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -372,7 +373,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "sec_saude@novaveneza.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -428,5 +430,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421160/f49a76f368c8209108f29ae0f064bffe.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:41"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

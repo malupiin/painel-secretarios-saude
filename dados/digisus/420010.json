@@ -158,7 +158,8 @@
    "prefeito": "NERCI SANTIN",
    "data_consulta": "2024-05-18",
    "formato": "exercicio",
-   "data_registro": "2024-05-18"
+   "data_registro": "2024-05-18",
+   "email": "saude@abelardoluz.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -374,7 +375,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudealmoxarifado@abelardoluz.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -429,5 +431,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420010/f7a5989b064c26299bc2c726647eed7a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:29"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

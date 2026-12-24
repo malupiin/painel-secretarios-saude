@@ -298,7 +298,8 @@
    "prefeito": "VELTON VICENTE HAHN",
    "data_consulta": "2025-02-14",
    "formato": "exercicio",
-   "data_registro": "2025-02-14"
+   "data_registro": "2025-02-14",
+   "email": "abonoldi@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -514,7 +515,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pontao.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -583,5 +585,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431477/fad5ff73ee3443be771c5362dfd8389d.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:32"
+ "atualizado_em": "2026-12-24T06:35",
+ "ciclos_com_erro": []
 }

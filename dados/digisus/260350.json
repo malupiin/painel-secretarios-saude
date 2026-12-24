@@ -168,7 +168,8 @@
    "prefeito": "GIORGE DO CARMO BEZERRA",
    "data_consulta": "2025-02-17",
    "formato": "exercicio",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "jcconsultoria1@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -344,7 +345,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secsaudecamocimsf@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -396,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/260350/eeeb7b29fa8d4018c8c4138a3d2884ca.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:26"
+ "atualizado_em": "2026-12-24T08:23",
+ "ciclos_com_erro": []
 }

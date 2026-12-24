@@ -168,7 +168,8 @@
    "prefeito": "GUSTAVO HERTER TERRA",
    "data_consulta": "2025-02-05",
    "formato": "exercicio",
-   "data_registro": "2025-02-05"
+   "data_registro": "2025-02-05",
+   "email": "vinicios.nagera@tupancireta.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -230,7 +231,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "ramonny.thones@tupancireta.rs.gov.br"
   }
  ],
  "lidos": [
@@ -258,5 +260,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432220/e8948585c43c59ea745a949275a0478b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:14"
+ "atualizado_em": "2026-12-24T06:34",
+ "ciclos_com_erro": []
 }

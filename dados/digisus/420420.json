@@ -68,7 +68,8 @@
    "prefeito": "JO¿O RODRIGUES",
    "data_consulta": "2023-03-29",
    "formato": "exercicio",
-   "data_registro": "2023-03-29"
+   "data_registro": "2023-03-29",
+   "email": "secretariosaude@chapeco.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariosaude@chapeco.sc.gov.br"
   },
   {
    "documento": "3º RDQA 2025",
@@ -433,6 +435,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-22",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/605ecd908219758dfc8cdb84c545ac8f.pdf",
+   "secretario": "JOAO LENZ NETO",
+   "prefeito": "VALMOR JUNIOR SCOLARI",
+   "email": "atsaude@chapeco.sc.gov.br",
+   "data_consulta": "2026-09-17",
+   "formato": "periodo",
+   "data_registro": "2026-08-31",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -455,6 +472,7 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/3234151cac47b0ded1f81ebc4dc4f749.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/38cd336b4baf20d5c91d310a823de0b7.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/41e1210bf013f11c28841d062e84df58.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/605ecd908219758dfc8cdb84c545ac8f.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/620098cf035551b100fcc233f91bbbc6.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/6951ceac25f2aa69d6c8ab48b98b169b.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/70c6de0cf6358109d2de69509e505da5.pdf",
@@ -477,5 +495,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420420/fe0fb246ff26e6f672a3b35029c260b1.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:22"
+ "atualizado_em": "2026-12-24T06:49",
+ "ciclos_com_erro": []
 }

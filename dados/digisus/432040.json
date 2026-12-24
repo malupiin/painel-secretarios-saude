@@ -18,7 +18,8 @@
    "prefeito": "VALDIR BIANCHET",
    "data_consulta": "2022-09-13",
    "formato": "periodo",
-   "data_registro": "2022-09-13"
+   "data_registro": "2022-09-13",
+   "email": "secretariosaude@serafinacorrea.rs.gov.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -268,7 +269,8 @@
    "prefeito": "VALDIR BIANCHET",
    "data_consulta": "2024-05-15",
    "formato": "exercicio",
-   "data_registro": "2024-05-15"
+   "data_registro": "2024-05-15",
+   "email": "saude@serafinacorrea.rs.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -568,7 +570,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "enfermagem@serafinacorrea.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -642,5 +645,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/432040/fa5fc77f3bbd71491eaa8b1ce28a466e.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:04"
+ "atualizado_em": "2026-12-24T06:28",
+ "ciclos_com_erro": []
 }

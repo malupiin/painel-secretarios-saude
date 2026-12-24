@@ -148,7 +148,8 @@
    "prefeito": "DOUGLAS FONTANA",
    "data_consulta": "2025-03-11",
    "formato": "exercicio",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "sms@espumoso.com.br"
   },
   {
    "documento": "RAG 2024",
@@ -284,7 +285,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "empenho.espumoso@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -330,5 +332,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430750/f3258508f5672c8c244237eba898d874.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:54"
+ "atualizado_em": "2026-12-24T06:38",
+ "ciclos_com_erro": []
 }

@@ -138,7 +138,8 @@
    "prefeito": "LUZIA NUNES BRANDAO",
    "data_consulta": "2024-11-01",
    "formato": "exercicio",
-   "data_registro": "2024-11-01"
+   "data_registro": "2024-11-01",
+   "email": "secretariasauderc1@gmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -148,7 +149,8 @@
    "prefeito": "LUZIA NUNES BRANDAO",
    "data_consulta": "2024-11-01",
    "formato": "exercicio",
-   "data_registro": "2024-11-01"
+   "data_registro": "2024-11-01",
+   "email": "secretariasaude1@gmail.com"
   },
   {
    "documento": "RAG 2023",
@@ -238,7 +240,8 @@
    "prefeito": "LUZIA NUNES BRANDAO",
    "data_consulta": "2025-02-11",
    "formato": "exercicio",
-   "data_registro": "2025-02-11"
+   "data_registro": "2025-02-11",
+   "email": "marlysantos5@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -332,7 +335,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "marlysantos5@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -388,7 +392,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "marlysantos5@hotmail.com"
   }
  ],
  "lidos": [
@@ -431,5 +436,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510718/fd3c62add0ca5c1ca39736dc00204dd7.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T01:31"
+ "atualizado_em": "2026-12-24T08:00",
+ "ciclos_com_erro": []
 }

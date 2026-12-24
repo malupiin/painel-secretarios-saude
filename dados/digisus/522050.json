@@ -278,7 +278,8 @@
    "prefeito": "TARCIO DUTRA",
    "data_consulta": "2025-03-13",
    "formato": "exercicio",
-   "data_registro": "2025-03-13"
+   "data_registro": "2025-03-13",
+   "email": "nucleolemesdafranca@gmail.com"
   },
   {
    "documento": "3º RDQA 2024",
@@ -350,7 +351,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "nucleolemesdafranca@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -462,7 +464,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretariasaudeserra@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -525,5 +528,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/522050/fc34d1aeb4bfb8b4517e16e575083992.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-16T23:27"
+ "atualizado_em": "2026-12-24T07:06",
+ "ciclos_com_erro": []
 }

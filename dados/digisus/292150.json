@@ -38,7 +38,8 @@
    "prefeito": "SILVANIA SILVA MATOS",
    "data_consulta": "2023-06-07",
    "formato": "exercicio",
-   "data_registro": "2023-06-07"
+   "data_registro": "2023-06-07",
+   "email": "imay_2703@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -218,7 +219,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "secretariadesaudemontesanto@gmail.com"
   },
   {
    "documento": "3º RDQA 2025",
@@ -289,5 +291,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292150/dd73ceb18004c60b19bdb19e19d017cb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T08:16"
+ "atualizado_em": "2026-12-24T08:37",
+ "ciclos_com_erro": []
 }

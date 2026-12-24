@@ -88,7 +88,8 @@
    "prefeito": "MOACYR BATISTA DE SOUZA LEITE JUNIOR",
    "data_consulta": "2024-05-08",
    "formato": "exercicio",
-   "data_registro": "2024-05-08"
+   "data_registro": "2024-05-08",
+   "email": "betoitn@hotmail.com"
   },
   {
    "documento": "1º RDQA 2023",
@@ -280,7 +281,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "betoitn@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "allanadantasmorais@gmail.com"
   },
   {
    "documento": "1º RDQA 2026",
@@ -433,5 +436,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293270/fba96ce52d77013ae804dbab77008e60.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:24"
+ "atualizado_em": "2026-12-24T07:40",
+ "ciclos_com_erro": []
 }

@@ -8,7 +8,8 @@
    "prefeito": "ERCIO KRIEK",
    "data_consulta": "2022-08-09",
    "formato": "exercicio",
-   "data_registro": "2022-08-09"
+   "data_registro": "2022-08-09",
+   "email": "rafael.ramthun@pomerode.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -258,7 +259,8 @@
    "prefeito": "ERCIO KRIEK",
    "data_consulta": "2025-06-20",
    "formato": "periodo",
-   "data_registro": "2025-06-20"
+   "data_registro": "2025-06-20",
+   "email": "saude@pomerode.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -342,7 +344,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pomerode.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -395,5 +398,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421320/f34ae88cf33ad33aa332bad03ea8ec76.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:52"
+ "atualizado_em": "2026-12-24T08:09",
+ "ciclos_com_erro": []
 }

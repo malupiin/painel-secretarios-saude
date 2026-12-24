@@ -208,7 +208,8 @@
    "prefeito": "DORIVAL RIBEIRO DOS SANTOS",
    "data_consulta": "2025-02-19",
    "formato": "exercicio",
-   "data_registro": "2025-02-19"
+   "data_registro": "2025-02-19",
+   "email": "ronaldotributacao@catanduvas.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -276,7 +277,8 @@
    "periodo_ref": [
     "2025-09-01",
     "2025-12-31"
-   ]
+   ],
+   "email": "financeiro.saude@catanduvas.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -324,5 +326,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420400/fd90de86709e26bc19a8fddc4d0d3e98.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:19"
+ "atualizado_em": "2026-12-24T07:28",
+ "ciclos_com_erro": []
 }

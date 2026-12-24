@@ -48,7 +48,8 @@
    "prefeito": "NARLISON BORGES DE SALES",
    "data_consulta": "2023-11-09",
    "formato": "exercicio",
-   "data_registro": "2023-11-09"
+   "data_registro": "2023-11-09",
+   "email": "jessica@rencont.com.br"
   },
   {
    "documento": "3º RDQA 2022",
@@ -78,7 +79,8 @@
    "prefeito": "NARLISON BORGES DE SALES",
    "data_consulta": "2024-06-30",
    "formato": "exercicio",
-   "data_registro": "2024-06-30"
+   "data_registro": "2024-06-30",
+   "email": "sesau@catu.ba.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -378,7 +380,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jack_braz@hotmail.com"
   }
  ],
  "lidos": [
@@ -418,5 +421,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290750/f1c6e6b43cc3c7f8ae7c1e76e65d7fce.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T07:06"
+ "atualizado_em": "2026-12-24T08:34",
+ "ciclos_com_erro": []
 }

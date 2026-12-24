@@ -1,0 +1,48 @@
+{
+ "municipio": "Itatim",
+ "uf": "BA",
+ "ibge": "2916856",
+ "diarios": 931,
+ "primeiro_diario": "2024-01-03",
+ "ultimo_diario": "2026-12-21",
+ "periodos": [
+  {
+   "nome": "Maiane Silva dos Anjos",
+   "tipo": "Titular",
+   "primeira_assinatura": "2024-01-31",
+   "ultima_assinatura": "2026-12-16",
+   "n_publicacoes": 98,
+   "dias_com_assinatura": 42,
+   "url_primeira": "https://data.queridodiario.ok.org.br/2916856/2024-01-31/5ee0e77690eeeb8d61a2796a4ca72806b5ebab82.pdf",
+   "url_ultima": "https://data.queridodiario.ok.org.br/2916856/2026-12-16/b7dc78b79e5ce05ef8d03b27977b585a059ef624.pdf",
+   "data_entrada": "2024-01-31",
+   "data_saida": "2026-12-16",
+   "fonte_entrada": "Primeira assinatura encontrada",
+   "fonte_saida": "Última assinatura encontrada",
+   "observacao": "",
+   "ato_nomeacao": "",
+   "ato_nomeacao_url": "",
+   "ato_exoneracao": "",
+   "ato_exoneracao_url": "",
+   "em_cargo": true,
+   "trechos": [
+    {
+     "data": "2024-01-31",
+     "trecho": "iro de 2024. Atenciosamente, _________________________________ Maiane Silva dos Anjos Secretária Municipal de Saúde Decreto nº 007/2021 Quarta-fei",
+     "url": "https://data.queridodiario.ok.org.br/2916856/2024-01-31/5ee0e77690eeeb8d61a2796a4ca72806b5ebab82.pdf"
+    },
+    {
+     "data": "2026-12-16",
+     "trecho": "a, no uso de suas competências legais. ____________________________ Maiane Silva dos Anjos Secretária Municipal de Saúde Quarta-feira 16 de Dezembro de",
+     "url": "https://data.queridodiario.ok.org.br/2916856/2026-12-16/b7dc78b79e5ce05ef8d03b27977b585a059ef624.pdf"
+    }
+   ]
+  }
+ ],
+ "atos": [],
+ "consulta": {
+  "inicio": "2023-01-01",
+  "fim": "2026-12-24",
+  "gerado_em": "2026-12-24T07:16"
+ }
+}

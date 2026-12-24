@@ -188,7 +188,8 @@
    "periodo_ref": [
     "2024-08-01",
     "2024-12-31"
-   ]
+   ],
+   "email": "previattiterezinha@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -244,7 +245,8 @@
    "periodo_ref": [
     "2025-01-01",
     "2025-04-30"
-   ]
+   ],
+   "email": "saude@paraiso.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -384,7 +386,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@paraiso.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -436,5 +439,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/421223/eefcb98eacc0b1fa443f84b2dfe919f8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:58"
+ "atualizado_em": "2026-12-24T06:45",
+ "ciclos_com_erro": []
 }

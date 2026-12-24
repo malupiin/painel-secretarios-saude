@@ -8,7 +8,8 @@
    "prefeito": "CLAUDIOMIRO GAMST ROBINSON",
    "data_consulta": "2022-06-29",
    "formato": "exercicio",
-   "data_registro": "2022-06-29"
+   "data_registro": "2022-06-29",
+   "email": "saudesalto@hotmail.com"
   },
   {
    "documento": "3º RDQA 2022",
@@ -28,7 +29,8 @@
    "prefeito": "RONALDO OLIMPIO PEREIRA DE MORAES",
    "data_consulta": "2023-01-24",
    "formato": "exercicio",
-   "data_registro": "2023-01-24"
+   "data_registro": "2023-01-24",
+   "email": "saudesalto@hotmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -482,7 +484,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudesalto@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -547,5 +550,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431645/faa86213424c188c85301da1d3364224.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:39"
+ "atualizado_em": "2026-12-24T06:36",
+ "ciclos_com_erro": []
 }

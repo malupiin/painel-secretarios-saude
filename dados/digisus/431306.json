@@ -168,7 +168,8 @@
    "prefeito": "FLAVIO EMILIO JOST",
    "data_consulta": "2024-01-04",
    "formato": "exercicio",
-   "data_registro": "2024-01-04"
+   "data_registro": "2024-01-04",
+   "email": "secfazenda@novahartz.rs.gov.br"
   },
   {
    "documento": "RAG 2023",
@@ -394,7 +395,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secfazenda@novahartz.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -451,5 +453,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/431306/ffec41ccb98794dfb161b1927fed67eb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:24"
+ "atualizado_em": "2026-12-24T07:18",
+ "ciclos_com_erro": []
 }

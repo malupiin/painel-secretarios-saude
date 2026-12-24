@@ -8,7 +8,8 @@
    "prefeito": "ÉDILEN HENRIQUE XAVIER",
    "data_consulta": "2022-09-09",
    "formato": "exercicio",
-   "data_registro": "2022-09-09"
+   "data_registro": "2022-09-09",
+   "email": "saude@doutorcamargo.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -238,7 +239,8 @@
    "prefeito": "ÉDILEN HENRIQUE XAVIER",
    "data_consulta": "2024-11-22",
    "formato": "periodo",
-   "data_registro": "2024-11-22"
+   "data_registro": "2024-11-22",
+   "email": "saude@doutorcamargo.pr.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -258,7 +260,8 @@
    "prefeito": "DOUGLAS RIBEIRO DO PRADO",
    "data_consulta": "2025-02-18",
    "formato": "periodo",
-   "data_registro": "2025-02-18"
+   "data_registro": "2025-02-18",
+   "email": "saude@doutorcamargo.pr.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -338,7 +341,8 @@
    "prefeito": "DOUGLAS RIBEIRO DO PRADO",
    "data_consulta": "2025-06-17",
    "formato": "periodo",
-   "data_registro": "2025-06-17"
+   "data_registro": "2025-06-17",
+   "email": "saude@doutorcamargo.pr.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -390,7 +394,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@doutorcamargo.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -449,5 +454,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410730/f7ec0e075bb40901fa1d443207e71a1b.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:58"
+ "atualizado_em": "2026-12-24T07:37",
+ "ciclos_com_erro": []
 }

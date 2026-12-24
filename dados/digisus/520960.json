@@ -128,7 +128,8 @@
    "prefeito": "LUCIO PIRES DOS SANTOS",
    "data_consulta": "2025-03-07",
    "formato": "exercicio",
-   "data_registro": "2025-03-07"
+   "data_registro": "2025-03-07",
+   "email": "grayce_ciccontabilidade@hotmail.com"
   },
   {
    "documento": "RAG 2025",
@@ -256,7 +257,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "prefeituraheitorai@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -300,5 +302,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/520960/faeb082bde6b4a58f8906985a0ea1fc3.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:11"
+ "atualizado_em": "2026-12-24T07:03",
+ "ciclos_com_erro": []
 }

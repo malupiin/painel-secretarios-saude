@@ -28,7 +28,8 @@
    "prefeito": "KLEBER EDSON WAN-DALL",
    "data_consulta": "2023-03-29",
    "formato": "exercicio",
-   "data_registro": "2023-03-29"
+   "data_registro": "2023-03-29",
+   "email": "contabilidade.saude@gaspar.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2022",
@@ -88,7 +89,8 @@
    "prefeito": "KLEBER EDSON WAN-DALL",
    "data_consulta": "2024-06-08",
    "formato": "exercicio",
-   "data_registro": "2024-06-08"
+   "data_registro": "2024-06-08",
+   "email": "contabilidade.saude@agaspar.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -168,7 +170,8 @@
    "prefeito": "KLEBER EDSON WAN-DALL",
    "data_consulta": "2025-05-01",
    "formato": "exercicio",
-   "data_registro": "2025-05-01"
+   "data_registro": "2025-05-01",
+   "email": "contabilidade.saude@gaspar.sc.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -310,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "secretario.saude@gaspar.sc.gov.br"
   }
  ],
  "lidos": [
@@ -344,5 +348,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420590/ffdec30265cbe0f1ac8dab2fdfafcfff.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:35"
+ "atualizado_em": "2026-12-24T08:07",
+ "ciclos_com_erro": []
 }

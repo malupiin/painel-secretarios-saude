@@ -108,7 +108,8 @@
    "prefeito": "FABIO ROBERTO DOS SANTOS",
    "data_consulta": "2023-11-23",
    "formato": "exercicio",
-   "data_registro": "2023-11-23"
+   "data_registro": "2023-11-23",
+   "email": "saudenljuce@hotmail.com"
   },
   {
    "documento": "2º RDQA 2023",
@@ -346,7 +347,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude.raquelmufatto@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -399,5 +401,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/411705/fde35b017cf50cb59891ccd3589e24fb.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:16"
+ "atualizado_em": "2026-12-24T06:55",
+ "ciclos_com_erro": []
 }

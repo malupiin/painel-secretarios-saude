@@ -28,7 +28,8 @@
    "prefeito": "VALDELINO DE JESUS SANTOS",
    "data_consulta": "2023-02-12",
    "formato": "exercicio",
-   "data_registro": "2023-02-12"
+   "data_registro": "2023-02-12",
+   "email": "maylamoraes.m.m@gmail.com"
   },
   {
    "documento": "RAG 2022",
@@ -338,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "tatyanesousaalmeida@gmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292940/f920e36d3d898194b0dac635c39fb2e9.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:31"
+ "atualizado_em": "2026-12-24T07:39",
+ "ciclos_com_erro": []
 }

@@ -116,7 +116,8 @@
    "prefeito": "LUIS DE SOUSA RIBEIRO JUNIOR",
    "data_consulta": "2025-06-16",
    "formato": "exercicio",
-   "data_registro": "2025-06-16"
+   "data_registro": "2025-06-16",
+   "email": "liasbribeiro.lr@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -312,7 +313,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilizesimples@hotmail.com"
   }
  ],
  "lidos": [
@@ -345,5 +347,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/220980/fdf6a5bf7bf58dc8b574592040ec7102.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T06:55"
+ "atualizado_em": "2026-12-24T08:32",
+ "ciclos_com_erro": []
 }

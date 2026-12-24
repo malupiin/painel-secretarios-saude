@@ -198,7 +198,8 @@
    "prefeito": "JAMIS SILVA BOLANDIN",
    "data_consulta": "2025-03-11",
    "formato": "exercicio",
-   "data_registro": "2025-03-11"
+   "data_registro": "2025-03-11",
+   "email": "fazenda@saojosedosquatromarcos.mt.gov.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -352,7 +353,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "wander4m@gmail.com"
   }
  ],
  "lidos": [
@@ -389,5 +391,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510710/e6f867f8dc776f646ec9a8e0bed4db33.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:36"
+ "atualizado_em": "2026-12-24T07:11",
+ "ciclos_com_erro": []
 }

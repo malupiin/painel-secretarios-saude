@@ -68,7 +68,8 @@
    "prefeito": "ALDIR ZANELLA DA SILVA",
    "data_consulta": "2023-10-09",
    "formato": "exercicio",
-   "data_registro": "2023-10-09"
+   "data_registro": "2023-10-09",
+   "email": "saude@pbarracao.com.br"
   },
   {
    "documento": "2º RDQA 2023",
@@ -198,7 +199,8 @@
    "prefeito": "ALDIR ZANELLA DA SILVA",
    "data_consulta": "2025-06-23",
    "formato": "exercicio",
-   "data_registro": "2025-06-23"
+   "data_registro": "2025-06-23",
+   "email": "saude@pbarracao.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -348,7 +350,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@pbarracao.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -400,5 +403,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430180/ff3dec01a1b55ae9dd00f0c1623ff0c8.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:31"
+ "atualizado_em": "2026-12-24T06:43",
+ "ciclos_com_erro": []
 }

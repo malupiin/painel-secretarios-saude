@@ -8,7 +8,8 @@
    "prefeito": "UDO DOHLER",
    "data_consulta": "2022-05-30",
    "formato": "exercicio",
-   "data_registro": "2022-05-30"
+   "data_registro": "2022-05-30",
+   "email": "drigues.rs@gmail.com"
   },
   {
    "documento": "2º RDQA 2022",
@@ -68,7 +69,8 @@
    "prefeito": "ADRIANO BORNSCHEIN SILVA",
    "data_consulta": "2023-05-30",
    "formato": "exercicio",
-   "data_registro": "2023-05-30"
+   "data_registro": "2023-05-30",
+   "email": "andrei.kolaceke@joinville.sc.gov.br"
   },
   {
    "documento": "1º RDQA 2023",
@@ -178,7 +180,8 @@
    "prefeito": "ADRIANO BORNSCHEIN SILVA",
    "data_consulta": "2024-09-20",
    "formato": "exercicio",
-   "data_registro": "2024-09-20"
+   "data_registro": "2024-09-20",
+   "email": "taniaeberhardt@gmail.com"
   },
   {
    "documento": "2º RDQA 2024",
@@ -302,7 +305,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "rodrigo.andrioli@joinville.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -372,7 +376,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "gabinete.saude@joinville.sc.gov.br"
   }
  ],
  "lidos": [
@@ -413,5 +418,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420910/fc228d70cba236e1976799aeee3ec773.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:46"
+ "atualizado_em": "2026-12-24T08:12",
+ "ciclos_com_erro": []
 }

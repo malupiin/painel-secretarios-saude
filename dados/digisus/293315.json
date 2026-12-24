@@ -238,7 +238,8 @@
    "prefeito": "JOÃO HEBERT ARAÚJO DA SILVA",
    "data_consulta": "2024-10-31",
    "formato": "periodo",
-   "data_registro": "2024-10-31"
+   "data_registro": "2024-10-31",
+   "email": "vncontroleinterno@gmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -402,7 +403,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "loroterra@hotmail.com"
   },
   {
    "documento": "2º RDQA 2026",
@@ -459,5 +461,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/293315/ef441e80f3bd5dc47df4eeef7d9f5365.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:04"
+ "atualizado_em": "2026-12-24T07:36",
+ "ciclos_com_erro": []
 }

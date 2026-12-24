@@ -178,7 +178,8 @@
    "prefeito": "VANDECIR DORIGON",
    "data_consulta": "2024-11-26",
    "formato": "exercicio",
-   "data_registro": "2024-11-26"
+   "data_registro": "2024-11-26",
+   "email": "saude@guaraciaba.sc.gov.br"
   },
   {
    "documento": "RAG 2025",
@@ -228,7 +229,8 @@
    "prefeito": "VANDECIR DORIGON",
    "data_consulta": "2025-03-05",
    "formato": "exercicio",
-   "data_registro": "2025-03-05"
+   "data_registro": "2025-03-05",
+   "email": "geodiesel@yahoo.com.br"
   },
   {
    "documento": "1º RDQA 2025",
@@ -238,7 +240,8 @@
    "prefeito": "DOMINGOS MARCON",
    "data_consulta": "2025-06-26",
    "formato": "periodo",
-   "data_registro": "2025-06-26"
+   "data_registro": "2025-06-26",
+   "email": "saudegestao@guaraciaba.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -336,7 +339,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saudegestao@guaraciaba.sc.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -388,5 +392,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/420640/f70bff7df06ca2c4147cfac474313f39.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T03:53"
+ "atualizado_em": "2026-12-24T07:29",
+ "ciclos_com_erro": []
 }

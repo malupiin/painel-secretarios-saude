@@ -278,7 +278,8 @@
    "prefeito": "JOSIMAR MARQUES BARBOSA",
    "data_consulta": "2025-01-09",
    "formato": "periodo",
-   "data_registro": "2025-01-09"
+   "data_registro": "2025-01-09",
+   "email": "ely_sal@hotmail.com"
   },
   {
    "documento": "2º RDQA 2025",
@@ -348,7 +349,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "administrativo.saude@paranatinga.mt.gov"
   },
   {
    "documento": "2º RDQA 2026",
@@ -417,5 +419,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/510630/eaa19fc93e2237fb0538a6e4e395c9f0.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T00:25"
+ "atualizado_em": "2026-12-24T07:10",
+ "ciclos_com_erro": []
 }

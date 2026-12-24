@@ -8,7 +8,8 @@
    "prefeito": "ELMO ANASTACIO DULLIUS",
    "data_consulta": "2023-01-30",
    "formato": "exercicio",
-   "data_registro": "2023-01-30"
+   "data_registro": "2023-01-30",
+   "email": "saude@alecrim.rs.gov.br"
   },
   {
    "documento": "RAG 2022",
@@ -188,7 +189,8 @@
    "prefeito": "ELMO ANASTACIO DULLIUS",
    "data_consulta": "2025-02-27",
    "formato": "exercicio",
-   "data_registro": "2025-02-27"
+   "data_registro": "2025-02-27",
+   "email": "saude@alecrim.rs.gov.br"
   },
   {
    "documento": "RAG 2024",
@@ -358,7 +360,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "jorge@assisnet.com.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -411,5 +414,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430030/fd7d3168a7b9153bd81cfcbfa9459d79.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:09"
+ "atualizado_em": "2026-12-24T06:32",
+ "ciclos_com_erro": []
 }

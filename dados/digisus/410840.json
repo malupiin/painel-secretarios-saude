@@ -188,7 +188,8 @@
    "prefeito": "CLEBER FONTANA",
    "data_consulta": "2025-04-23",
    "formato": "exercicio",
-   "data_registro": "2025-04-23"
+   "data_registro": "2025-04-23",
+   "email": "manoelbrezolin@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -242,7 +243,8 @@
    "periodo_ref": [
     "2025-05-01",
     "2025-07-31"
-   ]
+   ],
+   "email": "contabilidade@franciscobeltrao.pr.gov.br"
   },
   {
    "documento": "2º RDQA 2025",
@@ -368,7 +370,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "contabilidade@franciscobeltrao.pr.gov.br"
   }
  ],
  "lidos": [
@@ -407,5 +410,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/410840/dae2738f792e31d0e8aaf48fd64b8d89.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T04:18"
+ "atualizado_em": "2026-12-24T06:47",
+ "ciclos_com_erro": []
 }

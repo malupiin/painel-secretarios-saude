@@ -258,7 +258,8 @@
    "prefeito": "JOS¿ BENEDITO ROCHA ARAG¿O",
    "data_consulta": "2025-06-10",
    "formato": "periodo",
-   "data_registro": "2025-06-10"
+   "data_registro": "2025-06-10",
+   "email": "rcassia_src@hotmail.com"
   },
   {
    "documento": "3º RDQA 2023",
@@ -366,7 +367,8 @@
    "periodo_ref": [
     "2026-01-01",
     "2026-04-30"
-   ]
+   ],
+   "email": "saude@santaritadecassia.ba.gov.br"
   }
  ],
  "lidos": [
@@ -402,5 +404,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/292840/f4f3322cc1f54d5c345739e437a3a687.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:07"
+ "atualizado_em": "2026-12-24T07:32",
+ "ciclos_com_erro": []
 }

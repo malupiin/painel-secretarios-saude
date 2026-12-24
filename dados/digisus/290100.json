@@ -138,7 +138,8 @@
    "prefeito": "JULIO PINHEIRO DOS SANTOS JUNIOR",
    "data_consulta": "2024-11-05",
    "formato": "exercicio",
-   "data_registro": "2024-11-05"
+   "data_registro": "2024-11-05",
+   "email": "saude@amargosa.ba.gov.br"
   },
   {
    "documento": "1º RDQA 2024",
@@ -325,6 +326,21 @@
     "2026-05-01",
     "2026-08-31"
    ]
+  },
+  {
+   "documento": "2º RDQA 2026",
+   "emissao": "2026-12-18",
+   "url": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/d7895a313f56a8d06964d003a0f84c7e.pdf",
+   "secretario": "MILENA AGUIAR CUNHA DE ALMEIDA",
+   "prefeito": "GETULIO ALMEIDA SAMPAIO",
+   "email": "milaguiar@gmail.com",
+   "data_consulta": "2026-07-24",
+   "formato": "periodo",
+   "data_registro": "2026-07-24",
+   "periodo_ref": [
+    "2026-05-01",
+    "2026-08-31"
+   ]
   }
  ],
  "lidos": [
@@ -355,9 +371,11 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/ada011e996d3c202dcda3dc84a7e3b57.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/bf96d492e682ba56b731e18f22594ffc.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/d536d31f6e7bbde41685afa407a44227.pdf",
+  "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/d7895a313f56a8d06964d003a0f84c7e.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/ef57c8ee058283fd70a118f5979dff68.pdf",
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/290100/f75378d8a82501ed0d6b006efb63de21.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T05:36"
+ "atualizado_em": "2026-12-24T07:34",
+ "ciclos_com_erro": []
 }

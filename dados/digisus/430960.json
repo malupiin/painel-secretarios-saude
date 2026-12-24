@@ -188,7 +188,8 @@
    "prefeito": "JONES JEHN DA CUNHA",
    "data_consulta": "2025-02-17",
    "formato": "exercicio",
-   "data_registro": "2025-02-17"
+   "data_registro": "2025-02-17",
+   "email": "daniela_hz@hotmail.com"
   },
   {
    "documento": "RAG 2024",
@@ -320,7 +321,8 @@
    "periodo_ref": [
     "2026-05-01",
     "2026-08-31"
-   ]
+   ],
+   "email": "saude@horizontina.rs.gov.br"
   },
   {
    "documento": "2º RDQA 2026",
@@ -370,5 +372,6 @@
   "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/430960/e974e47480c9a21ab69c60c286f7c81a.pdf"
  ],
  "versao_leitor": 2,
- "atualizado_em": "2026-12-17T02:15"
+ "atualizado_em": "2026-12-24T08:04",
+ "ciclos_com_erro": []
 }
